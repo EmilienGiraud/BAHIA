@@ -1,0 +1,959 @@
+[
+  {
+    "id": 108,
+    "label": "Chili",
+    "kind": "place",
+    "article_ids": [
+      89,
+      107,
+      111,
+      118,
+      133,
+      149,
+      168,
+      287,
+      361,
+      414,
+      1419,
+      2116,
+      2390,
+      2881,
+      4159
+    ],
+    "article_count": 15,
+    "url": "https://journals.openedition.org/cal/108"
+  },
+  {
+    "id": 1929,
+    "label": "Costa Rica",
+    "kind": "place",
+    "article_ids": [
+      601,
+      710,
+      952,
+      1317
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/cal/1929"
+  },
+  {
+    "id": 1930,
+    "label": "San José",
+    "kind": "place",
+    "article_ids": [
+      952
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1930"
+  },
+  {
+    "id": 1939,
+    "label": "Venezuela",
+    "kind": "place",
+    "article_ids": [
+      571,
+      679,
+      695,
+      970,
+      1217,
+      1644,
+      1684,
+      1687,
+      1697,
+      1710,
+      1720,
+      1731,
+      1743,
+      1877,
+      2159,
+      2425,
+      4156
+    ],
+    "article_count": 17,
+    "url": "https://journals.openedition.org/cal/1939"
+  },
+  {
+    "id": 1940,
+    "label": "Maracaibo",
+    "kind": "place",
+    "article_ids": [
+      970
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1940"
+  },
+  {
+    "id": 1945,
+    "label": "Paraguay",
+    "kind": "place",
+    "article_ids": [
+      984,
+      2697
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/1945"
+  },
+  {
+    "id": 1946,
+    "label": "Rosario",
+    "kind": "place",
+    "article_ids": [
+      998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1946"
+  },
+  {
+    "id": 1947,
+    "label": "Argentine",
+    "kind": "place",
+    "article_ids": [
+      111,
+      463,
+      567,
+      651,
+      736,
+      998,
+      1015,
+      1046,
+      1339,
+      1681,
+      2085,
+      2126,
+      2410,
+      2434,
+      2463,
+      2697,
+      2972,
+      2984,
+      3190,
+      3243,
+      3630,
+      3655
+    ],
+    "article_count": 22,
+    "url": "https://journals.openedition.org/cal/1947"
+  },
+  {
+    "id": 1948,
+    "label": "Montevideo",
+    "kind": "place",
+    "article_ids": [
+      998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1948"
+  },
+  {
+    "id": 1949,
+    "label": "Uruguay",
+    "kind": "place",
+    "article_ids": [
+      930,
+      998,
+      2097,
+      3243,
+      3368,
+      3386,
+      3404,
+      3422,
+      3433,
+      3436,
+      3450,
+      3644
+    ],
+    "article_count": 12,
+    "url": "https://journals.openedition.org/cal/1949"
+  },
+  {
+    "id": 1950,
+    "label": "Brasilia (Brésil ville)",
+    "kind": "place",
+    "article_ids": [
+      1012
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1950"
+  },
+  {
+    "id": 1951,
+    "label": "Brésil",
+    "kind": "place",
+    "article_ids": [
+      273,
+      316,
+      451,
+      634,
+      665,
+      769,
+      790,
+      803,
+      814,
+      831,
+      847,
+      895,
+      1012,
+      1186,
+      1190,
+      1325,
+      1409,
+      1479,
+      1481,
+      1565,
+      1670,
+      1845,
+      1876,
+      2037,
+      2339,
+      2347,
+      2697,
+      2817,
+      2846,
+      2992,
+      3459,
+      3562,
+      3614,
+      4124,
+      4149,
+      4156,
+      4184
+    ],
+    "article_count": 37,
+    "url": "https://journals.openedition.org/cal/1951"
+  },
+  {
+    "id": 1952,
+    "label": "Mexique",
+    "kind": "place",
+    "article_ids": [
+      184,
+      238,
+      388,
+      402,
+      547,
+      580,
+      732,
+      914,
+      921,
+      1014,
+      1015,
+      1036,
+      1109,
+      1193,
+      1337,
+      1435,
+      1594,
+      1636,
+      1639,
+      1651,
+      1774,
+      1791,
+      1797,
+      1804,
+      1854,
+      2158,
+      2353,
+      2369,
+      2404,
+      2430,
+      2873,
+      3254,
+      3585,
+      3630,
+      4136
+    ],
+    "article_count": 35,
+    "url": "https://journals.openedition.org/cal/1952"
+  },
+  {
+    "id": 1954,
+    "label": "Pérou",
+    "kind": "place",
+    "article_ids": [
+      111,
+      190,
+      193,
+      262,
+      1024,
+      1772,
+      2418,
+      2838,
+      3268
+    ],
+    "article_count": 9,
+    "url": "https://journals.openedition.org/cal/1954"
+  },
+  {
+    "id": 1955,
+    "label": "Amazonie colombienne",
+    "kind": "place",
+    "article_ids": [
+      1027
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1955"
+  },
+  {
+    "id": 1956,
+    "label": "Amazonie brésilienne",
+    "kind": "place",
+    "article_ids": [
+      1033,
+      1670
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/1956"
+  },
+  {
+    "id": 1957,
+    "label": "Chaco",
+    "kind": "place",
+    "article_ids": [
+      1017
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1957"
+  },
+  {
+    "id": 1958,
+    "label": "Patagonie argentine",
+    "kind": "place",
+    "article_ids": [
+      1017
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1958"
+  },
+  {
+    "id": 1959,
+    "label": "Amazonie péruvienne",
+    "kind": "place",
+    "article_ids": [
+      1017
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1959"
+  },
+  {
+    "id": 1960,
+    "label": "Amazonie bolivienne",
+    "kind": "place",
+    "article_ids": [
+      1017
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1960"
+  },
+  {
+    "id": 1961,
+    "label": "Bolivie",
+    "kind": "place",
+    "article_ids": [
+      111,
+      457,
+      872,
+      927,
+      1459,
+      1676,
+      1678,
+      1760,
+      2425
+    ],
+    "article_count": 9,
+    "url": "https://journals.openedition.org/cal/1961"
+  },
+  {
+    "id": 1963,
+    "label": "Amazonie",
+    "kind": "place",
+    "article_ids": [
+      541,
+      886,
+      1670,
+      2164,
+      2861
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/cal/1963"
+  },
+  {
+    "id": 1966,
+    "label": "Haïti",
+    "kind": "place",
+    "article_ids": [
+      574,
+      3090,
+      3117,
+      3131,
+      3142
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/cal/1966"
+  },
+  {
+    "id": 1967,
+    "label": "Cuba",
+    "kind": "place",
+    "article_ids": [
+      421,
+      1206,
+      1217,
+      1232,
+      1242,
+      1256,
+      1261,
+      1276,
+      1287,
+      1298,
+      1309,
+      2149,
+      2160,
+      2415,
+      2453
+    ],
+    "article_count": 15,
+    "url": "https://journals.openedition.org/cal/1967"
+  },
+  {
+    "id": 1969,
+    "label": "Belize",
+    "kind": "place",
+    "article_ids": [
+      341
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1969"
+  },
+  {
+    "id": 1970,
+    "label": "République dominicaine",
+    "kind": "place",
+    "article_ids": [
+      442
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1970"
+  },
+  {
+    "id": 1972,
+    "label": "Colombie",
+    "kind": "place",
+    "article_ids": [
+      501,
+      515,
+      861,
+      2159,
+      2648,
+      2663,
+      2669,
+      2674,
+      2679,
+      2689,
+      2690,
+      2704
+    ],
+    "article_count": 12,
+    "url": "https://journals.openedition.org/cal/1972"
+  },
+  {
+    "id": 1973,
+    "label": "Panama",
+    "kind": "place",
+    "article_ids": [
+      619,
+      1491
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/1973"
+  },
+  {
+    "id": 1974,
+    "label": "Kuna Yala",
+    "kind": "place",
+    "article_ids": [
+      619
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1974"
+  },
+  {
+    "id": 1982,
+    "label": "Recife",
+    "kind": "place",
+    "article_ids": [
+      847
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1982"
+  },
+  {
+    "id": 1983,
+    "label": "Sertão",
+    "kind": "place",
+    "article_ids": [
+      790
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1983"
+  },
+  {
+    "id": 1987,
+    "label": "États-Unis",
+    "kind": "place",
+    "article_ids": [
+      1047,
+      1053,
+      1109,
+      1123,
+      1164,
+      1242,
+      1358,
+      1573,
+      1594,
+      1608,
+      1774,
+      1791,
+      1797,
+      1854,
+      2415
+    ],
+    "article_count": 15,
+    "url": "https://journals.openedition.org/cal/1987"
+  },
+  {
+    "id": 1988,
+    "label": "Honduras",
+    "kind": "place",
+    "article_ids": [
+      1353,
+      1397
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/1988"
+  },
+  {
+    "id": 1991,
+    "label": "Canada",
+    "kind": "place",
+    "article_ids": [
+      1358
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1991"
+  },
+  {
+    "id": 1992,
+    "label": "Nicaragua",
+    "kind": "place",
+    "article_ids": [
+      1342,
+      1384,
+      1447,
+      3021
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/cal/1992"
+  },
+  {
+    "id": 1993,
+    "label": "Salvador",
+    "kind": "place",
+    "article_ids": [
+      1384
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/1993"
+  },
+  {
+    "id": 2004,
+    "label": "Michoacán",
+    "kind": "place",
+    "article_ids": [
+      1109
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2004"
+  },
+  {
+    "id": 2010,
+    "label": "Los Angeles",
+    "kind": "place",
+    "article_ids": [
+      1164
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2010"
+  },
+  {
+    "id": 2011,
+    "label": "Tijuana",
+    "kind": "place",
+    "article_ids": [
+      402,
+      1594,
+      1791
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/cal/2011"
+  },
+  {
+    "id": 2018,
+    "label": "Buenos Aires",
+    "kind": "place",
+    "article_ids": [
+      1339,
+      2434,
+      2972,
+      3190,
+      3314
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/cal/2018"
+  },
+  {
+    "id": 2019,
+    "label": "San Quintin",
+    "kind": "place",
+    "article_ids": [
+      1854
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2019"
+  },
+  {
+    "id": 2020,
+    "label": "San Diego",
+    "kind": "place",
+    "article_ids": [
+      1791
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2020"
+  },
+  {
+    "id": 2021,
+    "label": "Guanajuato",
+    "kind": "place",
+    "article_ids": [
+      1804
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2021"
+  },
+  {
+    "id": 2030,
+    "label": "Caracas",
+    "kind": "place",
+    "article_ids": [
+      1743
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2030"
+  },
+  {
+    "id": 2083,
+    "label": "Rio de Janeiro",
+    "kind": "place",
+    "article_ids": [
+      2037
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2083"
+  },
+  {
+    "id": 2121,
+    "label": "Valparaiso",
+    "kind": "place",
+    "article_ids": [
+      2116
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2121"
+  },
+  {
+    "id": 2136,
+    "label": "Quebrada de Humahuaca",
+    "kind": "place",
+    "article_ids": [
+      2126
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2136"
+  },
+  {
+    "id": 2182,
+    "label": "Rio Grande do Sul",
+    "kind": "place",
+    "article_ids": [
+      1876
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2182"
+  },
+  {
+    "id": 2222,
+    "label": "Lima",
+    "kind": "place",
+    "article_ids": [
+      1024
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2222"
+  },
+  {
+    "id": 2360,
+    "label": "Chihuahua",
+    "kind": "place",
+    "article_ids": [
+      2353
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2360"
+  },
+  {
+    "id": 2405,
+    "label": "Comitán",
+    "kind": "place",
+    "article_ids": [
+      2404
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2405"
+  },
+  {
+    "id": 2406,
+    "label": "Huehuetenango",
+    "kind": "place",
+    "article_ids": [
+      2404
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2406"
+  },
+  {
+    "id": 2407,
+    "label": "Guatemala",
+    "kind": "place",
+    "article_ids": [
+      1376,
+      2404
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/2407"
+  },
+  {
+    "id": 2510,
+    "label": "Bogota",
+    "kind": "place",
+    "article_ids": [
+      501
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2510"
+  },
+  {
+    "id": 2539,
+    "label": "Amérique centrale",
+    "kind": "place",
+    "article_ids": [
+      1358
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2539"
+  },
+  {
+    "id": 2542,
+    "label": "La Paz",
+    "kind": "place",
+    "article_ids": [
+      1459,
+      1760
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/2542"
+  },
+  {
+    "id": 2546,
+    "label": "São Luis (Brésil Maranhão)",
+    "kind": "place",
+    "article_ids": [
+      1325
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2546"
+  },
+  {
+    "id": 2597,
+    "label": "Géographie humaine",
+    "kind": "place",
+    "article_ids": [],
+    "article_count": 0,
+    "url": "https://journals.openedition.org/cal/2597"
+  },
+  {
+    "id": 2598,
+    "label": "Géographie physique",
+    "kind": "place",
+    "article_ids": [],
+    "article_count": 0,
+    "url": "https://journals.openedition.org/cal/2598"
+  },
+  {
+    "id": 2601,
+    "label": "Amériques",
+    "kind": "place",
+    "article_ids": [],
+    "article_count": 0,
+    "url": "https://journals.openedition.org/cal/2601"
+  },
+  {
+    "id": 2951,
+    "label": "Amérique latine",
+    "kind": "place",
+    "article_ids": [
+      2895
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/2951"
+  },
+  {
+    "id": 3334,
+    "label": "Natal",
+    "kind": "place",
+    "article_ids": [
+      3327
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3334"
+  },
+  {
+    "id": 3335,
+    "label": "Dakar",
+    "kind": "place",
+    "article_ids": [
+      3327
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3335"
+  },
+  {
+    "id": 3354,
+    "label": "Afrique",
+    "kind": "place",
+    "article_ids": [],
+    "article_count": 0,
+    "url": "https://journals.openedition.org/cal/3354"
+  },
+  {
+    "id": 3747,
+    "label": "Port-au-Prince",
+    "kind": "place",
+    "article_ids": [
+      3142
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3747"
+  },
+  {
+    "id": 3764,
+    "label": "Basse Californie",
+    "kind": "place",
+    "article_ids": [
+      1594,
+      1854
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/3764"
+  },
+  {
+    "id": 3802,
+    "label": "Portugal",
+    "kind": "place",
+    "article_ids": [
+      3614
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3802"
+  },
+  {
+    "id": 3863,
+    "label": "Estado Vargas",
+    "kind": "place",
+    "article_ids": [
+      695
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3863"
+  },
+  {
+    "id": 3905,
+    "label": "Équateur",
+    "kind": "place",
+    "article_ids": [
+      2838,
+      3004
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/cal/3905"
+  },
+  {
+    "id": 3966,
+    "label": "Veracruz",
+    "kind": "place",
+    "article_ids": [
+      3254
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/3966"
+  },
+  {
+    "id": 4135,
+    "label": "Afrique du Sud",
+    "kind": "place",
+    "article_ids": [
+      4124
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/4135"
+  },
+  {
+    "id": 4139,
+    "label": "Turquie",
+    "kind": "place",
+    "article_ids": [
+      4136
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/4139"
+  },
+  {
+    "id": 4152,
+    "label": "Bénin",
+    "kind": "place",
+    "article_ids": [
+      4149
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/4152"
+  },
+  {
+    "id": 4209,
+    "label": "Espagne",
+    "kind": "place",
+    "article_ids": [
+      2873
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/4209"
+  },
+  {
+    "id": 4220,
+    "label": "Paraiba",
+    "kind": "place",
+    "article_ids": [
+      1876
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/cal/4220"
+  }
+]

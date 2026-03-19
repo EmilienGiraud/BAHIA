@@ -1,0 +1,2969 @@
+[
+  {
+    "id": 2028,
+    "label": "Guyane",
+    "kind": "place",
+    "article_ids": [
+      1997,
+      3210,
+      3843,
+      3853,
+      3973,
+      3983,
+      4003,
+      11857,
+      12400
+    ],
+    "article_count": 9,
+    "url": "https://journals.openedition.org/jsa/2028"
+  },
+  {
+    "id": 2030,
+    "label": "Mexique",
+    "kind": "place",
+    "article_ids": [
+      512,
+      542,
+      1002,
+      1322,
+      1332,
+      1489,
+      1560,
+      1579,
+      1893,
+      1996,
+      2612,
+      2742,
+      2746,
+      2809,
+      3005,
+      3022,
+      3105,
+      3127,
+      3216,
+      3219,
+      3220,
+      3703,
+      3733,
+      6993,
+      9573,
+      9673,
+      9873,
+      10558,
+      10583,
+      10602,
+      10806,
+      11019,
+      11264,
+      11376,
+      11377,
+      11518,
+      11589,
+      12294,
+      12322,
+      12383,
+      12586,
+      12843,
+      13455,
+      13770,
+      14008,
+      14042,
+      14062,
+      14072
+    ],
+    "article_count": 48,
+    "url": "https://journals.openedition.org/jsa/2030"
+  },
+  {
+    "id": 2031,
+    "label": "Guerrero",
+    "kind": "place",
+    "article_ids": [
+      1996,
+      3005
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2031"
+  },
+  {
+    "id": 2034,
+    "label": "Grande Nicoya",
+    "kind": "place",
+    "article_ids": [
+      1998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2034"
+  },
+  {
+    "id": 2035,
+    "label": "Brésil",
+    "kind": "place",
+    "article_ids": [
+      510,
+      1431,
+      1846,
+      1958,
+      1959,
+      2749,
+      2765,
+      2873,
+      3027,
+      6533,
+      8773,
+      10622,
+      10803,
+      11108,
+      11567,
+      11579,
+      11657,
+      11713,
+      11739,
+      11762,
+      11892,
+      11902,
+      11963,
+      12143,
+      12350,
+      12400,
+      12889,
+      13712,
+      14022,
+      14024
+    ],
+    "article_count": 30,
+    "url": "https://journals.openedition.org/jsa/2035"
+  },
+  {
+    "id": 2036,
+    "label": "Haut Xingu",
+    "kind": "place",
+    "article_ids": [
+      1958,
+      11762,
+      11902,
+      12143
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/2036"
+  },
+  {
+    "id": 2037,
+    "label": "Wauja",
+    "kind": "place",
+    "article_ids": [
+      1958,
+      6533,
+      11657
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2037"
+  },
+  {
+    "id": 2039,
+    "label": "Amazonie",
+    "kind": "place",
+    "article_ids": [
+      510,
+      1543,
+      1846,
+      1958,
+      1959,
+      2749,
+      2753,
+      2763,
+      2765,
+      2811,
+      3181,
+      3193,
+      3206,
+      3208,
+      6533,
+      6693,
+      9253,
+      10726,
+      10736,
+      10746,
+      11303,
+      11332,
+      11567,
+      11645,
+      11657,
+      11693,
+      11713,
+      11724,
+      11739,
+      11762,
+      11892,
+      11902,
+      12129,
+      12143,
+      12154,
+      12400,
+      12651,
+      12876,
+      12889,
+      14024
+    ],
+    "article_count": 40,
+    "url": "https://journals.openedition.org/jsa/2039"
+  },
+  {
+    "id": 2041,
+    "label": "Pérou",
+    "kind": "place",
+    "article_ids": [
+      484,
+      510,
+      1504,
+      1846,
+      1850,
+      1890,
+      1959,
+      2753,
+      2776,
+      2953,
+      3181,
+      3193,
+      3206,
+      3953,
+      6693,
+      7963,
+      10726,
+      10807,
+      11497,
+      11540,
+      11557,
+      11724,
+      12129,
+      12192,
+      12603
+    ],
+    "article_count": 25,
+    "url": "https://journals.openedition.org/jsa/2041"
+  },
+  {
+    "id": 2043,
+    "label": "Matses",
+    "kind": "place",
+    "article_ids": [
+      510,
+      1959
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2043"
+  },
+  {
+    "id": 2044,
+    "label": "Argentine",
+    "kind": "place",
+    "article_ids": [
+      1664,
+      1849,
+      6873,
+      10631,
+      11404,
+      13777
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/2044"
+  },
+  {
+    "id": 2046,
+    "label": "Toba",
+    "kind": "place",
+    "article_ids": [
+      1849
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2046"
+  },
+  {
+    "id": 2049,
+    "label": "Mésoamérique",
+    "kind": "place",
+    "article_ids": [
+      512,
+      542,
+      1322,
+      1332,
+      1489,
+      1560,
+      1579,
+      1892,
+      1996,
+      1998,
+      2391,
+      2612,
+      2613,
+      2742,
+      2809,
+      3078,
+      3095,
+      3105,
+      3127,
+      3217,
+      3703,
+      6973,
+      6993,
+      7673,
+      8623,
+      9513,
+      9573,
+      9673,
+      9873,
+      10558,
+      10602,
+      11206,
+      11250,
+      11264,
+      11518,
+      11589,
+      12310,
+      12322,
+      12843,
+      13455,
+      13456,
+      13673
+    ],
+    "article_count": 42,
+    "url": "https://journals.openedition.org/jsa/2049"
+  },
+  {
+    "id": 2050,
+    "label": "Mayas",
+    "kind": "place",
+    "article_ids": [
+      1002,
+      1560,
+      1579,
+      1892,
+      2391,
+      2612,
+      2613,
+      3078,
+      6383,
+      6973,
+      9513,
+      11206,
+      11518,
+      11587,
+      12310,
+      12843,
+      13455,
+      13456
+    ],
+    "article_count": 18,
+    "url": "https://journals.openedition.org/jsa/2050"
+  },
+  {
+    "id": 2053,
+    "label": "Bajio",
+    "kind": "place",
+    "article_ids": [
+      1893
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2053"
+  },
+  {
+    "id": 2055,
+    "label": "Guanajuato",
+    "kind": "place",
+    "article_ids": [
+      1893,
+      3105
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2055"
+  },
+  {
+    "id": 2056,
+    "label": "Cotzumalhuapa",
+    "kind": "place",
+    "article_ids": [
+      1876
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2056"
+  },
+  {
+    "id": 2057,
+    "label": "Guatemala",
+    "kind": "place",
+    "article_ids": [
+      1808,
+      1876,
+      3078,
+      6973,
+      11206,
+      12843,
+      13455
+    ],
+    "article_count": 7,
+    "url": "https://journals.openedition.org/jsa/2057"
+  },
+  {
+    "id": 2058,
+    "label": "Palo Verde",
+    "kind": "place",
+    "article_ids": [
+      1876
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2058"
+  },
+  {
+    "id": 2060,
+    "label": "Pinchay-Riway",
+    "kind": "place",
+    "article_ids": [
+      1890
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2060"
+  },
+  {
+    "id": 2061,
+    "label": "Caraïbes",
+    "kind": "place",
+    "article_ids": [
+      1468,
+      1856,
+      2988,
+      11834
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/2061"
+  },
+  {
+    "id": 2062,
+    "label": "Tobago",
+    "kind": "place",
+    "article_ids": [
+      1856
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2062"
+  },
+  {
+    "id": 2063,
+    "label": "Chiapas",
+    "kind": "place",
+    "article_ids": [
+      1002,
+      1560,
+      11587
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2063"
+  },
+  {
+    "id": 2064,
+    "label": "Tzotzil",
+    "kind": "place",
+    "article_ids": [
+      1002
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2064"
+  },
+  {
+    "id": 2066,
+    "label": "Chol",
+    "kind": "place",
+    "article_ids": [
+      1002
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2066"
+  },
+  {
+    "id": 2067,
+    "label": "Tzeltal",
+    "kind": "place",
+    "article_ids": [
+      1002,
+      6383,
+      11587
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2067"
+  },
+  {
+    "id": 2069,
+    "label": "Honduras",
+    "kind": "place",
+    "article_ids": [
+      1238,
+      1417
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2069"
+  },
+  {
+    "id": 2103,
+    "label": "Quechua",
+    "kind": "place",
+    "article_ids": [
+      484,
+      1504,
+      1850,
+      2759,
+      11724,
+      12192
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/2103"
+  },
+  {
+    "id": 2104,
+    "label": "Aymara",
+    "kind": "place",
+    "article_ids": [
+      1523,
+      1850
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2104"
+  },
+  {
+    "id": 2198,
+    "label": "États-Unis",
+    "kind": "place",
+    "article_ids": [
+      308,
+      360,
+      2832,
+      2932,
+      3147,
+      10602,
+      10792,
+      11062,
+      11085
+    ],
+    "article_count": 9,
+    "url": "https://journals.openedition.org/jsa/2198"
+  },
+  {
+    "id": 2300,
+    "label": "Moskito",
+    "kind": "place",
+    "article_ids": [
+      1238,
+      1417
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2300"
+  },
+  {
+    "id": 2301,
+    "label": "Mayangna",
+    "kind": "place",
+    "article_ids": [
+      1238,
+      1417
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2301"
+  },
+  {
+    "id": 2302,
+    "label": "Sumu",
+    "kind": "place",
+    "article_ids": [
+      1238,
+      1417
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2302"
+  },
+  {
+    "id": 2403,
+    "label": "Bolivie",
+    "kind": "place",
+    "article_ids": [
+      1523,
+      1664,
+      3139,
+      7823,
+      8103,
+      11748,
+      12817,
+      12876
+    ],
+    "article_count": 8,
+    "url": "https://journals.openedition.org/jsa/2403"
+  },
+  {
+    "id": 2433,
+    "label": "Nahuatl",
+    "kind": "place",
+    "article_ids": [
+      512,
+      3127,
+      3703,
+      3733
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/2433"
+  },
+  {
+    "id": 2465,
+    "label": "Guyanes",
+    "kind": "place",
+    "article_ids": [
+      3843,
+      3853,
+      3973,
+      3983,
+      10803,
+      11303
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/2465"
+  },
+  {
+    "id": 2469,
+    "label": "Canada",
+    "kind": "place",
+    "article_ids": [
+      2772,
+      3993,
+      6953,
+      12368,
+      14009
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/jsa/2469"
+  },
+  {
+    "id": 2470,
+    "label": "Inuit",
+    "kind": "place",
+    "article_ids": [
+      2772,
+      3993,
+      12368
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2470"
+  },
+  {
+    "id": 2479,
+    "label": "Kashinawa",
+    "kind": "place",
+    "article_ids": [
+      2753
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2479"
+  },
+  {
+    "id": 2485,
+    "label": "Équateur",
+    "kind": "place",
+    "article_ids": [
+      2759,
+      3193,
+      3208,
+      8933,
+      12840
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/jsa/2485"
+  },
+  {
+    "id": 2486,
+    "label": "Waorani",
+    "kind": "place",
+    "article_ids": [
+      2759
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2486"
+  },
+  {
+    "id": 2487,
+    "label": "Yanomami",
+    "kind": "place",
+    "article_ids": [
+      2763,
+      7083,
+      8293
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2487"
+  },
+  {
+    "id": 2497,
+    "label": "Colombie",
+    "kind": "place",
+    "article_ids": [
+      2768,
+      9143,
+      10783,
+      11391,
+      11693,
+      11990,
+      13726
+    ],
+    "article_count": 7,
+    "url": "https://journals.openedition.org/jsa/2497"
+  },
+  {
+    "id": 2498,
+    "label": "Dibulla",
+    "kind": "place",
+    "article_ids": [
+      2768
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2498"
+  },
+  {
+    "id": 2499,
+    "label": "Noirs marrons",
+    "kind": "place",
+    "article_ids": [
+      2768,
+      11579
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2499"
+  },
+  {
+    "id": 2510,
+    "label": "Mochica",
+    "kind": "place",
+    "article_ids": [
+      2776
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2510"
+  },
+  {
+    "id": 2511,
+    "label": "Sipán",
+    "kind": "place",
+    "article_ids": [
+      2776
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2511"
+  },
+  {
+    "id": 2553,
+    "label": "Yucatan",
+    "kind": "place",
+    "article_ids": [
+      1560,
+      11518,
+      12310
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2553"
+  },
+  {
+    "id": 2555,
+    "label": "Campeche",
+    "kind": "place",
+    "article_ids": [
+      1579,
+      1892,
+      2612,
+      2613
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/2555"
+  },
+  {
+    "id": 2556,
+    "label": "Calakmul",
+    "kind": "place",
+    "article_ids": [
+      1579
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2556"
+  },
+  {
+    "id": 2564,
+    "label": "Algonquin",
+    "kind": "place",
+    "article_ids": [
+      360,
+      3147,
+      14009
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2564"
+  },
+  {
+    "id": 2582,
+    "label": "Chinook Clakamas",
+    "kind": "place",
+    "article_ids": [
+      308
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2582"
+  },
+  {
+    "id": 2602,
+    "label": "Nahua",
+    "kind": "place",
+    "article_ids": [
+      3733,
+      11264,
+      12383
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2602"
+  },
+  {
+    "id": 2603,
+    "label": "Matis",
+    "kind": "place",
+    "article_ids": [
+      510
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2603"
+  },
+  {
+    "id": 2610,
+    "label": "Rio Bec",
+    "kind": "place",
+    "article_ids": [
+      1892,
+      2612,
+      2613
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/2610"
+  },
+  {
+    "id": 2611,
+    "label": "Kajtún",
+    "kind": "place",
+    "article_ids": [
+      2612
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2611"
+  },
+  {
+    "id": 2787,
+    "label": "Parakanã",
+    "kind": "place",
+    "article_ids": [
+      2749
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2787"
+  },
+  {
+    "id": 2904,
+    "label": "Nivaclé",
+    "kind": "place",
+    "article_ids": [
+      2902,
+      11935
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2904"
+  },
+  {
+    "id": 3064,
+    "label": "Haïti",
+    "kind": "place",
+    "article_ids": [
+      1468,
+      2889
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/3064"
+  },
+  {
+    "id": 4283,
+    "label": "Arctique",
+    "kind": "place",
+    "article_ids": [
+      2772,
+      3993
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/4283"
+  },
+  {
+    "id": 4293,
+    "label": "Inuktitut",
+    "kind": "place",
+    "article_ids": [
+      3993
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/4293"
+  },
+  {
+    "id": 4833,
+    "label": "Mexicanero",
+    "kind": "place",
+    "article_ids": [
+      512
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/4833"
+  },
+  {
+    "id": 4843,
+    "label": "Tepehuan",
+    "kind": "place",
+    "article_ids": [
+      512,
+      11589
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/4843"
+  },
+  {
+    "id": 4853,
+    "label": "Gran Nayar",
+    "kind": "place",
+    "article_ids": [
+      512,
+      542
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/4853"
+  },
+  {
+    "id": 5283,
+    "label": "Mixteca",
+    "kind": "place",
+    "article_ids": [
+      1489
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/5283"
+  },
+  {
+    "id": 5363,
+    "label": "Chinook",
+    "kind": "place",
+    "article_ids": [
+      308
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/5363"
+  },
+  {
+    "id": 7022,
+    "label": "Antilles",
+    "kind": "place",
+    "article_ids": [
+      1468,
+      6213,
+      11094,
+      11834
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/7022"
+  },
+  {
+    "id": 7432,
+    "label": "Cri",
+    "kind": "place",
+    "article_ids": [
+      6953,
+      14009
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/7432"
+  },
+  {
+    "id": 7442,
+    "label": "Baie James",
+    "kind": "place",
+    "article_ids": [
+      6953
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/7442"
+  },
+  {
+    "id": 7592,
+    "label": "Venezuela",
+    "kind": "place",
+    "article_ids": [
+      7083,
+      8293
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/7592"
+  },
+  {
+    "id": 10243,
+    "label": "Tupi",
+    "kind": "place",
+    "article_ids": [
+      8773,
+      12350
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10243"
+  },
+  {
+    "id": 10273,
+    "label": "Wayú",
+    "kind": "place",
+    "article_ids": [
+      9143
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10273"
+  },
+  {
+    "id": 10283,
+    "label": "Guajira",
+    "kind": "place",
+    "article_ids": [
+      9143
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10283"
+  },
+  {
+    "id": 10303,
+    "label": "Arawak",
+    "kind": "place",
+    "article_ids": [
+      9253,
+      11657
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10303"
+  },
+  {
+    "id": 10313,
+    "label": "Miraña",
+    "kind": "place",
+    "article_ids": [
+      9253
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10313"
+  },
+  {
+    "id": 10323,
+    "label": "Tukano",
+    "kind": "place",
+    "article_ids": [
+      9253
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10323"
+  },
+  {
+    "id": 10343,
+    "label": "Mexica",
+    "kind": "place",
+    "article_ids": [
+      2809,
+      9573,
+      10602,
+      11247
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/10343"
+  },
+  {
+    "id": 10353,
+    "label": "Náyeri",
+    "kind": "place",
+    "article_ids": [
+      9673
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10353"
+  },
+  {
+    "id": 10651,
+    "label": "Nicaragua",
+    "kind": "place",
+    "article_ids": [
+      1238,
+      1417,
+      1998
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/10651"
+  },
+  {
+    "id": 10669,
+    "label": "Huehuetla",
+    "kind": "place",
+    "article_ids": [
+      1332
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10669"
+  },
+  {
+    "id": 10670,
+    "label": "Totonaques",
+    "kind": "place",
+    "article_ids": [
+      1332
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10670"
+  },
+  {
+    "id": 10689,
+    "label": "Chaco",
+    "kind": "place",
+    "article_ids": [
+      1664,
+      1849,
+      2902,
+      3743,
+      6873,
+      8103,
+      11748,
+      11935,
+      11982,
+      13777
+    ],
+    "article_count": 10,
+    "url": "https://journals.openedition.org/jsa/10689"
+  },
+  {
+    "id": 10690,
+    "label": "Chiriguano",
+    "kind": "place",
+    "article_ids": [
+      1664,
+      3139,
+      6873
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/10690"
+  },
+  {
+    "id": 10691,
+    "label": "Guarani",
+    "kind": "place",
+    "article_ids": [
+      1664,
+      2970,
+      3139,
+      8103,
+      11904,
+      11920,
+      11963,
+      14022
+    ],
+    "article_count": 8,
+    "url": "https://journals.openedition.org/jsa/10691"
+  },
+  {
+    "id": 10698,
+    "label": "Paraguay",
+    "kind": "place",
+    "article_ids": [
+      2902,
+      2905,
+      2970,
+      11748,
+      11903,
+      11904,
+      11935,
+      11961,
+      11963,
+      11982
+    ],
+    "article_count": 10,
+    "url": "https://journals.openedition.org/jsa/10698"
+  },
+  {
+    "id": 10702,
+    "label": "Mapuche",
+    "kind": "place",
+    "article_ids": [
+      10631,
+      11401,
+      11404,
+      11864,
+      12177
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/jsa/10702"
+  },
+  {
+    "id": 10703,
+    "label": "Chili",
+    "kind": "place",
+    "article_ids": [
+      10631,
+      11401
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10703"
+  },
+  {
+    "id": 10704,
+    "label": "Aché",
+    "kind": "place",
+    "article_ids": [
+      2905,
+      11961
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10704"
+  },
+  {
+    "id": 10844,
+    "label": "Surinam",
+    "kind": "place",
+    "article_ids": [
+      10746,
+      11303
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10844"
+  },
+  {
+    "id": 10847,
+    "label": "Jebero",
+    "kind": "place",
+    "article_ids": [
+      10726
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10847"
+  },
+  {
+    "id": 10851,
+    "label": "Sioux",
+    "kind": "place",
+    "article_ids": [
+      3147,
+      10792,
+      11529
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/10851"
+  },
+  {
+    "id": 10852,
+    "label": "Huichol",
+    "kind": "place",
+    "article_ids": [
+      512,
+      542,
+      9873,
+      10806
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/10852"
+  },
+  {
+    "id": 10874,
+    "label": "Yoruba",
+    "kind": "place",
+    "article_ids": [
+      2832,
+      2873
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10874"
+  },
+  {
+    "id": 10921,
+    "label": "Cuba",
+    "kind": "place",
+    "article_ids": [
+      2853,
+      3022
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/10921"
+  },
+  {
+    "id": 11148,
+    "label": "Kwakwaka’wakw",
+    "kind": "place",
+    "article_ids": [
+      2932
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11148"
+  },
+  {
+    "id": 11154,
+    "label": "Andes",
+    "kind": "place",
+    "article_ids": [
+      484,
+      1504,
+      1523,
+      1850,
+      2953,
+      3953,
+      7823,
+      7963,
+      11497,
+      11540,
+      11557,
+      12162,
+      12192,
+      12817,
+      12876
+    ],
+    "article_count": 15,
+    "url": "https://journals.openedition.org/jsa/11154"
+  },
+  {
+    "id": 11155,
+    "label": "Cuzco",
+    "kind": "place",
+    "article_ids": [
+      484,
+      1850,
+      2953,
+      11540,
+      12162,
+      12192,
+      12603
+    ],
+    "article_count": 7,
+    "url": "https://journals.openedition.org/jsa/11155"
+  },
+  {
+    "id": 11156,
+    "label": "Incas",
+    "kind": "place",
+    "article_ids": [
+      1504,
+      2953,
+      3953,
+      11497,
+      12603,
+      12876
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/11156"
+  },
+  {
+    "id": 11191,
+    "label": "Costa Chica",
+    "kind": "place",
+    "article_ids": [
+      3005
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11191"
+  },
+  {
+    "id": 11192,
+    "label": "Oaxaca",
+    "kind": "place",
+    "article_ids": [
+      1489,
+      12586,
+      14008
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/11192"
+  },
+  {
+    "id": 11202,
+    "label": "Amérique latine",
+    "kind": "place",
+    "article_ids": [
+      3027,
+      11085
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/11202"
+  },
+  {
+    "id": 11203,
+    "label": "Uruguay",
+    "kind": "place",
+    "article_ids": [
+      3027
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11203"
+  },
+  {
+    "id": 11229,
+    "label": "La Joyanca",
+    "kind": "place",
+    "article_ids": [
+      11206,
+      13455
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/11229"
+  },
+  {
+    "id": 11281,
+    "label": "Michoacan",
+    "kind": "place",
+    "article_ids": [
+      10583,
+      11264,
+      11377,
+      13770
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/11281"
+  },
+  {
+    "id": 11437,
+    "label": "Amérique du Nord",
+    "kind": "place",
+    "article_ids": [
+      308,
+      6953,
+      11282,
+      11529,
+      14009,
+      14085
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/11437"
+  },
+  {
+    "id": 11438,
+    "label": "Fox",
+    "kind": "place",
+    "article_ids": [
+      11282
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11438"
+  },
+  {
+    "id": 11440,
+    "label": "Wayana",
+    "kind": "place",
+    "article_ids": [
+      1997
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11440"
+  },
+  {
+    "id": 11441,
+    "label": "Kanamari",
+    "kind": "place",
+    "article_ids": [
+      11332
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11441"
+  },
+  {
+    "id": 11578,
+    "label": "Kayapo",
+    "kind": "place",
+    "article_ids": [
+      11567
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11578"
+  },
+  {
+    "id": 11806,
+    "label": "Yucuna",
+    "kind": "place",
+    "article_ids": [
+      11693
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11806"
+  },
+  {
+    "id": 11807,
+    "label": "Suruí",
+    "kind": "place",
+    "article_ids": [
+      11713
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11807"
+  },
+  {
+    "id": 11808,
+    "label": "Rondônia",
+    "kind": "place",
+    "article_ids": [
+      11713
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11808"
+  },
+  {
+    "id": 11809,
+    "label": "Mato Grosso",
+    "kind": "place",
+    "article_ids": [
+      11762
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11809"
+  },
+  {
+    "id": 11810,
+    "label": "Trumai",
+    "kind": "place",
+    "article_ids": [
+      11762
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/11810"
+  },
+  {
+    "id": 11877,
+    "label": "Patagonie",
+    "kind": "place",
+    "article_ids": [
+      10941,
+      11864,
+      12177
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/11877"
+  },
+  {
+    "id": 12021,
+    "label": "Chupicuaro",
+    "kind": "place",
+    "article_ids": [
+      3105
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12021"
+  },
+  {
+    "id": 12035,
+    "label": "Ojibwa",
+    "kind": "place",
+    "article_ids": [
+      360,
+      3147
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12035"
+  },
+  {
+    "id": 12036,
+    "label": "Dakota",
+    "kind": "place",
+    "article_ids": [
+      3147
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12036"
+  },
+  {
+    "id": 12049,
+    "label": "Shipibo-Conibo",
+    "kind": "place",
+    "article_ids": [
+      3181
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12049"
+  },
+  {
+    "id": 12053,
+    "label": "Zapara",
+    "kind": "place",
+    "article_ids": [
+      3193
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12053"
+  },
+  {
+    "id": 12056,
+    "label": "Ashaninka",
+    "kind": "place",
+    "article_ids": [
+      3206
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12056"
+  },
+  {
+    "id": 12059,
+    "label": "Aguateca",
+    "kind": "place",
+    "article_ids": [
+      3078
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12059"
+  },
+  {
+    "id": 12061,
+    "label": "Anguilla",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12061"
+  },
+  {
+    "id": 12062,
+    "label": "Saint-Martin",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12062"
+  },
+  {
+    "id": 12063,
+    "label": "Barbuda",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12063"
+  },
+  {
+    "id": 12064,
+    "label": "Nevis",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12064"
+  },
+  {
+    "id": 12065,
+    "label": "Montserrat",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12065"
+  },
+  {
+    "id": 12066,
+    "label": "Guadeloupe",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12066"
+  },
+  {
+    "id": 12067,
+    "label": "Martinique",
+    "kind": "place",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12067"
+  },
+  {
+    "id": 12068,
+    "label": "K’iche’",
+    "kind": "place",
+    "article_ids": [
+      6383
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12068"
+  },
+  {
+    "id": 12069,
+    "label": "Huastèque",
+    "kind": "place",
+    "article_ids": [
+      6383,
+      6993
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12069"
+  },
+  {
+    "id": 12075,
+    "label": "Tupi-Guarani",
+    "kind": "place",
+    "article_ids": [
+      1543,
+      6873
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12075"
+  },
+  {
+    "id": 12076,
+    "label": "Tupinamba",
+    "kind": "place",
+    "article_ids": [
+      1543,
+      6873,
+      12350
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/12076"
+  },
+  {
+    "id": 12089,
+    "label": "Kogi",
+    "kind": "place",
+    "article_ids": [
+      11990
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12089"
+  },
+  {
+    "id": 12090,
+    "label": "Arhuaco",
+    "kind": "place",
+    "article_ids": [
+      11990
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12090"
+  },
+  {
+    "id": 12091,
+    "label": "Wiwa",
+    "kind": "place",
+    "article_ids": [
+      11990
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12091"
+  },
+  {
+    "id": 12092,
+    "label": "Kankuamo",
+    "kind": "place",
+    "article_ids": [
+      11990
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12092"
+  },
+  {
+    "id": 12213,
+    "label": "Quirigua",
+    "kind": "place",
+    "article_ids": [
+      3095,
+      6973
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12213"
+  },
+  {
+    "id": 12215,
+    "label": "San Luis Potosi",
+    "kind": "place",
+    "article_ids": [
+      6993,
+      11376
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12215"
+  },
+  {
+    "id": 12216,
+    "label": "Sharanahua",
+    "kind": "place",
+    "article_ids": [
+      6693
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12216"
+  },
+  {
+    "id": 12217,
+    "label": "Pano",
+    "kind": "place",
+    "article_ids": [
+      1846,
+      1959,
+      6693,
+      11739
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/12217"
+  },
+  {
+    "id": 12251,
+    "label": "Potosi",
+    "kind": "place",
+    "article_ids": [
+      7823,
+      7963
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12251"
+  },
+  {
+    "id": 12290,
+    "label": "Carib",
+    "kind": "place",
+    "article_ids": [
+      1468,
+      11834
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12290"
+  },
+  {
+    "id": 12291,
+    "label": "Taïno",
+    "kind": "place",
+    "article_ids": [
+      1468,
+      11834
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12291"
+  },
+  {
+    "id": 12442,
+    "label": "Labrador",
+    "kind": "place",
+    "article_ids": [
+      12368
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12442"
+  },
+  {
+    "id": 12452,
+    "label": "Rouen",
+    "kind": "place",
+    "article_ids": [
+      8773
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12452"
+  },
+  {
+    "id": 12453,
+    "label": "Normandie",
+    "kind": "place",
+    "article_ids": [
+      8773
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12453"
+  },
+  {
+    "id": 12475,
+    "label": "Noirs de la côte Pacifique (Équateur)",
+    "kind": "place",
+    "article_ids": [
+      8933
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12475"
+  },
+  {
+    "id": 12476,
+    "label": "Chachi",
+    "kind": "place",
+    "article_ids": [
+      8933,
+      12840
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12476"
+  },
+  {
+    "id": 12487,
+    "label": "Cora",
+    "kind": "place",
+    "article_ids": [
+      512,
+      542,
+      2746,
+      9673
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/12487"
+  },
+  {
+    "id": 12488,
+    "label": "Nayarit",
+    "kind": "place",
+    "article_ids": [
+      9673
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12488"
+  },
+  {
+    "id": 12507,
+    "label": "Teotihuacan",
+    "kind": "place",
+    "article_ids": [
+      10558,
+      13673
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12507"
+  },
+  {
+    "id": 12508,
+    "label": "Purépecha",
+    "kind": "place",
+    "article_ids": [
+      10583,
+      11250,
+      11377,
+      13770
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/12508"
+  },
+  {
+    "id": 12509,
+    "label": "Anasazi",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12509"
+  },
+  {
+    "id": 12510,
+    "label": "Natchez",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12510"
+  },
+  {
+    "id": 12511,
+    "label": "Pawnee",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12511"
+  },
+  {
+    "id": 12512,
+    "label": "Texas",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12512"
+  },
+  {
+    "id": 12513,
+    "label": "Nebraska",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12513"
+  },
+  {
+    "id": 12719,
+    "label": "Caddo",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12719"
+  },
+  {
+    "id": 12720,
+    "label": "Tonkawa",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12720"
+  },
+  {
+    "id": 12756,
+    "label": "Pataxó",
+    "kind": "place",
+    "article_ids": [
+      10736
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12756"
+  },
+  {
+    "id": 12757,
+    "label": "Caboclos",
+    "kind": "place",
+    "article_ids": [
+      10736
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12757"
+  },
+  {
+    "id": 12781,
+    "label": "Amérique",
+    "kind": "place",
+    "article_ids": [
+      10769,
+      12782
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12781"
+  },
+  {
+    "id": 12788,
+    "label": "Lakota",
+    "kind": "place",
+    "article_ids": [
+      10792,
+      11529
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12788"
+  },
+  {
+    "id": 12808,
+    "label": "Ponsonby",
+    "kind": "place",
+    "article_ids": [
+      10941
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12808"
+  },
+  {
+    "id": 12816,
+    "label": "Indios canoeros",
+    "kind": "place",
+    "article_ids": [
+      10941
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12816"
+  },
+  {
+    "id": 12818,
+    "label": "Macha",
+    "kind": "place",
+    "article_ids": [
+      12817
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12818"
+  },
+  {
+    "id": 12819,
+    "label": "Nord Potosí",
+    "kind": "place",
+    "article_ids": [
+      12817
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12819"
+  },
+  {
+    "id": 12950,
+    "label": "Paris",
+    "kind": "place",
+    "article_ids": [
+      11002,
+      11019
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12950"
+  },
+  {
+    "id": 12951,
+    "label": "France",
+    "kind": "place",
+    "article_ids": [
+      11002,
+      11019,
+      11036,
+      11062
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/12951"
+  },
+  {
+    "id": 12998,
+    "label": "Palenque",
+    "kind": "place",
+    "article_ids": [
+      11019
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12998"
+  },
+  {
+    "id": 13019,
+    "label": "Nancy",
+    "kind": "place",
+    "article_ids": [
+      11036
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13019"
+  },
+  {
+    "id": 13094,
+    "label": "Karajá",
+    "kind": "place",
+    "article_ids": [
+      12889
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13094"
+  },
+  {
+    "id": 13096,
+    "label": "Yurakaré",
+    "kind": "place",
+    "article_ids": [
+      12876
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13096"
+  },
+  {
+    "id": 13113,
+    "label": "Saint-Domingue",
+    "kind": "place",
+    "article_ids": [
+      11094
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13113"
+  },
+  {
+    "id": 13140,
+    "label": "Kali’na",
+    "kind": "place",
+    "article_ids": [
+      3853,
+      11857
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13140"
+  },
+  {
+    "id": 13147,
+    "label": "Araucanie",
+    "kind": "place",
+    "article_ids": [
+      11864
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13147"
+  },
+  {
+    "id": 13154,
+    "label": "Bahamas",
+    "kind": "place",
+    "article_ids": [
+      1468
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13154"
+  },
+  {
+    "id": 13204,
+    "label": "Lacandons",
+    "kind": "place",
+    "article_ids": [
+      1560
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13204"
+  },
+  {
+    "id": 13205,
+    "label": "Mayas-Yucatèques",
+    "kind": "place",
+    "article_ids": [
+      1560,
+      6383
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13205"
+  },
+  {
+    "id": 13223,
+    "label": "Chané",
+    "kind": "place",
+    "article_ids": [
+      1664,
+      6873
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13223"
+  },
+  {
+    "id": 13224,
+    "label": "Bahia",
+    "kind": "place",
+    "article_ids": [
+      2873
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13224"
+  },
+  {
+    "id": 13226,
+    "label": "Cône sud",
+    "kind": "place",
+    "article_ids": [
+      3027
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13226"
+  },
+  {
+    "id": 13235,
+    "label": "Afro-Américains",
+    "kind": "place",
+    "article_ids": [
+      2832,
+      2987,
+      2988
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/13235"
+  },
+  {
+    "id": 13237,
+    "label": "Sagua la Grande",
+    "kind": "place",
+    "article_ids": [
+      2853
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13237"
+  },
+  {
+    "id": 13239,
+    "label": "Jeje",
+    "kind": "place",
+    "article_ids": [
+      2873
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13239"
+  },
+  {
+    "id": 13240,
+    "label": "Nagô",
+    "kind": "place",
+    "article_ids": [
+      2873
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13240"
+  },
+  {
+    "id": 13256,
+    "label": "Afro-Mexicains",
+    "kind": "place",
+    "article_ids": [
+      3005,
+      3022
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13256"
+  },
+  {
+    "id": 13259,
+    "label": "Afro-Cubains",
+    "kind": "place",
+    "article_ids": [
+      2853,
+      3022
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13259"
+  },
+  {
+    "id": 13262,
+    "label": "Olmèques",
+    "kind": "place",
+    "article_ids": [
+      12294
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13262"
+  },
+  {
+    "id": 13274,
+    "label": "Mixtèques",
+    "kind": "place",
+    "article_ids": [
+      1322
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13274"
+  },
+  {
+    "id": 13275,
+    "label": "Amérindiens",
+    "kind": "place",
+    "article_ids": [
+      8773
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13275"
+  },
+  {
+    "id": 13281,
+    "label": "Afro-Colombiens",
+    "kind": "place",
+    "article_ids": [
+      10783
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13281"
+  },
+  {
+    "id": 13282,
+    "label": "Indiens nord-américains",
+    "kind": "place",
+    "article_ids": [
+      10792,
+      11529
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13282"
+  },
+  {
+    "id": 13286,
+    "label": "Copan",
+    "kind": "place",
+    "article_ids": [
+      3095
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13286"
+  },
+  {
+    "id": 13287,
+    "label": "Balamkú",
+    "kind": "place",
+    "article_ids": [
+      3095
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13287"
+  },
+  {
+    "id": 13294,
+    "label": "Français",
+    "kind": "place",
+    "article_ids": [
+      8773
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13294"
+  },
+  {
+    "id": 13297,
+    "label": "Aztèques",
+    "kind": "place",
+    "article_ids": [
+      2742,
+      2809,
+      8623,
+      10602,
+      11247,
+      13673
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/13297"
+  },
+  {
+    "id": 13298,
+    "label": "Tenochtitlan",
+    "kind": "place",
+    "article_ids": [
+      2742
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13298"
+  },
+  {
+    "id": 13302,
+    "label": "Kuikuro",
+    "kind": "place",
+    "article_ids": [
+      12143
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13302"
+  },
+  {
+    "id": 13303,
+    "label": "Choqek’iraw",
+    "kind": "place",
+    "article_ids": [
+      11497
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13303"
+  },
+  {
+    "id": 13305,
+    "label": "Kaiowa",
+    "kind": "place",
+    "article_ids": [
+      11963,
+      14022
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13305"
+  },
+  {
+    "id": 13307,
+    "label": "Costa Rica",
+    "kind": "place",
+    "article_ids": [
+      1998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13307"
+  },
+  {
+    "id": 13308,
+    "label": "Tamactún-Acalán",
+    "kind": "place",
+    "article_ids": [
+      2391
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13308"
+  },
+  {
+    "id": 13312,
+    "label": "Tarasques",
+    "kind": "place",
+    "article_ids": [
+      10583,
+      11250,
+      11264,
+      11377
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/13312"
+  },
+  {
+    "id": 13321,
+    "label": "Apaches",
+    "kind": "place",
+    "article_ids": [
+      10602
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13321"
+  },
+  {
+    "id": 13323,
+    "label": "Côte nord-ouest (USA)",
+    "kind": "place",
+    "article_ids": [
+      2932
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13323"
+  },
+  {
+    "id": 13327,
+    "label": "Tlapanèques",
+    "kind": "place",
+    "article_ids": [
+      1996
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13327"
+  },
+  {
+    "id": 13331,
+    "label": "Cholula",
+    "kind": "place",
+    "article_ids": [
+      1322
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13331"
+  },
+  {
+    "id": 13346,
+    "label": "Tehuelche",
+    "kind": "place",
+    "article_ids": [
+      12177
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13346"
+  },
+  {
+    "id": 13348,
+    "label": "Vaupes",
+    "kind": "place",
+    "article_ids": [
+      11892
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13348"
+  },
+  {
+    "id": 13351,
+    "label": "Kalapalo",
+    "kind": "place",
+    "article_ids": [
+      11902
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13351"
+  },
+  {
+    "id": 13352,
+    "label": "Latinos",
+    "kind": "place",
+    "article_ids": [
+      11062
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13352"
+  },
+  {
+    "id": 13353,
+    "label": "Hispaniques",
+    "kind": "place",
+    "article_ids": [
+      11062
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13353"
+  },
+  {
+    "id": 13357,
+    "label": "Marubo",
+    "kind": "place",
+    "article_ids": [
+      11739
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13357"
+  },
+  {
+    "id": 13358,
+    "label": "Kuna",
+    "kind": "place",
+    "article_ids": [
+      12119
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13358"
+  },
+  {
+    "id": 13359,
+    "label": "Panama",
+    "kind": "place",
+    "article_ids": [
+      12119
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13359"
+  },
+  {
+    "id": 13360,
+    "label": "Piro (Yine)",
+    "kind": "place",
+    "article_ids": [
+      12129
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13360"
+  },
+  {
+    "id": 13366,
+    "label": "Meskwaki (Fox)",
+    "kind": "place",
+    "article_ids": [
+      11282
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13366"
+  },
+  {
+    "id": 13368,
+    "label": "Blancs/Métis",
+    "kind": "place",
+    "article_ids": [
+      11085
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13368"
+  },
+  {
+    "id": 13369,
+    "label": "Papago",
+    "kind": "place",
+    "article_ids": [
+      11376
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13369"
+  },
+  {
+    "id": 13370,
+    "label": "Tarahumara",
+    "kind": "place",
+    "article_ids": [
+      542
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13370"
+  },
+  {
+    "id": 13371,
+    "label": "Yaqui",
+    "kind": "place",
+    "article_ids": [
+      542
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13371"
+  },
+  {
+    "id": 13377,
+    "label": "Yaminawa",
+    "kind": "place",
+    "article_ids": [
+      1846
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13377"
+  },
+  {
+    "id": 13378,
+    "label": "Yawanawa",
+    "kind": "place",
+    "article_ids": [
+      1846
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13378"
+  },
+  {
+    "id": 13407,
+    "label": "Tirio/Trio",
+    "kind": "place",
+    "article_ids": [
+      10746
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13407"
+  },
+  {
+    "id": 13410,
+    "label": "Zacatecas",
+    "kind": "place",
+    "article_ids": [
+      11376
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13410"
+  },
+  {
+    "id": 13434,
+    "label": "Bachajon",
+    "kind": "place",
+    "article_ids": [
+      11587
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13434"
+  },
+  {
+    "id": 13436,
+    "label": "Durango",
+    "kind": "place",
+    "article_ids": [
+      11589
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13436"
+  },
+  {
+    "id": 13458,
+    "label": "Alto Xingu",
+    "kind": "place",
+    "article_ids": [
+      11657
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13458"
+  },
+  {
+    "id": 13472,
+    "label": "Ayoré/Ayoreo",
+    "kind": "place",
+    "article_ids": [
+      3743,
+      11748,
+      11935
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/13472"
+  },
+  {
+    "id": 13492,
+    "label": "Brasil",
+    "kind": "place",
+    "article_ids": [
+      2763
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13492"
+  },
+  {
+    "id": 13493,
+    "label": "Maturacá",
+    "kind": "place",
+    "article_ids": [
+      2763
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13493"
+  },
+  {
+    "id": 13499,
+    "label": "Isthme centraméricain",
+    "kind": "place",
+    "article_ids": [
+      1998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13499"
+  },
+  {
+    "id": 13500,
+    "label": "Nicarao",
+    "kind": "place",
+    "article_ids": [
+      1998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13500"
+  },
+  {
+    "id": 13501,
+    "label": "Chorotega",
+    "kind": "place",
+    "article_ids": [
+      1998
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13501"
+  },
+  {
+    "id": 13515,
+    "label": "Afro-Paraguayens",
+    "kind": "place",
+    "article_ids": [
+      11920
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13515"
+  },
+  {
+    "id": 13522,
+    "label": "Wichí",
+    "kind": "place",
+    "article_ids": [
+      11935
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13522"
+  },
+  {
+    "id": 13523,
+    "label": "Manjui",
+    "kind": "place",
+    "article_ids": [
+      11935
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13523"
+  },
+  {
+    "id": 13525,
+    "label": "Guayaki",
+    "kind": "place",
+    "article_ids": [
+      11961
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13525"
+  },
+  {
+    "id": 13528,
+    "label": "Ñandéva",
+    "kind": "place",
+    "article_ids": [
+      11963
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13528"
+  },
+  {
+    "id": 13535,
+    "label": "Enlhet/Enenlhet",
+    "kind": "place",
+    "article_ids": [
+      11982
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13535"
+  },
+  {
+    "id": 13890,
+    "label": "Pernambouc",
+    "kind": "place",
+    "article_ids": [
+      13712
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13890"
+  },
+  {
+    "id": 13954,
+    "label": "Wari’",
+    "kind": "place",
+    "article_ids": [
+      12154
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13954"
+  },
+  {
+    "id": 14160,
+    "label": "Mixtèque",
+    "kind": "place",
+    "article_ids": [
+      12586
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14160"
+  },
+  {
+    "id": 14161,
+    "label": "Mixteca Alta",
+    "kind": "place",
+    "article_ids": [
+      12586
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14161"
+  },
+  {
+    "id": 14220,
+    "label": "Mixe",
+    "kind": "place",
+    "article_ids": [
+      14008
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14220"
+  },
+  {
+    "id": 14226,
+    "label": "Atikamekw",
+    "kind": "place",
+    "article_ids": [
+      14009
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14226"
+  },
+  {
+    "id": 14227,
+    "label": "Naskapi",
+    "kind": "place",
+    "article_ids": [
+      14009
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14227"
+  },
+  {
+    "id": 14228,
+    "label": "Innu",
+    "kind": "place",
+    "article_ids": [
+      14009
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14228"
+  },
+  {
+    "id": 14249,
+    "label": "Chimila",
+    "kind": "place",
+    "article_ids": [
+      13726
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14249"
+  },
+  {
+    "id": 14250,
+    "label": "Ette",
+    "kind": "place",
+    "article_ids": [
+      13726
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14250"
+  },
+  {
+    "id": 14252,
+    "label": "Toba (Qom)",
+    "kind": "place",
+    "article_ids": [
+      13777
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14252"
+  }
+]

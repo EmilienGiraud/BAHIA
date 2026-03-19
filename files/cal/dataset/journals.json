@@ -1,0 +1,2631 @@
+[
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 87,
+    "url": "https://doi.org/10.4000/cal.87",
+    "number": "68",
+    "date": "2011",
+    "year": 2011,
+    "title": {
+      "fr": "Le Chili « déconcerté »",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540583",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      722,
+      107,
+      111,
+      168,
+      89,
+      118,
+      149,
+      133,
+      193,
+      184,
+      187,
+      190,
+      213,
+      564,
+      567,
+      571,
+      574
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 214,
+    "url": "https://doi.org/10.4000/cal.214",
+    "number": "67",
+    "date": "2011",
+    "year": 2011,
+    "title": {
+      "fr": "Religion et société en Amérique latine xvi e - xix e siècles : traces et destins d’une « orthodoxie coloniale »",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540576",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      421,
+      234,
+      238,
+      252,
+      262,
+      273,
+      287,
+      299,
+      316,
+      341,
+      361,
+      439,
+      442,
+      451,
+      454,
+      457
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 222,
+    "url": "https://doi.org/10.4000/cal.222",
+    "number": "65",
+    "date": "2010",
+    "year": 2010,
+    "title": {
+      "fr": "Tourisme patrimonial et sociétés locales",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540552",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      230,
+      577,
+      580,
+      601,
+      619,
+      634,
+      651,
+      665,
+      679,
+      695,
+      710,
+      726,
+      729,
+      736,
+      732,
+      733
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 376,
+    "url": "https://doi.org/10.4000/cal.376",
+    "number": "66",
+    "date": "2011",
+    "year": 2011,
+    "title": {
+      "fr": "Mouvements sociaux et espaces locaux",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540569",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      381,
+      383,
+      385,
+      388,
+      402,
+      414,
+      463,
+      478,
+      501,
+      503,
+      515,
+      529,
+      532,
+      535,
+      538,
+      541,
+      547
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 738,
+    "url": "https://doi.org/10.4000/cal.738",
+    "number": "63-64",
+    "date": "2010",
+    "year": 2010,
+    "title": {
+      "fr": "Le Nordeste de Lula",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540545",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      788,
+      912,
+      769,
+      847,
+      790,
+      803,
+      814,
+      831,
+      861,
+      872,
+      895,
+      886,
+      914,
+      916,
+      921,
+      924,
+      927,
+      930
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 943,
+    "url": "https://doi.org/10.4000/cal.943",
+    "number": "69",
+    "date": "2012",
+    "year": 2012,
+    "title": {
+      "fr": "Le clientélisme en situation : échanges politiques, politisation et conflits moraux",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      947,
+      949,
+      952,
+      970,
+      984,
+      998,
+      1012,
+      2547,
+      1014,
+      1015,
+      1017,
+      1021,
+      1024,
+      1027,
+      1030,
+      1033,
+      1036
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1038,
+    "url": "https://doi.org/10.4000/cal.1038",
+    "number": "59",
+    "date": "2008",
+    "year": 2008,
+    "title": {
+      "fr": "La ville dans les Amériques : un regard de part et d'autre de la frontière",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540514",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1046,
+      1047,
+      1053,
+      1054,
+      1091,
+      1108,
+      1109,
+      1123,
+      1152,
+      1153,
+      1164,
+      1573,
+      1594,
+      1491,
+      1043,
+      1186,
+      1190,
+      1193,
+      1197
+    ],
+    "article_count": 19
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1201,
+    "url": "https://doi.org/10.4000/cal.1201",
+    "number": "57-58",
+    "date": "2008",
+    "year": 2008,
+    "title": {
+      "fr": "Cuba : un demi-siècle d'expérience révolutionnaire",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540507",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1260,
+      1256,
+      1206,
+      1242,
+      1217,
+      1232,
+      1261,
+      1276,
+      1287,
+      1309,
+      1298,
+      1317,
+      1325,
+      1337,
+      1339,
+      1342,
+      1345
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1348,
+    "url": "https://doi.org/10.4000/cal.1348",
+    "number": "60-61",
+    "date": "2009",
+    "year": 2009,
+    "title": {
+      "fr": "L’Amérique centrale au xxi e siècle",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540521",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1353,
+      1355,
+      1358,
+      1376,
+      1384,
+      1397,
+      1409,
+      1565,
+      1419,
+      1435,
+      1447,
+      1459,
+      1476,
+      1479,
+      1481,
+      1484,
+      1486,
+      1488
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1501,
+    "url": "https://doi.org/10.4000/cal.1501",
+    "number": "62",
+    "date": "2009",
+    "year": 2009,
+    "title": {
+      "fr": "Philosophie de la libération et tournant décolonial",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540538",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1505,
+      1506,
+      1509,
+      1525,
+      1536,
+      1550,
+      1608,
+      1619,
+      1620,
+      1636,
+      1639,
+      1642,
+      1644
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1646,
+    "url": "https://doi.org/10.4000/cal.1646",
+    "number": "53",
+    "date": "2006",
+    "year": 2006,
+    "title": {
+      "fr": "Venezuela, portrait d’une société au quotidien",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540477",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1681,
+      1684,
+      1687,
+      1877,
+      1697,
+      1710,
+      1720,
+      1731,
+      1743,
+      1651,
+      1760,
+      1670,
+      1673,
+      1676,
+      1678
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 1767,
+    "url": "https://doi.org/10.4000/cal.1767",
+    "number": "56",
+    "date": "2007",
+    "year": 2007,
+    "title": {
+      "fr": "La frontière Mexique / États-Unis après 15 ans d’Alena",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540491",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      1772,
+      1774,
+      1777,
+      1854,
+      1791,
+      1797,
+      1804,
+      1817,
+      1831,
+      1845,
+      1847,
+      1851
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 2032,
+    "url": "https://doi.org/10.4000/cal.2032",
+    "number": "54-55",
+    "date": "2007",
+    "year": 2007,
+    "title": {
+      "fr": "La question environnementale en Amérique latine",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540484",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      2037,
+      2039,
+      1870,
+      1876,
+      2085,
+      2097,
+      2116,
+      2126,
+      2137,
+      2149,
+      2463,
+      2434,
+      2453,
+      2157,
+      2158,
+      2159,
+      2160,
+      2161,
+      2163,
+      2164
+    ],
+    "article_count": 20
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 2171,
+    "url": "https://doi.org/10.4000/cal.2171",
+    "number": "70",
+    "date": "2012",
+    "year": 2012,
+    "title": {
+      "fr": "Varia",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      2319,
+      2327,
+      2339,
+      2347,
+      2353,
+      2369,
+      2390,
+      2404,
+      2410,
+      2413,
+      2415,
+      2418,
+      2420,
+      2425,
+      2427,
+      2430
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 2632,
+    "url": "https://doi.org/10.4000/cal.2632",
+    "number": "71",
+    "date": "2012",
+    "year": 2012,
+    "title": {
+      "fr": "Colombia, tierra de pelea : le(s) conflit(s) au cœur de la société",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "L’objectif de ce dossier est de proposer une approche de la Colombie dépassant les problématiques directement liées au conflit armé. Notre volonté n’est pas seulement d’analyser le conflit au travers de ses aspects immédiatement perceptibles (acteurs armés, situations de violence, etc.) mais aussi de considérer les conflits que la société colombienne connaît et qui sont à la fois facteurs et symptômes de la persistance de l’état de guerre dans le pays. Plus de vingt ans après l’adoption d’une nouvelle constitution et la refonte du contrat politique national, quelles sont les raisons de l’échec d’une paix intégrale, en dépit d’un cadre constitutionnel qui l’encourageait ? Si des mécanismes de protection d’un certain nombre de droits sociaux et humains ont pu être encouragés, il subsiste dans la société colombienne de profondes situations d’injustice sociale et d’impunité bornant le champ d’exercice de la démocratie colombienne. Pour tenter de répondre à ces questionnements, le dossier s’appuie sur des études de cas concrètes et s’organise autour de quatre axes : l’articulation entre droits constitutionnels et transformation du social ; les politiques publiques et leur pratique dans le contexte post-constitutionnel ; les enjeux autour de l’exploitation des ressources naturelles, matérielles et immatérielles, du pays ; un retour sur le conflit armé sous forme de bilan et perspectives.",
+      "en": "Colombia, tierra de peleas : The conflict(s) in the depths of the society The purpose of this special issue is to approach Colombia exceeding problematics directly connected to armed conflict. We don’t want to analyze the conflict only through these immediately perceptible aspects (armed actors, facts of violence, etc.). We want to consider the conflicts crossing the Colombian society that are both factors and symptoms of a war’s state persistence in the country. More than twenty years after a new constitution was adopted and with it the reshaping of politic contract, what are the reasons of the failure of an unabridged peace despite of a constitutional context which encourage it? Number of social and human rights are now protected but many deep situations of social injustice and impunity persist in the Colombian society restricting the sphere of activity for Colombian democracy. This special issue is based on concrete case’s studies in order to answer this question. Four areas organize it: the structure between constitutional rights and transformation of the social; public policies and their practice in the post-constitutional context; the stakes around the exploitation of country’s natural resources, material or immaterial; the armed conflict, state of affairs and perspectives.",
+      "es": "Colombia Tierra de peleas : El/los conflicto/s en el corazón de la sociedad El presente dossier tiene como objetivo proponer una visión de Colombia que sobrepasa la problemática directamente ligada al conflicto armado. Más allá de analizar el conflicto únicamente a través de sus aspectos inmediatamente perceptible (actores armados, situaciones de violencia, etc.) nuestra propuesta es enfatizar los conflictos que atraviesan a la sociedad colombiana y que percibimos a la vez como factor y síntoma de la persistencia del estado de guerra en el país. ¿Más de veinte años después de la adopción de la nueva constitución y la refundición del contrato de política nacional, cuales son las razones del fracaso de una paz integral, a pesar de un marco constitucional propicio? Si unos mecanismos de protección de derechos sociales y humanos han sido favorecidos, todavía, en el corazón de la sociedad colombiana, perduran profundas situaciones de injusticia social y de impunidad que limitan el campo de aplicación de la democracia colombiana. Con este dossier se trata de aclarar estas problemáticas partiendo de estudios de casos concretos que se articulan alrededor de cuatro ejes: la articulación entre los derechos constitucionales y la transformación social; las políticas públicas y sus aplicaciones en el contexto post-constitucional; las problemáticas ligadas a la explotación de los recursos naturales, materiales e inmateriales del país; un examen retrospectivo sobre el conflicto y sus perspectivas."
+    },
+    "direction": [],
+    "article_ids": [
+      2646,
+      2648,
+      2663,
+      2669,
+      2674,
+      2679,
+      2689,
+      2690,
+      2704,
+      2695,
+      2697,
+      2701
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 2710,
+    "url": "https://doi.org/10.4000/cal.2710",
+    "number": "72-73",
+    "date": "2013",
+    "year": 2013,
+    "title": {
+      "fr": "Sciences participatives et restitution",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "On appelle « sciences participatives » les programmes scientifiques visant à répondre directement ou indirectement à des demandes de la société civile, et qui associent les diverses parties prenantes dans la construction d’un objet, dans son exploration, et dans les décisions qui peuvent en dériver. L’objet de ce dossier est de présenter, d’un point de vue avant tout méthodologique, un éventail de recherches participatives divergeant dans leurs modalités et dans leurs finalités. On distinguera d’abord celles dont l’objectif est d’abord d’accroître les connaissances scientifiques (articles de Couvet & Teyssèdre, Legrand, et Kohler et al.) ; puis celles qui répondent à des demandes locales (gestion des risques – Hardy ; mise en place de filières horticoles – Correia et al) ; enfin, un regard extérieur posé sur les dynamiques participatives à l’échelle micro-locale, dans leur impact sur l’organisation d’une micro-société (article de Stoll et Folhes). Dans la mesure où ce dossier se veut une présentation ample de la démarche participative, on ne s’étonnera pas d’en voir les trois premiers articles consacrés à la dimension française de la question. Quant au champ privilégié par ce type de recherche, il se situe à l’interface de la nature et de la société. Il répond à une demande forte de prise en compte de l’environnement au niveau global, demande qui vient buter, localement, sur des dynamiques sociales et économiques difficiles à maîtriser. L’intervention d’équipes scientifiques apparaît alors comme révélateur d’un état des lieux et comme médiateur entre environnement et société.",
+      "en": "We call \"participative sciences\" the scientific programs which aim is to answer directly or indirectly demands of the civil society, and which associate the diverse stakeholders in the construction of an object, in its exploration, and in the decisions which can derive from it. The object of this special issue is to present, from a methodological point of view, a range of participative researches diverging in their modalities and their purposes. We shall first distinguish those which primary objective is to increase scientific knowledge (Couvet and Teyssèdre; Legrand; and Kohler et al.); then those who answer local demands (risk management, Hardy; implementation of horticultural commercial networks, Correia et al); finally, an outside look put on the dynamics of participation in a micro-local scale, considering their impact on the organization of a micro-society (Stoll and Folhes). This issue aims to be an ample presentation of participative approaches. The field favored by participative research is situated in the interface of nature and society. It wishes to respond to the necessity of considering the environment at a global level, a demand that comes to locally stumble over social and economic dynamics which need to be negotiated. The intervention of scientific teams appears then as revelation of a current situation and as mediator between environment and society.",
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      2786,
+      2788,
+      2684,
+      2792,
+      2805,
+      2817,
+      2838,
+      2846,
+      2861,
+      2873,
+      2881,
+      2895,
+      2908,
+      2911,
+      2914,
+      2917,
+      2919,
+      2922,
+      2925
+    ],
+    "article_count": 19
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 2958,
+    "url": "https://doi.org/10.4000/cal.2958",
+    "number": "74",
+    "date": "2013",
+    "year": 2013,
+    "title": {
+      "fr": "L'autre continent du football",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Si le football est né en Europe, il a donné lieu, en Amérique latine, à une culture de masse spécifique d'une puissance telle que l'objet transféré en est ressorti profondément transformé. Les conditions de sa réception et de son développement, fondées sur un antagonisme avec le Vieux Continent sans cesse réactivé, y ont entraîné l'apparition de structures originales, tant en ce qui concerne les clubs et les organisations de supporters que les fédérations nationales et la confédération sud-américaine. Les recherches menées depuis maintenant une trentaine d'années permettent de rendre compte de cette particularité et conduisent ainsi à légitimer la prétention de l'Amérique latine à se présenter comme le véritable continent du football.",
+      "en": "Even if football started in Europe, it transformed in Latin America into a specific mass culture with so much power that the transferred object that resulted from it was deeply changed. The conditions of its reception and its growth, based on a constantly revived antagonism with Old Continent, led to the apparition of original structures, as regards football clubs and organizations of supporters as well as national federations and the south-american confederation. The researches conducted for around thirty years allow to describe this particularity and thus lead to legitimate the pretention of Latin America to present itself as the real continent of football.",
+      "es": "El futbol nació en Europa, pero en América Latina, se transformó profundamente a raíz de la cultura de masa específica tan poderosa que generó. El antagonismo constantemente reactivado con el Viejo Continente creó las condiciones de su aceptación y desarrollo : aparecieron estructuras originales, tanto en lo referente a clubes y organizaciones de hinchas como a federaciones nacionales y a la confederación suramericana. Los estudios llevados a cabo desde hace treinta años permiten rendir cuenta de esta particularidad y permiten legitimar la afirmación según la cual América Latina es el verdadero continente del futbol."
+    },
+    "direction": [],
+    "article_ids": [
+      2961,
+      2963,
+      2972,
+      2984,
+      2992,
+      3004,
+      3013,
+      3021,
+      3036,
+      3050,
+      3053,
+      3055,
+      3060,
+      3721
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3083,
+    "url": "https://doi.org/10.4000/cal.3083",
+    "number": "75",
+    "date": "2014",
+    "year": 2014,
+    "title": {
+      "fr": "Modes de gouvernement en HaÏti après le séisme de 2010",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN EAN 3303332400751",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      3088,
+      3090,
+      3093,
+      3109,
+      3117,
+      3131,
+      3142,
+      3175,
+      3190,
+      3206,
+      3221,
+      3222,
+      3224,
+      3225,
+      3723
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3237,
+    "url": "https://doi.org/10.4000/cal.3237",
+    "number": "76",
+    "date": "2014",
+    "year": 2014,
+    "title": {
+      "fr": "Varia",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN EAN 3303332400768",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      3239,
+      3243,
+      3254,
+      3268,
+      3279,
+      3300,
+      3314,
+      3327,
+      3342,
+      3345,
+      3348,
+      3350
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3362,
+    "url": "https://doi.org/10.4000/cal.3362",
+    "number": "77",
+    "date": "2014",
+    "year": 2014,
+    "title": {
+      "fr": "L'Uruguay de José Mujica",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN EAN 3303332400775",
+    "intro": {
+      "fr": "Le mandat de José Mujica (2010-15) est le deuxième du Frente Amplio à la tête de l’Uruguay et a permis de consolider les acquis économiques et sociaux du gouvernement de gauche, en particulier en matière de croissance économique, d’investissements publics et de lutte contre les inégalités sociales. L’élection de 2010 a toutefois été marquée par deux défaites de la gauche lors des référendums sur l’amnistie et sur le droit de vote des Uruguayens à l’étranger, ce qui a été à la source de tensions entre la gauche politique et ses soutiens dans les mouvements sociaux, les milieux associatifs et culturels. Par sa personnalité particulière, son ton franc et direct, son absence d’attachement aux biens matériels, José Mujica a marqué son mandat et a attiré l’attention des médias internationaux sur sa manière de faire de la politique. L’impact de la nouveauté est moins fort au sein de la société uruguayenne, car c’est en continuité avec son action politique antérieure et cela a conduit à des discussions tendues avec certains groupes organisés, y compris des soutiens de la gauche, comme les intellectuels.",
+      "en": null,
+      "es": "El mandato de José Mujica (2010-15) es el segunda del Frente Amplio en la presidencia del Uruguay y permitió consolidar los programas económicos y sociales del gobierno de izquierda, con resultados positivos en el crecimiento económico, la inversión pública y la lucha contra la desigualdad. La elección de 2010 fue acompañada de dos referendos, sobre la amnistia y el voto de los Uruguayos en el exterior: el hecho que la opción apoyada por el gobierno haya sido rechazada por el voto popular en ambas consultas llevó a tensiones importantes entre la izquierda política y los movimientos sociales, asociaciones y grupos culturales que la habían apoyado. Por su personalidad particular, su tono franco y directo, y su ausencia de valorización de los bienes materiales, Jose Mujica marcó su mandato en la Presidencia, y produjo también mucho interes en los medios de comunicacion internacionales por su forma de hacer política. El impacto de la novedad fue sin embargo menor dentro de la sociedad uruguaya, pues se situaba en continuidad con su acción politica anterior, e incluso llevo a discusiones y relaciones tensas con ciertos grupos organizados en la sociedad, incluyendo a grupos que lo han apoyado, como los intelectuales."
+    },
+    "direction": [],
+    "article_ids": [
+      3436,
+      3434,
+      3433,
+      3368,
+      3386,
+      3450,
+      3404,
+      3422,
+      3459,
+      3474,
+      3477,
+      3480,
+      3483
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3490,
+    "url": "https://doi.org/10.4000/cal.3490",
+    "number": "79",
+    "date": "2015",
+    "year": 2015,
+    "title": {
+      "fr": "Les droites latino-américaines pendant la guerre froide (1959-1990)",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540682",
+    "intro": {
+      "fr": "Les représentations culturelles et les débats historiographiques sur la décennie 1960 en Amérique latine font essentiellement référence aux mouvements révolutionnaires de gauche. À la droite de l’échiquier politique, les acteurs sociaux, économiques, culturels et politiques restent encore très largement méconnus et sont souvent vus comme des agents de l’impérialisme étasunien et des partisans du grand capital international et des régimes autoritaires. Le dossier du numéro 79 des Cahiers des Amériques latines propose une lecture comparative des droites latino-américaines pendant la guerre froide. De la révolution cubaine de 1959 à la fin de la dictature du général Pinochet au Chili en 1990, voici l’émergence d’une génération consciente d’être un nouvel acteur social. Ce sont les organisations mexicaines et argentines de jeunes anticommunistes et antisémites, rassemblés autour de l’idée d’une menace contre l’Occident et de la nécessité de la contrer. Ce sont aussi l’offensive anticommuniste lancée en Uruguay par différents acteurs sociaux, l’idée d’une citoyenneté supranationale latino-américaine prônée par un réseau d’intellectuels fascistes espagnols et argentins, les activités de publication des groupes de la droite catholique et hispaniste argentine, ou encore la lutte de l’intégraliste brésilien Plínio Salgado en faveur du nationalisme et de la défense du colonialisme portugais. Aujourd’hui, l’anticommunisme a disparu du discours des droites pour être remplacé par une idéologie du développement économique. Mais les droites latino-américaines contemporaines ne peuvent se comprendre que dans un régime d’historicité inscrit dans la guerre froide, période qui joue un rôle fondamental dans l’évolution et la redéfinition de cette famille politique.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      3610,
+      3612,
+      3614,
+      3630,
+      3644,
+      3655,
+      3669,
+      3680,
+      3700,
+      3703,
+      3705,
+      3706
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3494,
+    "url": "https://doi.org/10.4000/cal.3494",
+    "number": "78",
+    "date": "2015",
+    "year": 2015,
+    "title": {
+      "fr": "Le Pérou : de l'intégration nationale à l'inclusion sociale",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Le visage du Pérou s’est profondément transformé durant ces trois dernières décennies. D’un point de vue politique, le pays s’est engagé dans un processus de transition démocratique ; tout en traversant, entre 1980 et 2000, le conflit armé interne le plus meurtrier de toute son histoire républicaine. La question de la « réconciliation » et le travail de construction d’une mémoire nationale sont depuis en marche. Après avoir subi une sévère crise économique, marquée par l’hyperinflation et la désindustrialisation, le Pérou a mis en place une politique de rigueur et de libéralisation de l’économie ; puis entamé, à partir des années 1990, une période de croissance économique sans précédent. Mais la bonne santé macro-économique n’a pas nécessairement été accompagnée d’une équitable répartition des richesses. Le pays reste fragmenté, inégalitaire et marqué par un faible taux d’intégration. De nombreux acteurs sociaux (communautés rurales indiennes, habitants des quartiers populaires, etc.) se sentent et se vivent comme exclus et la nouvelle classe moyenne fait entendre ses demandes en termes d’accès aux droits et aux services publics. À l’heure où le Pérou vient d’entrer dans une période de campagne électorale en vue des élections présidentielles qui auront lieu en avril et juin 2016, la question de l’intégration politique, économique et sociale de nombre de Péruviens est plus que jamais d’actualité.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      3496,
+      3499,
+      3501,
+      3516,
+      3529,
+      3540,
+      3550,
+      3562,
+      3585,
+      3599,
+      3600,
+      3602,
+      3603
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 3710,
+    "url": "https://doi.org/10.4000/cal.3710",
+    "number": "80",
+    "date": "2015",
+    "year": 2015,
+    "title": {
+      "fr": "Les relations Sud-Sud : culture et diplomatie",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-043-9",
+    "intro": {
+      "fr": "Le dossier central n° 80 des CAL s'intéresse aux relations entre l’Amérique latine et les pays du Sud, à travers le prisme de la culture, jusqu’à présent peu étudié, et pourtant fondamental dans le jeu des influences intergouvernementales. Quels sont les instruments de ce soft power ? Quels sont les acteurs et les publics visés? Quelle image les différents pays cherchent-ils à projeter? Révélateurs de l’importance de la culture en politique étrangère, les articles rassemblés ici traitent de la coopération au sein d’une grande diversité de pays du Sud, aussi bien des relations entre le monde arabe et l’Amérique latine, que de l’héritage culturel partagé entre Brésil et Bénin.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      4119,
+      4132,
+      4124,
+      4136,
+      4143,
+      4149,
+      4156,
+      4159,
+      4184,
+      4195,
+      4199,
+      4201,
+      4203
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 4259,
+    "url": "https://doi.org/10.4000/cal.4259",
+    "number": "81",
+    "date": "2016",
+    "year": 2016,
+    "title": {
+      "fr": "Gouverner les hommes et les ressources : légitimités et citoyennetés",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-073-6",
+    "intro": {
+      "fr": "Ce dossier central des Cahiers des Amériques latines se penche sur la question cruciale du contrôle et de l’allocation des ressources stratégiques : terre, eau, ressources minières… Enjeu central de la construction du pouvoir, le contrôle des ressources marque, en Amérique latine, les trajectoires, souvent conflictuelles et violentes, de négociation des rapports entre les communautés locales et les différents niveaux de gouvernement – de l’État central aux municipalités. À l’origine de réformes majeures, il structure les rapports entre les communautés rurales et les institutions nationales et redéfinit les territoires et leurs modes de gouvernement. Plongée dans la question actuelle de l’accaparement et de la spoliation des ressources naturelles, ce dossier revient sur différents cas de figure latino-américains : de la domination de l’État et des firmes par la violence à l’autonomie communautaire, en passant par la négociation et la réappropriation des règles officielles par les acteurs locaux.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      4261,
+      4265,
+      4268,
+      4273,
+      4278,
+      4282,
+      4286,
+      4294,
+      4298,
+      4304,
+      4309,
+      4313,
+      4316,
+      4319
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 4322,
+    "url": "https://doi.org/10.4000/cal.4322",
+    "number": "82",
+    "date": "2016",
+    "year": 2016,
+    "title": {
+      "fr": "L’extraction minière : entre greffe et rejet",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-069-9",
+    "intro": {
+      "fr": "Le dossier central de ce numéro propose une analyse du contexte actuel du secteur minier en Amérique latine. Les contributions reviennent sur la mise en production des ressources naturelles et sur leur circulation dans l’espace mondial. Retraçant l’histoire de conflits liés à l’exploitation minière en Argentine, au Pérou ou en Bolivie, mais aussi celle de rapports non conflictuels (en Bolivie et en Argentine), les articles mettent en lumière les relations entre États, entreprises privées et populations locales. Exemple concret de la mondialisation, ce numéro s’intéresse aux dynamiques de territoire, aux enjeux et stratégies mises en œuvre par les différents acteurs sociaux et aux impacts sur les populations rurales. Sans chercher à faire l’apologie de l’exploitation minière ou à la condamner sans appel, le dossier ouvre un débat sur l’évolution d’un modèle économique en Amérique latine et dans le monde.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      4325,
+      4330,
+      4331,
+      4337,
+      4347,
+      4351,
+      4353,
+      4365,
+      4374,
+      4384,
+      4387,
+      4389,
+      4392
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 4439,
+    "url": "https://doi.org/10.4000/cal.4439",
+    "number": "83",
+    "date": "2016",
+    "year": 2016,
+    "title": {
+      "fr": "L’Équateur de Rafael Correa : transition postnéolibérale et conflictualité",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-074-3",
+    "intro": {
+      "fr": "Depuis l'arrivée au pouvoir de Rafael Correa en 2007 et le lancement de la Révolution citoyenne, une dynamique de forte conflictualité sociale s'est ouverte en Équateur autour des nouvelles orientations de l’État, de l’économie et du modèle de développement. Il existe en effet une diversité de positions sur les voies possibles et nécessaires pour aller au-delà de l’économie de marché, dominante dans le pays depuis le début des années 1980. Le dossier central de ce numéro analyse la transition postnéolibérale impulsée par le gouvernement équatorien à partir de politiques publiques et de pans de la population, ainsi que les conflits générés avec les différents acteurs sociopolitiques.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      4442,
+      4447,
+      4450,
+      4458,
+      4463,
+      4471,
+      4473,
+      4475,
+      4486,
+      4494,
+      4496,
+      4499,
+      4501
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 4509,
+    "url": "https://doi.org/10.4000/cal.4509",
+    "number": "84",
+    "date": "2017",
+    "year": 2017,
+    "title": {
+      "fr": "Cuba : les temporalités et tensions du changement",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540750",
+    "intro": {
+      "fr": "Depuis l'arrivée au pouvoir de Raúl Castro en 2008, la reprise des relations diplomatiques avec les États-Unis en 2014, et, surtout, depuis la mort de Fidel Castro en novembre 2016, les discours académiques et politiques sur la transition cubaine se multiplient. Face aux signes d’épuisement des structures cubaines verrouillées par un régime inflexible (appauvrissement de la population, faillite de l’économie, émigration, violations continuelles des droits de l’homme), certains économistes proclament que la transition cubaine est devenue inéluctable, bien au-delà des timides réformes esquissées par le régime. D’autres voix s’élèvent, cependant, en faveur de l’aménagement d’une voie socialiste viable, nourrie de l’ouverture internationale, susceptible de relancer la croissance économique et d’améliorer le bien-être de la population. Les débats montrent que la vigueur de la guerre froide perdure et que certains événements semblant constituer des « tournants » dans l'histoire cubaine n'ont en réalité d'effets que sur de longues périodes.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      4512,
+      4518,
+      4522,
+      4525,
+      4528,
+      4533,
+      4539,
+      4547,
+      4550,
+      4553,
+      4556,
+      4559,
+      4561
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6436,
+    "url": "https://doi.org/10.4000/cal.6436",
+    "number": "33",
+    "date": "2000",
+    "year": 2000,
+    "title": {
+      "fr": "Religion et religiosité en Amérique latine",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163825",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6438,
+      6441,
+      6443,
+      6444,
+      6445,
+      6446,
+      6448,
+      6452,
+      6453,
+      6454,
+      6457,
+      6461,
+      6464,
+      6466,
+      6469,
+      6471,
+      6474,
+      6477
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6480,
+    "url": "https://doi.org/10.4000/cal.6480",
+    "number": "34",
+    "date": "2000",
+    "year": 2000,
+    "title": {
+      "fr": "Redécouvrir le Brésil",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163841",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6482,
+      6484,
+      6486,
+      6487,
+      6489,
+      6492,
+      6494,
+      6495,
+      6498,
+      6500,
+      6503,
+      6507,
+      6510,
+      6514,
+      6516,
+      6517,
+      6520,
+      6523,
+      6524
+    ],
+    "article_count": 19
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6527,
+    "url": "https://doi.org/10.4000/cal.6527",
+    "number": "35",
+    "date": "2000",
+    "year": 2000,
+    "title": {
+      "fr": "Métropoles d’Amérique latine : de l’espace public aux espaces privés",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163868",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6529,
+      6531,
+      6533,
+      6534,
+      6536,
+      6537,
+      6539,
+      6540,
+      6542,
+      6545,
+      6547,
+      6551,
+      6552,
+      6554,
+      6557,
+      6559,
+      6563,
+      6567
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6574,
+    "url": "https://doi.org/10.4000/cal.6574",
+    "number": "36",
+    "date": "2001",
+    "year": 2001,
+    "title": {
+      "fr": "Les expériences de la guérilla",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163906",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6576,
+      6579,
+      6581,
+      6583,
+      6584,
+      6586,
+      6587,
+      6589,
+      6591,
+      6593,
+      6595,
+      6598,
+      6599
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6603,
+    "url": "https://doi.org/10.4000/cal.6603",
+    "number": "37",
+    "date": "2001",
+    "year": 2001,
+    "title": {
+      "fr": "Le Mexique : vieux démons, nouveaux défis",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163868",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6605,
+      6607,
+      6609,
+      6611,
+      6613,
+      6615,
+      6617,
+      6620,
+      6622,
+      6625
+    ],
+    "article_count": 10
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6630,
+    "url": "https://doi.org/10.4000/cal.6630",
+    "number": "38",
+    "date": "2001",
+    "year": 2001,
+    "title": {
+      "fr": "Amériques latines : images de la violence",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163892",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6632,
+      6635,
+      6638,
+      6640,
+      6642,
+      6643,
+      6646,
+      6648,
+      6650,
+      6652,
+      6655,
+      6662
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6666,
+    "url": "https://doi.org/10.4000/cal.6666",
+    "number": "39",
+    "date": "2002",
+    "year": 2002,
+    "title": {
+      "fr": "Relations de genre et masculinités en Amérique latine",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163949",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6668,
+      6670,
+      6673,
+      6683,
+      6694,
+      6713,
+      6729,
+      6745,
+      6757,
+      6774,
+      6777,
+      6780,
+      6784,
+      6787,
+      6790,
+      6793,
+      6796,
+      6799
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6804,
+    "url": "https://doi.org/10.4000/cal.6804",
+    "number": "40",
+    "date": "2002",
+    "year": 2002,
+    "title": {
+      "fr": "Agricultures et marchés nationaux en Amérique latine",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163930",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6806,
+      6808,
+      6810,
+      6827,
+      6845,
+      6862,
+      6880,
+      6896,
+      6912,
+      6925,
+      6942,
+      6956,
+      6971
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 6986,
+    "url": "https://doi.org/10.4000/cal.6986",
+    "number": "41",
+    "date": "2002",
+    "year": 2002,
+    "title": {
+      "fr": "L'Argentine déboussolée",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2907163957",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      6988,
+      6991,
+      6992,
+      7008,
+      7018,
+      7032,
+      7036,
+      7046,
+      7058,
+      7072,
+      7089,
+      7110,
+      7114,
+      7117
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7121,
+    "url": "https://doi.org/10.4000/cal.7121",
+    "number": "42",
+    "date": "2003",
+    "year": 2003,
+    "title": {
+      "fr": "Terrains d'enquête",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2-970163-35-1",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7123,
+      7125,
+      7126,
+      7137,
+      7148,
+      7158,
+      7172,
+      7182,
+      7194,
+      7208,
+      7220,
+      7222,
+      7224,
+      7226
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7229,
+    "url": "https://doi.org/10.4000/cal.7229",
+    "number": "43",
+    "date": "2003",
+    "year": 2003,
+    "title": {
+      "fr": "La Guyane, une île en Amazonie",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310319",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7231,
+      7234,
+      7236,
+      7250,
+      7271,
+      7278,
+      7295,
+      7309,
+      7332,
+      7351,
+      7364
+    ],
+    "article_count": 11
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7378,
+    "url": "https://doi.org/10.4000/cal.7378",
+    "number": "44",
+    "date": "2003",
+    "year": 2003,
+    "title": {
+      "fr": "Relations interethniques et identité au Brésil et au Mexique (fin XVIII e - XXI e s.)",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310408",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7380,
+      7382,
+      7383,
+      7393,
+      7398,
+      7410,
+      7427,
+      7434,
+      7442,
+      7449,
+      7460,
+      7464,
+      7469,
+      7474,
+      7477
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7482,
+    "url": "https://doi.org/10.4000/cal.7482",
+    "number": "45",
+    "date": "2004",
+    "year": 2004,
+    "title": {
+      "fr": "Migrations, territoires et multiculturalisme",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310459",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7484,
+      7487,
+      7490,
+      7501,
+      7517,
+      7534,
+      7552,
+      7577,
+      7583,
+      7596,
+      7607,
+      7610,
+      7613,
+      7616
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7619,
+    "url": "https://doi.org/10.4000/cal.7619",
+    "number": "46",
+    "date": "2004",
+    "year": 2004,
+    "title": {
+      "fr": "Élections et démocratie",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310505",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7621,
+      7624,
+      7625,
+      7642,
+      7649,
+      7659,
+      7663,
+      7680,
+      7694,
+      7704,
+      7718,
+      7730,
+      7743,
+      7744,
+      7746,
+      7747,
+      7749
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7753,
+    "url": "https://doi.org/10.4000/cal.7753",
+    "number": "47",
+    "date": "2004",
+    "year": 2004,
+    "title": {
+      "fr": "Changements démographiques en Amérique latine",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310327",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7755,
+      7757,
+      7760,
+      7761,
+      7762,
+      7763,
+      7764,
+      7765,
+      7766,
+      7783,
+      7801,
+      7814,
+      7830,
+      7840,
+      7843,
+      7845,
+      7848
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7851,
+    "url": "https://doi.org/10.4000/cal.7851",
+    "number": "48-49",
+    "date": "2005",
+    "year": 2005,
+    "title": {
+      "fr": "Brésil/Brésils",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 2915310335",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7852,
+      7854,
+      7857,
+      7858,
+      7868,
+      7882,
+      7888,
+      7892,
+      7901,
+      7907,
+      7918,
+      7931,
+      7941,
+      7951,
+      7956,
+      7969,
+      7972,
+      7974,
+      7979,
+      7982,
+      7983,
+      7985,
+      7988,
+      7989,
+      7992,
+      7994
+    ],
+    "article_count": 26
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 7996,
+    "url": "https://doi.org/10.4000/cal.7996",
+    "number": "50",
+    "date": "2005",
+    "year": 2005,
+    "title": {
+      "fr": "Les dynamiques de l'intégration dans les Andes",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978291531034",
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      7998,
+      8000,
+      8011,
+      8019,
+      8027,
+      8040,
+      8052,
+      8062,
+      8077,
+      8078,
+      8079,
+      8081,
+      8083,
+      8086,
+      8088,
+      8091,
+      8093
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 8095,
+    "url": "https://doi.org/10.4000/cal.8095",
+    "number": "51-52",
+    "date": "2006",
+    "year": 2006,
+    "title": {
+      "fr": "Des sociétés en réseaux",
+      "en": null,
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      8097,
+      8100,
+      8114,
+      8125,
+      8137,
+      8150,
+      8161,
+      8166,
+      8176,
+      8184,
+      8197,
+      8205,
+      8220,
+      8225,
+      8228,
+      8230,
+      8233,
+      8237,
+      8239,
+      8241,
+      8243,
+      8245,
+      8246
+    ],
+    "article_count": 23
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 8261,
+    "url": "https://doi.org/10.4000/cal.8261",
+    "number": "85",
+    "date": "2017",
+    "year": 2017,
+    "title": {
+      "fr": "Le développement : vicissitudes d’une idée structurante",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 9782371540750",
+    "intro": {
+      "fr": "Après une certaine éclipse, les concepts de « développement » et de « développementalisme » ont regagné une place centrale dans les champs politique, économique et académique de l’Amérique latine. À partir de l’an 2000, des courants et des voix diverses, souvent opposées, prônent le « développement durable », le « développement soutenable », le « néodéveloppementisme » ou le « néodéveloppementisme indigéniste ». Parallèlement, s’est déployée une nouvelle trame discursive « post-développementiste ». Plus ou moins radical, ce discours critique est aussi force de propositions avec des concepts telles que « le bien vivre » ( sumak kawsay en Équateur, suma qamaña en Bolivie). D’autre part, les courants néolibéraux ne cessent de redéfinir le concept de développement. Ce dossier cartographie et analyse ces nouveaux discours en Amérique Latine en les situant dans l’histoire et par rapport aux pratiques économiques et politiques actuelles. Les débats, intenses, autour du concept de développement sont l'indice d’une nouvelle charnière dans l’histoire régionale.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      8264,
+      8268,
+      8271,
+      8276,
+      8285,
+      8287,
+      8298,
+      8301,
+      8314,
+      8323,
+      8325,
+      8326,
+      8330
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 8339,
+    "url": "https://doi.org/10.4000/cal.8339",
+    "number": "86",
+    "date": "2017",
+    "year": 2017,
+    "title": {
+      "fr": "Syndicalismes et gouvernements progressistes",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-113-9",
+    "intro": {
+      "fr": "Ce dossier étudie la reconstitution du lien État/syndicats avec l’arrivée au pouvoir de gouvernements dits « progressistes » en Amérique latine. Face à une conflictualité au travail croissante, ces gouvernements ont mis en œuvre des politiques publiques qui encadrent les relations de travail dans un sens plus favorable aux salariés. Mais souvent de manière ambivalente ou contradictoire. Nous proposons ici de dépasser le triptyque cooptation/autonomie/ confrontation par l'étude des pratiques syndicales à la base. Dans certains cas, par exemple, les exécutifs ont favorisé un parallélisme syndical: les relations avec le gouvernement sont plus structurantes que celles qu'ils entretiennent avec les employeurs. Au-delà du rapport au politique, le mouvement syndical fait face à de nombreux défis, les travailleurs informels sont difficiles à organiser et en dehors du Cône Sud, la syndicalisation reste faible.",
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      8342,
+      8347,
+      8348,
+      8352,
+      8360,
+      8364,
+      8367,
+      8371,
+      8374,
+      8382,
+      8384,
+      8389,
+      8392
+    ],
+    "article_count": 13
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 8423,
+    "url": "https://doi.org/10.4000/cal.8423",
+    "number": "87",
+    "date": "2018",
+    "year": 2018,
+    "title": {
+      "fr": "Nicaragua : sandinismo 2.0 ?",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-116-0",
+    "intro": {
+      "fr": "Depuis le printemps 2018, le Nicaragua vit une crise politique d'une ampleur sans précédent. Des manifestations qui ont éclaté mi-avril suite à l'annonce d’une réforme des retraites ont été suivies d’une répression politique massive, et ceci, alors même qu’à la tête du pays se trouve Daniel Ortega, figure centrale de la révolution sandiniste des années 1980, revenu au pouvoir en 2007. Pour qui se rappelle du symbole progressiste qu’a représenté cette révolution, il est difficile de comprendre ces évènements… En décortiquant les dessous de la rhétorique de gauche du régime actuel, et en explorant différentes sources d’opposition internes, ce dossier dévoile la matrice d’un sandinisme version « 2.0 ». Il fait ressortir son agenda économique foncièrement néolibéral, fondé sur un pacte oligarchique avec les élites traditionnelles du pays mais aussi des politiques d’extraction et d’exploitation des ressources naturelles et minières, soutenu par un projet de renforcement d’un État autoritaire.",
+      "en": "Since the spring of 2018, Nicaragua has been experiencing a political crisis of unprecedented proportions. Protests that broke out in mid-April following the announcement of a pension reform were followed by massive political repression, even though Daniel Ortega, a central figure of the Sandinista revolution of the 1980s, is at the head of the country since 2007. For those who remember the progressive symbolism that this revolution represented, it is difficult to understand these events... By dissecting the underside of the current regime's left-wing rhetoric and exploring various sources of internal opposition, this dossier reveals the matrix of a Sandinism version \"2.0\". It highlights its fundamentally neoliberal economic agenda, based on an oligarchic pact with the country's traditional elites, but also on policies of extraction and exploitation of natural and mining resources, supported by a project to strengthen an authoritarian state.",
+      "es": "Desde la primavera de 2018, Nicaragua está experimentando una crisis política de proporciones sin precedentes. Las manifestaciones que estallaron a mediados de abril tras el anuncio de una reforma de las pensiones fueron seguidas de una represión política masiva, a pesar de que Daniel Ortega, figura central de la revolución sandinista de los años ochenta, este a la cabeza del país desde 2007. Para quienes recuerdan el simbolismo progresista que representó esta revolución, es difícil comprender estos acontecimientos... Al diseccionar la parte inferior de la retórica de la izquierda del régimen actual y explorar diversas fuentes de oposición interna, este dossier revela la matriz de una versión sandinista \"2.0\". Destaca su programa económico fundamentalmente neoliberal, basado en un pacto oligárquico con las élites tradicionales del país, pero también en políticas de extracción y explotación de recursos naturales y mineros, apoyadas por un proyecto de fortalecimiento de un Estado autoritario."
+    },
+    "direction": [],
+    "article_ids": [
+      8447,
+      8475,
+      8490,
+      8515,
+      8546,
+      8561,
+      8586,
+      8623,
+      8639,
+      8665,
+      8681,
+      8695,
+      8706,
+      8719,
+      8745
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 8754,
+    "url": "https://doi.org/10.4000/cal.8754",
+    "number": "88-89",
+    "date": "2018",
+    "year": 2018,
+    "title": {
+      "fr": "Naissances et politiques publiques",
+      "en": "Births and public policies",
+      "es": "Nacimientos y políticas públicas"
+    },
+    "isbn": "ISBN 9782371541177",
+    "intro": {
+      "fr": "En Amérique Latine, depuis les années 1970, on assiste à une rapide transition démographique de la fécondité inscrite dans des contextes nationaux spécifiques et souverains, présentant cependant des similitudes régionales produites par des influences internationales. Les gouvernements y gèrent les aspirations, parfois contradictoires, de populations segmentées. Leurs politiques sont sous-tendues par un projet de normalisation des comportements qui assimile, plus encore que par le passé, bonne parentalité et bonne citoyenneté. En parallèle, la médicalisation des grossesses et des accouchements s'est accrue, en partie selon des modalités peu respectueuses de la santé reproductive, entraînant par contrecoup un mouvement militant pour des « naissances humanisées ».",
+      "en": "In Latin America, since the 1970s, there has been a rapid demographic transition in fertility in specific and sovereign national contexts, although there are regional similarities produced by international influences. Governments there manage the sometimes conflicting aspirations of segmented populations. Their policies are underpinned by a project of normalization of behaviour that assimilates, even more than in the past, good parenthood and good citizenship. At the same time, the medicalization of pregnancy and childbirth has increased, partly in ways that are not respectful of reproductive health, leading to a movement for \"humanized births\".",
+      "es": "En América Latina, desde el decenio de 1970, se ha producido una rápida transición demográfica en materia de fecundidad en contextos nacionales específicos y soberanos, aunque existen similitudes regionales producidas por influencias internacionales. Los gobiernos de esos países gestionan las aspiraciones a veces conflictivas de poblaciones segmentadas. Sus políticas se sustentan en un proyecto de normalización del comportamiento que asimilara, aún más que en el pasado, la buena paternidad con la buena ciudadanía. Al mismo tiempo, ha aumentado la medicalización del empleo de la medicina en el embarazo y el parto, en parte de manera poco respetuosa con la salud reproductiva, lo que ha dado lugar a un movimiento en favor de los \"nacimientos humanizados\"."
+    },
+    "direction": [],
+    "article_ids": [
+      8775,
+      8787,
+      8821,
+      8826,
+      8837,
+      8855,
+      8878,
+      8899,
+      8923,
+      8943,
+      8974,
+      8990,
+      9003,
+      9014,
+      9027
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 9083,
+    "url": "https://doi.org/10.4000/cal.9083",
+    "number": "90",
+    "date": "2019",
+    "year": 2019,
+    "title": {
+      "fr": "Le Paraguay : 30 ans après Stroessner",
+      "en": "Paraguay: 30 years after Stroessner",
+      "es": "El Paraguay: 30 años después de Stroessner"
+    },
+    "isbn": "ISBN 978-2-37154-122-1",
+    "intro": {
+      "fr": "À l'occasion du trentième anniversaire de la fin de la dictature d'Alfredo Stroessner (1954-1989), l’ambition de ce numéro spécial est d’éclairer les évolutions politiques et sociales du Paraguay contemporain, en s’intéressant notamment au dynamisme de sa société civile.",
+      "en": "On the occasion of the thirtieth anniversary of the end of Alfredo Stroessner's dictatorship (1954-1989), the aim of this special issue is to shed light on the political and social developments in contemporary Paraguay, focusing in particular on the dynamism of its civil society.",
+      "es": "Con motivo del trigésimo aniversario del fin de la dictadura de Alfredo Stroessner (1954-1989), este número especial tiene por objeto arrojar luz sobre la evolución política y social del Paraguay contemporáneo, centrándose en particular en el dinamismo de su sociedad civil."
+    },
+    "direction": [],
+    "article_ids": [
+      9098,
+      9109,
+      9116,
+      9137,
+      9152,
+      9226,
+      9191,
+      9210,
+      9240,
+      9252,
+      9261,
+      9272,
+      9289,
+      9299
+    ],
+    "article_count": 14
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 9317,
+    "url": "https://doi.org/10.4000/cal.9317",
+    "number": "91",
+    "date": "2019",
+    "year": 2019,
+    "title": {
+      "fr": "Migrations : le(s) sens des liens",
+      "en": "Migrations: the sense of connections",
+      "es": "Migraciones: los sentidos de los vínculos"
+    },
+    "isbn": "ISBN 9782371541337",
+    "intro": {
+      "fr": "Ce numéro questionne les migrations internationales depuis le continent latino-américain au XXI e siècle. Les mobilités y sont envisagées à travers les notions de circulation et de lien pour comprendre la mise en relation sans cesse renouvelée des espaces et des sociétés. La diversité des contextes politiques, économiques et sociaux dans lesquels les migrations latino-américaines s'inscrivent permet de comprendre les stratégies et les contraintes qui façonnent les vécus au quotidien.",
+      "en": "This issue examines international migration from the Latin American continent in the 21st century. It considers mobility through the notions of circulation and linkage in order to understand the constantly renewed relationship between spaces and societies. The diversity of the political, economic and social contexts in which Latin American migrations take place makes it possible to understand the strategies and constraints that shape daily life.",
+      "es": "Este número plantea la cuestión de las migraciones desde el continente latinoamericano en el siglo XXI. Las movilidades están consideradas a través de las nociones de circulación y de vínculo para comprender la relación siempre renovada entre los espacios y las sociedades. La diversidad de los contextos políticos, económicos y sociales en los cuales se inscriben las migraciones latinoamericanas permite comprender las estrategias y las coacciones que modelan las vidas al cotidiano."
+    },
+    "direction": [],
+    "article_ids": [
+      9336,
+      9361,
+      9369,
+      9432,
+      9462,
+      9496,
+      9508,
+      9702,
+      9528,
+      9570,
+      9620,
+      9650,
+      9660,
+      9672,
+      9685
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 9806,
+    "url": "https://doi.org/10.4000/cal.9806",
+    "number": "En Lutte",
+    "date": "2020",
+    "year": 2020,
+    "title": {
+      "fr": "Sciences en danger, revues en lutte",
+      "en": "Sciences in danger, journals in struggle",
+      "es": "Ciencias en peligro, revistas en lucha"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": null,
+      "en": null,
+      "es": null
+    },
+    "direction": [],
+    "article_ids": [
+      9812
+    ],
+    "article_count": 1
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 9856,
+    "url": "https://doi.org/10.4000/cal.9856",
+    "number": "92",
+    "date": "2019",
+    "year": 2019,
+    "title": {
+      "fr": "La prohibition des drogues au quotidien",
+      "en": "Everyday Drug Prohibition",
+      "es": "La prohibición de las drogas desde lo cotidiano"
+    },
+    "isbn": "ISBN 978-2-37154-138-2",
+    "intro": {
+      "fr": "Plusieurs mondes sociaux se sont construits à l’intersection entre l’interdiction, la répression et la production des drogues, dans le sillage du régime prohibitionniste mis progressivement en place dans les Amériques latines il y a maintenant plus d’un siècle. Ce dossier se penche à la fois sur la genèse et les enjeux de ce régime et sur les sociétés et les violences que celui-ci a enfantées. Se tenant au plus près des pratiques et des acteurs, tournant le dos à une analyse surplombante, les textes, qui puisent dans les archives et les matériaux ethnographiques, s’intéressent à ce que les gens font et disent, et nous racontent la « prohibition » en train de se vivre.",
+      "en": "At the crossroads of drug prohibition, repression and production, several social worlds came into being in the wake of the prohibitionist regime gradually established in Latin America more than a century ago. This dossier looks both at the genesis and the issues at stake under this regime and at the societies and the violence it gave rise to. Drawing on archives and ethnographic materials and turning away from an overarching analysis, these articles focus on what people do and say, and tell us about « prohibition » as it is being experienced.",
+      "es": "La encrucijada entre la interdicción, la represión y la producción de las drogas gestó distintos mundos sociales, a raíz del régimen prohibicionista establecido paulatinamente en América Latina desde hace más de un siglo. Este dossier aborda al mismo tiempo los orígenes y las modalidades de la prohibición de las drogas, así como las sociedades y las violencias a las que dio lugar. Se presentan estudios cercanos a las prácticas y los actores, dejando a un lado un análisis desde arriba. Los textos, que se basan en archivos y materiales etnográficos, se interesan a lo que la gente hace y dice, y nos cuentan la “prohibición\" mientras se vive."
+    },
+    "direction": [],
+    "article_ids": [
+      9864,
+      9877,
+      9909,
+      9912,
+      9924,
+      9952,
+      9982,
+      10049,
+      10097,
+      10154,
+      10167,
+      10179,
+      10186,
+      10197,
+      10212,
+      10224,
+      10232
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 10320,
+    "url": "https://doi.org/10.4000/cal.10320",
+    "number": "93",
+    "date": "2020",
+    "year": 2020,
+    "title": {
+      "fr": "Relations sociales, relations ethno-raciales dans les trois Guyanes",
+      "en": "Social relations, ethno-racial relations in the three Guyanas",
+      "es": "Relaciones sociales, relaciones étnico-raciales en las tres Guayanas"
+    },
+    "isbn": "ISBN 978-2-37154-140-5",
+    "intro": {
+      "fr": "Ce numéro interroge l’articulation entre les clivages ethno-raciaux et les trajectoires sociales et politiques des trois Guyanes. Il vise à définir quand et comment les relations ethno-raciales constituent un enjeu pertinent de différenciation et de discrimination dans ces trois territoires.",
+      "en": "This issue examines the relationship between ethno-racial cleavages and the social and political trajectories of the three Guyanas. It aims to define when and how ethno-racial relations constitute a relevant issue of differentiation and discrimination in these three territories.",
+      "es": "Este número examina la relación entre los clivajes étnico-raciales y las trayectorias sociales y políticas de las tres Guayanas. Su objetivo es definir cuándo y cómo las relaciones étnico-raciales constituyen una cuestión relevante de diferenciación y discriminación en estos tres territorios."
+    },
+    "direction": [],
+    "article_ids": [
+      10436,
+      10451,
+      10523,
+      10573,
+      10631,
+      10704,
+      10789,
+      10854,
+      10881,
+      10956,
+      11038,
+      11024,
+      11053,
+      11073,
+      11086,
+      11089,
+      11106
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 11159,
+    "url": "https://doi.org/10.4000/cal.11159",
+    "number": "94",
+    "date": "2020",
+    "year": 2020,
+    "title": {
+      "fr": "Nouveaux défis du pluralisme juridique en Amérique latine",
+      "en": "New challenges of legal pluralism in Latin America",
+      "es": "Nuevos retos del pluralismo jurídico en América Latina"
+    },
+    "isbn": "ISBN 978-2-37154-140-5",
+    "intro": {
+      "fr": "Ce numéro vise à contribuer aux nouveaux débats sur le pluralisme juridique en Amérique latine, en mettant en évidence les formes que prend le droit dans les sociétés plurinationales et multiculturelles et les défis auxquels sont confrontés les peuples autochtones pour la justiciabilité de leurs droits collectifs.",
+      "en": "This issue aims to contribute to the new debates on legal pluralism in Latin America, highlighting the forms that law assumes in plurinational and multicultural societies and the challenges faced by indigenous peoples for the justiciability of their collective rights.",
+      "es": "Este número tiene como objetivo contribuir a los nuevos debates sobre el pluralismo jurídico en América Latina, destacando las formas que asume el derecho en las sociedades plurinacionales y multiculturales y los desafíos que enfrentan los pueblos indígenas para la justiciabilidad de sus derechos colectivos."
+    },
+    "direction": [],
+    "article_ids": [
+      11180,
+      11193,
+      11789,
+      11270,
+      11343,
+      11374,
+      11445,
+      11530,
+      11605,
+      11645,
+      11685,
+      11718,
+      11728,
+      11735,
+      11754,
+      11769,
+      11775
+    ],
+    "article_count": 17
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 11820,
+    "url": "https://doi.org/10.4000/cal.11820",
+    "number": "95",
+    "date": "2020",
+    "year": 2020,
+    "title": {
+      "fr": "Relire l’indigénisme aujourd’hui. Sources, pratiques, acteurs",
+      "en": "Rereading Indigenism today. Sources, practices, actors",
+      "es": "Releer el indigenismo hoy. Fuentes, prácticas, actores"
+    },
+    "isbn": "ISBN 978-2-37154-142-9",
+    "intro": {
+      "fr": "Ce numéro contribue au renouveau des recherches sur l’indigénisme dans les Amériques en se distanciant d’une vision linéaire de l’histoire des rapports d’altérité et en évitant une confusion implicite entre discours politique et analyse sociale et historique. Deux principes guident les articles ici réunis : l’analyse de sources souvent inexplorées, l’accent mis sur les acteurs et leurs pratiques.",
+      "en": "This issue contributes to the renewal of research on “ indigenismo ” in the Americas by distancing itself from a linear vision of the history of relations of otherness and by avoiding an implicit confusion between political discourse and social and historical analysis. Two principles guide these articles: an analysis of often unexplored sources, and a focus on actors and their practices.",
+      "es": "Este número contribuye a la renovación de las investigaciones sobre indigenismo en las Américas, alejándose de una visión lineal de la historia de las relaciones de alteridad y evitando una confusión implícita entre el discurso político y el análisis social e histórico. Dos principios guían a estos artículos: el análisis de fuentes a menudo inexploradas y la atención a los actores y sus prácticas."
+    },
+    "direction": [],
+    "article_ids": [
+      11830,
+      11859,
+      12409,
+      11884,
+      11924,
+      12410,
+      12019,
+      12050,
+      12120,
+      12198,
+      12245,
+      12285,
+      12330,
+      12343,
+      12355,
+      12370,
+      12379,
+      12393
+    ],
+    "article_count": 18
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 12413,
+    "url": "https://doi.org/10.4000/cal.12413",
+    "number": "96",
+    "date": "2021",
+    "year": 2021,
+    "title": {
+      "fr": "L’État plurinational de Bolivie",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-151-1",
+    "intro": {
+      "fr": "Ce numéro interroge les transformations récentes et controversées d’une Bolivie devenue, depuis la Constitution de 2009, l'État plurinational de Bolivie. Le « processus de changement » engagé par le Movimiento al Socialismo (MAS) d’Evo Morales s’est prêté à de multiples lectures. Les articles réunis ici se sont efforcés de comprendre les reconfigurations suscitées et les rapports de force à l’œuvre, dans la décennie qui a débouché, en 2019, sur la plus grave crise politique de l'histoire récente du pays.",
+      "en": "This issue examines the recent and controversial transformations in Bolivia, which, since the 2009 Constitution, has become the Plurinational State of Bolivia. The \"process of change\" initiated by the Movimiento al Socialismo (MAS) of Evo Morales has lent itself to multiple readings. The articles gathered here have tried to understand the reconfigurations and the power relations at work in the decade that led, in 2019, to the most serious political crisis in the country's recent history.",
+      "es": "Este número cuestiona las recientes y controvertidas transformaciones de una Bolivia que, desde la Constitución de 2009, se ha convertido en el Estado Plurinacional de Bolivia. El \"proceso de cambio\" iniciado por el Movimiento al Socialismo (MAS) de Evo Morales dio lugar a varias interpretaciones y lecturas. Los artículos aquí reunidos han intentado comprender las reconfiguraciones observadas y las relaciones de poder en juego en la década que condujo, en 2019, a la crisis política más grave de la historia reciente del país."
+    },
+    "direction": [],
+    "article_ids": [
+      12424,
+      12448,
+      12453,
+      12543,
+      12604,
+      12685,
+      12730,
+      12759,
+      12778,
+      12894,
+      12949,
+      12964,
+      12988,
+      12999,
+      13005,
+      13018
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 13039,
+    "url": "https://doi.org/10.4000/cal.13039",
+    "number": "97",
+    "date": "2021",
+    "year": 2021,
+    "title": {
+      "fr": "Repenser la nature dans les villes latino-américaines",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-152-8",
+    "intro": {
+      "fr": "Ce numéro interroge les relations quotidiennes des habitant.e.s à la nature dans les villes et métropoles latino-américaines. Il contribue aux discussions scientifiques sur la place de la nature dans l'espace urbain. Les chercheur.e.s explorent les transformations des modes d’habiter la nature en ville à partir des rapports de force qui se jouent dans la fabrique de la ville. Trois entrées sont privilégiées : la production des espaces résidentiels, les luttes urbaines et l'expérience vécue des inégalités.",
+      "en": "This issue examines the daily relations of inhabitants to nature in Latin American cities and metropolises. It contributes to scientific discussions on the place of nature in urban space. The researchers explore the transformations of the ways of inhabiting nature in the city based on the power relations that are played out in the making of the city. Three approaches are privileged: the production of residential spaces, urban struggles and the lived experience of inequalities.",
+      "es": "Este número examina las relaciones cotidianas de los habitantes con la naturaleza en las ciudades y metrópolis latinoamericanas. Contribuye a los debates científicos sobre el rol de la naturaleza en el espacio urbano. Los investigadores exploran las transformaciones de las formas de habitar la naturaleza en la ciudad a partir de las relaciones de poder que se desarrollan en la construcción de la ciudad. Se privilegian tres enfoques: la producción de espacios residenciales, las luchas urbanas y las experiencias de desigualdad."
+    },
+    "direction": [],
+    "article_ids": [
+      13055,
+      13080,
+      13099,
+      13208,
+      13288,
+      13378,
+      13420,
+      13484,
+      13550,
+      13650,
+      13704,
+      13715,
+      13730,
+      13738,
+      13768,
+      13785
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 13835,
+    "url": "https://doi.org/10.4000/cal.13835",
+    "number": "98",
+    "date": "2021",
+    "year": 2021,
+    "title": {
+      "fr": "Une « révolution des droits » LGBTQIA+ en Amérique latine ?",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-153-5",
+    "intro": {
+      "fr": "Ce numéro interroge la notion de « révolution des droits » LGBTQIA+ en Amérique latine. En se concentrant sur les enjeux temporels, spatiaux et structurels des réformes, les contributions démontrent les limites de la radicalité et de l'inclusivité initialement recherchées par les populations LGBTQIA+. L'analyse des mouvements homosexuels de droite, les conflits au sein des groupes LGBTQIA+, ou encore le manque de visibilité des mobilisations à la périphérie des pays sont autant d'exemples illustrant les identités (et intérêts) divergentes des personnes LGBTQIA+, les relations de pouvoir entre les différents groupes, et l'évolution inégale selon les pays. Ce numéro construit par ailleurs un pont entre les recherches menées en Europe et en Amérique latine, avec des approches méthodologiques différentes et en valorisant plusieurs langues de publication.",
+      "en": "This issue interrogates the notion of an LGBTQIA+ \"rights revolution\" in Latin America. Focusing on the temporal, spatial and structural issues of the reforms, the contributions demonstrate the limits of the radicalness and inclusiveness initially sought by LGBTQIA+ populations. The analysis of right-wing homosexual movements, the conflicts within LGBTQIA+ groups, or the lack of visibility of mobilizations on the periphery of the countries are all examples illustrating the divergent identities (and interests) of LGBTQIA+ people, the power relations between the different groups, and the unequal evolution according to the countries. This issue also builds a bridge between research conducted in Europe and Latin America, with different methodological approaches, and valuing different languages of publication.",
+      "es": "Este número cuestiona la noción de \"revolución de los derechos\" LGBTQIA+ en América Latina. Centrándose en las cuestiones temporales, espaciales y estructurales de las reformas, las contribuciones demuestran los límites de la radicalidad y de la inclusividad buscadas inicialmente por las poblaciones LGBTQIA+. El análisis de los movimientos homosexuales de derecha, los conflictos dentro de los grupos LGBTQIA+ o la falta de visibilidad de las movilizaciones en la periferia de los países son ejemplos que ilustran las identidades (e intereses) divergentes de las personas LGBTQIA+, las relaciones de poder entre los diferentes grupos y la evolución desigual según los países de la región. Este número también tiende un puente entre las investigaciones realizadas en Europa y América Latina, con enfoques metodológicos diferentes, y valorando distintos idiomas de publicación."
+    },
+    "direction": [],
+    "article_ids": [
+      13843,
+      13864,
+      13879,
+      13945,
+      14015,
+      14103,
+      14174,
+      14204,
+      14240,
+      14265,
+      14353,
+      14363,
+      14380,
+      14388,
+      14405,
+      14418
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 14441,
+    "url": "https://doi.org/10.4000/cal.14441",
+    "number": "99",
+    "date": "2022",
+    "year": 2022,
+    "title": {
+      "fr": "Commodities : un nouveau cycle ?",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-154-2",
+    "intro": {
+      "fr": "Ce numéro analyse la conjoncture latino-américaine après le boom des commodities . Il met l'accent sur ses dimensions économiques et structurelles comme sur les impacts sociaux et environnementaux pour la région. Prenant comme point de départ des discussions sur le néo-extractivisme, les répercussions sociales, politiques et économiques sont présentées à partir de différents niveaux d'analyse – local, national et supranational. En ce sens, et en analysant les cas de l'Argentine, de la Bolivie, du Chili et de l'Équateur, les auteurs présentent les différentes stratégies productives adoptées, liées à la gestion des minéraux, ainsi que l'impact socioenvironnemental de la spécialisation minière pendant le boom des matières premières, et explorent les nouvelles opportunités qui s'offrent à la région.",
+      "en": "This issue analyzes the post commodities boom scenario in Latin America, emphasizing its economic-structural dimensions and its social and environmental impacts. Based on the discussions related to neo-extractivism, the social, political and economic repercussions are presented from different levels of analysis - local, national and supranational. In this sense, and focusing on cases from Argentina, Bolivia, Chile and Ecuador, the different productive strategies related to mineral management are explored, as well as the socio-environmental impact of mining specialization during the commodities boom and new opportunities for the region.",
+      "es": "Este número analiza la coyuntura latinoamericana post ciclo de los commodities , poniendo énfasis en sus dimensiones económico-estructurales y en sus impactos tanto sociales como ambientales. A partir de las discusiones relativas al neo-extractivismo, se exponen las repercusiones sociales, políticas y económicas desde distintos niveles de análisis – local, nacional, supranacional. En este sentido, y tomando casos de Argentina, Bolivia, Chile y Ecuador, se exponen las diferentes estrategias productivas relacionadas con la gestión de los minerales, el impacto socioambiental de la especialización minera durante el boom de las materias primas, y se exploran nuevas oportunidades que se abren para la región."
+    },
+    "direction": [],
+    "article_ids": [
+      14455,
+      14486,
+      14501,
+      14569,
+      14634,
+      14706,
+      14715,
+      14771,
+      14830,
+      14840,
+      14896,
+      14920,
+      14976,
+      15060,
+      15071,
+      15096,
+      15105,
+      15116,
+      15130
+    ],
+    "article_count": 19
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 15200,
+    "url": "https://doi.org/10.4000/cal.15200",
+    "number": "100-101",
+    "date": "2022",
+    "year": 2022,
+    "title": {
+      "fr": "Une revue à l’heure de la science ouverte",
+      "en": null,
+      "es": null
+    },
+    "isbn": "ISBN 978-2-37154-159-7",
+    "intro": {
+      "fr": "À l’occasion du numéro 100-101 de sa nouvelle série, les Cahiers des Amériques latines proposent un volume particulier destiné à célébrer cet anniversaire. D’une part, une section intitulée « Regards rétrospectifs : les sciences sociales sont-elles périssables ? » revient sur trois thématiques qui ont nourri les Cahiers des Amériques latines au cours des dernières décennies et évalue la manière dont elles ont évolué et ont été discutées, contestées ou resémantisées jusqu’au début des années 2020. D’autre part, il restitue à travers des entretiens la trajectoire de recherche de six personnalités du latino-américanisme international. En plus des trois études qui y figurent également, cette livraison s’ouvre par une conversation avec l’écrivain cubain Leonardo Padura et se clôt par un hommage à la géographe Hélène Rivière d’Arc. Enfin, un éditorial signé par l’ensemble du comité propose un regard analytique sur deux décennies de production de la revue et dresse le bilan des évolutions passées et à venir à l’heure de la science ouverte.",
+      "en": "With the issue 100-101 of its new series, the Cahiers des Amériques latines is offering a special volume to celebrate this anniversary. Firstly, a section entitled \"Regards rétrospectifs: les sciences sociales sont-elles périssables?\" looks back at three themes that have fuelled the Cahiers des Amériques latines in recent decades, and assesses the way in which they have evolved and been discussed, contested or re-examined up to the early 2020s. In addition, through interviews, it traces the research careers of six leading figures in international Latin American studies. Along with the three studies also featured, this issue opens with a conversation with Cuban writer Leonardo Padura and closes with a tribute to geographer Hélène Rivière d’Arc. Finally, an editorial signed by the entire committee takes an analytical look at two decades of the journal’s output and considers past and future developments in the era of open science.",
+      "es": "Con motivo del número 100-101 de su nueva serie, la revista Cahiers des Amériques latines ofrece un volumen especial para celebrar este aniversario. Por una parte, una sección titulada “Miradas retrospectivas: ¿las ciencias sociales son perecederas?” repasa tres temas que han nutrido los Cahiers des Amériques latines en las últimas décadas y evalúa la forma en que han evolucionado y han sido discutidos, cuestionados o reexaminados hasta principios de la década de 2020. También incluye entrevistas con seis figuras destacadas de los estudios latinoamericanos internacionales. Además de los tres estudios reseñados, este número se abre con una conversación con el escritor cubano Leonardo Padura y se cierra con un homenaje a la geógrafa Hélène Rivière d’Arc. Por último, un editorial firmado por todo el comité ofrece una mirada analítica sobre dos décadas de producción de la revista, así como un balance de las evoluciones pasadas y futuras en la era de la ciencia abierta."
+    },
+    "direction": [],
+    "article_ids": [
+      15210,
+      15220,
+      15230,
+      15233,
+      15239,
+      15245,
+      15253,
+      15263,
+      15270,
+      15294,
+      15305,
+      15314,
+      15324,
+      15328,
+      15335,
+      15344,
+      15405,
+      15449,
+      15498
+    ],
+    "article_count": 19
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 15513,
+    "url": "https://doi.org/10.4000/cal.15513",
+    "number": "102",
+    "date": "2023",
+    "year": 2023,
+    "title": {
+      "fr": "Bicentenaires latino-américains : politiques officielles et nouvelles voix dans l'arène festive",
+      "en": "Latin American Bicentennials: Official Policies and New Voices in the Public Celebrations",
+      "es": "Bicentenarios latinoamericanos: políticas oficiales y nuevas voces en la arena festiva"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Ce dossier livre, à l'appui de quatre études de cas nationales et deux comparaisons binationales, une série d'analyses novatrices sur la manière dont des groupes sociaux historiquement marginalisés dans les récits sur l'identité nationale se sont positionnés, ont négocié ou contesté leur place dans les commémorations du bicentenaire de plusieurs pays d'Amérique latine. Les six études examinent également la façon dont ces acteurs ont été représentés, sur le plan discursif et visuel, dans les programmes officiels de célébration conçus par les gouvernements nationaux et infranationaux. Au prisme d'une perspective intersectionnelle, chaque article explore une question identitaire et sociale spécifique : la place des peuples indigènes et des Afrodescendants, les mouvements de femmes et, dans le cas du Pérou, les mouvements de la jeunesse. La principale question abordée dans ce dossier est la suivante : quel a été l'impact des changements à l'oeuvre en l'Amérique latine au cours des vingt dernières années en matière d'expansion des droits et de politiques de reconnaissance - et en contrepartie, des réactions déclenchées à la suite à ces revendications - sur le mode de représentation de la nation à l'occasion de ses anniversaires les plus importants ?",
+      "en": "This dossier aims to provide, through four national case studies and two binational comparisons, a series of innovative analyses of how social groups historically marginalized in the narratives on national identity have positioned themselves, negotiated, or disputed their place in the Bicentennial commemorations of several Latin American countries. The six studies also investigate how these actors have been represented, discursively and visually, in the official celebration programs conceived by national and subnational governments. Adopting an intersectional perspective, each article explores a specific identity and social issue: the place of native peoples and Afro-descendants, women's movements, and in the Peruvian case, youth movements. The main question this dossier addresses is: What was the impact that the changes experienced by Latin America in the last twenty years in terms of expansion of rights and recognition policies, and of the reactions to these demands, had on the way the nation represents itself in its most important anniversaries?",
+      "es": "Este dossier pretende aportar mediante seis estudios de casos nacionales —dos de los cuales optan por una comparación binacional–, innovadores análisis sobre la forma en que grupos sociales históricamente marginalizados en los relatos sobre la identidad nacional se han posicionado, negociado o disputado su lugar en las conmemoraciones de los Bicentenarios en América Latina. Del mismo modo, indaga en cómo estos actores han sido representados, discursiva y escenográficamente, en los programas de festejos oficiales concebidos por los gobiernos nacionales y subnacionales. En el marco de la perspectiva interseccional, cada artículo profundiza una problemática identitaria y social determinada: el lugar de los pueblos originarios y afrodescendientes, los movimientos de mujeres y, en el caso peruano, la movilización juvenil. La pregunta que origina este dossier es la siguiente: ¿Los cambios que han experimentado los países latinoamericanos en los últimos veinte años en relación con la conquista de derechos y políticas de reconocimiento –y en contrapartida, las reacciones suscitadas ante estas demandas– impactaron de algún modo en la manera en que la nación se representa a sí misma en las efemérides más importantes?"
+    },
+    "direction": [],
+    "article_ids": [
+      18103,
+      17949,
+      16763,
+      17529,
+      17898,
+      17111,
+      16811,
+      17829,
+      17566,
+      16683,
+      17398,
+      18013,
+      18064,
+      18046,
+      18058,
+      18061
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 18113,
+    "url": "https://doi.org/10.4000/cal.18113",
+    "number": "103",
+    "date": "2023",
+    "year": 2023,
+    "title": {
+      "fr": "Rapports ordinaires à la violence d'État au Venezuela",
+      "en": "Ordinary relationships to state violence in Venezuela: production, resistance, (de)legitimization",
+      "es": "Relaciones ordinarias a la violencia de Estado en Venezuela: producciones, resistencias, (des)legitimaciones"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Ce numéro réunit les textes de chercheurs travaillant sur diverses facettes de la violence d’État dans le contexte autoritaire du Venezuela post-Chávez. Prenant appui sur des enquêtes originales, ces travaux questionnent les logiques de structuration sociospatiale et institutionnelle des violences imputées à l'État, ainsi que leurs modalités de contestation et de (dé)légitimation à l'aune des rapports de différents secteurs de la population à leurs agents ordinaires. Des quartiers populaires aux instances judiciaires, en passant par le monde rural, il s'agit de rendre compte d'un panorama politique complexe où l’État ne cesse d'affirmer sa centralité en tant qu'instance de définition et d'exercice de la violence légitime, tout en encourageant des phénomènes de décomposition institutionnelle où cette centralité est remise en cause par des acteurs privatisant les ressources publiques à des fins de production de formes de domination violentes.",
+      "en": "This issue brings together papers by researchers working on various aspects of state violence in the authoritarian context of post-Chávez Venezuela. Based on original surveys, these works question the logics of the sociospatial and institutional structuring of violence attributed to the state, as well as the ways in which it is contested and (de)legitimized in terms of the relationships of different sectors of the population to their ordinary agents. From working-class neighborhoods to rural areas to the courts, the aim of this issue is to provide an account of a complex political panorama in which the state is constantly asserting its centrality as the authority defining and exercising legitimate violence, while at the same time encouraging phenomena of institutional decomposition in which this centrality is called into question by actors privatizing public resources in order to produce violent forms of domination.",
+      "es": "Este número reúne artículos de investigadores que trabajan sobre las diversas facetas de la violencia de Estado en el contexto autoritario de la Venezuela post-Chávez. Basados en investigaciones originales, estos trabajos cuestionan las lógicas de estructuración socioespacial e institucional de las violencias atribuidas al Estado, así como sus formas de contestación y de (des)legitimación a la luz de las relaciones entre distintos sectores de la población y los agentes de la violencia. Desde los barrios populares hasta los juzgados y las zonas rurales, se pretende dar cuenta de un complejo panorama político en el que el Estado sigue afirmando su centralidad como instancia de definición y de ejercicio de la violencia legítima, al tiempo que fomenta fenómenos de descomposición institucional en los que dicha centralidad es cuestionada por actores que privatizan los recursos públicos para producir formas de dominación violentas ."
+    },
+    "direction": [],
+    "article_ids": [
+      18584,
+      18660,
+      18369,
+      18315,
+      18121,
+      18226,
+      18240,
+      18205,
+      18318,
+      18295,
+      18585,
+      18454,
+      18457,
+      18567,
+      18574
+    ],
+    "article_count": 15
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 18698,
+    "url": "https://doi.org/10.4000/123uj",
+    "number": "104",
+    "date": "2024",
+    "year": 2024,
+    "title": {
+      "fr": "Le Mexique : la 4T en débat",
+      "en": null,
+      "es": "México: la 4T en debate"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Pour la première fois dans l’histoire du Mexique, c’est une femme, Claudia Sheinbaum Pardo, qui a remporté les élections présidentielles du 2 juin 2024, avec 59,75 % des voix dans un scrutin où la participation s’est élevée à 61% et où plus de 35 millions de suffrages se sont portés sur sa candidature. Cette élection triomphale s’inscrit dans le sillage de la popularité du président Andrés Manuel López Obrador (AMLO), qui est restée supérieure à 60% tout au long de sa présidence entre 2018 et 2024. Dans ce contexte de transition, ce dossier des Cahiers des Amériques latines a donc la double vocation de dresser un bilan des années AMLO et d’identifier un certain nombre des défis auxquels la nouvelle présidente, qui sera investie le 1er octobre 2024, devra répondre. Les articles qui le composent abordent des thématiques telles que les migrations internationales, les élections de 2018 et 2021, le projet de Tren Maya, les droits des femmes, la sécurité publique et la violence, la politique énergétique et minière, le veto contre la légalisation du cannabis et l’interdiction du glyphosate et du maïs transgénique .",
+      "en": "For the first time in Mexico’s history, it was a woman, Claudia Sheinbaum Pardo, who won the June 2nd, 2024, presidential election, with 59.75% of the vote in a ballot where turnout was 61% and over 35 million votes were cast for her candidacy. This triumphant election follows in the wake of President Andrés Manuel López Obrador’s (AMLO) popularity, which remained above 60% throughout his presidency between 2018 and 2024. Amidst this period of change, this issue of Cahiers des Amériques latines has the dual purpose of taking stock of the AMLO years and identifying many challenges to be met by the new president, to be sworn in on October 1, 2024. The articles in this issue cover topics such as international migration, the 2018 and 2021 elections, the Tren Maya project, women's rights, public safety and violence, energy and mining policy, the veto against cannabis legalization, and the ban on glyphosate and transgenic corn.",
+      "es": "Por primera vez en la historia de México, fue una mujer, Claudia Sheinbaum Pardo, quien ganó las elecciones presidenciales del 2 de junio de 2024, con el 59,75% de los votos en unos comicios en los que la participación fue del 61% y se emitieron más de 35 millones de votos para su candidatura. Esta elección triunfante sucede a la popularidad del presidente Andrés Manuel López Obrador (AMLO), que se mantuvo por encima del 60% a lo largo de su presidencia entre 2018 y 2024. En este contexto de transición, este número de Cahiers des Amériques latines tiene el doble propósito de hacer un balance de los años de AMLO e identificar algunos de los retos que tendrá que afrontar la nueva presidente, que tomará posesión el 1 de octubre de 2024. Los artículos de este número abordan temas como la migración internacional, las elecciones de 2018 y 2021, el proyecto del Tren Maya, los derechos de las mujeres, la seguridad pública y la violencia, la política energética y minera, el veto a la legalización del cannabis y la prohibición del glifosato y el maíz transgénico."
+    },
+    "direction": [],
+    "article_ids": [
+      18837,
+      19248,
+      19177,
+      18957,
+      18708,
+      18742,
+      19007,
+      18820,
+      18843,
+      18786,
+      19095,
+      19247,
+      19138,
+      19152,
+      19160,
+      19170
+    ],
+    "article_count": 16
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 19328,
+    "url": "https://doi.org/10.4000/137ov",
+    "number": "105",
+    "date": "2024",
+    "year": 2024,
+    "title": {
+      "fr": "Les migrations africaines contemporaines en Amérique latine",
+      "en": null,
+      "es": "Las migraciones africanas contemporáneas en América Latina"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Au cours des deux premières décennies du XXIᵉ siècle, l’afflux régulier de migrants africains en Amérique latine a alimenté les débats au sein des gouvernements et mis en lumière l’émergence de nouveaux phénomènes migratoires, sociaux et culturels dans la région. Ce dossier offre des analyses approfondies qui mettent en lumière la complexité de ces trajectoires du nord au sud du continent, façonné par des étapes plus ou moins longues, des installations précaires et des temporalités distinctes. À travers quatre études, il examine la manière dont ces parcours donnent également lieu à de nouveaux mécanismes de contrôle, redéfinissent les identités et les processus de racialisation. En parallèle, ces mobilités favorisent l’émergence de formes inédites de solidarités et de mobilisations au sein des sociétés d’accueil où elles s’inscrivent. Dans cette perspective, chaque article vise à explorer les migrations africaines à travers un prisme identitaire et social spécifique : La place des migrants angolais dans une favela de Rio de Janeiro, la déterritorialisation de l’islam soufi en Argentine, l’action collective contre les discriminations dans le sud du Brésil, et enfin l’agentivité des migrants africains pour contourner les nombreux obstacles des routes migratoires.",
+      "en": "In the first two decades of the 21st century, the steady influx of African migrants into Latin America has nourished debates among governments and highlighted the emergence of new migratory, social, and cultural phenomena in the region. This dossier provides in-depth analyses that shed light on the complexity of these trajectories from north to south across the continent, shaped by varying durations of transit, precarious settlements, and distinct temporalities. Through four case studies, it examines how these journeys also give rise to new mechanisms of control, redefine identities, and reshape processes of racialization. At the same time, these mobilities foster the emergence of unprecedented forms of solidarity and collective action within host societies. From this perspective, each article aims to explore African migrations through a specific identity and social lens: the position of Angolan migrants in a favela in Rio de Janeiro, the deterritorialization of Sufi Islam in Argentina, collective action against discrimination in southern Brazil, and finally, the agency of African migrants in circumventing the numerous barriers along migratory routes.",
+      "es": "Durante las dos primeras décadas del siglo XXI, el flujo constante de migrantes africanos hacia América Latina ha avivado los debates gubernamentales y revelado la emergencia de nuevos fenómenos migratorios, sociales y culturales en la región. Este dossier presenta un análisis detallado que pone en evidencia la complejidad de estas trayectorias, que atraviesan el continente de norte a sur y están marcadas por etapas de duración variable, asentamientos precarios y temporalidades diversas. A través de cuatro estudios, se explora cómo estos recorridos generan nuevos mecanismos de control, redefinen las identidades y los procesos de racialización. Al mismo tiempo, estas movilidades fomentan la aparición de formas inéditas de solidaridad y movilización en las sociedades receptoras donde se desarrollan. Desde esta perspectiva, cada artículo aborda las migraciones africanas desde un enfoque identitario y social específico: la inserción urbana de los migrantes angoleños en una favela de Río de Janeiro, la desterritorialización del islam sufí en Argentina, la acción colectiva contra la discriminación en el sur de Brasil, y la agentividad de los migrantes africanos para superar los numerosos obstáculos de las rutas migratorias."
+    },
+    "direction": [],
+    "article_ids": [
+      19703,
+      19709,
+      19628,
+      19332,
+      19498,
+      19368,
+      19413,
+      19563,
+      19753,
+      19757
+    ],
+    "article_count": 10
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 19787,
+    "url": "https://doi.org/10.4000/14cra",
+    "number": "106",
+    "date": "2025",
+    "year": 2025,
+    "title": {
+      "fr": "Varia",
+      "en": "Varia",
+      "es": null
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Après une chronique réagissant à la volonté de Donald Trump de rebaptiser le golfe du Mexique, ce numéro « Varia » des Cahiers des Amériques latines propose une série d’articles répondant à la vocation pluridisciplinaire de la revue : en histoire sur les échanges étudiants entre le Chili et les États-Unis durant la guerre froide, en urbanisme sur la gouvernance de la ville de Porto Alegre, en science politique, sur les femmes boliviennes du Mouvement vers le socialisme, en sciences de l’information et de la communication sur la mise en spectacle de la nature au Brésil et au Costa Rica, en architecture sur la circulation des références brésiliennes dans la presse spécialisée française. La rubrique « Passages » propose quant à elle un texte consacré à Rubens Paiva, victime de la dictature brésilienne, en écho au film Ainda estou aqui de Walter Salles.",
+      "en": "After an essay responding to Donald Trump’s intention to rename the Gulf of Mexico, this “Varia” issue of Cahiers des Amériques latines offers a series of articles that reflect the journal’s multidisciplinary approach: in history, on student exchanges between Chile and the United States during the Cold War; in urban studies, on the governance of the city of Porto Alegre; in political science, on Bolivian women within the Movement for Socialism; in information and communication sciences, on the spectacle of nature in Brazil and Costa Rica; and in architecture, on the circulation of Brazilian references in the French specialized press. The “Passages” section features a piece dedicated to Rubens Paiva, a victim of the Brazilian dictatorship, in resonance with Walter Salles’s film Ainda estou aqui .",
+      "es": "Tras una crónica que reacciona ante la voluntad de Donald Trump de rebautizar el golfo de México, este número “Varia” de los Cahiers des Amériques latines propone una serie de artículos que responden a la vocación pluridisciplinaria de la revista: en historia, sobre los intercambios estudiantiles entre Chile y Estados Unidos durante la Guerra Fría; en urbanismo, sobre la gobernanza de la ciudad de Porto Alegre; en ciencia política, sobre las mujeres bolivianas del Movimiento al Socialismo; en ciencias de la información y la comunicación, sobre la puesta en escena de la naturaleza en Brasil y Costa Rica; y en arquitectura, sobre la circulación de referencias brasileñas en la prensa especializada francesa. La sección “Passages”, por su parte, presenta un texto dedicado a Rubens Paiva, víctima de la dictadura brasileña, en resonancia con la película Ainda estou aqui , de Walter Salles."
+    },
+    "direction": [],
+    "article_ids": [
+      19794,
+      19961,
+      19869,
+      19806,
+      20020,
+      20238,
+      20013,
+      20197,
+      20225,
+      20118,
+      20131,
+      20228
+    ],
+    "article_count": 12
+  },
+  {
+    "review_slug": "cal",
+    "review_name": "Cahiers des Amériques latines",
+    "journal_id": 20320,
+    "url": "https://doi.org/10.4000/15n4r",
+    "number": "107",
+    "date": "2025",
+    "year": 2025,
+    "title": {
+      "fr": "Invisibilité et vitalité de la justice sociale au Chili",
+      "en": null,
+      "es": "Invisibilidad y vitalidad de la justicia social en Chile"
+    },
+    "isbn": null,
+    "intro": {
+      "fr": "Ce dossier s’inscrit dans une réflexion collective sur la justice sociale, examinée autant comme valeur normative (dans les doctrines et les représentations sociales) que comme pratique sociopolitique (à travers les mobilisations et politiques publiques). Il illustre une justice sociale morcelée, dépourvue (ou en panne) de modèle structurant, bien qu’une conscience de l’injustice persiste. Il propose un panorama de la justice sociale au Chili centré sur des moments et des acteurs clefs. Pendant trois ans (2023-2025), le projet ECOS 220011 a permis des discussions et la mise en place de recherches et de recherches-action au Chili, stimulées par l’actualité du propos. Le dossier que nous présentons dans les Cahiers des Amériques latines rend compte de ce travail mené entre les équipes française et chilienne autour de la notion de justice sociale, dans un contexte international contrasté. Les mouvements dits de la “GEN Z” ont déconcerté par leur simultanéité, leur spontanéité et leur convergence autour de revendications de transparence démocratique et de défense des services publics. Ils réactivent de manière singulière les mobilisations précédentes, comme les estallidos en Amérique latine, qui manifestent par leur résurgence et leur ubiquité l’existence d’un mécontentement souterrain constant. Le premier article de ce dossier offre une vue panoramique de la question de la justice sociale au Chili. Il examine comment les individus et les groupes sociaux perçoivent les inégalités et évaluent l’injustice depuis les années 2010 jusqu’à nos jours. L’article analyse quelles inégalités sont jugées importantes par la population, ainsi que l’adhésion des gens à la méritocratie ou à d'autres principes de justice. L’article suivant opère un effet de loupe sur le rôle du mouvement féministe chilien durant la Convention constitutionnelle de 2021. Les discussions ont permis de proposer un modèle de justice plus large, incluant la parité, les droits sexuels et reproductifs et le droit à une vie sans violence. Puis on revient sur l’évolution des conceptions de la justice sociale au Chili depuis la transition démocratique : les gouvernements ont d’abord centré leurs efforts sur la croissance économique et la lutte contre la pauvreté dans les années 1990 et 2000. Les gauches se sont concentrées ensuite sur la formulation des droits sociaux. Nous remettons enfin la focale sur un secteur donné, en abordant les tensions public-privé qui entourent le service public de santé. Dans un milieu hospitalier influencé par une méritocratie individualiste, les professionnels partagent une culture de la santé publique axée sur les modes de vie et la participation individuelle pour rester en bonne santé.",
+      "en": "This dossier is part of a collective reflection on social justice, examined both as a normative value (in doctrines and social representations) and as a socio-political practice (through mobilisations and public policies). It illustrates a fragmented social justice, devoid (or lacking) of a structuring model, even though an awareness of injustice persists. It offers an overview of social justice in Chile, focusing on key moments and actors. Over a three-year period (2023-2025), the ECOS project 220011 has facilitated discussions and the implementation of research and action research in Chile, stimulated by the topicality of the subject. The dossier we present in Cahiers des Amériques latines reports on this work carried out between French and Chilean teams on the concept of social justice in a contrasting international context. The so-called “GEN Z” movements have been disconcerting in their simultaneity, spontaneity and convergence around demands for democratic transparency and the defence of public services. They are reviving previous mobilisations in a unique way, such as the estallidos in Latin America, which, through their resurgence and ubiquity, demonstrate the existence of constant underlying discontent. The first article in this dossier offers an overview of the issue of social justice in Chile. It examines how individuals and social groups perceive inequalities and assess injustice from the 2010s to the present day. The article analyses which inequalities are considered important by the population, as well as people's adherence to meritocracy or other principles of justice. The following article focuses on the role of the Chilean feminist movement during the 2021 Constitutional Convention. The discussions led to the proposal of a broader model of justice, including gender parity, sexual and reproductive rights, and the right to a life free from violence. We then return to the evolution of conceptions of social justice in Chile since the transition to democracy: governments initially focused their efforts on economic growth and the fight against poverty in the 1990s and 2000s. The left then concentrated on formulating social rights. Finally, we refocus on a specific sector, addressing the public-private tensions surrounding public health services. In a hospital environment influenced by an individualistic meritocracy, professionals share a culture of public health focused on lifestyles and individual participation in staying healthy.",
+      "es": "Este dossier forma parte de una reflexión colectiva sobre la justicia social, examinada tanto como valor normativo (en las doctrinas y representaciones sociales) como práctica sociopolítica (a través de movilizaciones y políticas públicas). Ilustra una justicia social fragmentada, desprovista (o en crisis) de un modelo estructurante, aunque persiste la conciencia de la injusticia. Ofrece una panorámica de la justicia social en Chile centrada en momentos y actores clave. Durante tres años (2023-2025), el proyecto ECOS 220011 ha permitido debates y la puesta en marcha de investigaciones e investigaciones-acción en Chile, estimuladas por la actualidad del tema. El dossier que presentamos en los Cahiers des Amériques latines da cuenta de este trabajo realizado entre los equipos francés y chileno en torno al concepto de justicia social, en un contexto internacional contrastado. Los movimientos denominados “GEN Z” han desconcertado por su simultaneidad, su espontaneidad y su convergencia en torno a reivindicaciones de transparencia democrática y defensa de los servicios públicos. Reactivan de manera singular movilizaciones anteriores, como los estallidos en América Latina, que manifiestan con su resurgimiento y su ubicuidad la existencia de un descontento subterráneo constante. El primer artículo de este dossier ofrece una visión panorámica de la cuestión de la justicia social en Chile. Examina cómo los individuos y los grupos sociales perciben las desigualdades y evalúan la injusticia desde la década de 2010 hasta la actualidad. El artículo analiza qué desigualdades considera importantes la población, así como la adhesión de las personas a la meritocracia u otros principios de justicia. El siguiente artículo se centra en el papel del movimiento feminista chileno durante la Convención Constitucional de 2021. Los debates permitieron proponer un modelo de justicia más amplio, que incluye la paridad, los derechos sexuales y reproductivos y el derecho a una vida sin violencia. A continuación, se repasa la evolución de los conceptos de justicia social en Chile desde la transición democrática: los gobiernos centraron inicialmente sus esfuerzos en el crecimiento económico y la lucha contra la pobreza en los años noventa y dos mil. Posteriormente, la izquierda se centró en la formulación de los derechos sociales. Por último, volvemos a centrarnos en un sector concreto, abordando las tensiones entre lo público y lo privado que rodean al servicio público de salud. En un entorno hospitalario influenciado por una meritocracia individualista, los profesionales comparten una cultura de salud pública centrada en los estilos de vida y la participación individual para mantenerse sanos."
+    },
+    "direction": [],
+    "article_ids": [
+      20448,
+      20420,
+      20800,
+      20748,
+      20590,
+      20542,
+      20649,
+      20345,
+      20509,
+      20521,
+      20429,
+      20435,
+      20451,
+      20493,
+      20497
+    ],
+    "article_count": 15
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "review_slug": "cal",
+  "review_name": "Cahiers des Amériques latines",
+  "top_source_keywords": [
+    {
+      "label": "politiques publiques",
+      "article_count": 31
+    },
+    {
+      "label": "Mexique",
+      "article_count": 29
+    },
+    {
+      "label": "développement",
+      "article_count": 26
+    },
+    {
+      "label": "Brésil",
+      "article_count": 25
+    },
+    {
+      "label": "mouvements sociaux",
+      "article_count": 23
+    },
+    {
+      "label": "indiens",
+      "article_count": 21
+    },
+    {
+      "label": "politique",
+      "article_count": 17
+    },
+    {
+      "label": "migration",
+      "article_count": 17
+    },
+    {
+      "label": "identité",
+      "article_count": 15
+    },
+    {
+      "label": "État",
+      "article_count": 15
+    },
+    {
+      "label": "patrimoine",
+      "article_count": 14
+    },
+    {
+      "label": "ville",
+      "article_count": 14
+    },
+    {
+      "label": "Argentine",
+      "article_count": 14
+    },
+    {
+      "label": "territoire",
+      "article_count": 12
+    },
+    {
+      "label": "mobilité",
+      "article_count": 11
+    },
+    {
+      "label": "frontière",
+      "article_count": 11
+    },
+    {
+      "label": "urbain",
+      "article_count": 11
+    },
+    {
+      "label": "culture",
+      "article_count": 11
+    },
+    {
+      "label": "Chili",
+      "article_count": 11
+    },
+    {
+      "label": "environnement",
+      "article_count": 10
+    },
+    {
+      "label": "genre",
+      "article_count": 10
+    },
+    {
+      "label": "peuples indigènes",
+      "article_count": 10
+    },
+    {
+      "label": "action collective",
+      "article_count": 10
+    },
+    {
+      "label": "femmes",
+      "article_count": 10
+    },
+    {
+      "label": "partis politiques",
+      "article_count": 9
+    },
+    {
+      "label": "religion",
+      "article_count": 9
+    },
+    {
+      "label": "tourisme",
+      "article_count": 9
+    },
+    {
+      "label": "participation",
+      "article_count": 9
+    },
+    {
+      "label": "extraction minière",
+      "article_count": 9
+    },
+    {
+      "label": "syndicalisme",
+      "article_count": 9
+    },
+    {
+      "label": "citoyenneté",
+      "article_count": 9
+    },
+    {
+      "label": "Venezuela",
+      "article_count": 9
+    },
+    {
+      "label": "relations internationales",
+      "article_count": 8
+    },
+    {
+      "label": "multiculturalisme",
+      "article_count": 8
+    },
+    {
+      "label": "patrimonialisation",
+      "article_count": 8
+    },
+    {
+      "label": "démocratie",
+      "article_count": 8
+    },
+    {
+      "label": "ethnicité",
+      "article_count": 8
+    },
+    {
+      "label": "espace public",
+      "article_count": 8
+    },
+    {
+      "label": "colonialité",
+      "article_count": 8
+    },
+    {
+      "label": "ressources naturelles",
+      "article_count": 8
+    },
+    {
+      "label": "violence",
+      "article_count": 8
+    },
+    {
+      "label": "indigénisme",
+      "article_count": 8
+    },
+    {
+      "label": "développement durable",
+      "article_count": 7
+    },
+    {
+      "label": "néolibéralisme",
+      "article_count": 7
+    },
+    {
+      "label": "eau",
+      "article_count": 7
+    },
+    {
+      "label": "pauvreté",
+      "article_count": 7
+    },
+    {
+      "label": "révolution",
+      "article_count": 7
+    },
+    {
+      "label": "agriculture",
+      "article_count": 7
+    },
+    {
+      "label": "Colombie",
+      "article_count": 7
+    },
+    {
+      "label": "France",
+      "article_count": 7
+    }
+  ],
+  "articles_per_year": {
+    "2000": 55,
+    "2001": 35,
+    "2002": 45,
+    "2003": 40,
+    "2004": 48,
+    "2005": 43,
+    "2006": 38,
+    "2007": 32,
+    "2008": 36,
+    "2009": 31,
+    "2010": 34,
+    "2011": 50,
+    "2012": 45,
+    "2013": 33,
+    "2014": 40,
+    "2015": 38,
+    "2016": 40,
+    "2017": 39,
+    "2018": 30,
+    "2019": 46,
+    "2020": 53,
+    "2021": 48,
+    "2022": 38,
+    "2023": 31,
+    "2024": 26,
+    "2025": 27
+  }
+}

@@ -1,0 +1,658 @@
+[
+  {
+    "id": 2684,
+    "label": "Ethnologie",
+    "kind": "theme",
+    "article_ids": [
+      360,
+      484,
+      510,
+      512,
+      542,
+      1332,
+      1504,
+      1523,
+      1543,
+      1560,
+      1664,
+      1846,
+      1849,
+      1850,
+      1958,
+      1996,
+      1997,
+      2746,
+      2749,
+      2753,
+      2759,
+      2763,
+      2772,
+      3127,
+      3181,
+      3193,
+      3206,
+      3733,
+      3743,
+      3843,
+      3853,
+      3993,
+      4003,
+      6873,
+      6993,
+      7673,
+      7823,
+      7963,
+      8933,
+      9143,
+      9253,
+      9673,
+      9873,
+      11282,
+      11540,
+      11657,
+      11693,
+      11961,
+      12154,
+      12162,
+      12350,
+      12368,
+      12383,
+      12817,
+      13673,
+      13770,
+      14008,
+      14024
+    ],
+    "article_count": 58,
+    "url": "https://journals.openedition.org/jsa/2684"
+  },
+  {
+    "id": 2685,
+    "label": "Anthropologie sociale",
+    "kind": "theme",
+    "article_ids": [
+      1444,
+      1523,
+      1958,
+      2765,
+      2768,
+      2811,
+      2953,
+      2970,
+      3219,
+      3220,
+      9143,
+      9253,
+      10726,
+      10809,
+      12763,
+      12840
+    ],
+    "article_count": 16,
+    "url": "https://journals.openedition.org/jsa/2685"
+  },
+  {
+    "id": 2686,
+    "label": "Ethnohistoire",
+    "kind": "theme",
+    "article_ids": [
+      1322,
+      1468,
+      1489,
+      1504,
+      1664,
+      1996,
+      1998,
+      2391,
+      2742,
+      2759,
+      2772,
+      2809,
+      2889,
+      2953,
+      3127,
+      3139,
+      3703,
+      3843,
+      3953,
+      4003,
+      7823,
+      9573,
+      10583,
+      10602,
+      10792,
+      11247,
+      11250,
+      11264,
+      11518,
+      11540,
+      11834,
+      11864,
+      11935,
+      11963,
+      12129,
+      12322,
+      12603,
+      12817
+    ],
+    "article_count": 38,
+    "url": "https://journals.openedition.org/jsa/2686"
+  },
+  {
+    "id": 2687,
+    "label": "Archéologie",
+    "kind": "theme",
+    "article_ids": [
+      1579,
+      1876,
+      1890,
+      1892,
+      1893,
+      1998,
+      2391,
+      2612,
+      2613,
+      2776,
+      3078,
+      3105,
+      3208,
+      3843,
+      3973,
+      3983,
+      8623,
+      9513,
+      10558,
+      10583,
+      10803,
+      10941,
+      11206,
+      11497,
+      11589,
+      11834,
+      12586,
+      12843,
+      13455,
+      13456,
+      14042,
+      14062,
+      14072
+    ],
+    "article_count": 33,
+    "url": "https://journals.openedition.org/jsa/2687"
+  },
+  {
+    "id": 2688,
+    "label": "Ethnobotanique",
+    "kind": "theme",
+    "article_ids": [
+      1997
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/2688"
+  },
+  {
+    "id": 2689,
+    "label": "Ethnomusicologie",
+    "kind": "theme",
+    "article_ids": [
+      1850,
+      13712
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/2689"
+  },
+  {
+    "id": 2690,
+    "label": "Ethnolinguistique",
+    "kind": "theme",
+    "article_ids": [
+      308,
+      1959,
+      2746,
+      3147,
+      3993,
+      11693,
+      11713,
+      11724,
+      11739,
+      11762
+    ],
+    "article_count": 10,
+    "url": "https://journals.openedition.org/jsa/2690"
+  },
+  {
+    "id": 2691,
+    "label": "Linguistique",
+    "kind": "theme",
+    "article_ids": [
+      1959,
+      3147,
+      6383,
+      6953,
+      11904,
+      14009
+    ],
+    "article_count": 6,
+    "url": "https://journals.openedition.org/jsa/2691"
+  },
+  {
+    "id": 2692,
+    "label": "Muséographie",
+    "kind": "theme",
+    "article_ids": [
+      1855,
+      2932,
+      8623,
+      12177
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/2692"
+  },
+  {
+    "id": 2694,
+    "label": "Sociologie",
+    "kind": "theme",
+    "article_ids": [
+      3005,
+      6873,
+      11062,
+      11085,
+      11108,
+      11377,
+      11920,
+      11961
+    ],
+    "article_count": 8,
+    "url": "https://journals.openedition.org/jsa/2694"
+  },
+  {
+    "id": 2696,
+    "label": "Iconographie",
+    "kind": "theme",
+    "article_ids": [
+      1322,
+      1579,
+      1998,
+      2612,
+      2809,
+      3095,
+      3853,
+      6693,
+      6973,
+      8623,
+      8773,
+      9513,
+      9573,
+      10558,
+      10583,
+      12294,
+      13673,
+      13712
+    ],
+    "article_count": 18,
+    "url": "https://journals.openedition.org/jsa/2696"
+  },
+  {
+    "id": 10393,
+    "label": "Histoire",
+    "kind": "theme",
+    "article_ids": [
+      2873,
+      8773,
+      10769,
+      11094,
+      11250,
+      11518,
+      11587,
+      11589,
+      11903,
+      11904,
+      11920,
+      11963,
+      12177,
+      12782,
+      13456
+    ],
+    "article_count": 15,
+    "url": "https://journals.openedition.org/jsa/10393"
+  },
+  {
+    "id": 10705,
+    "label": "Archéozoologie",
+    "kind": "theme",
+    "article_ids": [
+      6213
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10705"
+  },
+  {
+    "id": 10706,
+    "label": "Philologie",
+    "kind": "theme",
+    "article_ids": [
+      6383
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/10706"
+  },
+  {
+    "id": 10707,
+    "label": "Ethnopoétique",
+    "kind": "theme",
+    "article_ids": [
+      308,
+      11739,
+      11748
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/10707"
+  },
+  {
+    "id": 11170,
+    "label": "Anthropologie de l’art",
+    "kind": "theme",
+    "article_ids": [
+      2932,
+      12294
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/11170"
+  },
+  {
+    "id": 11176,
+    "label": "Anthropologie historique",
+    "kind": "theme",
+    "article_ids": [
+      1468,
+      2988,
+      12603
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/11176"
+  },
+  {
+    "id": 11194,
+    "label": "Anthropologie",
+    "kind": "theme",
+    "article_ids": [
+      1560,
+      2830,
+      3005,
+      3147,
+      3181,
+      3193,
+      3206,
+      6533,
+      6693,
+      6993,
+      7963,
+      8103,
+      10542,
+      10543,
+      10547,
+      10549,
+      10551,
+      10554,
+      10555,
+      10736,
+      10746,
+      10769,
+      10783,
+      10792,
+      11062,
+      11085,
+      11108,
+      11250,
+      11264,
+      11282,
+      11303,
+      11332,
+      11376,
+      11557,
+      11567,
+      11579,
+      11645,
+      11657,
+      11713,
+      11724,
+      11748,
+      11762,
+      11892,
+      11902,
+      11903,
+      11982,
+      12143,
+      12400,
+      12651,
+      12782,
+      13726,
+      13777
+    ],
+    "article_count": 52,
+    "url": "https://journals.openedition.org/jsa/11194"
+  },
+  {
+    "id": 11201,
+    "label": "Anthropologie religieuse",
+    "kind": "theme",
+    "article_ids": [
+      1468,
+      2832,
+      2853,
+      2873,
+      3022,
+      3027,
+      12192
+    ],
+    "article_count": 7,
+    "url": "https://journals.openedition.org/jsa/11201"
+  },
+  {
+    "id": 12088,
+    "label": "Histoire de l’anthropologie",
+    "kind": "theme",
+    "article_ids": [
+      1468,
+      2746,
+      6873,
+      11002
+    ],
+    "article_count": 4,
+    "url": "https://journals.openedition.org/jsa/12088"
+  },
+  {
+    "id": 12214,
+    "label": "Épigraphie",
+    "kind": "theme",
+    "article_ids": [
+      2613,
+      6973,
+      12310
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/12214"
+  },
+  {
+    "id": 12809,
+    "label": "Technologie",
+    "kind": "theme",
+    "article_ids": [
+      10941,
+      12368
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/12809"
+  },
+  {
+    "id": 12810,
+    "label": "Ethnologie préhistorique",
+    "kind": "theme",
+    "article_ids": [
+      10941
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/12810"
+  },
+  {
+    "id": 12952,
+    "label": "Histoire de l’américanisme",
+    "kind": "theme",
+    "article_ids": [
+      1855,
+      11002,
+      11019,
+      11036,
+      14085
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/jsa/12952"
+  },
+  {
+    "id": 12999,
+    "label": "Historiographie",
+    "kind": "theme",
+    "article_ids": [
+      11019,
+      11036,
+      11264
+    ],
+    "article_count": 3,
+    "url": "https://journals.openedition.org/jsa/12999"
+  },
+  {
+    "id": 13304,
+    "label": "Archéoastronomie",
+    "kind": "theme",
+    "article_ids": [
+      11497
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13304"
+  },
+  {
+    "id": 13309,
+    "label": "Anthropologie symbolique",
+    "kind": "theme",
+    "article_ids": [
+      11529
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13309"
+  },
+  {
+    "id": 13310,
+    "label": "Anthropologie structurale",
+    "kind": "theme",
+    "article_ids": [
+      308
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13310"
+  },
+  {
+    "id": 13332,
+    "label": "Pictographie",
+    "kind": "theme",
+    "article_ids": [
+      1322
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13332"
+  },
+  {
+    "id": 13340,
+    "label": "Ethnoastronomie",
+    "kind": "theme",
+    "article_ids": [
+      512
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13340"
+  },
+  {
+    "id": 13405,
+    "label": "Ethnographie",
+    "kind": "theme",
+    "article_ids": [
+      11332,
+      11376,
+      11589,
+      12119,
+      12129
+    ],
+    "article_count": 5,
+    "url": "https://journals.openedition.org/jsa/13405"
+  },
+  {
+    "id": 13417,
+    "label": "Anthropologie politique",
+    "kind": "theme",
+    "article_ids": [
+      11377
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13417"
+  },
+  {
+    "id": 13418,
+    "label": "Philosophie",
+    "kind": "theme",
+    "article_ids": [
+      11377
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13418"
+  },
+  {
+    "id": 13430,
+    "label": "Anthropologie économique",
+    "kind": "theme",
+    "article_ids": [
+      11567
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13430"
+  },
+  {
+    "id": 13435,
+    "label": "Démographie historique",
+    "kind": "theme",
+    "article_ids": [
+      11587
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13435"
+  },
+  {
+    "id": 13453,
+    "label": "Ethnoarchéologie",
+    "kind": "theme",
+    "article_ids": [
+      13455
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/13453"
+  },
+  {
+    "id": 13508,
+    "label": "Organologie",
+    "kind": "theme",
+    "article_ids": [
+      1850,
+      13712
+    ],
+    "article_count": 2,
+    "url": "https://journals.openedition.org/jsa/13508"
+  },
+  {
+    "id": 14256,
+    "label": "Ethnozoologie",
+    "kind": "theme",
+    "article_ids": [
+      13777
+    ],
+    "article_count": 1,
+    "url": "https://journals.openedition.org/jsa/14256"
+  }
+]

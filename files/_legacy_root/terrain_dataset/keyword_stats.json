@@ -1,0 +1,247 @@
+{
+  "top_source_keywords": [
+    {
+      "label": "mémoire",
+      "article_count": 15
+    },
+    {
+      "label": "rituel",
+      "article_count": 15
+    },
+    {
+      "label": "musique",
+      "article_count": 14
+    },
+    {
+      "label": "corps",
+      "article_count": 13
+    },
+    {
+      "label": "patrimoine",
+      "article_count": 12
+    },
+    {
+      "label": "mort",
+      "article_count": 10
+    },
+    {
+      "label": "Inde",
+      "article_count": 10
+    },
+    {
+      "label": "représentation",
+      "article_count": 9
+    },
+    {
+      "label": "identité",
+      "article_count": 9
+    },
+    {
+      "label": "politique",
+      "article_count": 9
+    },
+    {
+      "label": "émotion",
+      "article_count": 9
+    },
+    {
+      "label": "photographie",
+      "article_count": 9
+    },
+    {
+      "label": "transmission",
+      "article_count": 9
+    },
+    {
+      "label": "nostalgie",
+      "article_count": 9
+    },
+    {
+      "label": "danse",
+      "article_count": 8
+    },
+    {
+      "label": "famille",
+      "article_count": 8
+    },
+    {
+      "label": "temporalité",
+      "article_count": 8
+    },
+    {
+      "label": "histoire",
+      "article_count": 7
+    },
+    {
+      "label": "événement",
+      "article_count": 7
+    },
+    {
+      "label": "violence",
+      "article_count": 7
+    },
+    {
+      "label": "nationalisme",
+      "article_count": 7
+    },
+    {
+      "label": "travail",
+      "article_count": 7
+    },
+    {
+      "label": "poésie",
+      "article_count": 7
+    },
+    {
+      "label": "France",
+      "article_count": 7
+    },
+    {
+      "label": "temps",
+      "article_count": 7
+    },
+    {
+      "label": "catastrophe",
+      "article_count": 7
+    },
+    {
+      "label": "diplomatie",
+      "article_count": 7
+    },
+    {
+      "label": "silence",
+      "article_count": 6
+    },
+    {
+      "label": "initiation",
+      "article_count": 6
+    },
+    {
+      "label": "tourisme",
+      "article_count": 6
+    },
+    {
+      "label": "apprentissage",
+      "article_count": 6
+    },
+    {
+      "label": "écriture",
+      "article_count": 6
+    },
+    {
+      "label": "parenté",
+      "article_count": 6
+    },
+    {
+      "label": "genre",
+      "article_count": 6
+    },
+    {
+      "label": "mensonge",
+      "article_count": 6
+    },
+    {
+      "label": "Amazonie",
+      "article_count": 6
+    },
+    {
+      "label": "censure",
+      "article_count": 6
+    },
+    {
+      "label": "langage",
+      "article_count": 5
+    },
+    {
+      "label": "culture",
+      "article_count": 5
+    },
+    {
+      "label": "Madagascar",
+      "article_count": 5
+    },
+    {
+      "label": "États-Unis",
+      "article_count": 5
+    },
+    {
+      "label": "morale",
+      "article_count": 5
+    },
+    {
+      "label": "folklore",
+      "article_count": 5
+    },
+    {
+      "label": "anthropologie",
+      "article_count": 5
+    },
+    {
+      "label": "chant",
+      "article_count": 5
+    },
+    {
+      "label": "croyance",
+      "article_count": 5
+    },
+    {
+      "label": "ville",
+      "article_count": 5
+    },
+    {
+      "label": "évolution",
+      "article_count": 5
+    },
+    {
+      "label": "sexualité",
+      "article_count": 5
+    },
+    {
+      "label": "toucher",
+      "article_count": 5
+    }
+  ],
+  "articles_per_year": {
+    "1983": 9,
+    "1984": 20,
+    "1985": 20,
+    "1986": 23,
+    "1987": 19,
+    "1988": 32,
+    "1989": 30,
+    "1990": 26,
+    "1991": 26,
+    "1992": 27,
+    "1993": 24,
+    "1994": 24,
+    "1995": 26,
+    "1996": 19,
+    "1997": 23,
+    "1998": 22,
+    "1999": 20,
+    "2000": 20,
+    "2001": 22,
+    "2002": 21,
+    "2003": 20,
+    "2004": 19,
+    "2005": 22,
+    "2006": 18,
+    "2007": 22,
+    "2008": 23,
+    "2009": 22,
+    "2010": 19,
+    "2011": 20,
+    "2012": 20,
+    "2013": 9,
+    "2014": 21,
+    "2015": 22,
+    "2016": 12,
+    "2017": 24,
+    "2018": 23,
+    "2019": 29,
+    "2020": 14,
+    "2021": 46,
+    "2022": 24,
+    "2023": 9
+  }
+}

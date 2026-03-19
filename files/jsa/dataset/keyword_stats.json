@@ -1,0 +1,233 @@
+{
+  "review_slug": "jsa",
+  "review_name": "Journal de la Société des américanistes",
+  "top_source_keywords": [
+    {
+      "label": "rituel",
+      "article_count": 22
+    },
+    {
+      "label": "parenté",
+      "article_count": 15
+    },
+    {
+      "label": "chamanisme",
+      "article_count": 14
+    },
+    {
+      "label": "Amazonie",
+      "article_count": 12
+    },
+    {
+      "label": "Lévi-Strauss (Claude)",
+      "article_count": 11
+    },
+    {
+      "label": "sacrifice",
+      "article_count": 11
+    },
+    {
+      "label": "mythologie",
+      "article_count": 9
+    },
+    {
+      "label": "race",
+      "article_count": 9
+    },
+    {
+      "label": "Maya",
+      "article_count": 9
+    },
+    {
+      "label": "genre",
+      "article_count": 8
+    },
+    {
+      "label": "cosmologie",
+      "article_count": 7
+    },
+    {
+      "label": "histoire",
+      "article_count": 7
+    },
+    {
+      "label": "femmes anthropologues",
+      "article_count": 7
+    },
+    {
+      "label": "mythe",
+      "article_count": 6
+    },
+    {
+      "label": "religion",
+      "article_count": 6
+    },
+    {
+      "label": "guerre",
+      "article_count": 6
+    },
+    {
+      "label": "Afro-descendants",
+      "article_count": 6
+    },
+    {
+      "label": "chasse",
+      "article_count": 6
+    },
+    {
+      "label": "Pérou",
+      "article_count": 6
+    },
+    {
+      "label": "indigénisme",
+      "article_count": 5
+    },
+    {
+      "label": "espace",
+      "article_count": 5
+    },
+    {
+      "label": "totémisme",
+      "article_count": 4
+    },
+    {
+      "label": "codex",
+      "article_count": 4
+    },
+    {
+      "label": "identité",
+      "article_count": 4
+    },
+    {
+      "label": "chefferie",
+      "article_count": 4
+    },
+    {
+      "label": "relations interethniques",
+      "article_count": 4
+    },
+    {
+      "label": "américanisme",
+      "article_count": 4
+    },
+    {
+      "label": "sorcellerie",
+      "article_count": 4
+    },
+    {
+      "label": "politique",
+      "article_count": 4
+    },
+    {
+      "label": "musées",
+      "article_count": 4
+    },
+    {
+      "label": "mémoire",
+      "article_count": 4
+    },
+    {
+      "label": "évangélisation",
+      "article_count": 4
+    },
+    {
+      "label": "cervidés",
+      "article_count": 4
+    },
+    {
+      "label": "chants rituels",
+      "article_count": 4
+    },
+    {
+      "label": "temps",
+      "article_count": 4
+    },
+    {
+      "label": "Mayas",
+      "article_count": 4
+    },
+    {
+      "label": "archéologie",
+      "article_count": 4
+    },
+    {
+      "label": "culture matérielle",
+      "article_count": 4
+    },
+    {
+      "label": "Métraux",
+      "article_count": 4
+    },
+    {
+      "label": "concours de beauté",
+      "article_count": 4
+    },
+    {
+      "label": "Mexique",
+      "article_count": 4
+    },
+    {
+      "label": "eschatologie",
+      "article_count": 3
+    },
+    {
+      "label": "fête des Morts",
+      "article_count": 3
+    },
+    {
+      "label": "âmes",
+      "article_count": 3
+    },
+    {
+      "label": "alliance",
+      "article_count": 3
+    },
+    {
+      "label": "conflits",
+      "article_count": 3
+    },
+    {
+      "label": "cannibalisme",
+      "article_count": 3
+    },
+    {
+      "label": "rites funéraires",
+      "article_count": 3
+    },
+    {
+      "label": "pouvoir",
+      "article_count": 3
+    },
+    {
+      "label": "ethnogenèse",
+      "article_count": 3
+    }
+  ],
+  "articles_per_year": {
+    "2001": 30,
+    "2002": 29,
+    "2003": 31,
+    "2004": 36,
+    "2005": 32,
+    "2006": 23,
+    "2007": 33,
+    "2008": 37,
+    "2009": 38,
+    "2010": 36,
+    "2011": 50,
+    "2012": 31,
+    "2013": 34,
+    "2014": 27,
+    "2015": 24,
+    "2016": 33,
+    "2017": 47,
+    "2018": 29,
+    "2019": 36,
+    "2020": 38,
+    "2021": 39,
+    "2022": 30,
+    "2023": 35,
+    "2024": 32,
+    "2025": 14
+  }
+}
