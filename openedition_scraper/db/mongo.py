@@ -1,7 +1,22 @@
 import os
+from pathlib import Path
 
 from pymongo import MongoClient, ReplaceOne
 from pymongo.errors import PyMongoError
+
+
+def load_env_file():
+    root_dir = Path(__file__).resolve().parents[2]
+    env_path = root_dir / ".env"
+    if not env_path.exists():
+        return
+
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip())
 
 
 def get_mongodb_uri():
@@ -14,6 +29,7 @@ def get_database_name():
 
 class MongoBackend:
     def __init__(self, uri=None, database_name=None):
+        load_env_file()
         self.uri = uri or get_mongodb_uri()
         self.database_name = database_name or get_database_name()
         self.client = MongoClient(self.uri, serverSelectionTimeoutMS=5000)

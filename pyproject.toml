@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openedition-keyword-scraper"
+version = "0.1.0"
+description = "Scraping and keyword dataset tooling for OpenEdition reviews."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "pymongo>=4.6",
+  "requests>=2.31",
+]
+
+[project.optional-dependencies]
+app = [
+  "pandas>=2.2",
+  "streamlit>=1.43",
+]
+stats = [
+  "jupyterlab>=4.0",
+  "matplotlib>=3.8",
+  "pandas>=2.2",
+  "seaborn>=0.13",
+]
+
+[project.scripts]
+openedition-scrape = "openedition_scraper.scrape:main"
+openedition-build-dataset = "openedition_scraper.dataset_builder:main"
+openedition-mongo-init = "openedition_scraper.mongo_init:main"
+openedition-mongo-import = "openedition_scraper.mongo_import:main"
+openedition-streamlit = "openedition_scraper.streamlit_app:main"
+
+[tool.setuptools.packages.find]
+include = ["openedition_scraper*"]

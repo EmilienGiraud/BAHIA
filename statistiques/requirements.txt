@@ -1,4 +1,0 @@
-jupyterlab>=4.0
-matplotlib>=3.8
-pandas>=2.2
-seaborn>=0.13

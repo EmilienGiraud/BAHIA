@@ -21,45 +21,58 @@ La logique metier est maintenant dans le package `openedition_scraper/`.
 - `openedition_scraper/dataset_builder.py`
   Reconstruction des index et construction du dataset final.
 
-### Wrappers racine
+## Environnement Python
 
-Ces fichiers existent encore pour garder les commandes historiques simples :
+Le depot utilise maintenant `uv` pour gerer les dependances Python.
 
-- `main.py`
-- `build_dataset.py`
-- `review_config.py`
-- `authorsManager.py`
+Installation minimale :
 
-Ils ne portent plus la logique principale.
+```bash
+uv sync
+```
+
+Avec les dependances du notebook statistique :
+
+```bash
+uv sync --extra stats
+```
+
+Avec l'application Streamlit :
+
+```bash
+uv sync --extra app
+```
+
+Les commandes ci-dessous peuvent etre lancees avec `uv run ...`.
 
 ## Commandes
 
 Scraper une revue :
 
 ```bash
-python main.py --review terrain
-python main.py --review cal
-python main.py --review jsa
-python main.py --review terrain --output mongo
-python main.py --review cal --output both
+uv run openedition-scrape --review terrain
+uv run openedition-scrape --review cal
+uv run openedition-scrape --review jsa
+uv run openedition-scrape --review terrain --output mongo
+uv run openedition-scrape --review cal --output both
 ```
 
 Construire le dataset :
 
 ```bash
-python build_dataset.py --review terrain --workers 6
-python build_dataset.py --review cal --workers 6
-python build_dataset.py --review jsa --workers 6
-python build_dataset.py --review terrain --workers 6 --output mongo
-python build_dataset.py --review cal --workers 6 --output both
+uv run openedition-build-dataset --review terrain --workers 6
+uv run openedition-build-dataset --review cal --workers 6
+uv run openedition-build-dataset --review jsa --workers 6
+uv run openedition-build-dataset --review terrain --workers 6 --output mongo
+uv run openedition-build-dataset --review cal --workers 6 --output both
 ```
 
 Rejouer la structuration avec les index deja en cache :
 
 ```bash
-python build_dataset.py --review terrain --skip-index-fetch
-python build_dataset.py --review cal --skip-index-fetch
-python build_dataset.py --review jsa --skip-index-fetch
+uv run openedition-build-dataset --review terrain --skip-index-fetch
+uv run openedition-build-dataset --review cal --skip-index-fetch
+uv run openedition-build-dataset --review jsa --skip-index-fetch
 ```
 
 ## Organisation des donnees
@@ -86,10 +99,18 @@ Le repo peut maintenant ecrire soit en JSON, soit en MongoDB, soit dans les deux
 ### Installation locale
 
 ```bash
-cp .env.example .env
 docker compose up -d mongodb
-pip install -r requirements.txt
-python mongo_init.py
+uv sync
+uv run openedition-mongo-init
+```
+
+Puis cree `.env` a la main avec :
+
+```bash
+MONGODB_URI=mongodb://root:rootpassword@localhost:27017
+MONGODB_DB_NAME=openedition_scraper
+MONGO_INITDB_ROOT_USERNAME=root
+MONGO_INITDB_ROOT_PASSWORD=rootpassword
 ```
 
 ### Variables d'environnement
@@ -104,25 +125,42 @@ python mongo_init.py
 Importer des donnees deja presentes en fichiers JSON :
 
 ```bash
-python mongo_import.py --review terrain --kind all
-python mongo_import.py --review cal --kind all
-python mongo_import.py --review jsa --kind all
+uv run openedition-mongo-import --review terrain --kind all
+uv run openedition-mongo-import --review cal --kind all
+uv run openedition-mongo-import --review jsa --kind all
 ```
 
 Ecrire directement dans Mongo pendant le scraping :
 
 ```bash
-python main.py --review terrain --output mongo
-python main.py --review cal --output both
-python main.py --review jsa --output both
+uv run openedition-scrape --review terrain --output mongo
+uv run openedition-scrape --review cal --output both
+uv run openedition-scrape --review jsa --output both
 ```
 
 Ecrire directement dans Mongo pendant la construction du dataset :
 
 ```bash
-python build_dataset.py --review terrain --workers 6 --output mongo
-python build_dataset.py --review cal --workers 6 --output both
-python build_dataset.py --review jsa --workers 6 --output both
+uv run openedition-build-dataset --review terrain --workers 6 --output mongo
+uv run openedition-build-dataset --review cal --workers 6 --output both
+uv run openedition-build-dataset --review jsa --workers 6 --output both
+```
+
+## Streamlit
+
+L'application Streamlit lit directement les collections MongoDB et permet :
+
+- de rechercher un mot-cle en le tapant
+- d'afficher le nombre d'articles associes
+- de voir les mots-cles les plus utilises
+- de filtrer par revue
+- de comparer les top mots-cles par revue
+
+Lancement :
+
+```bash
+uv sync --extra app
+uv run openedition-streamlit
 ```
 
 ### Collections creees

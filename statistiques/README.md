@@ -19,11 +19,11 @@ Le notebook couvre :
 Installation minimale :
 
 ```bash
-pip install -r statistiques/requirements.txt
+uv sync --extra stats
 ```
 
 Ouverture :
 
 ```bash
-jupyter lab statistiques/analyse_keywords.ipynb
+uv run jupyter lab statistiques/analyse_keywords.ipynb
 ```
