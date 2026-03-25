@@ -41,10 +41,6 @@ class MongoBackend:
     def ensure_indexes(self):
         self.db.reviews.create_index("slug", unique=True)
 
-        self.db.raw_journals.create_index([("review_slug", 1), ("journal_id", 1)], unique=True)
-        self.db.raw_articles.create_index([("review_slug", 1), ("article_id", 1)], unique=True)
-        self.db.raw_authors.create_index([("review_slug", 1), ("author_id", 1)], unique=True)
-
         self.db.dataset_journals.create_index([("review_slug", 1), ("journal_id", 1)], unique=True)
         self.db.dataset_articles.create_index([("review_slug", 1), ("article_id", 1)], unique=True)
         self.db.dataset_authors.create_index([("review_slug", 1), ("author_id", 1)], unique=True)
@@ -73,50 +69,6 @@ class MongoBackend:
             },
             upsert=True,
         )
-
-    def write_raw_scrape(self, review, journals, articles, authors):
-        self.upsert_review_metadata(review)
-        self.ensure_indexes()
-
-        journal_ops = []
-        for journal_id, journal in journals.items():
-            doc = {
-                "_id": f"{review.slug}:journal:{journal_id}",
-                "review_slug": review.slug,
-                "review_name": review.name,
-                "journal_id": int(journal_id),
-                **journal,
-            }
-            journal_ops.append(ReplaceOne({"_id": doc["_id"]}, doc, upsert=True))
-
-        article_ops = []
-        for article_id, article in articles.items():
-            doc = {
-                "_id": f"{review.slug}:article:{article_id}",
-                "review_slug": review.slug,
-                "review_name": review.name,
-                "article_id": int(article_id),
-                **article,
-            }
-            article_ops.append(ReplaceOne({"_id": doc["_id"]}, doc, upsert=True))
-
-        author_ops = []
-        for author_id, author in authors.items():
-            doc = {
-                "_id": f"{review.slug}:author:{author_id}",
-                "review_slug": review.slug,
-                "review_name": review.name,
-                "author_id": int(author_id),
-                **author,
-            }
-            author_ops.append(ReplaceOne({"_id": doc["_id"]}, doc, upsert=True))
-
-        if journal_ops:
-            self.db.raw_journals.bulk_write(journal_ops, ordered=False)
-        if article_ops:
-            self.db.raw_articles.bulk_write(article_ops, ordered=False)
-        if author_ops:
-            self.db.raw_authors.bulk_write(author_ops, ordered=False)
 
     def write_dataset(self, review, dataset, source_terms):
         self.upsert_review_metadata(review)

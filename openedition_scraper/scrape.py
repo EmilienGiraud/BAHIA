@@ -3,7 +3,6 @@ import json
 from urllib.parse import urljoin
 
 from openedition_scraper.authors import AuthorRegistry
-from openedition_scraper.db import MongoBackend
 from openedition_scraper.extractors import extract_article, extract_journal
 from openedition_scraper.html_utils import extract_document_id
 from openedition_scraper.http_client import build_session, fetch_page
@@ -52,7 +51,7 @@ def dump_json(path, payload):
     path.write_text(json.dumps(payload, indent=4, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def run_scrape(review_slug, *, max_journals=None, max_articles=None, output="json"):
+def run_scrape(review_slug, *, max_journals=None, max_articles=None):
     review = get_review_config(review_slug)
     review.data_dir.mkdir(parents=True, exist_ok=True)
     authors_manager = AuthorRegistry()
@@ -74,18 +73,9 @@ def run_scrape(review_slug, *, max_journals=None, max_articles=None, output="jso
     articles = scrape_data("a", articles_to_fetch, session, review, authors_manager)
     authors = authors_manager.get_authors()
 
-    if output in {"json", "both"}:
-        dump_json(review.journals_path, journals)
-        dump_json(review.articles_path, articles)
-        dump_json(review.authors_path, authors)
-
-    if output in {"mongo", "both"}:
-        backend = MongoBackend()
-        try:
-            backend.ping()
-            backend.write_raw_scrape(review, journals, articles, authors)
-        finally:
-            backend.close()
+    dump_json(review.journals_path, journals)
+    dump_json(review.articles_path, articles)
+    dump_json(review.authors_path, authors)
 
     return {"journals": journals, "articles": articles, "authors": authors}
 
@@ -95,10 +85,9 @@ def parse_args():
     parser.add_argument("--review", default="terrain")
     parser.add_argument("--max-journals", type=int, default=None)
     parser.add_argument("--max-articles", type=int, default=None)
-    parser.add_argument("--output", choices=["json", "mongo", "both"], default="json")
     return parser.parse_args()
 
 
 def main():
     args = parse_args()
-    run_scrape(args.review, max_journals=args.max_journals, max_articles=args.max_articles, output=args.output)
+    run_scrape(args.review, max_journals=args.max_journals, max_articles=args.max_articles)

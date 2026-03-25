@@ -1,5 +1,18 @@
 # OpenEdition Scraper
 
+## Documentation
+
+Une documentation plus pedagogique est disponible dans [docs/README.md](./docs/README.md).
+
+Elle explique notamment :
+
+- la vue d'ensemble du projet
+- le fonctionnement du scraping
+- les revues supportees
+- l'usage de MongoDB
+- l'integration de `uv`
+- l'organisation des fichiers et des donnees
+
 ## Architecture
 
 La logique metier est maintenant dans le package `openedition_scraper/`.
@@ -53,8 +66,6 @@ Scraper une revue :
 uv run openedition-scrape --review terrain
 uv run openedition-scrape --review cal
 uv run openedition-scrape --review jsa
-uv run openedition-scrape --review terrain --output mongo
-uv run openedition-scrape --review cal --output both
 ```
 
 Construire le dataset :
@@ -94,7 +105,7 @@ Dans chaque dossier :
 
 ## MongoDB
 
-Le repo peut maintenant ecrire soit en JSON, soit en MongoDB, soit dans les deux.
+Le repo ecrit les donnees brutes en JSON. MongoDB est utilise pour le dataset structure.
 
 ### Installation locale
 
@@ -125,17 +136,9 @@ MONGO_INITDB_ROOT_PASSWORD=rootpassword
 Importer des donnees deja presentes en fichiers JSON :
 
 ```bash
-uv run openedition-mongo-import --review terrain --kind all
-uv run openedition-mongo-import --review cal --kind all
-uv run openedition-mongo-import --review jsa --kind all
-```
-
-Ecrire directement dans Mongo pendant le scraping :
-
-```bash
-uv run openedition-scrape --review terrain --output mongo
-uv run openedition-scrape --review cal --output both
-uv run openedition-scrape --review jsa --output both
+uv run openedition-mongo-import --review terrain
+uv run openedition-mongo-import --review cal
+uv run openedition-mongo-import --review jsa
 ```
 
 Ecrire directement dans Mongo pendant la construction du dataset :
@@ -166,9 +169,6 @@ uv run openedition-streamlit
 ### Collections creees
 
 - `reviews`
-- `raw_journals`
-- `raw_articles`
-- `raw_authors`
 - `dataset_journals`
 - `dataset_articles`
 - `dataset_authors`
