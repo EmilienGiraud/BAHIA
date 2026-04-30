@@ -1,0 +1,2085 @@
+{
+  "meta": {
+    "method": "llm",
+    "provider": "ollama",
+    "model": "gemma3:1b",
+    "prompt_version": "documentary_keywords_v1",
+    "top_n": 5,
+    "input_mode": "title_subtitle_abstract",
+    "max_fulltext_paragraphs": 8,
+    "max_input_chars": 8000,
+    "temperature": 0.0,
+    "num_predict": 256,
+    "timeout": 120,
+    "fuzzy_threshold": 85,
+    "dry_run": false,
+    "processed_at_utc": "2026-04-22T12:02:58.577182+00:00",
+    "input_path": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/dataset/articles.json",
+    "review_slug": "terrain"
+  },
+  "summary": {
+    "article_count": 20,
+    "articles_with_reference_keywords": 18,
+    "articles_with_matches": 17,
+    "total_reference_keywords": 88,
+    "total_predicted_keywords": 100,
+    "total_matched_keywords": 32,
+    "mean_precision": 0.32,
+    "mean_recall": 0.3246428571428571,
+    "mean_f1": 0.32002525252525255,
+    "strict": {
+      "article_count": 20,
+      "articles_with_reference_keywords": 18,
+      "articles_with_matches": 17,
+      "total_reference_keywords": 88,
+      "total_predicted_keywords": 100,
+      "total_matched_keywords": 32,
+      "mean_precision": 0.32,
+      "mean_recall": 0.3246428571428571,
+      "mean_f1": 0.32002525252525255
+    },
+    "relaxed": {
+      "article_count": 20,
+      "articles_with_reference_keywords": 18,
+      "articles_with_matches": 17,
+      "total_reference_keywords": 88,
+      "total_predicted_keywords": 100,
+      "total_matched_keywords": 33,
+      "mean_precision": 0.32999999999999996,
+      "mean_recall": 0.33464285714285713,
+      "mean_f1": 0.33002525252525255
+    },
+    "by_language": {
+      "fr": {
+        "strict": {
+          "article_count": 20,
+          "articles_with_reference_keywords": 18,
+          "articles_with_matches": 17,
+          "total_reference_keywords": 88,
+          "total_predicted_keywords": 100,
+          "total_matched_keywords": 32,
+          "mean_precision": 0.32,
+          "mean_recall": 0.3246428571428571,
+          "mean_f1": 0.32002525252525255
+        },
+        "relaxed": {
+          "article_count": 20,
+          "articles_with_reference_keywords": 18,
+          "articles_with_matches": 17,
+          "total_reference_keywords": 88,
+          "total_predicted_keywords": 100,
+          "total_matched_keywords": 33,
+          "mean_precision": 0.32999999999999996,
+          "mean_recall": 0.33464285714285713,
+          "mean_f1": 0.33002525252525255
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "article_id": 51,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Éditorial",
+      "subtitle": null,
+      "input_text": "Éditorial",
+      "normalized_input_text": "editorial",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Éditorial\n- sous-titre : \n\nTexte a indexer :\nÉditorial",
+      "llm_response": {
+        "keywords": [
+          "ferro",
+          "métal",
+          "production",
+          "industrie",
+          "chimie"
+        ]
+      },
+      "predicted_keywords": [
+        "ferro",
+        "métal",
+        "production",
+        "industrie",
+        "chimie"
+      ],
+      "reference_keywords": [],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "chimie",
+          "ferro",
+          "industrie",
+          "metal",
+          "production"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "chimie",
+          "ferro",
+          "industrie",
+          "metal",
+          "production"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "chimie",
+          "ferro",
+          "industrie",
+          "metal",
+          "production"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 934,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Et si un lion pouvait parler…",
+      "subtitle": "Enquêtes sur l’esprit animal ",
+      "input_text": "Et si un lion pouvait parler… Enquêtes sur l’esprit animal  Les investigations sur l’esprit animal comportent un enjeu anthropologique dans la mesure où elles obligent à se poser la question de la définition de la pensée, de ses rapports avec la conscience et le langage. Toute pensée humaine est-elle consciente et linguistiquement exprimée ou exprimable ? En réalité, le concept de pensée renvoie à des phénomènes différents : penser au sens d’avoir des représentations mentales (croyances, désirs, etc.) n’est pas penser au sens de réfléchir ou de délibérer avec soi-même. C’est pourquoi les anthropologues doivent distinguer entre ce qui relève de la sphère des représentations mentales, laquelle obéit à des mécanismes innés, et ce qui relève du domaine de la pensée consciente et linguistiquement exprimée, laquelle est pour une large part culturellement constituée.",
+      "normalized_input_text": "et si un lion pouvait parler... enquetes sur l'esprit animal  les investigations sur l'esprit animal comportent un enjeu anthropologique dans la mesure ou elles obligent a se poser la question de la definition de la pensee, de ses rapports avec la conscience et le langage. toute pensee humaine est-elle consciente et linguistiquement exprimee ou exprimable ? en realite, le concept de pensee renvoie a des phenomenes differents : penser au sens d'avoir des representations mentales (croyances, desirs, etc.) n'est pas penser au sens de reflechir ou de deliberer avec soi-meme. c'est pourquoi les anthropologues doivent distinguer entre ce qui releve de la sphere des representations mentales, laquelle obeit a des mecanismes innes, et ce qui releve du domaine de la pensee consciente et linguistiquement exprimee, laquelle est pour une large part culturellement constituee.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Et si un lion pouvait parler…\n- sous-titre : Enquêtes sur l’esprit animal \n\nTexte a indexer :\nEt si un lion pouvait parler… Enquêtes sur l’esprit animal  Les investigations sur l’esprit animal comportent un enjeu anthropologique dans la mesure où elles obligent à se poser la question de la définition de la pensée, de ses rapports avec la conscience et le langage. Toute pensée humaine est-elle consciente et linguistiquement exprimée ou exprimable ? En réalité, le concept de pensée renvoie à des phénomènes différents : penser au sens d’avoir des représentations mentales (croyances, désirs, etc.) n’est pas penser au sens de réfléchir ou de délibérer avec soi-même. C’est pourquoi les anthropologues doivent distinguer entre ce qui relève de la sphère des représentations mentales, laquelle obéit à des mécanismes innés, et ce qui relève du domaine de la pensée consciente et linguistiquement exprimée, laquelle est pour une large part culturellement constituée.",
+      "llm_response": {
+        "keywords": [
+          "lion",
+          "pensée",
+          "conscience",
+          "langage",
+          "anthropologie",
+          "représentations mentales"
+        ]
+      },
+      "predicted_keywords": [
+        "lion",
+        "pensée",
+        "conscience",
+        "langage",
+        "anthropologie"
+      ],
+      "reference_keywords": [
+        "animal",
+        "conscience",
+        "langage",
+        "pensée",
+        "représentation"
+      ],
+      "comparison": {
+        "matched": [
+          "conscience",
+          "langage",
+          "pensee"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "animal",
+          "representation"
+        ],
+        "extra": [
+          "anthropologie",
+          "lion"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "conscience",
+          "langage",
+          "pensee"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "animal",
+          "representation"
+        ],
+        "extra": [
+          "anthropologie",
+          "lion"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "conscience",
+          "langage",
+          "pensee"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "animal",
+          "representation"
+        ],
+        "extra": [
+          "anthropologie",
+          "lion"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 944,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’animal intentionnel",
+      "subtitle": null,
+      "input_text": "L’animal intentionnel Les animaux forment des représentations mentales dès qu’ils ont la capacité d’extraire de l’information sur les corrélations environnementales, de la fixer dans certains états internes mémorisés et d’identifier des objets et des événements indépendants de la perception qu’ils en ont. Un dispositif de calibration entre les modalités sensorielles est indispensable pour que les représentations soient appliquées à des objets perçus comme extérieurs. Les animaux qui disposent de ce type de représentation dite objective sont susceptibles de former des concepts. Toutefois, les animaux sociaux non humains extraient l’information sociale non sur la base du registre psychologique (croyances et désirs) mais sur la base d’indices comportementaux. Ils ont ainsi une théorie sociale rudimentaire, mais non une théorie de l’esprit.",
+      "normalized_input_text": "l'animal intentionnel les animaux forment des representations mentales des qu'ils ont la capacite d'extraire de l'information sur les correlations environnementales, de la fixer dans certains etats internes memorises et d'identifier des objets et des evenements independants de la perception qu'ils en ont. un dispositif de calibration entre les modalites sensorielles est indispensable pour que les representations soient appliquees a des objets percus comme exterieurs. les animaux qui disposent de ce type de representation dite objective sont susceptibles de former des concepts. toutefois, les animaux sociaux non humains extraient l'information sociale non sur la base du registre psychologique (croyances et desirs) mais sur la base d'indices comportementaux. ils ont ainsi une theorie sociale rudimentaire, mais non une theorie de l'esprit.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : L’animal intentionnel\n- sous-titre : \n\nTexte a indexer :\nL’animal intentionnel Les animaux forment des représentations mentales dès qu’ils ont la capacité d’extraire de l’information sur les corrélations environnementales, de la fixer dans certains états internes mémorisés et d’identifier des objets et des événements indépendants de la perception qu’ils en ont. Un dispositif de calibration entre les modalités sensorielles est indispensable pour que les représentations soient appliquées à des objets perçus comme extérieurs. Les animaux qui disposent de ce type de représentation dite objective sont susceptibles de former des concepts. Toutefois, les animaux sociaux non humains extraient l’information sociale non sur la base du registre psychologique (croyances et désirs) mais sur la base d’indices comportementaux. Ils ont ainsi une théorie sociale rudimentaire, mais non une théorie de l’esprit.",
+      "llm_response": {
+        "keywords": [
+          "animaux",
+          "représentation",
+          "mentalités",
+          "environnement",
+          "concepts"
+        ]
+      },
+      "predicted_keywords": [
+        "animaux",
+        "représentation",
+        "mentalités",
+        "environnement",
+        "concepts"
+      ],
+      "reference_keywords": [
+        "attention conjointe",
+        "intentionnalité",
+        "représentation",
+        "théorie de l’esprit"
+      ],
+      "comparison": {
+        "matched": [
+          "representation"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "attention conjointe",
+          "intentionnalite",
+          "theorie de l'esprit"
+        ],
+        "extra": [
+          "animaux",
+          "concepts",
+          "environnement",
+          "mentalites"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "representation"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "attention conjointe",
+          "intentionnalite",
+          "theorie de l'esprit"
+        ],
+        "extra": [
+          "animaux",
+          "concepts",
+          "environnement",
+          "mentalites"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "representation"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "attention conjointe",
+          "intentionnalite",
+          "theorie l'esprit"
+        ],
+        "extra": [
+          "animal",
+          "concept",
+          "environnement",
+          "mentalite"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 951,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Techniques du corps et traditions chimpanzières",
+      "subtitle": null,
+      "input_text": "Techniques du corps et traditions chimpanzières Cet article relève le défi d’une comparaison des comportements « culturels » des primates et des hommes, en reprenant le concept de techniques du corps tel qu’il a été forgé par Mauss au début de ce siècle et en examinant ses implications en termes de tradition, d’objectivation et de technique. L’argument développé ici se fonde sur des observations étho-archéologiques réalisées par l’auteur depuis 1988 sur les activités de cassage de noix chez les chimpanzés d’Afrique de l’Ouest. Il se base également sur les données éthologiques publiées tant à propos des transmissions volontaires de techniques que des traditions non instrumentales de ces anthropoïdes. Le but de ce texte est de démontrer le caractère intentionnel et collectif des représentations impliquées dans cette activité et de soulever la question d’une signification simienne des techniques.",
+      "normalized_input_text": "techniques du corps et traditions chimpanzieres cet article releve le defi d'une comparaison des comportements « culturels » des primates et des hommes, en reprenant le concept de techniques du corps tel qu'il a ete forge par mauss au debut de ce siecle et en examinant ses implications en termes de tradition, d'objectivation et de technique. l'argument developpe ici se fonde sur des observations etho-archeologiques realisees par l'auteur depuis 1988 sur les activites de cassage de noix chez les chimpanzes d'afrique de l'ouest. il se base egalement sur les donnees ethologiques publiees tant a propos des transmissions volontaires de techniques que des traditions non instrumentales de ces anthropoides. le but de ce texte est de demontrer le caractere intentionnel et collectif des representations impliquees dans cette activite et de soulever la question d'une signification simienne des techniques.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Techniques du corps et traditions chimpanzières\n- sous-titre : \n\nTexte a indexer :\nTechniques du corps et traditions chimpanzières Cet article relève le défi d’une comparaison des comportements « culturels » des primates et des hommes, en reprenant le concept de techniques du corps tel qu’il a été forgé par Mauss au début de ce siècle et en examinant ses implications en termes de tradition, d’objectivation et de technique. L’argument développé ici se fonde sur des observations étho-archéologiques réalisées par l’auteur depuis 1988 sur les activités de cassage de noix chez les chimpanzés d’Afrique de l’Ouest. Il se base également sur les données éthologiques publiées tant à propos des transmissions volontaires de techniques que des traditions non instrumentales de ces anthropoïdes. Le but de ce texte est de démontrer le caractère intentionnel et collectif des représentations impliquées dans cette activité et de soulever la question d’une signification simienne des techniques.",
+      "llm_response": {
+        "keywords": [
+          "chimpanzé",
+          "techniques du corps",
+          "traditions",
+          "anthropologie",
+          "Afrique de l'Ouest"
+        ]
+      },
+      "predicted_keywords": [
+        "chimpanzé",
+        "techniques du corps",
+        "traditions",
+        "anthropologie",
+        "Afrique de l'Ouest"
+      ],
+      "reference_keywords": [
+        "chimpanzé",
+        "culture",
+        "technique",
+        "techniques du corps",
+        "tradition"
+      ],
+      "comparison": {
+        "matched": [
+          "chimpanze",
+          "techniques du corps"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "culture",
+          "technique",
+          "tradition"
+        ],
+        "extra": [
+          "afrique de l'ouest",
+          "anthropologie",
+          "traditions"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "chimpanze",
+          "techniques du corps"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "culture",
+          "technique",
+          "tradition"
+        ],
+        "extra": [
+          "afrique de l'ouest",
+          "anthropologie",
+          "traditions"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "chimpanze",
+          "technique corp",
+          "tradition"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "culture",
+          "technique"
+        ],
+        "extra": [
+          "afrique l'ouest",
+          "anthropologie"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 963,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Construire l’esprit du dauphin",
+      "subtitle": null,
+      "input_text": "Construire l’esprit du dauphin Est comparée ici la manière dont l’« esprit » du dauphin est construit dans six contextes interactionnels distingués par le degré de participation (au sens ethnographique du terme) qu’ils impliquent de la part des êtres humains, et éventuellement des dauphins : l’étude du cerveau, l’étude des capacités sensorielles, les recherches sur la cognition, l’observation naturaliste, le discours des delphinariums et la rencontre en pleine mer. En vertu de ces comparaisons, il est avancé que l’attribution d’un « esprit » au dauphin dépend étroitement du degré de parenté reconnu entre les hommes et les animaux, et que celui-ci est lui-même fonction de la capacité des humains à se laisser « affecter » par les animaux.",
+      "normalized_input_text": "construire l'esprit du dauphin est comparee ici la maniere dont l'« esprit » du dauphin est construit dans six contextes interactionnels distingues par le degre de participation (au sens ethnographique du terme) qu'ils impliquent de la part des etres humains, et eventuellement des dauphins : l'etude du cerveau, l'etude des capacites sensorielles, les recherches sur la cognition, l'observation naturaliste, le discours des delphinariums et la rencontre en pleine mer. en vertu de ces comparaisons, il est avance que l'attribution d'un « esprit » au dauphin depend etroitement du degre de parente reconnu entre les hommes et les animaux, et que celui-ci est lui-meme fonction de la capacite des humains a se laisser « affecter » par les animaux.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Construire l’esprit du dauphin\n- sous-titre : \n\nTexte a indexer :\nConstruire l’esprit du dauphin Est comparée ici la manière dont l’« esprit » du dauphin est construit dans six contextes interactionnels distingués par le degré de participation (au sens ethnographique du terme) qu’ils impliquent de la part des êtres humains, et éventuellement des dauphins : l’étude du cerveau, l’étude des capacités sensorielles, les recherches sur la cognition, l’observation naturaliste, le discours des delphinariums et la rencontre en pleine mer. En vertu de ces comparaisons, il est avancé que l’attribution d’un « esprit » au dauphin dépend étroitement du degré de parenté reconnu entre les hommes et les animaux, et que celui-ci est lui-même fonction de la capacité des humains à se laisser « affecter » par les animaux.",
+      "llm_response": {
+        "keywords": [
+          "dauphin",
+          "esprit",
+          "cognition",
+          " cerveau",
+          "anthropologie",
+          "relation parentale"
+        ]
+      },
+      "predicted_keywords": [
+        "dauphin",
+        "esprit",
+        "cognition",
+        "cerveau",
+        "anthropologie"
+      ],
+      "reference_keywords": [
+        "cerveau",
+        "dauphin",
+        "esprit",
+        "merveilleux",
+        "psychophysique",
+        "relation observateur-observé"
+      ],
+      "comparison": {
+        "matched": [
+          "cerveau",
+          "dauphin",
+          "esprit"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "merveilleux",
+          "psychophysique",
+          "relation observateur-observe"
+        ],
+        "extra": [
+          "anthropologie",
+          "cognition"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "cerveau",
+          "dauphin",
+          "esprit"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "merveilleux",
+          "psychophysique",
+          "relation observateur-observe"
+        ],
+        "extra": [
+          "anthropologie",
+          "cognition"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "cerveau",
+          "dauphin",
+          "esprit"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "merveilleux",
+          "psychophysique",
+          "relation observateur-observe"
+        ],
+        "extra": [
+          "anthropologie",
+          "cognition"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 976,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les enfants et la pensée animale",
+      "subtitle": "Traduit de l’anglais par Christine Langlois",
+      "input_text": "Les enfants et la pensée animale Traduit de l’anglais par Christine Langlois La majeure partie de ce que les enfants pensent de la pensée animale est un reflet de leurs théories intuitives et de leurs capacités de raisonnement précoces. Même les très jeunes enfants peuvent raisonner en termes de psychologie naïve. De plus, il est avancé que les enfants ont la possibilité de penser les humains – les prototypes mêmes des êtres qui pensent et se comportent – comme une entité unique. Il a été également prouvé que les enfants, à l’instar des adultes, raisonnent au sujet des espèces naturelles comme possédant des « essences » uniques qui font d’elles ce qu’elles sont, avec leurs caractéristiques propres. Même après que les enfants ont construit une théorie biologique naïve et en sont venus à considérer les humains comme une espèce animale parmi d’autres, ils ne perdent jamais entièrement ce sens intuitif naïf précoce selon lequel les humains forment une espèce ontologique à part, dotée d’une pensée supérieure, vue comme un caractère essentiel de leur « humanité » . Ils sont, par conséquent, réticents à attribuer de tels traits essentiellement humains – comme la capacité de faire semblant ou d’imaginer – à d’autres animaux.",
+      "normalized_input_text": "les enfants et la pensee animale traduit de l'anglais par christine langlois la majeure partie de ce que les enfants pensent de la pensee animale est un reflet de leurs theories intuitives et de leurs capacites de raisonnement precoces. meme les tres jeunes enfants peuvent raisonner en termes de psychologie naive. de plus, il est avance que les enfants ont la possibilite de penser les humains - les prototypes memes des etres qui pensent et se comportent - comme une entite unique. il a ete egalement prouve que les enfants, a l'instar des adultes, raisonnent au sujet des especes naturelles comme possedant des « essences » uniques qui font d'elles ce qu'elles sont, avec leurs caracteristiques propres. meme apres que les enfants ont construit une theorie biologique naive et en sont venus a considerer les humains comme une espece animale parmi d'autres, ils ne perdent jamais entierement ce sens intuitif naif precoce selon lequel les humains forment une espece ontologique a part, dotee d'une pensee superieure, vue comme un caractere essentiel de leur « humanite » . ils sont, par consequent, reticents a attribuer de tels traits essentiellement humains - comme la capacite de faire semblant ou d'imaginer - a d'autres animaux.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Les enfants et la pensée animale\n- sous-titre : Traduit de l’anglais par Christine Langlois\n\nTexte a indexer :\nLes enfants et la pensée animale Traduit de l’anglais par Christine Langlois La majeure partie de ce que les enfants pensent de la pensée animale est un reflet de leurs théories intuitives et de leurs capacités de raisonnement précoces. Même les très jeunes enfants peuvent raisonner en termes de psychologie naïve. De plus, il est avancé que les enfants ont la possibilité de penser les humains – les prototypes mêmes des êtres qui pensent et se comportent – comme une entité unique. Il a été également prouvé que les enfants, à l’instar des adultes, raisonnent au sujet des espèces naturelles comme possédant des « essences » uniques qui font d’elles ce qu’elles sont, avec leurs caractéristiques propres. Même après que les enfants ont construit une théorie biologique naïve et en sont venus à considérer les humains comme une espèce animale parmi d’autres, ils ne perdent jamais entièrement ce sens intuitif naïf précoce selon lequel les humains forment une espèce ontologique à part, dotée d’une pensée supérieure, vue comme un caractère essentiel de leur « humanité » . Ils sont, par conséquent, réticents à attribuer de tels traits essentiellement humains – comme la capacité de faire semblant ou d’imaginer – à d’autres animaux.",
+      "llm_response": {
+        "keywords": [
+          "enfants",
+          "pensée animale",
+          "psychologie naïve",
+          "humanité",
+          "raisonnement"
+        ]
+      },
+      "predicted_keywords": [
+        "enfants",
+        "pensée animale",
+        "psychologie naïve",
+        "humanité",
+        "raisonnement"
+      ],
+      "reference_keywords": [
+        "animaux",
+        "biologie populaire",
+        "enfants",
+        "essentialisme",
+        "théorie de l’esprit",
+        "théories intuitives"
+      ],
+      "comparison": {
+        "matched": [
+          "enfants"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "animaux",
+          "biologie populaire",
+          "essentialisme",
+          "theorie de l'esprit",
+          "theories intuitives"
+        ],
+        "extra": [
+          "humanite",
+          "pensee animale",
+          "psychologie naive",
+          "raisonnement"
+        ],
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "coverage": 0.16666666666666666,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "enfants"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "animaux",
+          "biologie populaire",
+          "essentialisme",
+          "theorie de l'esprit",
+          "theories intuitives"
+        ],
+        "extra": [
+          "humanite",
+          "pensee animale",
+          "psychologie naive",
+          "raisonnement"
+        ],
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "coverage": 0.16666666666666666,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "enfant"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "animal",
+          "biologie populaire",
+          "essentialisme",
+          "theorie intuitive",
+          "theorie l'esprit"
+        ],
+        "extra": [
+          "humanite",
+          "pensee animale",
+          "psychologie naive",
+          "raisonnement"
+        ],
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "f1": 0.1818181818181818,
+        "coverage": 0.16666666666666666,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 985,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les gens ressemblent-ils aux poulets ?",
+      "subtitle": "Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois",
+      "input_text": "Les gens ressemblent-ils aux poulets ? Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois Pour les Vezo de Madagascar, la sagesse – et l’aptitude aux tabous que celle-ci génère – est la qualité essentielle qui sépare les hommes des animaux. Toutefois, malgré l’engagement moral des Vezo à maintenir une frontière nette entre ces deux catégories d’êtres vivants, celle-ci devient perméable dans certains contextes. Ainsi, dans des occasions particulières, les Vezo conviennent-ils que les humains et les animaux appartiennent à la même catégorie supérieure d’«êtres vivants». Cet article décrit plusieurs des contextes dans lesquels les Vezo explorent les mystères intellectuels liés à la coexistence de ces vérités ontologiques contradictoires. Il fait l’hypothèse qu’en observant le développement cognitif des enfants occidentaux et vezo il serait possible de comprendre l’origine de l’incertitude sur la nature exacte de la frontière homme-animal.",
+      "normalized_input_text": "les gens ressemblent-ils aux poulets ? penser la frontiere homme-animal a madagascar 1 traduit de l'anglais par christine langlois pour les vezo de madagascar, la sagesse - et l'aptitude aux tabous que celle-ci genere - est la qualite essentielle qui separe les hommes des animaux. toutefois, malgre l'engagement moral des vezo a maintenir une frontiere nette entre ces deux categories d'etres vivants, celle-ci devient permeable dans certains contextes. ainsi, dans des occasions particulieres, les vezo conviennent-ils que les humains et les animaux appartiennent a la meme categorie superieure d'«etres vivants». cet article decrit plusieurs des contextes dans lesquels les vezo explorent les mysteres intellectuels lies a la coexistence de ces verites ontologiques contradictoires. il fait l'hypothese qu'en observant le developpement cognitif des enfants occidentaux et vezo il serait possible de comprendre l'origine de l'incertitude sur la nature exacte de la frontiere homme-animal.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Les gens ressemblent-ils aux poulets ?\n- sous-titre : Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois\n\nTexte a indexer :\nLes gens ressemblent-ils aux poulets ? Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois Pour les Vezo de Madagascar, la sagesse – et l’aptitude aux tabous que celle-ci génère – est la qualité essentielle qui sépare les hommes des animaux. Toutefois, malgré l’engagement moral des Vezo à maintenir une frontière nette entre ces deux catégories d’êtres vivants, celle-ci devient perméable dans certains contextes. Ainsi, dans des occasions particulières, les Vezo conviennent-ils que les humains et les animaux appartiennent à la même catégorie supérieure d’«êtres vivants». Cet article décrit plusieurs des contextes dans lesquels les Vezo explorent les mystères intellectuels liés à la coexistence de ces vérités ontologiques contradictoires. Il fait l’hypothèse qu’en observant le développement cognitif des enfants occidentaux et vezo il serait possible de comprendre l’origine de l’incertitude sur la nature exacte de la frontière homme-animal.",
+      "llm_response": {
+        "keywords": [
+          "frontière homme-animal",
+          "Madagascar",
+          "Vezo",
+          "cognition",
+          "border",
+          "nature humaine"
+        ]
+      },
+      "predicted_keywords": [
+        "frontière homme-animal",
+        "Madagascar",
+        "Vezo",
+        "cognition",
+        "border"
+      ],
+      "reference_keywords": [
+        "Madagascar",
+        "biologie intuitive",
+        "nature animale",
+        "nature humaine"
+      ],
+      "comparison": {
+        "matched": [
+          "madagascar"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "biologie intuitive",
+          "nature animale",
+          "nature humaine"
+        ],
+        "extra": [
+          "border",
+          "cognition",
+          "frontiere homme-animal",
+          "vezo"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "madagascar"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "biologie intuitive",
+          "nature animale",
+          "nature humaine"
+        ],
+        "extra": [
+          "border",
+          "cognition",
+          "frontiere homme-animal",
+          "vezo"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "madagascar"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "biologie intuitive",
+          "nature animale",
+          "nature humaine"
+        ],
+        "extra": [
+          "border",
+          "cognition",
+          "frontiere homme-animal",
+          "vezo"
+        ],
+        "precision": 0.2,
+        "recall": 0.25,
+        "f1": 0.22222222222222224,
+        "coverage": 0.25,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 996,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Raison humaine et intelligence animale dans la philosophie grecque",
+      "subtitle": null,
+      "input_text": "Raison humaine et intelligence animale dans la philosophie grecque Le problème de la pensée animale a été abordé selon deux biais principaux par les philosophes grecs. Certains ont cherché à repérer et à définir les différentes formes d’intelligence animale et les facultés que ces dernières impliquaient alors. Telle semble avoir été l’approche d’Aristote. D’autres philosophes ont considéré la question comme relevant principalement de la philosophie morale : quelle doit être l’attitude du sage s’il entend honorer les dieux ? Soit les dieux n’ont pas accordé la raison aux animaux, et il n’existe aucune relation de justice entre eux et nous, ce qui entraîne que nous pouvons les manger à bon droit. Soit les dieux leur ont accordé la raison, et nous devons les considérer comme nos frères, ce qui implique qu’ils possèdent des droits et que nous avons des devoirs. Le sage devrait ainsi s’abstenir de manger des animaux puisqu’il s’agit d’êtres rationnels. Tel est le sens des arguments que Plutarque et Porphyre opposent aux stoïciens.",
+      "normalized_input_text": "raison humaine et intelligence animale dans la philosophie grecque le probleme de la pensee animale a ete aborde selon deux biais principaux par les philosophes grecs. certains ont cherche a reperer et a definir les differentes formes d'intelligence animale et les facultes que ces dernieres impliquaient alors. telle semble avoir ete l'approche d'aristote. d'autres philosophes ont considere la question comme relevant principalement de la philosophie morale : quelle doit etre l'attitude du sage s'il entend honorer les dieux ? soit les dieux n'ont pas accorde la raison aux animaux, et il n'existe aucune relation de justice entre eux et nous, ce qui entraine que nous pouvons les manger a bon droit. soit les dieux leur ont accorde la raison, et nous devons les considerer comme nos freres, ce qui implique qu'ils possedent des droits et que nous avons des devoirs. le sage devrait ainsi s'abstenir de manger des animaux puisqu'il s'agit d'etres rationnels. tel est le sens des arguments que plutarque et porphyre opposent aux stoiciens.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Raison humaine et intelligence animale dans la philosophie grecque\n- sous-titre : \n\nTexte a indexer :\nRaison humaine et intelligence animale dans la philosophie grecque Le problème de la pensée animale a été abordé selon deux biais principaux par les philosophes grecs. Certains ont cherché à repérer et à définir les différentes formes d’intelligence animale et les facultés que ces dernières impliquaient alors. Telle semble avoir été l’approche d’Aristote. D’autres philosophes ont considéré la question comme relevant principalement de la philosophie morale : quelle doit être l’attitude du sage s’il entend honorer les dieux ? Soit les dieux n’ont pas accordé la raison aux animaux, et il n’existe aucune relation de justice entre eux et nous, ce qui entraîne que nous pouvons les manger à bon droit. Soit les dieux leur ont accordé la raison, et nous devons les considérer comme nos frères, ce qui implique qu’ils possèdent des droits et que nous avons des devoirs. Le sage devrait ainsi s’abstenir de manger des animaux puisqu’il s’agit d’êtres rationnels. Tel est le sens des arguments que Plutarque et Porphyre opposent aux stoïciens.",
+      "llm_response": {
+        "keywords": [
+          "philosophie",
+          "animal",
+          "intelligence",
+          "Aristote",
+          "Plutarque",
+          "Porphyre"
+        ]
+      },
+      "predicted_keywords": [
+        "philosophie",
+        "animal",
+        "intelligence",
+        "Aristote",
+        "Plutarque"
+      ],
+      "reference_keywords": [
+        "Grèce ancienne",
+        "animal",
+        "dieux",
+        "philosophie",
+        "raison"
+      ],
+      "comparison": {
+        "matched": [
+          "animal",
+          "philosophie"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "dieux",
+          "grece ancienne",
+          "raison"
+        ],
+        "extra": [
+          "aristote",
+          "intelligence",
+          "plutarque"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "animal",
+          "philosophie"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "dieux",
+          "grece ancienne",
+          "raison"
+        ],
+        "extra": [
+          "aristote",
+          "intelligence",
+          "plutarque"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "animal",
+          "philosophie"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "dieux",
+          "grece ancienne",
+          "raison"
+        ],
+        "extra": [
+          "aristote",
+          "intelligence",
+          "plutarque"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1005,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les animaux comme partenaires de chasse",
+      "subtitle": "Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy",
+      "input_text": "Les animaux comme partenaires de chasse Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy Chez les chasseurs cris de la région de la baie James, dans le nord du Québec, le monde de la pensée et celui des animaux interfèrent souvent, au gré des divers événements de la vie et des activités quotidiennes – chasse, relations sociales, luttes politiques. Tout comme les Ojibwa décrits par A. I. Hallowell, les Cris ne font pas de distinction radicale entre nature et société, ou entre humains et animaux, mais vivent dans un monde animé par différentes sortes de personnes. Si les animaux sont crédités d’une pensée aux yeux des chasseurs cris, ces derniers ne sauraient cependant avoir qu’un accès indirect et incomplet à cette pensée. La chasse crée des contacts avec le monde non humain. Ces expériences nouvelles sont en adéquation profonde avec les habitudes des Cris et confirment par là même la réalité de ce monde autre. Les grandes ruptures, dans ce cosmos social, sont le résultat d’actes asociaux tels que l’exploitation des animaux et des hommes perpétrée par des « cannibales de la forêt » ou des non-Cris. Au milieu de toutes les dégradations causées à leurs terres par l’industrie, les animaux incarnent idéalement – mais aussi très physiquement – le maintien de cette relation de réciprocité qui confirme aux Cris leur propre permanence.",
+      "normalized_input_text": "les animaux comme partenaires de chasse reciprocite chez les cris de la baie james  traduit de l'anglais par jacques jeudy chez les chasseurs cris de la region de la baie james, dans le nord du quebec, le monde de la pensee et celui des animaux interferent souvent, au gre des divers evenements de la vie et des activites quotidiennes - chasse, relations sociales, luttes politiques. tout comme les ojibwa decrits par a. i. hallowell, les cris ne font pas de distinction radicale entre nature et societe, ou entre humains et animaux, mais vivent dans un monde anime par differentes sortes de personnes. si les animaux sont credites d'une pensee aux yeux des chasseurs cris, ces derniers ne sauraient cependant avoir qu'un acces indirect et incomplet a cette pensee. la chasse cree des contacts avec le monde non humain. ces experiences nouvelles sont en adequation profonde avec les habitudes des cris et confirment par la meme la realite de ce monde autre. les grandes ruptures, dans ce cosmos social, sont le resultat d'actes asociaux tels que l'exploitation des animaux et des hommes perpetree par des « cannibales de la foret » ou des non-cris. au milieu de toutes les degradations causees a leurs terres par l'industrie, les animaux incarnent idealement - mais aussi tres physiquement - le maintien de cette relation de reciprocite qui confirme aux cris leur propre permanence.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Les animaux comme partenaires de chasse\n- sous-titre : Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy\n\nTexte a indexer :\nLes animaux comme partenaires de chasse Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy Chez les chasseurs cris de la région de la baie James, dans le nord du Québec, le monde de la pensée et celui des animaux interfèrent souvent, au gré des divers événements de la vie et des activités quotidiennes – chasse, relations sociales, luttes politiques. Tout comme les Ojibwa décrits par A. I. Hallowell, les Cris ne font pas de distinction radicale entre nature et société, ou entre humains et animaux, mais vivent dans un monde animé par différentes sortes de personnes. Si les animaux sont crédités d’une pensée aux yeux des chasseurs cris, ces derniers ne sauraient cependant avoir qu’un accès indirect et incomplet à cette pensée. La chasse crée des contacts avec le monde non humain. Ces expériences nouvelles sont en adéquation profonde avec les habitudes des Cris et confirment par là même la réalité de ce monde autre. Les grandes ruptures, dans ce cosmos social, sont le résultat d’actes asociaux tels que l’exploitation des animaux et des hommes perpétrée par des « cannibales de la forêt » ou des non-Cris. Au milieu de toutes les dégradations causées à leurs terres par l’industrie, les animaux incarnent idéalement – mais aussi très physiquement – le maintien de cette relation de réciprocité qui confirme aux Cris leur propre permanence.",
+      "llm_response": {
+        "keywords": [
+          "Cris de la baie James",
+          "chasse",
+          "réciprocité",
+          "animaux",
+          " Québec",
+          "relation sociale",
+          "nature",
+          "société",
+          "chasseur",
+          "interactions",
+          "biologie",
+          "culture",
+          "règne animal",
+          "relation",
+          "création",
+          "exploitation",
+          "exploitation animale",
+          "rétablissement",
+          "permanence"
+        ]
+      },
+      "predicted_keywords": [
+        "Cris de la baie James",
+        "chasse",
+        "réciprocité",
+        "animaux",
+        "Québec"
+      ],
+      "reference_keywords": [
+        "Cris de la Baie James",
+        "pensée animale",
+        "pouvoir",
+        "relations homme-animal",
+        "résistance"
+      ],
+      "comparison": {
+        "matched": [
+          "cris de la baie james"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "pensee animale",
+          "pouvoir",
+          "relations homme-animal",
+          "resistance"
+        ],
+        "extra": [
+          "animaux",
+          "chasse",
+          "quebec",
+          "reciprocite"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "cris de la baie james"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "pensee animale",
+          "pouvoir",
+          "relations homme-animal",
+          "resistance"
+        ],
+        "extra": [
+          "animaux",
+          "chasse",
+          "quebec",
+          "reciprocite"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "cris baie jame"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "pensee animale",
+          "pouvoir",
+          "relation homme-animal",
+          "resistance"
+        ],
+        "extra": [
+          "animal",
+          "chasse",
+          "quebec",
+          "reciprocite"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1027,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les clichés de la Grande Guerre",
+      "subtitle": "Entre histoire et fiction 1",
+      "input_text": "Les clichés de la Grande Guerre Entre histoire et fiction 1 L’histoire de la Grande Guerre s’est construite autour de clichés. Ainsi l’entrée en guerre, d’abord décrite comme une grande manifestation d’enthousiasme patriotique, est aujourd’hui communément présentée sous le signe de la tristesse résolue. En relisant les notes des instituteurs, les historiens ont décrit la stupeur comme le sentiment commun des populations. On doit néanmoins s’interroger sur la nature de cette stupeur et sur la signification de la tristesse résolue. Car les témoignages qui l’évoquent soulignent aussi l’hésitation, la diversité et la rapidité des évolutions. Après avoir entendu le tocsin, les gens ont pu successivement éprouver la stupeur, la peur, l’émotion, la tristesse, la confiance et l’enthousiasme. La tristesse résignée ne marque-t-elle pas le point final d’un cycle et n’est-elle pas une composition reprise, enrichie et transformée en cliché par la littérature ?",
+      "normalized_input_text": "les cliches de la grande guerre entre histoire et fiction 1 l'histoire de la grande guerre s'est construite autour de cliches. ainsi l'entree en guerre, d'abord decrite comme une grande manifestation d'enthousiasme patriotique, est aujourd'hui communement presentee sous le signe de la tristesse resolue. en relisant les notes des instituteurs, les historiens ont decrit la stupeur comme le sentiment commun des populations. on doit neanmoins s'interroger sur la nature de cette stupeur et sur la signification de la tristesse resolue. car les temoignages qui l'evoquent soulignent aussi l'hesitation, la diversite et la rapidite des evolutions. apres avoir entendu le tocsin, les gens ont pu successivement eprouver la stupeur, la peur, l'emotion, la tristesse, la confiance et l'enthousiasme. la tristesse resignee ne marque-t-elle pas le point final d'un cycle et n'est-elle pas une composition reprise, enrichie et transformee en cliche par la litterature ?",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Les clichés de la Grande Guerre\n- sous-titre : Entre histoire et fiction 1\n\nTexte a indexer :\nLes clichés de la Grande Guerre Entre histoire et fiction 1 L’histoire de la Grande Guerre s’est construite autour de clichés. Ainsi l’entrée en guerre, d’abord décrite comme une grande manifestation d’enthousiasme patriotique, est aujourd’hui communément présentée sous le signe de la tristesse résolue. En relisant les notes des instituteurs, les historiens ont décrit la stupeur comme le sentiment commun des populations. On doit néanmoins s’interroger sur la nature de cette stupeur et sur la signification de la tristesse résolue. Car les témoignages qui l’évoquent soulignent aussi l’hésitation, la diversité et la rapidité des évolutions. Après avoir entendu le tocsin, les gens ont pu successivement éprouver la stupeur, la peur, l’émotion, la tristesse, la confiance et l’enthousiasme. La tristesse résignée ne marque-t-elle pas le point final d’un cycle et n’est-elle pas une composition reprise, enrichie et transformée en cliché par la littérature ?",
+      "llm_response": {
+        "keywords": [
+          "Grande Guerre",
+          "clichés",
+          "histoire",
+          "fiction",
+          "émotions",
+          "évolution"
+        ]
+      },
+      "predicted_keywords": [
+        "Grande Guerre",
+        "clichés",
+        "histoire",
+        "fiction",
+        "émotions"
+      ],
+      "reference_keywords": [
+        "Grande Guerre",
+        "clichés",
+        "histoire",
+        "mémoire"
+      ],
+      "comparison": {
+        "matched": [
+          "cliches",
+          "grande guerre",
+          "histoire"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "memoire"
+        ],
+        "extra": [
+          "emotions",
+          "fiction"
+        ],
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666665,
+        "coverage": 0.75,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "cliches",
+          "grande guerre",
+          "histoire"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "memoire"
+        ],
+        "extra": [
+          "emotions",
+          "fiction"
+        ],
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666665,
+        "coverage": 0.75,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "cliche",
+          "grande guerre",
+          "histoire"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "memoire"
+        ],
+        "extra": [
+          "emotion",
+          "fiction"
+        ],
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666665,
+        "coverage": 0.75,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1030,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Que signifie mettre en exposition ?",
+      "subtitle": "A propos de Destination Culture de Barbara Kirshenblatt-Gimblett",
+      "input_text": "Que signifie mettre en exposition ? A propos de Destination Culture de Barbara Kirshenblatt-Gimblett",
+      "normalized_input_text": "que signifie mettre en exposition ? a propos de destination culture de barbara kirshenblatt-gimblett",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Que signifie mettre en exposition ?\n- sous-titre : A propos de Destination Culture de Barbara Kirshenblatt-Gimblett\n\nTexte a indexer :\nQue signifie mettre en exposition ? A propos de Destination Culture de Barbara Kirshenblatt-Gimblett",
+      "llm_response": {
+        "keywords": [
+          "Destination Culture",
+          "Barbara Kirshenblatt-Gimblett",
+          "Exposition",
+          "Culture",
+          "Métaphore"
+        ]
+      },
+      "predicted_keywords": [
+        "Destination Culture",
+        "Barbara Kirshenblatt-Gimblett",
+        "Exposition",
+        "Culture",
+        "Métaphore"
+      ],
+      "reference_keywords": [],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "barbara kirshenblatt-gimblett",
+          "culture",
+          "destination culture",
+          "exposition",
+          "metaphore"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "barbara kirshenblatt-gimblett",
+          "culture",
+          "destination culture",
+          "exposition",
+          "metaphore"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [],
+        "extra": [
+          "barbara kirshenblatt-gimblett",
+          "culture",
+          "destination culture",
+          "exposition",
+          "metaphore"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1039,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La danse traversière",
+      "subtitle": null,
+      "input_text": "La danse traversière Quels regards porter en effet aujourd’hui sur un phénomène d’une telle ampleur, sur un sujet aussi polymorphe, aussi mouvant ? Le parti adopté est celui d’un voyage dans quelques-uns de ses continents : saisir, au présent, les points de jonction entre des modes de danser, des recherches sur la danse et des projets conçus par des créateurs contemporains, lancer des passerelles entre ces approches, tel est le propos de cet article qui, ce faisant, examine quelques-unes des modalités de ces possibles relations.",
+      "normalized_input_text": "la danse traversiere quels regards porter en effet aujourd'hui sur un phenomene d'une telle ampleur, sur un sujet aussi polymorphe, aussi mouvant ? le parti adopte est celui d'un voyage dans quelques-uns de ses continents : saisir, au present, les points de jonction entre des modes de danser, des recherches sur la danse et des projets concus par des createurs contemporains, lancer des passerelles entre ces approches, tel est le propos de cet article qui, ce faisant, examine quelques-unes des modalites de ces possibles relations.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : La danse traversière\n- sous-titre : \n\nTexte a indexer :\nLa danse traversière Quels regards porter en effet aujourd’hui sur un phénomène d’une telle ampleur, sur un sujet aussi polymorphe, aussi mouvant ? Le parti adopté est celui d’un voyage dans quelques-uns de ses continents : saisir, au présent, les points de jonction entre des modes de danser, des recherches sur la danse et des projets conçus par des créateurs contemporains, lancer des passerelles entre ces approches, tel est le propos de cet article qui, ce faisant, examine quelques-unes des modalités de ces possibles relations.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "danser",
+          "créateurs",
+          "projets",
+          "relations"
+        ]
+      },
+      "predicted_keywords": [
+        "danse",
+        "danser",
+        "créateurs",
+        "projets",
+        "relations"
+      ],
+      "reference_keywords": [
+        "danse",
+        "don",
+        "masculin / féminin",
+        "métissage culturel",
+        "rite",
+        "silence",
+        "voyage"
+      ],
+      "comparison": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "don",
+          "masculin feminin",
+          "metissage culturel",
+          "rite",
+          "silence",
+          "voyage"
+        ],
+        "extra": [
+          "createurs",
+          "danser",
+          "projets",
+          "relations"
+        ],
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1": 0.16666666666666666,
+        "coverage": 0.14285714285714285,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "don",
+          "masculin feminin",
+          "metissage culturel",
+          "rite",
+          "silence",
+          "voyage"
+        ],
+        "extra": [
+          "createurs",
+          "danser",
+          "projets",
+          "relations"
+        ],
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1": 0.16666666666666666,
+        "coverage": 0.14285714285714285,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "don",
+          "masculin feminin",
+          "metissage culturel",
+          "rite",
+          "silence",
+          "voyage"
+        ],
+        "extra": [
+          "createur",
+          "danser",
+          "projet",
+          "relation"
+        ],
+        "precision": 0.2,
+        "recall": 0.14285714285714285,
+        "f1": 0.16666666666666666,
+        "coverage": 0.14285714285714285,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1055,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Sous le signe de la salsa",
+      "subtitle": "Les danses latino-américaines à Toulouse",
+      "input_text": "Sous le signe de la salsa Les danses latino-américaines à Toulouse Cette étude explore l’univers des danses latino-américaines à Toulouse, « capitale de la salsa » dans le midi de la France. Fidèle à ses origines, cette musique métisse, née de la rencontre entre les rythmes africains et les mélodies espagnoles, crée, à tous les niveaux, des liens entre individus provenant de plusieurs pays (Africains, Espagnols, Français, Latino-Américains). Elle incite aussi, d’un côté, à découvrir de « nouveaux mondes » à travers la participation aux festivals et aux manifestations culturelles à thème latin qui sont de plus en plus nombreux, de l’autre, à accomplir des voyages en Amérique latine et notamment à Cuba. Le rôle révélateur de ces voyages a été mis en lumière, ainsi que leur effet, une fois revenu à Toulouse, sur la construction de l’identité sexuelle des danseurs et danseuses. La fiction cinématographique Salsa , dont on a essayé de montrer la structure initiatique, a été le fil conducteur de cet article qui interroge les parcours biographiques des Français et des Françaises à travers la danse.",
+      "normalized_input_text": "sous le signe de la salsa les danses latino-americaines a toulouse cette etude explore l'univers des danses latino-americaines a toulouse, « capitale de la salsa » dans le midi de la france. fidele a ses origines, cette musique metisse, nee de la rencontre entre les rythmes africains et les melodies espagnoles, cree, a tous les niveaux, des liens entre individus provenant de plusieurs pays (africains, espagnols, francais, latino-americains). elle incite aussi, d'un cote, a decouvrir de « nouveaux mondes » a travers la participation aux festivals et aux manifestations culturelles a theme latin qui sont de plus en plus nombreux, de l'autre, a accomplir des voyages en amerique latine et notamment a cuba. le role revelateur de ces voyages a ete mis en lumiere, ainsi que leur effet, une fois revenu a toulouse, sur la construction de l'identite sexuelle des danseurs et danseuses. la fiction cinematographique salsa , dont on a essaye de montrer la structure initiatique, a ete le fil conducteur de cet article qui interroge les parcours biographiques des francais et des francaises a travers la danse.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Sous le signe de la salsa\n- sous-titre : Les danses latino-américaines à Toulouse\n\nTexte a indexer :\nSous le signe de la salsa Les danses latino-américaines à Toulouse Cette étude explore l’univers des danses latino-américaines à Toulouse, « capitale de la salsa » dans le midi de la France. Fidèle à ses origines, cette musique métisse, née de la rencontre entre les rythmes africains et les mélodies espagnoles, crée, à tous les niveaux, des liens entre individus provenant de plusieurs pays (Africains, Espagnols, Français, Latino-Américains). Elle incite aussi, d’un côté, à découvrir de « nouveaux mondes » à travers la participation aux festivals et aux manifestations culturelles à thème latin qui sont de plus en plus nombreux, de l’autre, à accomplir des voyages en Amérique latine et notamment à Cuba. Le rôle révélateur de ces voyages a été mis en lumière, ainsi que leur effet, une fois revenu à Toulouse, sur la construction de l’identité sexuelle des danseurs et danseuses. La fiction cinématographique Salsa , dont on a essayé de montrer la structure initiatique, a été le fil conducteur de cet article qui interroge les parcours biographiques des Français et des Françaises à travers la danse.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "salsa",
+          "toulouse",
+          "latin",
+          "culture",
+          "identité"
+        ]
+      },
+      "predicted_keywords": [
+        "danse",
+        "salsa",
+        "toulouse",
+        "latin",
+        "culture"
+      ],
+      "reference_keywords": [
+        "Cuba",
+        "Toulouse",
+        "danse",
+        "féminin / masculin",
+        "métissages",
+        "salsa"
+      ],
+      "comparison": {
+        "matched": [
+          "danse",
+          "salsa",
+          "toulouse"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "cuba",
+          "feminin masculin",
+          "metissages"
+        ],
+        "extra": [
+          "culture",
+          "latin"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse",
+          "salsa",
+          "toulouse"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "cuba",
+          "feminin masculin",
+          "metissages"
+        ],
+        "extra": [
+          "culture",
+          "latin"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse",
+          "salsa",
+          "toulouse"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "cuba",
+          "feminin masculin",
+          "metissage"
+        ],
+        "extra": [
+          "culture",
+          "latin"
+        ],
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "coverage": 0.5,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1065,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Ce que « danser » veut dire",
+      "subtitle": "Représentations du corps et relations de genres dans les rituels de mariage à Tunis",
+      "input_text": "Ce que « danser » veut dire Représentations du corps et relations de genres dans les rituels de mariage à Tunis La danse, à Tunis, accompagne tous les événements pendant lesquels la société se donne à voir, et ce phénomène est particulièrement remarquable lors de la dernière soirée des mariages. L’analyse de cette dernière révèle que l’« événement-danse », de par sa configuration spatiale notamment, occupe une position centrale dans ce rituel du paraître. En effet, il est l’objet d’une mise en scène ritualisée du corps qui non seulement redéfinit des individus au sein de la communauté mais agit aussi comme régulateur des rapports de genres. De plus, les stratégies matrimoniales qui s’y déploient font de l’« événement-danse » un principe décisif de la construction du réseau des relations sociales.",
+      "normalized_input_text": "ce que « danser » veut dire representations du corps et relations de genres dans les rituels de mariage a tunis la danse, a tunis, accompagne tous les evenements pendant lesquels la societe se donne a voir, et ce phenomene est particulierement remarquable lors de la derniere soiree des mariages. l'analyse de cette derniere revele que l'« evenement-danse », de par sa configuration spatiale notamment, occupe une position centrale dans ce rituel du paraitre. en effet, il est l'objet d'une mise en scene ritualisee du corps qui non seulement redefinit des individus au sein de la communaute mais agit aussi comme regulateur des rapports de genres. de plus, les strategies matrimoniales qui s'y deploient font de l'« evenement-danse » un principe decisif de la construction du reseau des relations sociales.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Ce que « danser » veut dire\n- sous-titre : Représentations du corps et relations de genres dans les rituels de mariage à Tunis\n\nTexte a indexer :\nCe que « danser » veut dire Représentations du corps et relations de genres dans les rituels de mariage à Tunis La danse, à Tunis, accompagne tous les événements pendant lesquels la société se donne à voir, et ce phénomène est particulièrement remarquable lors de la dernière soirée des mariages. L’analyse de cette dernière révèle que l’« événement-danse », de par sa configuration spatiale notamment, occupe une position centrale dans ce rituel du paraître. En effet, il est l’objet d’une mise en scène ritualisée du corps qui non seulement redéfinit des individus au sein de la communauté mais agit aussi comme régulateur des rapports de genres. De plus, les stratégies matrimoniales qui s’y déploient font de l’« événement-danse » un principe décisif de la construction du réseau des relations sociales.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "mariage",
+          "Tunis",
+          "représentation",
+          "corps",
+          "relations de genre"
+        ]
+      },
+      "predicted_keywords": [
+        "danse",
+        "mariage",
+        "Tunis",
+        "représentation",
+        "corps"
+      ],
+      "reference_keywords": [
+        "Maghreb",
+        "danse",
+        "relations de genres",
+        "représentations du corps",
+        "rituel"
+      ],
+      "comparison": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "maghreb",
+          "relations de genres",
+          "representations du corps",
+          "rituel"
+        ],
+        "extra": [
+          "corps",
+          "mariage",
+          "representation",
+          "tunis"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "maghreb",
+          "relations de genres",
+          "representations du corps",
+          "rituel"
+        ],
+        "extra": [
+          "corps",
+          "mariage",
+          "representation",
+          "tunis"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "maghreb",
+          "relation genre",
+          "representation corp",
+          "rituel"
+        ],
+        "extra": [
+          "corp",
+          "mariage",
+          "representation",
+          "tunis"
+        ],
+        "precision": 0.2,
+        "recall": 0.2,
+        "f1": 0.20000000000000004,
+        "coverage": 0.2,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1075,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La danse, le corps, l’inconscient",
+      "subtitle": null,
+      "input_text": "La danse, le corps, l’inconscient La danse n’est pas un langage articulé, à la manière du langage verbal. Le corps trivial, d’où sort le corps dansé, est « quasi articulé ». Cette quasi-articulation rend possible le mouvement dansé, échappant à l’alternative « corps aux gestes absolument codés / corps au sens incarné » : la danse surarticule les corps. L’analyse et le commentaire de certains exercices de Contact-Improvisation – la technique élaborée par Steve Paxton dans les années 70 – montrent comment le geste dansé se construit à partir de mouvements microscopiques dont le toucher fait prendre conscience dans le corps de l’autre. Par ailleurs, comment la danse fait-elle communiquer les corps ? D’où le besoin d’introduire certaines notions comme « conscience du corps », ou « communication entre inconscients ». C’est à préciser leur sens que s’attache la dernière partie de l’article.",
+      "normalized_input_text": "la danse, le corps, l'inconscient la danse n'est pas un langage articule, a la maniere du langage verbal. le corps trivial, d'ou sort le corps danse, est « quasi articule ». cette quasi-articulation rend possible le mouvement danse, echappant a l'alternative « corps aux gestes absolument codes / corps au sens incarne » : la danse surarticule les corps. l'analyse et le commentaire de certains exercices de contact-improvisation - la technique elaboree par steve paxton dans les annees 70 - montrent comment le geste danse se construit a partir de mouvements microscopiques dont le toucher fait prendre conscience dans le corps de l'autre. par ailleurs, comment la danse fait-elle communiquer les corps ? d'ou le besoin d'introduire certaines notions comme « conscience du corps », ou « communication entre inconscients ». c'est a preciser leur sens que s'attache la derniere partie de l'article.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : La danse, le corps, l’inconscient\n- sous-titre : \n\nTexte a indexer :\nLa danse, le corps, l’inconscient La danse n’est pas un langage articulé, à la manière du langage verbal. Le corps trivial, d’où sort le corps dansé, est « quasi articulé ». Cette quasi-articulation rend possible le mouvement dansé, échappant à l’alternative « corps aux gestes absolument codés / corps au sens incarné » : la danse surarticule les corps. L’analyse et le commentaire de certains exercices de Contact-Improvisation – la technique élaborée par Steve Paxton dans les années 70 – montrent comment le geste dansé se construit à partir de mouvements microscopiques dont le toucher fait prendre conscience dans le corps de l’autre. Par ailleurs, comment la danse fait-elle communiquer les corps ? D’où le besoin d’introduire certaines notions comme « conscience du corps », ou « communication entre inconscients ». C’est à préciser leur sens que s’attache la dernière partie de l’article.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "corps",
+          "inconscient",
+          "contact-improvisation",
+          "conscience du corps"
+        ]
+      },
+      "predicted_keywords": [
+        "danse",
+        "corps",
+        "inconscient",
+        "contact-improvisation",
+        "conscience du corps"
+      ],
+      "reference_keywords": [
+        "communication des corps",
+        "conscience du corps",
+        "danse postmoderne",
+        "inconscient",
+        "États-Unis"
+      ],
+      "comparison": {
+        "matched": [
+          "conscience du corps",
+          "inconscient"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "communication des corps",
+          "danse postmoderne",
+          "etats-unis"
+        ],
+        "extra": [
+          "contact-improvisation",
+          "corps",
+          "danse"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "conscience du corps",
+          "inconscient"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "communication des corps",
+          "danse postmoderne",
+          "etats-unis"
+        ],
+        "extra": [
+          "contact-improvisation",
+          "corps",
+          "danse"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "conscience corp",
+          "inconscient"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "communication corp",
+          "danse postmoderne",
+          "etats-unis"
+        ],
+        "extra": [
+          "contact-improvisation",
+          "corp",
+          "danse"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1087,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La downtown dance à New York",
+      "subtitle": "Contexte socio-économique et préoccupations esthétiques",
+      "input_text": "La downtown dance à New York Contexte socio-économique et préoccupations esthétiques La ville de New York est le centre reconnu de la chorégraphie expérimentale aux Etats-Unis aujourd’hui. Ce type de danse se pratique dans de petits lieux de spectacle situés dans le bas de Manhattan, ce qui explique qu’on s’y réfère sous le nom de « downtown dance ». Les dix années passées ont vu se produire dans ce milieu des changements institutionnels, économiques et stylistiques significatifs. D’importantes coupures budgétaires des subventions publiques destinées aux artistes ont affecté de manière disproportionnée les chorégraphes travaillant en dehors des grandes structures institutionnelles formelles. L’influence d’organismes producteurs et présentateurs de spectacles s’en est donc trouvée accrue. Parallèlement – peut-être aussi du fait de ces changements –, l’esthétique et les thèmes de la danse contemporaine à New York ont évolué vers un éclectisme stylistique et technique plus grand, ainsi que vers l’ouverture à la collectivité et un développement de modes nouveaux, plus complexes, d’exploration du thème de l’identité dans les œuvres d’art.",
+      "normalized_input_text": "la downtown dance a new york contexte socio-economique et preoccupations esthetiques la ville de new york est le centre reconnu de la choregraphie experimentale aux etats-unis aujourd'hui. ce type de danse se pratique dans de petits lieux de spectacle situes dans le bas de manhattan, ce qui explique qu'on s'y refere sous le nom de « downtown dance ». les dix annees passees ont vu se produire dans ce milieu des changements institutionnels, economiques et stylistiques significatifs. d'importantes coupures budgetaires des subventions publiques destinees aux artistes ont affecte de maniere disproportionnee les choregraphes travaillant en dehors des grandes structures institutionnelles formelles. l'influence d'organismes producteurs et presentateurs de spectacles s'en est donc trouvee accrue. parallelement - peut-etre aussi du fait de ces changements -, l'esthetique et les themes de la danse contemporaine a new york ont evolue vers un eclectisme stylistique et technique plus grand, ainsi que vers l'ouverture a la collectivite et un developpement de modes nouveaux, plus complexes, d'exploration du theme de l'identite dans les œuvres d'art.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : La downtown dance à New York\n- sous-titre : Contexte socio-économique et préoccupations esthétiques\n\nTexte a indexer :\nLa downtown dance à New York Contexte socio-économique et préoccupations esthétiques La ville de New York est le centre reconnu de la chorégraphie expérimentale aux Etats-Unis aujourd’hui. Ce type de danse se pratique dans de petits lieux de spectacle situés dans le bas de Manhattan, ce qui explique qu’on s’y réfère sous le nom de « downtown dance ». Les dix années passées ont vu se produire dans ce milieu des changements institutionnels, économiques et stylistiques significatifs. D’importantes coupures budgétaires des subventions publiques destinées aux artistes ont affecté de manière disproportionnée les chorégraphes travaillant en dehors des grandes structures institutionnelles formelles. L’influence d’organismes producteurs et présentateurs de spectacles s’en est donc trouvée accrue. Parallèlement – peut-être aussi du fait de ces changements –, l’esthétique et les thèmes de la danse contemporaine à New York ont évolué vers un éclectisme stylistique et technique plus grand, ainsi que vers l’ouverture à la collectivité et un développement de modes nouveaux, plus complexes, d’exploration du thème de l’identité dans les œuvres d’art.",
+      "llm_response": {
+        "keywords": [
+          "chorealogie",
+          "New York",
+          "downtown",
+          "danse",
+          "esthétique",
+          "culture"
+        ]
+      },
+      "predicted_keywords": [
+        "chorealogie",
+        "New York",
+        "downtown",
+        "danse",
+        "esthétique"
+      ],
+      "reference_keywords": [
+        "danse contemporaine",
+        "financements",
+        "États-Unis"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [
+          "danse contemporaine",
+          "etats-unis",
+          "financements"
+        ],
+        "extra": [
+          "chorealogie",
+          "danse",
+          "downtown",
+          "esthetique",
+          "new york"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [
+          "danse contemporaine",
+          "etats-unis",
+          "financements"
+        ],
+        "extra": [
+          "chorealogie",
+          "danse",
+          "downtown",
+          "esthetique",
+          "new york"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [],
+        "matched_count": 0,
+        "missing": [
+          "danse contemporaine",
+          "etats-unis",
+          "financement"
+        ],
+        "extra": [
+          "chorealogie",
+          "danse",
+          "downtown",
+          "esthetique",
+          "new york"
+        ],
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "coverage": 0.0,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1094,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’acte blanc ou le passage impossible",
+      "subtitle": "Les paradoxes de la danse classique",
+      "input_text": "L’acte blanc ou le passage impossible Les paradoxes de la danse classique Pratique fort répandue parmi les filles dans notre société, la danse classique leur propose un modèle, celui de la « fille blanche ». A partir des livrets de trois ballets célèbres, La Sylphide , Giselle et Le Lac des cygnes , nous tenterons d’en analyser les traits caractéristiques. Le contexte social dans lequel ils ont été pensés permet d’en éclairer certains aspects. Les témoignages des fillettes, jeunes filles et danseuses montrent comment les parcours féminins s’organisent autour de ce modèle.",
+      "normalized_input_text": "l'acte blanc ou le passage impossible les paradoxes de la danse classique pratique fort repandue parmi les filles dans notre societe, la danse classique leur propose un modele, celui de la « fille blanche ». a partir des livrets de trois ballets celebres, la sylphide , giselle et le lac des cygnes , nous tenterons d'en analyser les traits caracteristiques. le contexte social dans lequel ils ont ete penses permet d'en eclairer certains aspects. les temoignages des fillettes, jeunes filles et danseuses montrent comment les parcours feminins s'organisent autour de ce modele.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : L’acte blanc ou le passage impossible\n- sous-titre : Les paradoxes de la danse classique\n\nTexte a indexer :\nL’acte blanc ou le passage impossible Les paradoxes de la danse classique Pratique fort répandue parmi les filles dans notre société, la danse classique leur propose un modèle, celui de la « fille blanche ». A partir des livrets de trois ballets célèbres, La Sylphide , Giselle et Le Lac des cygnes , nous tenterons d’en analyser les traits caractéristiques. Le contexte social dans lequel ils ont été pensés permet d’en éclairer certains aspects. Les témoignages des fillettes, jeunes filles et danseuses montrent comment les parcours féminins s’organisent autour de ce modèle.",
+      "llm_response": {
+        "keywords": [
+          "danse classique",
+          "fille",
+          "danse",
+          "parcours féminin",
+          "témoignage",
+          "société"
+        ]
+      },
+      "predicted_keywords": [
+        "danse classique",
+        "fille",
+        "danse",
+        "parcours féminin",
+        "témoignage"
+      ],
+      "reference_keywords": [
+        "danse classique",
+        "féminité",
+        "initiation"
+      ],
+      "comparison": {
+        "matched": [
+          "danse classique"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "feminite",
+          "initiation"
+        ],
+        "extra": [
+          "danse",
+          "fille",
+          "parcours feminin",
+          "temoignage"
+        ],
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "coverage": 0.3333333333333333,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse classique"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "feminite",
+          "initiation"
+        ],
+        "extra": [
+          "danse",
+          "fille",
+          "parcours feminin",
+          "temoignage"
+        ],
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "coverage": 0.3333333333333333,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse classique"
+        ],
+        "matched_count": 1,
+        "missing": [
+          "feminite",
+          "initiation"
+        ],
+        "extra": [
+          "danse",
+          "fille",
+          "parcour feminin",
+          "temoignage"
+        ],
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "f1": 0.25,
+        "coverage": 0.3333333333333333,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1103,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le corps dérobé",
+      "subtitle": null,
+      "input_text": "Le corps dérobé Les chorégraphes contemporains ont pulvérisé la scène par une figuration qui permet l’errance des corps, la confrontation avec les images médiatiques, le jeu délibéré avec la pulsion sexuelle. Pouvons-nous dire que la danse fait événement dans les déplacements qu’elle offre, dans l’instabilité qu’elle propose au regard ? Le corps se dévoile jusqu’à l’extrême mais il se dérobe de toutes les façons, se situant au creux du visible. La danse d’aujourd’hui, se déployant dans un espace qui confine au non-lieu, nous fait-elle accéder aux dimensions paradoxales de la spectralité, de l’érotisme, de l’image surgissante ? Elle interroge de manière violente la contemporanéité par les failles qu’elle ouvre dans le désir de voir, par le jeu rythmé de la présence et de l’absence.",
+      "normalized_input_text": "le corps derobe les choregraphes contemporains ont pulverise la scene par une figuration qui permet l'errance des corps, la confrontation avec les images mediatiques, le jeu delibere avec la pulsion sexuelle. pouvons-nous dire que la danse fait evenement dans les deplacements qu'elle offre, dans l'instabilite qu'elle propose au regard ? le corps se devoile jusqu'a l'extreme mais il se derobe de toutes les facons, se situant au creux du visible. la danse d'aujourd'hui, se deployant dans un espace qui confine au non-lieu, nous fait-elle acceder aux dimensions paradoxales de la spectralite, de l'erotisme, de l'image surgissante ? elle interroge de maniere violente la contemporaneite par les failles qu'elle ouvre dans le desir de voir, par le jeu rythme de la presence et de l'absence.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Le corps dérobé\n- sous-titre : \n\nTexte a indexer :\nLe corps dérobé Les chorégraphes contemporains ont pulvérisé la scène par une figuration qui permet l’errance des corps, la confrontation avec les images médiatiques, le jeu délibéré avec la pulsion sexuelle. Pouvons-nous dire que la danse fait événement dans les déplacements qu’elle offre, dans l’instabilité qu’elle propose au regard ? Le corps se dévoile jusqu’à l’extrême mais il se dérobe de toutes les façons, se situant au creux du visible. La danse d’aujourd’hui, se déployant dans un espace qui confine au non-lieu, nous fait-elle accéder aux dimensions paradoxales de la spectralité, de l’érotisme, de l’image surgissante ? Elle interroge de manière violente la contemporanéité par les failles qu’elle ouvre dans le désir de voir, par le jeu rythmé de la présence et de l’absence.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "chorégraphie",
+          "spectacle",
+          "désir",
+          "image",
+          "spectralité"
+        ]
+      },
+      "predicted_keywords": [
+        "danse",
+        "chorégraphie",
+        "spectacle",
+        "désir",
+        "image"
+      ],
+      "reference_keywords": [
+        "contemporanÉité",
+        "danse",
+        "image",
+        "nudité",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [
+          "danse",
+          "image"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "contemporaneite",
+          "evenement",
+          "nudite"
+        ],
+        "extra": [
+          "choregraphie",
+          "desir",
+          "spectacle"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse",
+          "image"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "contemporaneite",
+          "evenement",
+          "nudite"
+        ],
+        "extra": [
+          "choregraphie",
+          "desir",
+          "spectacle"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse",
+          "image"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "contemporaneite",
+          "evenement",
+          "nudite"
+        ],
+        "extra": [
+          "choregraphie",
+          "desir",
+          "spectacle"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1113,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Tango, gifle et caresse ",
+      "subtitle": null,
+      "input_text": "Tango, gifle et caresse  Le tango argentin éclaire les relations de l’art à la violence. La danse manifeste les potentialités que possède l’art de mettre en scène la violence (par exemple en explicitant les rapports de domination entre les sexes ou dans la pédagogie), de la réinscrire ou de la rejouer. Dans sa pratique, le tango suscite des débats sur la violence entre ses partenaires eux-mêmes.",
+      "normalized_input_text": "tango, gifle et caresse  le tango argentin eclaire les relations de l'art a la violence. la danse manifeste les potentialites que possede l'art de mettre en scene la violence (par exemple en explicitant les rapports de domination entre les sexes ou dans la pedagogie), de la reinscrire ou de la rejouer. dans sa pratique, le tango suscite des debats sur la violence entre ses partenaires eux-memes.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Tango, gifle et caresse \n- sous-titre : \n\nTexte a indexer :\nTango, gifle et caresse  Le tango argentin éclaire les relations de l’art à la violence. La danse manifeste les potentialités que possède l’art de mettre en scène la violence (par exemple en explicitant les rapports de domination entre les sexes ou dans la pédagogie), de la réinscrire ou de la rejouer. Dans sa pratique, le tango suscite des débats sur la violence entre ses partenaires eux-mêmes.",
+      "llm_response": {
+        "keywords": [
+          "tango",
+          "violence",
+          "art",
+          "danse",
+          "relation",
+          "droit"
+        ]
+      },
+      "predicted_keywords": [
+        "tango",
+        "violence",
+        "art",
+        "danse",
+        "relation"
+      ],
+      "reference_keywords": [
+        "Argentine",
+        "danse",
+        "rapports entre les sexes",
+        "tango",
+        "violence"
+      ],
+      "comparison": {
+        "matched": [
+          "danse",
+          "tango",
+          "violence"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "argentine",
+          "rapports entre les sexes"
+        ],
+        "extra": [
+          "art",
+          "relation"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "danse",
+          "tango",
+          "violence"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "argentine",
+          "rapports entre les sexes"
+        ],
+        "extra": [
+          "art",
+          "relation"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "danse",
+          "tango",
+          "violence"
+        ],
+        "matched_count": 3,
+        "missing": [
+          "argentine",
+          "rapport entre sexe"
+        ],
+        "extra": [
+          "art",
+          "relation"
+        ],
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6,
+        "coverage": 0.6,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    },
+    {
+      "article_id": 1123,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Déficitaires et glorieux",
+      "subtitle": "L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie",
+      "input_text": "Déficitaires et glorieux L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie Cet article analyse la perception qu’ont du luxe les salariés d’une entreprise spécialisée dans la production d’articles haut de gamme comptant parmi les plus copiés au monde. L’angle d’approche adopté est celui des représentations que les ouvriers et les vendeuses se font de l’authentique et du faux, que ces représentations informent de leur vision du produit ou d’un regard sur leur propre pratique professionnelle. On montre en particulier comment, dans une entreprise dont l’image de marque se soutient d’une idéologie de la continuité (reproduire le produit), tout ce qui est supposé attenter à la conformité du modèle s’assimile implicitement à une modalité de la contrefaçon.",
+      "normalized_input_text": "deficitaires et glorieux l'imaginaire du luxe et de l'authentique chez les salaries d'une entreprise de maroquinerie cet article analyse la perception qu'ont du luxe les salaries d'une entreprise specialisee dans la production d'articles haut de gamme comptant parmi les plus copies au monde. l'angle d'approche adopte est celui des representations que les ouvriers et les vendeuses se font de l'authentique et du faux, que ces representations informent de leur vision du produit ou d'un regard sur leur propre pratique professionnelle. on montre en particulier comment, dans une entreprise dont l'image de marque se soutient d'une ideologie de la continuite (reproduire le produit), tout ce qui est suppose attenter a la conformite du modele s'assimile implicitement a une modalite de la contrefacon.",
+      "prompt": "Tu es un documentaliste scientifique specialise dans l'indexation d'articles OpenEdition.\n\nObjectif :\nProposer des mots-cles documentaires pour un article, comme le ferait une revue scientifique.\n\nRegles importantes :\n- Retourne uniquement un JSON valide.\n- Ne donne aucune explication.\n- Propose exactement 5 mots-cles.\n- Les mots-cles doivent etre courts, nominaux, et utiles pour l'indexation.\n- Evite les mots trop generiques comme \"article\", \"analyse\", \"etude\", \"recherche\".\n- Prefere les concepts, themes, lieux, populations, periodes et objets d'enquete.\n- Ne recopie pas seulement les mots les plus frequents du texte.\n- Si le texte est en francais, reponds avec des mots-cles en francais.\n- Si le texte est dans une autre langue, garde la langue dominante du texte.\n- N'invente pas de concepts absents ou non inferables.\n\nFormat obligatoire :\n{\n  \"keywords\": [\"mot-cle 1\", \"mot-cle 2\"]\n}\n\nMetadonnees :\n- langue : fr\n- titre : Déficitaires et glorieux\n- sous-titre : L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie\n\nTexte a indexer :\nDéficitaires et glorieux L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie Cet article analyse la perception qu’ont du luxe les salariés d’une entreprise spécialisée dans la production d’articles haut de gamme comptant parmi les plus copiés au monde. L’angle d’approche adopté est celui des représentations que les ouvriers et les vendeuses se font de l’authentique et du faux, que ces représentations informent de leur vision du produit ou d’un regard sur leur propre pratique professionnelle. On montre en particulier comment, dans une entreprise dont l’image de marque se soutient d’une idéologie de la continuité (reproduire le produit), tout ce qui est supposé attenter à la conformité du modèle s’assimile implicitement à une modalité de la contrefaçon.",
+      "llm_response": {
+        "keywords": [
+          "luxe",
+          "maroquinerie",
+          "perception",
+          "représentation",
+          "contrefaçon",
+          "image de marque"
+        ]
+      },
+      "predicted_keywords": [
+        "luxe",
+        "maroquinerie",
+        "perception",
+        "représentation",
+        "contrefaçon"
+      ],
+      "reference_keywords": [
+        "authentique",
+        "contrefaçon",
+        "défaut",
+        "image de marque",
+        "luxe"
+      ],
+      "comparison": {
+        "matched": [
+          "contrefacon",
+          "luxe"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "authentique",
+          "defaut",
+          "image de marque"
+        ],
+        "extra": [
+          "maroquinerie",
+          "perception",
+          "representation"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_strict": {
+        "matched": [
+          "contrefacon",
+          "luxe"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "authentique",
+          "defaut",
+          "image de marque"
+        ],
+        "extra": [
+          "maroquinerie",
+          "perception",
+          "representation"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "comparison_relaxed": {
+        "matched": [
+          "contrefacon",
+          "luxe"
+        ],
+        "matched_count": 2,
+        "missing": [
+          "authentique",
+          "defaut",
+          "image marque"
+        ],
+        "extra": [
+          "maroquinerie",
+          "perception",
+          "representation"
+        ],
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001,
+        "coverage": 0.4,
+        "fuzzy_matches": []
+      },
+      "model_name": "ollama_gemma3:1b_documentary_keywords_v1",
+      "processed_at_utc": "2026-04-22T12:02:58.577182+00:00"
+    }
+  ]
+}

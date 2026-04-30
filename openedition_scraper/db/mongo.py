@@ -54,6 +54,10 @@ class MongoBackend:
         self.db.dataset_articles.create_index([("review_slug", 1), ("source_places", 1)])
         self.db.dataset_articles.create_index([("review_slug", 1), ("source_themes", 1)])
         self.db.dataset_articles.create_index([("review_slug", 1), ("authors.id", 1)])
+        self.db.dataset_articles.create_index(
+            [("title", "text"), ("subtitle", "text"), ("fulltext", "text")],
+            name="dataset_articles_fulltext_text",
+        )
 
     def close(self):
         self.client.close()

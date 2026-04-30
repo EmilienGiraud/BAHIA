@@ -1,3 +1,10 @@
+import re
+import unicodedata
+
+
+_WHITESPACE_RE = re.compile(r"\s+")
+
+
 def clean_text(value):
     if value is None:
         return None
@@ -48,3 +55,26 @@ def extract_issue_number_and_date(number_node):
     if period and period.startswith("|"):
         period = period[1:].strip()
     return issue_number, period
+
+
+def normalize_label(value):
+    text = clean_text(value)
+    if not text:
+        return None
+    text = unicodedata.normalize("NFKD", text.lower())
+    text = "".join(char for char in text if not unicodedata.combining(char))
+    text = _WHITESPACE_RE.sub(" ", text)
+    return text.strip()
+
+
+def clean_paragraph_text(value):
+    text = clean_text(value)
+    if not text:
+        return None
+
+    # OpenEdition often prefixes online paragraphs with a paragraph number.
+    if re.match(r"^\d+\s+\S+", text):
+        text = re.sub(r"^\d+\s+", "", text, count=1)
+
+    text = text.strip(" \n\t\r-")
+    return text or None

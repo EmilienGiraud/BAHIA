@@ -9,7 +9,6 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 from requests import RequestException
 
-from openedition_scraper.db import MongoBackend
 from openedition_scraper.html_utils import clean_text, extract_document_id
 from openedition_scraper.http_client import DEFAULT_HEADERS, fetch_page
 from openedition_scraper.reviews import get_review_config
@@ -192,6 +191,8 @@ def build_dataset(review, journals, articles, authors, source_terms):
             "license": article.get("license"),
             "translation_from": article.get("traduction_from"),
             "abstracts": article.get("resume"),
+            "fulltext": article.get("fulltext"),
+            "fulltext_paragraphs": article.get("fulltext_paragraphs", []),
             "authors": author_rows,
             "journal": {
                 "id": journal_id,
@@ -269,6 +270,7 @@ def build_dataset(review, journals, articles, authors, source_terms):
         "articles_with_source_keywords": sum(1 for article in dataset_articles if article["source_keywords"]),
         "articles_with_themes": sum(1 for article in dataset_articles if article["source_themes"]),
         "articles_with_places": sum(1 for article in dataset_articles if article["source_places"]),
+        "articles_with_fulltext": sum(1 for article in dataset_articles if article.get("fulltext")),
     }
 
     keyword_stats = {
@@ -325,6 +327,8 @@ def run_build_dataset(review_slug, *, workers=6, skip_index_fetch=False, output=
         dump_json(review.dataset_dir / "authors.json", dataset["authors"])
 
     if output in {"mongo", "both"}:
+        from openedition_scraper.db import MongoBackend
+
         backend = MongoBackend()
         try:
             backend.ping()

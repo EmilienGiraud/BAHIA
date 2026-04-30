@@ -19,6 +19,11 @@ app = [
   "pandas>=2.2",
   "streamlit>=1.43",
 ]
+nlp = [
+  "keybert>=0.9",
+  "rapidfuzz>=3.9",
+  "scikit-learn>=1.5",
+]
 stats = [
   "jupyterlab>=4.0",
   "matplotlib>=3.8",
@@ -32,6 +37,8 @@ openedition-build-dataset = "openedition_scraper.dataset_builder:main"
 openedition-mongo-init = "openedition_scraper.mongo_init:main"
 openedition-mongo-import = "openedition_scraper.mongo_import:main"
 openedition-streamlit = "openedition_scraper.streamlit_app:main"
+openedition-nlp-run = "openedition_scraper.nlp.main:main"
+openedition-llm-run = "openedition_scraper.llm.main:main"
 
 [tool.setuptools.packages.find]
 include = ["openedition_scraper*"]

@@ -9181,19 +9181,6 @@
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
     "author_id": 687,
-    "fullname": "RECURSION LAB",
-    "firstname": "RECURSION",
-    "lastname": "LAB",
-    "institution": "recursionlab@recursionlab.com",
-    "article_ids": [
-      21945
-    ],
-    "article_count": 1
-  },
-  {
-    "review_slug": "terrain",
-    "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 688,
     "fullname": "Martin Lamotte",
     "firstname": "Martin",
     "lastname": "Lamotte",
@@ -9206,7 +9193,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 689,
+    "author_id": 688,
     "fullname": "Luis Carlos Castro Ramírez",
     "firstname": "Luis",
     "lastname": "Carlos Castro Ramírez",
@@ -9219,7 +9206,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 690,
+    "author_id": 689,
     "fullname": "Paul Rollier",
     "firstname": "Paul",
     "lastname": "Rollier",
@@ -9232,7 +9219,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 691,
+    "author_id": 690,
     "fullname": "Adèle Blazquez",
     "firstname": "Adèle",
     "lastname": "Blazquez",
@@ -9245,7 +9232,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 692,
+    "author_id": 691,
     "fullname": "Laurens Bakker",
     "firstname": "Laurens",
     "lastname": "Bakker",
@@ -9258,7 +9245,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 693,
+    "author_id": 692,
     "fullname": "Tracian Meikle",
     "firstname": "Tracian",
     "lastname": "Meikle",
@@ -9271,7 +9258,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 694,
+    "author_id": 693,
     "fullname": "Rivke Jaffe",
     "firstname": "Rivke",
     "lastname": "Jaffe",
@@ -9284,7 +9271,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 695,
+    "author_id": 694,
     "fullname": "Thierry Magniez",
     "firstname": "Thierry",
     "lastname": "Magniez",
@@ -9297,7 +9284,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 696,
+    "author_id": 695,
     "fullname": "Marc Renneville",
     "firstname": "Marc",
     "lastname": "Renneville",
@@ -9310,7 +9297,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 697,
+    "author_id": 696,
     "fullname": "Henrik Erdman Vigh",
     "firstname": "Henrik",
     "lastname": "Erdman Vigh",
@@ -9323,7 +9310,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 698,
+    "author_id": 697,
     "fullname": "Raphaël Voix",
     "firstname": "Raphaël",
     "lastname": "Voix",
@@ -9337,7 +9324,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 699,
+    "author_id": 698,
     "fullname": "Tommaso Sbriccoli",
     "firstname": "Tommaso",
     "lastname": "Sbriccoli",
@@ -9350,7 +9337,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 700,
+    "author_id": 699,
     "fullname": "Collectif des revues en lutte",
     "firstname": "Collectif",
     "lastname": "des revues en lutte",
@@ -9363,7 +9350,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 701,
+    "author_id": 700,
     "fullname": "Chloé Nahum-Claudel",
     "firstname": "Chloé",
     "lastname": "Nahum-Claudel",
@@ -9376,7 +9363,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 702,
+    "author_id": 701,
     "fullname": "Estelle Amy de la Bretèque",
     "firstname": "Estelle",
     "lastname": "Amy de la Bretèque",
@@ -9390,7 +9377,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 703,
+    "author_id": 702,
     "fullname": "Léo Magnin",
     "firstname": "Léo",
     "lastname": "Magnin",
@@ -9403,7 +9390,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 704,
+    "author_id": 703,
     "fullname": "Charles Stépanoff",
     "firstname": "Charles",
     "lastname": "Stépanoff",
@@ -9416,7 +9403,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 705,
+    "author_id": 704,
     "fullname": "Baptiste Morizot",
     "firstname": "Baptiste",
     "lastname": "Morizot",
@@ -9429,7 +9416,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 706,
+    "author_id": 705,
     "fullname": "Di Wu",
     "firstname": "Di",
     "lastname": "Wu",
@@ -9442,7 +9429,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 707,
+    "author_id": 706,
     "fullname": "Yves Saint-Geours",
     "firstname": "Yves",
     "lastname": "Saint-Geours",
@@ -9455,7 +9442,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 708,
+    "author_id": 707,
     "fullname": "Liana Chua",
     "firstname": "Liana",
     "lastname": "Chua",
@@ -9468,7 +9455,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 709,
+    "author_id": 708,
     "fullname": "Gwen Burnyeat",
     "firstname": "Gwen",
     "lastname": "Burnyeat",
@@ -9481,7 +9468,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 710,
+    "author_id": 709,
     "fullname": "Rémi Dewière",
     "firstname": "Rémi",
     "lastname": "Dewière",
@@ -9494,7 +9481,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 711,
+    "author_id": 710,
     "fullname": "Cyril Menta",
     "firstname": "Cyril",
     "lastname": "Menta",
@@ -9507,7 +9494,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 712,
+    "author_id": 711,
     "fullname": "Marion Bertin",
     "firstname": "Marion",
     "lastname": "Bertin",
@@ -9520,7 +9507,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 713,
+    "author_id": 712,
     "fullname": "Jean Foyer",
     "firstname": "Jean",
     "lastname": "Foyer",
@@ -9533,7 +9520,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 714,
+    "author_id": 713,
     "fullname": "David Dumoulin Kervran",
     "firstname": "David",
     "lastname": "Dumoulin Kervran",
@@ -9546,7 +9533,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 715,
+    "author_id": 714,
     "fullname": "Arnaud Esquerre",
     "firstname": "Arnaud",
     "lastname": "Esquerre",
@@ -9559,7 +9546,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 716,
+    "author_id": 715,
     "fullname": "Susan Bayly",
     "firstname": "Susan",
     "lastname": "Bayly",
@@ -9572,7 +9559,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 717,
+    "author_id": 716,
     "fullname": "Fabien Provost",
     "firstname": "Fabien",
     "lastname": "Provost",
@@ -9585,7 +9572,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 718,
+    "author_id": 717,
     "fullname": "Paolo Heywood",
     "firstname": "Paolo",
     "lastname": "Heywood",
@@ -9598,7 +9585,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 719,
+    "author_id": 718,
     "fullname": "Michèle Cros",
     "firstname": "Michèle",
     "lastname": "Cros",
@@ -9612,7 +9599,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 720,
+    "author_id": 719,
     "fullname": "Pedro Stoichita",
     "firstname": "Pedro",
     "lastname": "Stoichita",
@@ -9625,7 +9612,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 721,
+    "author_id": 720,
     "fullname": "Dana Rappoport",
     "firstname": "Dana",
     "lastname": "Rappoport",
@@ -9638,7 +9625,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 722,
+    "author_id": 721,
     "fullname": "Marc Aymes",
     "firstname": "Marc",
     "lastname": "Aymes",
@@ -9651,7 +9638,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 723,
+    "author_id": 722,
     "fullname": "Jean-Paul Colleyn",
     "firstname": "Jean-Paul",
     "lastname": "Colleyn",
@@ -9664,7 +9651,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 724,
+    "author_id": 723,
     "fullname": "Čarna Brković",
     "firstname": "Čarna",
     "lastname": "Brković",
@@ -9677,7 +9664,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 725,
+    "author_id": 724,
     "fullname": "Lotte Hoek",
     "firstname": "Lotte",
     "lastname": "Hoek",
@@ -9690,7 +9677,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 726,
+    "author_id": 725,
     "fullname": "Jing Wang",
     "firstname": "Jing",
     "lastname": "Wang",
@@ -9703,7 +9690,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 727,
+    "author_id": 726,
     "fullname": "Lucas Bessire",
     "firstname": "Lucas",
     "lastname": "Bessire",
@@ -9716,7 +9703,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 728,
+    "author_id": 727,
     "fullname": "Hugo Reinert",
     "firstname": "Hugo",
     "lastname": "Reinert",
@@ -9729,7 +9716,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 729,
+    "author_id": 728,
     "fullname": "Jean Chamel",
     "firstname": "Jean",
     "lastname": "Chamel",
@@ -9742,7 +9729,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 730,
+    "author_id": 729,
     "fullname": "Stine Krøijer",
     "firstname": "Stine",
     "lastname": "Krøijer",
@@ -9755,7 +9742,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 731,
+    "author_id": 730,
     "fullname": "Mike Kollöffel",
     "firstname": "Mike",
     "lastname": "Kollöffel",
@@ -9768,7 +9755,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 732,
+    "author_id": 731,
     "fullname": "Mélanie Pavy",
     "firstname": "Mélanie",
     "lastname": "Pavy",
@@ -9781,7 +9768,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 733,
+    "author_id": 732,
     "fullname": "Élise Haddad",
     "firstname": "Élise",
     "lastname": "Haddad",
@@ -9794,7 +9781,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 734,
+    "author_id": 733,
     "fullname": "Alain Musset",
     "firstname": "Alain",
     "lastname": "Musset",
@@ -9807,7 +9794,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 735,
+    "author_id": 734,
     "fullname": "Jacques Mercier",
     "firstname": "Jacques",
     "lastname": "Mercier",
@@ -9820,7 +9807,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 736,
+    "author_id": 735,
     "fullname": "Laetitia Ogorzelec-Guinchard",
     "firstname": "Laetitia",
     "lastname": "Ogorzelec-Guinchard",
@@ -9833,7 +9820,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 737,
+    "author_id": 736,
     "fullname": "Isabel Yaya McKenzie",
     "firstname": "Isabel",
     "lastname": "Yaya McKenzie",
@@ -9846,7 +9833,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 738,
+    "author_id": 737,
     "fullname": "Piers Kelly",
     "firstname": "Piers",
     "lastname": "Kelly",
@@ -9859,7 +9846,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 739,
+    "author_id": 738,
     "fullname": "Cécile Guillaume-Pey",
     "firstname": "Cécile",
     "lastname": "Guillaume-Pey",
@@ -9872,7 +9859,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 740,
+    "author_id": 739,
     "fullname": "Silvia Ferrara",
     "firstname": "Silvia",
     "lastname": "Ferrara",
@@ -9885,7 +9872,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 741,
+    "author_id": 740,
     "fullname": "Ramon Sarró",
     "firstname": "Ramon",
     "lastname": "Sarró",
@@ -9898,7 +9885,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 742,
+    "author_id": 741,
     "fullname": "Fabien Roché",
     "firstname": "Fabien",
     "lastname": "Roché",
@@ -9911,7 +9898,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 743,
+    "author_id": 742,
     "fullname": "Stephen Houston et",
     "firstname": "Stephen",
     "lastname": "Houston et",
@@ -9924,7 +9911,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 744,
+    "author_id": 743,
     "fullname": "Andréas Stauder",
     "firstname": "Andréas",
     "lastname": "Stauder",
@@ -9937,7 +9924,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 745,
+    "author_id": 744,
     "fullname": "Fabien Simon",
     "firstname": "Fabien",
     "lastname": "Simon",
@@ -9950,7 +9937,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 746,
+    "author_id": 745,
     "fullname": "Cédric Vincent",
     "firstname": "Cédric",
     "lastname": "Vincent",
@@ -9963,7 +9950,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 747,
+    "author_id": 746,
     "fullname": "Stephen Chrisomalis",
     "firstname": "Stephen",
     "lastname": "Chrisomalis",
@@ -9976,7 +9963,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 748,
+    "author_id": 747,
     "fullname": "Heonik Kwon",
     "firstname": "Heonik",
     "lastname": "Kwon",
@@ -9989,7 +9976,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 749,
+    "author_id": 748,
     "fullname": "Gilly Carr",
     "firstname": "Gilly",
     "lastname": "Carr",
@@ -10002,7 +9989,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 750,
+    "author_id": 749,
     "fullname": "Ludek Broz",
     "firstname": "Ludek",
     "lastname": "Broz",
@@ -10015,7 +10002,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 751,
+    "author_id": 750,
     "fullname": "Nancy Mandeville Caciola",
     "firstname": "Nancy",
     "lastname": "Mandeville Caciola",
@@ -10028,7 +10015,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 752,
+    "author_id": 751,
     "fullname": "Paul Sorrentino",
     "firstname": "Paul",
     "lastname": "Sorrentino",
@@ -10041,7 +10028,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 753,
+    "author_id": 752,
     "fullname": "Markoosie Patsauq",
     "firstname": "Markoosie",
     "lastname": "Patsauq",
@@ -10054,7 +10041,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 754,
+    "author_id": 753,
     "fullname": "Jean-Claude Schmitt",
     "firstname": "Jean-Claude",
     "lastname": "Schmitt",
@@ -10067,7 +10054,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 755,
+    "author_id": 754,
     "fullname": "Thomas Golsenne",
     "firstname": "Thomas",
     "lastname": "Golsenne",
@@ -10080,7 +10067,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 756,
+    "author_id": 755,
     "fullname": "Julien Rousseau",
     "firstname": "Julien",
     "lastname": "Rousseau",
@@ -10093,7 +10080,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 757,
+    "author_id": 756,
     "fullname": "Laura Bear",
     "firstname": "Laura",
     "lastname": "Bear",
@@ -10106,7 +10093,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 758,
+    "author_id": 757,
     "fullname": "Victor A. Stoichita",
     "firstname": "Victor",
     "lastname": "A. Stoichita",
@@ -10120,7 +10107,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 759,
+    "author_id": 758,
     "fullname": "Penelope Gouk",
     "firstname": "Penelope",
     "lastname": "Gouk",
@@ -10133,7 +10120,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 760,
+    "author_id": 759,
     "fullname": "James Kennaway",
     "firstname": "James",
     "lastname": "Kennaway",
@@ -10146,7 +10133,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 761,
+    "author_id": 760,
     "fullname": "Katell Morand",
     "firstname": "Katell",
     "lastname": "Morand",
@@ -10159,7 +10146,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 762,
+    "author_id": 761,
     "fullname": "Marco Motta",
     "firstname": "Marco",
     "lastname": "Motta",
@@ -10172,7 +10159,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 763,
+    "author_id": 762,
     "fullname": "Bernd Brabec de Mori",
     "firstname": "Bernd",
     "lastname": "Brabec de Mori",
@@ -10185,7 +10172,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 764,
+    "author_id": 763,
     "fullname": "Alice Aterianus-Owanga",
     "firstname": "Alice",
     "lastname": "Aterianus-Owanga",
@@ -10198,7 +10185,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 765,
+    "author_id": 764,
     "fullname": "Juliette Volcler",
     "firstname": "Juliette",
     "lastname": "Volcler",
@@ -10211,7 +10198,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 766,
+    "author_id": 765,
     "fullname": "Martine Clouzot",
     "firstname": "Martine",
     "lastname": "Clouzot",
@@ -10224,7 +10211,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 767,
+    "author_id": 766,
     "fullname": "Charles Ramble",
     "firstname": "Charles",
     "lastname": "Ramble",
@@ -10237,7 +10224,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 768,
+    "author_id": 767,
     "fullname": "Jean During",
     "firstname": "Jean",
     "lastname": "During",
@@ -10250,7 +10237,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 769,
+    "author_id": 768,
     "fullname": "Chloé Maillet",
     "firstname": "Chloé",
     "lastname": "Maillet",
@@ -10263,7 +10250,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 770,
+    "author_id": 769,
     "fullname": "Don Kulick",
     "firstname": "Don",
     "lastname": "Kulick",
@@ -10276,7 +10263,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 771,
+    "author_id": 770,
     "fullname": "Christophe Granger",
     "firstname": "Christophe",
     "lastname": "Granger",
@@ -10289,7 +10276,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 772,
+    "author_id": 771,
     "fullname": "Yann Minh",
     "firstname": "Yann",
     "lastname": "Minh",
@@ -10302,7 +10289,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 773,
+    "author_id": 772,
     "fullname": "Jérémy Damian",
     "firstname": "Jérémy",
     "lastname": "Damian",
@@ -10315,7 +10302,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 774,
+    "author_id": 773,
     "fullname": "Caterina Guenzi",
     "firstname": "Caterina",
     "lastname": "Guenzi",
@@ -10328,7 +10315,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 775,
+    "author_id": 774,
     "fullname": "Silvia D’Intino",
     "firstname": "Silvia",
     "lastname": "D’Intino",
@@ -10341,7 +10328,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 776,
+    "author_id": 775,
     "fullname": "Tanya M. Luhrmann",
     "firstname": "Tanya",
     "lastname": "M. Luhrmann",
@@ -10354,7 +10341,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 777,
+    "author_id": 776,
     "fullname": "Frédéric Laugrand",
     "firstname": "Frédéric",
     "lastname": "Laugrand",
@@ -10367,7 +10354,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 778,
+    "author_id": 777,
     "fullname": "Michael Houseman",
     "firstname": "Michael",
     "lastname": "Houseman",
@@ -10380,7 +10367,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 779,
+    "author_id": 778,
     "fullname": "Marie Mazzella di Bosco",
     "firstname": "Marie",
     "lastname": "Mazzella di Bosco",
@@ -10393,7 +10380,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 780,
+    "author_id": 779,
     "fullname": "Emmanuel Thibault",
     "firstname": "Emmanuel",
     "lastname": "Thibault",
@@ -10406,7 +10393,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 781,
+    "author_id": 780,
     "fullname": "Taklith Boudjelti",
     "firstname": "Taklith",
     "lastname": "Boudjelti",
@@ -10419,7 +10406,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 782,
+    "author_id": 781,
     "fullname": "Nastassja Martin",
     "firstname": "Nastassja",
     "lastname": "Martin",
@@ -10432,7 +10419,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 783,
+    "author_id": 782,
     "fullname": "Pierre-Olivier Dittmar",
     "firstname": "Pierre-Olivier",
     "lastname": "Dittmar",
@@ -10445,7 +10432,7 @@
   {
     "review_slug": "terrain",
     "review_name": "Terrain. Anthropologie & sciences humaines",
-    "author_id": 784,
+    "author_id": 783,
     "fullname": "Perig Pitrou",
     "firstname": "Perig",
     "lastname": "Pitrou",

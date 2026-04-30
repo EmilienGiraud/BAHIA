@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 import sys
 from pathlib import Path
 from typing import Iterable
@@ -11,6 +12,121 @@ from openedition_scraper.db.mongo import MongoBackend
 
 
 APP_TITLE = "Explorateur de mots-clés OpenEdition"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+METHOD_RESULT_RUNS = [
+    {
+        "step": 1,
+        "method": "Simple",
+        "input": "titre + sous-titre + résumé",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/simple/terrain_nlp_simple_full_dataset_rerun.json",
+        "status": "relancé",
+    },
+    {
+        "step": 2,
+        "method": "TF-IDF",
+        "input": "titre + sous-titre + résumé",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/tfidf/terrain_nlp_tfidf_tsa_full_dataset_rerun.json",
+        "status": "relancé",
+    },
+    {
+        "step": 3,
+        "method": "TF-IDF V2",
+        "input": "titre + sous-titre + résumé + 8 paragraphes",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/tfidf/terrain_nlp_tfidf_v2_fulltext_8p_full_dataset_rerun.json",
+        "status": "relancé",
+    },
+    {
+        "step": 4,
+        "method": "KeyBERT",
+        "input": "titre + sous-titre + résumé",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/keybert/terrain_nlp_keybert_tsa_full_dataset_rerun.json",
+        "status": "relancé",
+    },
+    {
+        "step": 5,
+        "method": "KeyBERT fulltext",
+        "input": "texte intégral seul",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/keybert/terrain_nlp_keybert_fulltext_all.json",
+        "status": "historique",
+    },
+    {
+        "step": 6,
+        "method": "Gemma 4 sans vocabulaire",
+        "input": "contexte large 60k",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_full_database_60k_no_vocab_full_dataset.json",
+        "status": "relancé",
+    },
+    {
+        "step": 7,
+        "method": "Gemma 4 V4 vocabulaire",
+        "input": "contexte large 60k + vocabulaire contrôlé",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v4_vocab_60k_full_dataset.json",
+        "status": "relancé",
+    },
+    {
+        "step": 8,
+        "method": "Gemma 4 8p/20k",
+        "input": "8 paragraphes + 20k caractères",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_best_8p_20k_full_dataset.json",
+        "status": "relancé",
+    },
+    {
+        "step": 9,
+        "method": "Gemma 4 titre + résumé",
+        "input": "titre + résumé seulement",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_title_abstract_full_dataset_before_dual_prompt.json",
+        "status": "test comparatif",
+    },
+    {
+        "step": 10,
+        "method": "Gemma 4 V5 général/spécialisé",
+        "input": "8 paragraphes + 20k, 5 généraux + 5 spécialisés",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json",
+        "status": "nouveau test",
+    },
+]
+
+CONTEXT_COMPARISON_RUNS = [
+    {
+        "label": "Titre + résumé (full dataset)",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_title_abstract_full_dataset_before_dual_prompt.json",
+    },
+    {
+        "label": "8 paragraphes + 20k (full dataset)",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_best_8p_20k_full_dataset.json",
+    },
+    {
+        "label": "5 généraux + 5 spécialisés (full dataset)",
+        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json",
+    },
+    {
+        "label": "Titre + résumé",
+        "path": "files/terrain/resultats/llm/terrain_gemma4_test_14_title_abstract.json",
+    },
+    {
+        "label": "Titre + sous-titre + résumé",
+        "path": "files/terrain/resultats/llm/terrain_gemma4_test_15_tsa.json",
+    },
+    {
+        "label": "8 paragraphes + 20k",
+        "path": "files/terrain/resultats/llm/terrain_gemma4_test_12_8p.json",
+    },
+    {
+        "label": "Texte intégral seul",
+        "path": "files/terrain/resultats/llm/terrain_llm_litellm_gemma4_fulltext_100.json",
+    },
+]
 
 
 def main():
@@ -52,6 +168,104 @@ def format_multilingual_value(value):
                 return item
         return ""
     return value or ""
+
+
+def format_score(value):
+    if value is None or pd.isna(value):
+        return ""
+    return f"{value:.4f}"
+
+
+def format_int(value):
+    if value is None or pd.isna(value):
+        return ""
+    return f"{int(value):,}".replace(",", " ")
+
+
+def extract_result_summary(payload):
+    summary = payload.get("summary", {})
+    strict = summary.get("strict") or summary
+    relaxed = summary.get("relaxed") or {}
+    return {
+        "articles": strict.get("article_count") or summary.get("article_count"),
+        "articles_with_reference_keywords": strict.get("articles_with_reference_keywords")
+        or summary.get("articles_with_reference_keywords"),
+        "articles_with_matches": strict.get("articles_with_matches") or summary.get("articles_with_matches"),
+        "total_matched_keywords": strict.get("total_matched_keywords") or summary.get("total_matched_keywords"),
+        "mean_precision": strict.get("mean_precision") or summary.get("mean_precision"),
+        "mean_recall": strict.get("mean_recall") or summary.get("mean_recall"),
+        "mean_f1": strict.get("mean_f1") or summary.get("mean_f1"),
+        "relaxed_mean_f1": relaxed.get("mean_f1") or summary.get("relaxed_mean_f1"),
+    }
+
+
+def load_result_payload(relative_path):
+    path = PROJECT_ROOT / relative_path
+    if not path.exists():
+        return None
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+@st.cache_data(show_spinner=False)
+def load_method_result_rows():
+    rows = []
+    for item in METHOD_RESULT_RUNS:
+        payload = load_result_payload(item["path"])
+        if payload is None:
+            rows.append(
+                {
+                    "ordre": item["step"],
+                    "méthode": item["method"],
+                    "entrée": item["input"],
+                    "périmètre": item["scope"],
+                    "statut": "manquant",
+                    "articles": None,
+                    "articles avec match": None,
+                    "mots-clés retrouvés": None,
+                    "F1 strict": None,
+                    "F1 relâché": None,
+                }
+            )
+            continue
+
+        result = extract_result_summary(payload)
+        rows.append(
+            {
+                "ordre": item["step"],
+                "méthode": item["method"],
+                "entrée": item["input"],
+                "périmètre": item["scope"],
+                "statut": item["status"],
+                "articles": result["articles"],
+                "articles avec match": result["articles_with_matches"],
+                "mots-clés retrouvés": result["total_matched_keywords"],
+                "F1 strict": result["mean_f1"],
+                "F1 relâché": result["relaxed_mean_f1"],
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_context_comparison_rows():
+    rows = []
+    for item in CONTEXT_COMPARISON_RUNS:
+        payload = load_result_payload(item["path"])
+        if payload is None:
+            continue
+        result = extract_result_summary(payload)
+        rows.append(
+            {
+                "configuration": item["label"],
+                "articles": result["articles"],
+                "articles avec match": result["articles_with_matches"],
+                "mots-clés retrouvés": result["total_matched_keywords"],
+                "F1 strict": result["mean_f1"],
+                "F1 relâché": result["relaxed_mean_f1"],
+            }
+        )
+    return pd.DataFrame(rows)
 
 
 @st.cache_data(show_spinner=False, ttl=300)
@@ -420,20 +634,121 @@ def render_review_focus(review_slugs: tuple[str, ...], year_range: tuple[int, in
     st.dataframe(pivot, width="stretch")
 
 
+def render_method_results():
+    st.subheader("Évolution des méthodes d'extraction")
+    st.caption(
+        "Comparaison des résultats obtenus sur `terrain` pour suivre le passage des méthodes NLP classiques vers Gemma 4."
+    )
+
+    frame = load_method_result_rows()
+    completed = frame.dropna(subset=["F1 strict"]).copy()
+    if completed.empty:
+        st.info("Aucun fichier de résultat n'est disponible.")
+        return
+
+    numeric_columns = ["articles", "articles avec match", "mots-clés retrouvés", "F1 strict", "F1 relâché"]
+    for column in numeric_columns:
+        completed[column] = pd.to_numeric(completed[column], errors="coerce")
+
+    best_f1 = completed.loc[completed["F1 strict"].idxmax()]
+    best_matches = completed.loc[completed["articles avec match"].idxmax()]
+    best_keywords = completed.loc[completed["mots-clés retrouvés"].idxmax()]
+
+    cols = st.columns(3)
+    cols[0].metric("Meilleur F1 strict", format_score(best_f1["F1 strict"]), best_f1["méthode"])
+    cols[1].metric("Meilleure couverture", format_int(best_matches["articles avec match"]), best_matches["méthode"])
+    cols[2].metric("Mots-clés retrouvés", format_int(best_keywords["mots-clés retrouvés"]), best_keywords["méthode"])
+
+    display_frame = frame.copy()
+    display_frame["articles"] = display_frame["articles"].map(format_int)
+    display_frame["articles avec match"] = display_frame["articles avec match"].map(format_int)
+    display_frame["mots-clés retrouvés"] = display_frame["mots-clés retrouvés"].map(format_int)
+    display_frame["F1 strict"] = display_frame["F1 strict"].map(format_score)
+    display_frame["F1 relâché"] = display_frame["F1 relâché"].map(format_score)
+
+    st.markdown("**Tableau comparatif**")
+    st.dataframe(
+        display_frame.sort_values("ordre").drop(columns=["ordre"]),
+        width="stretch",
+        hide_index=True,
+    )
+
+    chart_frame = completed.sort_values("ordre").set_index("méthode")
+    col_left, col_right = st.columns([1, 1])
+    with col_left:
+        st.markdown("**F1 par méthode**")
+        st.bar_chart(chart_frame[["F1 strict", "F1 relâché"]])
+    with col_right:
+        st.markdown("**Couverture des matchs**")
+        st.bar_chart(chart_frame[["articles avec match", "mots-clés retrouvés"]])
+
+    st.markdown("**Lecture des résultats**")
+    st.write(
+        "Les méthodes classiques donnent une base de comparaison utile, mais elles restent nettement derrière "
+        "Gemma 4. Le TF-IDF progresse avec un peu de texte intégral, tandis que KeyBERT reste faible sur ce corpus. "
+        "Les meilleurs résultats full dataset viennent des variantes Gemma 4 avec vocabulaire contrôlé ou contexte "
+        "resserré. Le prompt V5 général/spécialisé retrouve plus de mots-clés et couvre plus d'articles, mais son F1 "
+        "baisse parce qu'il prédit presque deux fois plus de mots-clés."
+    )
+
+    st.info(
+        "Le rerun KeyBERT fulltext complet et le run Gemma 3 local sur 891 articles ont été arrêtés car ils étaient "
+        "trop longs pour une reproduction pratique. Le tableau conserve le KeyBERT fulltext historique, qui montre "
+        "déjà le coût et la faiblesse de cette configuration."
+    )
+
+    context_frame = load_context_comparison_rows()
+    if context_frame.empty:
+        return
+
+    st.markdown("**Titre et résumé contre texte intégral**")
+    context_display = context_frame.copy()
+    context_display["articles"] = context_display["articles"].map(format_int)
+    context_display["articles avec match"] = context_display["articles avec match"].map(format_int)
+    context_display["mots-clés retrouvés"] = context_display["mots-clés retrouvés"].map(format_int)
+    context_display["F1 strict"] = context_display["F1 strict"].map(format_score)
+    context_display["F1 relâché"] = context_display["F1 relâché"].map(format_score)
+    st.dataframe(context_display, width="stretch", hide_index=True)
+
+    context_chart = context_frame.set_index("configuration")
+    st.bar_chart(context_chart[["F1 strict", "F1 relâché"]])
+    st.write(
+        "Sur tout le dataset, `titre + résumé` reste proche du meilleur contexte 8 paragraphes + 20k, mais légèrement "
+        "en dessous. Le texte intégral apporte parfois des mots-clés supplémentaires, mais il ajoute aussi du bruit "
+        "documentaire. Le prompt V5 confirme cette tension: il augmente fortement le rappel et le nombre de matchs, "
+        "au prix d'une précision plus faible."
+    )
+
+
 def render_app():
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     st.title(APP_TITLE)
-    st.caption("Interface Streamlit branchee sur MongoDB pour explorer les mots-clés des revues scrapees.")
+    st.caption("Interface Streamlit pour explorer les mots-clés et comparer les méthodes d'extraction.")
+
+    with st.sidebar:
+        st.header("Vue")
+        selected_view = st.radio(
+            "Choisir une vue",
+            ["Résultats méthodes", "Exploration MongoDB"],
+            index=0,
+        )
+
+    if selected_view == "Résultats méthodes":
+        render_method_results()
+        return
 
     try:
         reviews = load_reviews()
     except Exception as exc:
-        st.error(f"Impossible de joindre MongoDB: {exc}")
-        st.stop()
+        st.warning(
+            "MongoDB n'est pas joignable. La vue des résultats reste disponible dans le menu latéral."
+        )
+        st.caption(str(exc))
+        return
 
     if not reviews:
         st.warning("Aucune revue n'est disponible en base. Importe d'abord les donnees Mongo.")
-        st.stop()
+        return
 
     review_options = {item["name"]: item["slug"] for item in reviews}
     review_names = list(review_options)
@@ -454,8 +769,8 @@ def render_app():
 
     render_metrics(selected_review_slugs, year_range)
 
-    tab_search, tab_top, tab_review = st.tabs(
-        ["Recherche mot-clé", "Top mots-clés", "Comparaison par revue"]
+    tab_search, tab_top, tab_review, tab_results = st.tabs(
+        ["Recherche mot-clé", "Top mots-clés", "Comparaison par revue", "Résultats méthodes"]
     )
     with tab_search:
         render_keyword_search(selected_review_slugs, year_range)
@@ -463,6 +778,8 @@ def render_app():
         render_top_keywords(selected_review_slugs, year_range)
     with tab_review:
         render_review_focus(selected_review_slugs, year_range)
+    with tab_results:
+        render_method_results()
 
 
 if __name__ == "__main__":

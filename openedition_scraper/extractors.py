@@ -3,17 +3,97 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from openedition_scraper.html_utils import (
+    clean_paragraph_text,
     clean_text,
     extract_document_id,
     extract_issue_number_and_date,
     get_meta_content,
+    normalize_label,
     to_int_from_href,
 )
+
+
+TEXT_SECTION_TITLES = {
+    "texte integral",
+    "texte intégral",
+    "full text",
+}
+STOP_SECTION_TITLES = {
+    "pour citer cet article",
+    "reference papier",
+    "reference electronique",
+    "référence papier",
+    "référence électronique",
+    "auteur",
+    "auteurs",
+    "droits d’auteur",
+    "droits d'auteur",
+    "bibliographie",
+    "annexes",
+    "annexe",
+    "notes",
+}
 
 
 def extract_abstract(soup, article_id, lang):
     abstract = soup.find("div", {"id": f"abstract-{article_id}-{lang}"})
     return clean_text(abstract)
+
+
+def extract_fulltext(soup):
+    direct_text_root = soup.select_one("#docBody #text .text")
+    if direct_text_root is not None:
+        direct_paragraphs = []
+        for node in direct_text_root.find_all(["p", "li", "blockquote"]):
+            text = clean_paragraph_text(node)
+            if not text:
+                continue
+            direct_paragraphs.append(text)
+        if direct_paragraphs:
+            return {
+                "paragraphs": direct_paragraphs,
+                "text": "\n\n".join(direct_paragraphs),
+            }
+
+    content_root = (
+        soup.select_one("#pageBody")
+        or soup.select_one("article")
+        or soup.select_one("main")
+        or soup
+    )
+    started = False
+    paragraphs = []
+
+    for node in content_root.find_all(["h2", "h3", "h4", "p", "li", "blockquote"]):
+        label = normalize_label(node)
+        if not started:
+            if node.name in {"h2", "h3", "h4"} and label in TEXT_SECTION_TITLES:
+                started = True
+            continue
+
+        if node.name in {"h2", "h3", "h4"} and label in STOP_SECTION_TITLES:
+            break
+
+        if node.name not in {"p", "li", "blockquote"}:
+            continue
+
+        text = clean_paragraph_text(node)
+        if not text or text in {"PDF", "Haut de page"}:
+            continue
+        paragraphs.append(text)
+
+    deduped_paragraphs = []
+    seen = set()
+    for paragraph in paragraphs:
+        if paragraph in seen:
+            continue
+        seen.add(paragraph)
+        deduped_paragraphs.append(paragraph)
+
+    return {
+        "paragraphs": deduped_paragraphs,
+        "text": "\n\n".join(deduped_paragraphs) if deduped_paragraphs else None,
+    }
 
 
 def extract_article(content, lang, article_id, authors_manager, source_url=None):
@@ -59,6 +139,9 @@ def extract_article(content, lang, article_id, authors_manager, source_url=None)
         "en": extract_abstract(soup, article_id, "en"),
         "es": extract_abstract(soup, article_id, "es"),
     }
+    fulltext = extract_fulltext(soup)
+    data["fulltext"] = fulltext["text"]
+    data["fulltext_paragraphs"] = fulltext["paragraphs"]
     data["traduction_from"] = None
     data["lang"] = lang
 

@@ -1,0 +1,3096 @@
+{
+  "meta": {
+    "method": "llm",
+    "provider": "litellm",
+    "model": "google/gemma-4-E4B-it",
+    "prompt_version": "documentary_keywords_v4_controlled",
+    "top_n": 5,
+    "input_mode": "title_subtitle_abstract",
+    "max_fulltext_paragraphs": 8,
+    "max_input_chars": 8000,
+    "api_base_url": "https://litellm.k8s.iut-larochelle.fr/v1",
+    "temperature": 0.0,
+    "num_predict": 128,
+    "timeout": 300,
+    "fuzzy_threshold": 85,
+    "rerank_with_tfidf": false,
+    "tfidf_candidate_count": 8,
+    "controlled_vocabulary": true,
+    "controlled_vocab_size": 384,
+    "controlled_vocab_fuzzy_threshold": 90,
+    "dry_run": false,
+    "compact": true,
+    "processed_at_utc": "2026-04-28T08:40:58.811409+00:00",
+    "input_path": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/dataset/articles.json",
+    "review_slug": "terrain"
+  },
+  "summary": {
+    "article_count": 100,
+    "articles_with_reference_keywords": 97,
+    "articles_with_matches": 82,
+    "total_reference_keywords": 489,
+    "total_predicted_keywords": 485,
+    "total_matched_keywords": 140,
+    "mean_precision": 0.2881666666666667,
+    "mean_recall": 0.28780555555555554,
+    "mean_f1": 0.2836991341991342,
+    "strict": {
+      "article_count": 100,
+      "articles_with_reference_keywords": 97,
+      "articles_with_matches": 82,
+      "total_reference_keywords": 489,
+      "total_predicted_keywords": 485,
+      "total_matched_keywords": 140,
+      "mean_precision": 0.2881666666666667,
+      "mean_recall": 0.28780555555555554,
+      "mean_f1": 0.2836991341991342
+    },
+    "relaxed": {
+      "article_count": 100,
+      "articles_with_reference_keywords": 97,
+      "articles_with_matches": 82,
+      "total_reference_keywords": 489,
+      "total_predicted_keywords": 485,
+      "total_matched_keywords": 146,
+      "mean_precision": 0.30016666666666664,
+      "mean_recall": 0.29966269841269844,
+      "mean_f1": 0.29547691197691195
+    },
+    "by_language": {
+      "fr": {
+        "strict": {
+          "article_count": 100,
+          "articles_with_reference_keywords": 97,
+          "articles_with_matches": 82,
+          "total_reference_keywords": 489,
+          "total_predicted_keywords": 485,
+          "total_matched_keywords": 140,
+          "mean_precision": 0.2881666666666667,
+          "mean_recall": 0.28780555555555554,
+          "mean_f1": 0.2836991341991342
+        },
+        "relaxed": {
+          "article_count": 100,
+          "articles_with_reference_keywords": 97,
+          "articles_with_matches": 82,
+          "total_reference_keywords": 489,
+          "total_predicted_keywords": 485,
+          "total_matched_keywords": 146,
+          "mean_precision": 0.30016666666666664,
+          "mean_recall": 0.29966269841269844,
+          "mean_f1": 0.29547691197691195
+        }
+      }
+    },
+    "pipeline": {
+      "controlled_alignment_rate": 0.422,
+      "final_aligned_share": 0.4350515463917526,
+      "final_unaligned_share": 0.5649484536082474,
+      "noise_reduction_rate": 0.03,
+      "raw_keyword_total": 500,
+      "final_keyword_total": 485,
+      "aligned_keyword_total": 211
+    },
+    "error_types": {
+      "empty_or_short_output": 14,
+      "general_but_relevant": 9,
+      "near_match_documentary": 6,
+      "no_overlap": 71
+    }
+  },
+  "results": [
+    {
+      "article_id": 51,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Éditorial",
+      "subtitle": null,
+      "input_text": "Éditorial",
+      "llm_response": {
+        "keywords": [
+          "presse",
+          "éditorial",
+          "opinion",
+          "journalisme",
+          "commentaire"
+        ]
+      },
+      "reference_keywords": [],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 934,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Et si un lion pouvait parler…",
+      "subtitle": "Enquêtes sur l’esprit animal ",
+      "input_text": "Et si un lion pouvait parler… Enquêtes sur l’esprit animal  Les investigations sur l’esprit animal comportent un enjeu anthropologique dans la mesure où elles obligent à se poser la question de la définition de la pensée, de ses rapports avec la conscience et le langage. Toute pensée humaine est-elle consciente et linguistiquement exprimée ou exprimable ? En réalité, le concept de pensée renvoie à des phénomènes différents : penser au sens d’avoir des représentations mentales (croyances, désirs, etc.) n’est pas penser au sens de réfléchir ou de délibérer avec soi-même. C’est pourquoi les anthropologues doivent distinguer entre ce qui relève de la sphère des représentations mentales, laquelle obéit à des mécanismes innés, et ce qui relève du domaine de la pensée consciente et linguistiquement exprimée, laquelle est pour une large part culturellement constituée.",
+      "llm_response": {
+        "keywords": [
+          "pensée",
+          "conscience",
+          "langage",
+          "anthropologie",
+          "esprit animal"
+        ]
+      },
+      "reference_keywords": [
+        "animal",
+        "conscience",
+        "langage",
+        "pensée",
+        "représentation"
+      ],
+      "comparison": {
+        "matched": [
+          "conscience",
+          "langage",
+          "pensee"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 944,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’animal intentionnel",
+      "subtitle": null,
+      "input_text": "L’animal intentionnel Les animaux forment des représentations mentales dès qu’ils ont la capacité d’extraire de l’information sur les corrélations environnementales, de la fixer dans certains états internes mémorisés et d’identifier des objets et des événements indépendants de la perception qu’ils en ont. Un dispositif de calibration entre les modalités sensorielles est indispensable pour que les représentations soient appliquées à des objets perçus comme extérieurs. Les animaux qui disposent de ce type de représentation dite objective sont susceptibles de former des concepts. Toutefois, les animaux sociaux non humains extraient l’information sociale non sur la base du registre psychologique (croyances et désirs) mais sur la base d’indices comportementaux. Ils ont ainsi une théorie sociale rudimentaire, mais non une théorie de l’esprit.",
+      "llm_response": {
+        "keywords": [
+          "représentation mentale",
+          "théorie sociale",
+          "cognition animale",
+          "animalité",
+          "comportement social"
+        ]
+      },
+      "reference_keywords": [
+        "attention conjointe",
+        "intentionnalité",
+        "représentation",
+        "théorie de l’esprit"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 951,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Techniques du corps et traditions chimpanzières",
+      "subtitle": null,
+      "input_text": "Techniques du corps et traditions chimpanzières Cet article relève le défi d’une comparaison des comportements « culturels » des primates et des hommes, en reprenant le concept de techniques du corps tel qu’il a été forgé par Mauss au début de ce siècle et en examinant ses implications en termes de tradition, d’objectivation et de technique. L’argument développé ici se fonde sur des observations étho-archéologiques réalisées par l’auteur depuis 1988 sur les activités de cassage de noix chez les chimpanzés d’Afrique de l’Ouest. Il se base également sur les données éthologiques publiées tant à propos des transmissions volontaires de techniques que des traditions non instrumentales de ces anthropoïdes. Le but de ce texte est de démontrer le caractère intentionnel et collectif des représentations impliquées dans cette activité et de soulever la question d’une signification simienne des techniques.",
+      "llm_response": {
+        "keywords": [
+          "techniques du corps",
+          "chimpanzé",
+          "Afrique de l'Ouest",
+          "Traditions animales",
+          "Comportement primate"
+        ]
+      },
+      "reference_keywords": [
+        "chimpanzé",
+        "culture",
+        "technique",
+        "techniques du corps",
+        "tradition"
+      ],
+      "comparison": {
+        "matched": [
+          "chimpanze",
+          "techniques du corps"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 963,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Construire l’esprit du dauphin",
+      "subtitle": null,
+      "input_text": "Construire l’esprit du dauphin Est comparée ici la manière dont l’« esprit » du dauphin est construit dans six contextes interactionnels distingués par le degré de participation (au sens ethnographique du terme) qu’ils impliquent de la part des êtres humains, et éventuellement des dauphins : l’étude du cerveau, l’étude des capacités sensorielles, les recherches sur la cognition, l’observation naturaliste, le discours des delphinariums et la rencontre en pleine mer. En vertu de ces comparaisons, il est avancé que l’attribution d’un « esprit » au dauphin dépend étroitement du degré de parenté reconnu entre les hommes et les animaux, et que celui-ci est lui-même fonction de la capacité des humains à se laisser « affecter » par les animaux.",
+      "llm_response": {
+        "keywords": [
+          "dauphin",
+          "cognition animale",
+          "interaction homme-animal",
+          "ethologie",
+          "représentation animale"
+        ]
+      },
+      "reference_keywords": [
+        "cerveau",
+        "dauphin",
+        "esprit",
+        "merveilleux",
+        "psychophysique",
+        "relation observateur-observé"
+      ],
+      "comparison": {
+        "matched": [
+          "dauphin"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 976,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les enfants et la pensée animale",
+      "subtitle": "Traduit de l’anglais par Christine Langlois",
+      "input_text": "Les enfants et la pensée animale Traduit de l’anglais par Christine Langlois La majeure partie de ce que les enfants pensent de la pensée animale est un reflet de leurs théories intuitives et de leurs capacités de raisonnement précoces. Même les très jeunes enfants peuvent raisonner en termes de psychologie naïve. De plus, il est avancé que les enfants ont la possibilité de penser les humains – les prototypes mêmes des êtres qui pensent et se comportent – comme une entité unique. Il a été également prouvé que les enfants, à l’instar des adultes, raisonnent au sujet des espèces naturelles comme possédant des « essences » uniques qui font d’elles ce qu’elles sont, avec leurs caractéristiques propres. Même après que les enfants ont construit une théorie biologique naïve et en sont venus à considérer les humains comme une espèce animale parmi d’autres, ils ne perdent jamais entièrement ce sens intuitif naïf précoce selon lequel les humains forment une espèce ontologique à part, dotée d’une pensée supérieure, vue comme un caractère essentiel de leur « humanité » . Ils sont, par conséquent, réticents à attribuer de tels traits essentiellement humains – comme la capacité de faire semblant ou d’imaginer – à d’autres animaux.",
+      "llm_response": {
+        "keywords": [
+          "pensée animale",
+          "raisonnement",
+          "psychologie naïve",
+          "enfance",
+          "classification des espèces"
+        ]
+      },
+      "reference_keywords": [
+        "animaux",
+        "biologie populaire",
+        "enfants",
+        "essentialisme",
+        "théorie de l’esprit",
+        "théories intuitives"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 985,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les gens ressemblent-ils aux poulets ?",
+      "subtitle": "Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois",
+      "input_text": "Les gens ressemblent-ils aux poulets ? Penser la frontière homme-animal à Madagascar 1 Traduit de l’anglais par Christine Langlois Pour les Vezo de Madagascar, la sagesse – et l’aptitude aux tabous que celle-ci génère – est la qualité essentielle qui sépare les hommes des animaux. Toutefois, malgré l’engagement moral des Vezo à maintenir une frontière nette entre ces deux catégories d’êtres vivants, celle-ci devient perméable dans certains contextes. Ainsi, dans des occasions particulières, les Vezo conviennent-ils que les humains et les animaux appartiennent à la même catégorie supérieure d’«êtres vivants». Cet article décrit plusieurs des contextes dans lesquels les Vezo explorent les mystères intellectuels liés à la coexistence de ces vérités ontologiques contradictoires. Il fait l’hypothèse qu’en observant le développement cognitif des enfants occidentaux et vezo il serait possible de comprendre l’origine de l’incertitude sur la nature exacte de la frontière homme-animal.",
+      "llm_response": {
+        "keywords": [
+          "Madagascar",
+          "Vezo",
+          "frontière homme-animal",
+          "ontologie",
+          "cognition"
+        ]
+      },
+      "reference_keywords": [
+        "Madagascar",
+        "biologie intuitive",
+        "nature animale",
+        "nature humaine"
+      ],
+      "comparison": {
+        "matched": [
+          "madagascar"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 996,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Raison humaine et intelligence animale dans la philosophie grecque",
+      "subtitle": null,
+      "input_text": "Raison humaine et intelligence animale dans la philosophie grecque Le problème de la pensée animale a été abordé selon deux biais principaux par les philosophes grecs. Certains ont cherché à repérer et à définir les différentes formes d’intelligence animale et les facultés que ces dernières impliquaient alors. Telle semble avoir été l’approche d’Aristote. D’autres philosophes ont considéré la question comme relevant principalement de la philosophie morale : quelle doit être l’attitude du sage s’il entend honorer les dieux ? Soit les dieux n’ont pas accordé la raison aux animaux, et il n’existe aucune relation de justice entre eux et nous, ce qui entraîne que nous pouvons les manger à bon droit. Soit les dieux leur ont accordé la raison, et nous devons les considérer comme nos frères, ce qui implique qu’ils possèdent des droits et que nous avons des devoirs. Le sage devrait ainsi s’abstenir de manger des animaux puisqu’il s’agit d’êtres rationnels. Tel est le sens des arguments que Plutarque et Porphyre opposent aux stoïciens.",
+      "llm_response": {
+        "keywords": [
+          "raison",
+          "intelligence animale",
+          "Aristote",
+          "philosophie grecque",
+          "éthique"
+        ]
+      },
+      "reference_keywords": [
+        "Grèce ancienne",
+        "animal",
+        "dieux",
+        "philosophie",
+        "raison"
+      ],
+      "comparison": {
+        "matched": [
+          "raison"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1005,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les animaux comme partenaires de chasse",
+      "subtitle": "Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy",
+      "input_text": "Les animaux comme partenaires de chasse Réciprocité chez les Cris de la baie James  Traduit de l’anglais par Jacques Jeudy Chez les chasseurs cris de la région de la baie James, dans le nord du Québec, le monde de la pensée et celui des animaux interfèrent souvent, au gré des divers événements de la vie et des activités quotidiennes – chasse, relations sociales, luttes politiques. Tout comme les Ojibwa décrits par A. I. Hallowell, les Cris ne font pas de distinction radicale entre nature et société, ou entre humains et animaux, mais vivent dans un monde animé par différentes sortes de personnes. Si les animaux sont crédités d’une pensée aux yeux des chasseurs cris, ces derniers ne sauraient cependant avoir qu’un accès indirect et incomplet à cette pensée. La chasse crée des contacts avec le monde non humain. Ces expériences nouvelles sont en adéquation profonde avec les habitudes des Cris et confirment par là même la réalité de ce monde autre. Les grandes ruptures, dans ce cosmos social, sont le résultat d’actes asociaux tels que l’exploitation des animaux et des hommes perpétrée par des « cannibales de la forêt » ou des non-Cris. Au milieu de toutes les dégradations causées à leurs terres par l’industrie, les animaux incarnent idéalement – mais aussi très physiquement – le maintien de cette relation de réciprocité qui confirme aux Cris leur propre permanence.",
+      "llm_response": {
+        "keywords": [
+          "chasse",
+          "Cris",
+          "relations homme-animal",
+          "Baie James",
+          "réciprocité"
+        ]
+      },
+      "reference_keywords": [
+        "Cris de la Baie James",
+        "pensée animale",
+        "pouvoir",
+        "relations homme-animal",
+        "résistance"
+      ],
+      "comparison": {
+        "matched": [
+          "relations homme-animal"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1027,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les clichés de la Grande Guerre",
+      "subtitle": "Entre histoire et fiction 1",
+      "input_text": "Les clichés de la Grande Guerre Entre histoire et fiction 1 L’histoire de la Grande Guerre s’est construite autour de clichés. Ainsi l’entrée en guerre, d’abord décrite comme une grande manifestation d’enthousiasme patriotique, est aujourd’hui communément présentée sous le signe de la tristesse résolue. En relisant les notes des instituteurs, les historiens ont décrit la stupeur comme le sentiment commun des populations. On doit néanmoins s’interroger sur la nature de cette stupeur et sur la signification de la tristesse résolue. Car les témoignages qui l’évoquent soulignent aussi l’hésitation, la diversité et la rapidité des évolutions. Après avoir entendu le tocsin, les gens ont pu successivement éprouver la stupeur, la peur, l’émotion, la tristesse, la confiance et l’enthousiasme. La tristesse résignée ne marque-t-elle pas le point final d’un cycle et n’est-elle pas une composition reprise, enrichie et transformée en cliché par la littérature ?",
+      "llm_response": {
+        "keywords": [
+          "Grande Guerre",
+          "clichés",
+          "témoignages",
+          "représentations"
+        ]
+      },
+      "reference_keywords": [
+        "Grande Guerre",
+        "clichés",
+        "histoire",
+        "mémoire"
+      ],
+      "comparison": {
+        "matched": [
+          "cliches",
+          "grande guerre"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1030,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Que signifie mettre en exposition ?",
+      "subtitle": "A propos de Destination Culture de Barbara Kirshenblatt-Gimblett",
+      "input_text": "Que signifie mettre en exposition ? A propos de Destination Culture de Barbara Kirshenblatt-Gimblett",
+      "llm_response": {
+        "keywords": [
+          "représentation",
+          "exposition",
+          "destination",
+          "muséographie"
+        ]
+      },
+      "reference_keywords": [],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1039,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La danse traversière",
+      "subtitle": null,
+      "input_text": "La danse traversière Quels regards porter en effet aujourd’hui sur un phénomène d’une telle ampleur, sur un sujet aussi polymorphe, aussi mouvant ? Le parti adopté est celui d’un voyage dans quelques-uns de ses continents : saisir, au présent, les points de jonction entre des modes de danser, des recherches sur la danse et des projets conçus par des créateurs contemporains, lancer des passerelles entre ces approches, tel est le propos de cet article qui, ce faisant, examine quelques-unes des modalités de ces possibles relations.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "modes de danse",
+          "création contemporaine",
+          "pratiques chorégraphiques",
+          "arts du spectacle"
+        ]
+      },
+      "reference_keywords": [
+        "danse",
+        "don",
+        "masculin / féminin",
+        "métissage culturel",
+        "rite",
+        "silence",
+        "voyage"
+      ],
+      "comparison": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1055,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Sous le signe de la salsa",
+      "subtitle": "Les danses latino-américaines à Toulouse",
+      "input_text": "Sous le signe de la salsa Les danses latino-américaines à Toulouse Cette étude explore l’univers des danses latino-américaines à Toulouse, « capitale de la salsa » dans le midi de la France. Fidèle à ses origines, cette musique métisse, née de la rencontre entre les rythmes africains et les mélodies espagnoles, crée, à tous les niveaux, des liens entre individus provenant de plusieurs pays (Africains, Espagnols, Français, Latino-Américains). Elle incite aussi, d’un côté, à découvrir de « nouveaux mondes » à travers la participation aux festivals et aux manifestations culturelles à thème latin qui sont de plus en plus nombreux, de l’autre, à accomplir des voyages en Amérique latine et notamment à Cuba. Le rôle révélateur de ces voyages a été mis en lumière, ainsi que leur effet, une fois revenu à Toulouse, sur la construction de l’identité sexuelle des danseurs et danseuses. La fiction cinématographique Salsa , dont on a essayé de montrer la structure initiatique, a été le fil conducteur de cet article qui interroge les parcours biographiques des Français et des Françaises à travers la danse.",
+      "llm_response": {
+        "keywords": [
+          "salsa",
+          "Toulouse",
+          "identité",
+          "Danses latino-américaines",
+          "Culture latine"
+        ]
+      },
+      "reference_keywords": [
+        "Cuba",
+        "Toulouse",
+        "danse",
+        "féminin / masculin",
+        "métissages",
+        "salsa"
+      ],
+      "comparison": {
+        "matched": [
+          "salsa",
+          "toulouse"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1065,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Ce que « danser » veut dire",
+      "subtitle": "Représentations du corps et relations de genres dans les rituels de mariage à Tunis",
+      "input_text": "Ce que « danser » veut dire Représentations du corps et relations de genres dans les rituels de mariage à Tunis La danse, à Tunis, accompagne tous les événements pendant lesquels la société se donne à voir, et ce phénomène est particulièrement remarquable lors de la dernière soirée des mariages. L’analyse de cette dernière révèle que l’« événement-danse », de par sa configuration spatiale notamment, occupe une position centrale dans ce rituel du paraître. En effet, il est l’objet d’une mise en scène ritualisée du corps qui non seulement redéfinit des individus au sein de la communauté mais agit aussi comme régulateur des rapports de genres. De plus, les stratégies matrimoniales qui s’y déploient font de l’« événement-danse » un principe décisif de la construction du réseau des relations sociales.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "corps",
+          "genre",
+          "Tunis",
+          "rituel de mariage"
+        ]
+      },
+      "reference_keywords": [
+        "Maghreb",
+        "danse",
+        "relations de genres",
+        "représentations du corps",
+        "rituel"
+      ],
+      "comparison": {
+        "matched": [
+          "danse"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1075,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La danse, le corps, l’inconscient",
+      "subtitle": null,
+      "input_text": "La danse, le corps, l’inconscient La danse n’est pas un langage articulé, à la manière du langage verbal. Le corps trivial, d’où sort le corps dansé, est « quasi articulé ». Cette quasi-articulation rend possible le mouvement dansé, échappant à l’alternative « corps aux gestes absolument codés / corps au sens incarné » : la danse surarticule les corps. L’analyse et le commentaire de certains exercices de Contact-Improvisation – la technique élaborée par Steve Paxton dans les années 70 – montrent comment le geste dansé se construit à partir de mouvements microscopiques dont le toucher fait prendre conscience dans le corps de l’autre. Par ailleurs, comment la danse fait-elle communiquer les corps ? D’où le besoin d’introduire certaines notions comme « conscience du corps », ou « communication entre inconscients ». C’est à préciser leur sens que s’attache la dernière partie de l’article.",
+      "llm_response": {
+        "keywords": [
+          "danse",
+          "corps",
+          "inconscient",
+          "mouvement",
+          "contact-improvisation"
+        ]
+      },
+      "reference_keywords": [
+        "communication des corps",
+        "conscience du corps",
+        "danse postmoderne",
+        "inconscient",
+        "États-Unis"
+      ],
+      "comparison": {
+        "matched": [
+          "inconscient"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1087,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La downtown dance à New York",
+      "subtitle": "Contexte socio-économique et préoccupations esthétiques",
+      "input_text": "La downtown dance à New York Contexte socio-économique et préoccupations esthétiques La ville de New York est le centre reconnu de la chorégraphie expérimentale aux Etats-Unis aujourd’hui. Ce type de danse se pratique dans de petits lieux de spectacle situés dans le bas de Manhattan, ce qui explique qu’on s’y réfère sous le nom de « downtown dance ». Les dix années passées ont vu se produire dans ce milieu des changements institutionnels, économiques et stylistiques significatifs. D’importantes coupures budgétaires des subventions publiques destinées aux artistes ont affecté de manière disproportionnée les chorégraphes travaillant en dehors des grandes structures institutionnelles formelles. L’influence d’organismes producteurs et présentateurs de spectacles s’en est donc trouvée accrue. Parallèlement – peut-être aussi du fait de ces changements –, l’esthétique et les thèmes de la danse contemporaine à New York ont évolué vers un éclectisme stylistique et technique plus grand, ainsi que vers l’ouverture à la collectivité et un développement de modes nouveaux, plus complexes, d’exploration du thème de l’identité dans les œuvres d’art.",
+      "llm_response": {
+        "keywords": [
+          "danse contemporaine",
+          "New York",
+          "esthétique",
+          "Manhattan",
+          "subventions"
+        ]
+      },
+      "reference_keywords": [
+        "danse contemporaine",
+        "financements",
+        "États-Unis"
+      ],
+      "comparison": {
+        "matched": [
+          "danse contemporaine"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1094,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’acte blanc ou le passage impossible",
+      "subtitle": "Les paradoxes de la danse classique",
+      "input_text": "L’acte blanc ou le passage impossible Les paradoxes de la danse classique Pratique fort répandue parmi les filles dans notre société, la danse classique leur propose un modèle, celui de la « fille blanche ». A partir des livrets de trois ballets célèbres, La Sylphide , Giselle et Le Lac des cygnes , nous tenterons d’en analyser les traits caractéristiques. Le contexte social dans lequel ils ont été pensés permet d’en éclairer certains aspects. Les témoignages des fillettes, jeunes filles et danseuses montrent comment les parcours féminins s’organisent autour de ce modèle.",
+      "llm_response": {
+        "keywords": [
+          "danse classique",
+          "jeune fille",
+          "ballet",
+          "modèle féminin"
+        ]
+      },
+      "reference_keywords": [
+        "danse classique",
+        "féminité",
+        "initiation"
+      ],
+      "comparison": {
+        "matched": [
+          "danse classique"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1103,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le corps dérobé",
+      "subtitle": null,
+      "input_text": "Le corps dérobé Les chorégraphes contemporains ont pulvérisé la scène par une figuration qui permet l’errance des corps, la confrontation avec les images médiatiques, le jeu délibéré avec la pulsion sexuelle. Pouvons-nous dire que la danse fait événement dans les déplacements qu’elle offre, dans l’instabilité qu’elle propose au regard ? Le corps se dévoile jusqu’à l’extrême mais il se dérobe de toutes les façons, se situant au creux du visible. La danse d’aujourd’hui, se déployant dans un espace qui confine au non-lieu, nous fait-elle accéder aux dimensions paradoxales de la spectralité, de l’érotisme, de l’image surgissante ? Elle interroge de manière violente la contemporanéité par les failles qu’elle ouvre dans le désir de voir, par le jeu rythmé de la présence et de l’absence.",
+      "llm_response": {
+        "keywords": [
+          "corps",
+          "danse contemporaine",
+          "performance",
+          "érotisme",
+          "image médiatique"
+        ]
+      },
+      "reference_keywords": [
+        "contemporanÉité",
+        "danse",
+        "image",
+        "nudité",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1113,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Tango, gifle et caresse ",
+      "subtitle": null,
+      "input_text": "Tango, gifle et caresse  Le tango argentin éclaire les relations de l’art à la violence. La danse manifeste les potentialités que possède l’art de mettre en scène la violence (par exemple en explicitant les rapports de domination entre les sexes ou dans la pédagogie), de la réinscrire ou de la rejouer. Dans sa pratique, le tango suscite des débats sur la violence entre ses partenaires eux-mêmes.",
+      "llm_response": {
+        "keywords": [
+          "violence",
+          "danse",
+          "relations de genres",
+          "Art",
+          "Tango argentin"
+        ]
+      },
+      "reference_keywords": [
+        "Argentine",
+        "danse",
+        "rapports entre les sexes",
+        "tango",
+        "violence"
+      ],
+      "comparison": {
+        "matched": [
+          "danse",
+          "violence"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1123,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Déficitaires et glorieux",
+      "subtitle": "L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie",
+      "input_text": "Déficitaires et glorieux L’imaginaire du luxe et de l’authentique chez les salariés d’une entreprise de maroquinerie Cet article analyse la perception qu’ont du luxe les salariés d’une entreprise spécialisée dans la production d’articles haut de gamme comptant parmi les plus copiés au monde. L’angle d’approche adopté est celui des représentations que les ouvriers et les vendeuses se font de l’authentique et du faux, que ces représentations informent de leur vision du produit ou d’un regard sur leur propre pratique professionnelle. On montre en particulier comment, dans une entreprise dont l’image de marque se soutient d’une idéologie de la continuité (reproduire le produit), tout ce qui est supposé attenter à la conformité du modèle s’assimile implicitement à une modalité de la contrefaçon.",
+      "llm_response": {
+        "keywords": [
+          "luxe",
+          "authentique",
+          "contrefaçon",
+          "salariés",
+          "maroquinerie"
+        ]
+      },
+      "reference_keywords": [
+        "authentique",
+        "contrefaçon",
+        "défaut",
+        "image de marque",
+        "luxe"
+      ],
+      "comparison": {
+        "matched": [
+          "authentique",
+          "contrefacon",
+          "luxe"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1133,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Quand cela tient à un cheveu",
+      "subtitle": "Pilosité et identité chez les Turcs de Strasbourg ",
+      "input_text": "Quand cela tient à un cheveu Pilosité et identité chez les Turcs de Strasbourg  Chez les migrants turcs de Strasbourg, la moustache n’est pas uniquement un signe de virilité, elle indique aussi, par les formes qu’elle prend, divers engagements religieux et politiques. Plus généralement, les pratiques et les représentations liées à la pilosité semblent être autant de marqueurs identitaires, si bien qu’en les parcourant il est possible d’effectuer une lecture transversale de ces différentes identités turques vécues en situation d’immigration.",
+      "llm_response": {
+        "keywords": [
+          "Turcs",
+          "Strasbourg",
+          "identité",
+          "pilosité",
+          "immigration"
+        ]
+      },
+      "reference_keywords": [
+        "Strasbourg",
+        "Turcs",
+        "identité",
+        "immigration",
+        "pilosité"
+      ],
+      "comparison": {
+        "matched": [
+          "identite",
+          "immigration",
+          "pilosite",
+          "strasbourg",
+          "turcs"
+        ],
+        "matched_count": 5
+      }
+    },
+    {
+      "article_id": 1147,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La séparation, mais le lien",
+      "subtitle": null,
+      "input_text": "La séparation, mais le lien La problématique de la séparation et du lien se trouve au cœur de la question familiale. Les relations de couple autant que les rapports enfants-parents sont faits de proximité et de prises de distance, à travers lesquelles les individus se constituent et prennent, le cas échéant, leur autonomie. Quant à la question du divorce, elle oppose séparation et liens d’une façon particulièrement aiguë. D’un côté, les couples revendiquent la réversibilité des alliances dans lesquelles ils se sont engagés dès lors qu’elles ne leur donnent plus les satisfactions attendues. De l’autre, on attend d’eux qu’ils continuent de s’entendre assez bien pour assurer la circulation des enfants entre eux.",
+      "llm_response": {
+        "keywords": [
+          "divorce",
+          "autonomie",
+          "famille",
+          "parentalité",
+          "relations de couple"
+        ]
+      },
+      "reference_keywords": [
+        "famille",
+        "liens",
+        "séparation"
+      ],
+      "comparison": {
+        "matched": [
+          "famille"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1157,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Recomposer l’espace intime et familial",
+      "subtitle": null,
+      "input_text": "Recomposer l’espace intime et familial Après séparations et divorces, un nombre croissant de ménages connaissent aujourd’hui une nouvelle étape du cycle de vie familial, que l’on qualifie de recomposition familiale. Bon nombre de questions traversent l’esprit des protagonistes de ces familles complexes, concernant bien sûr le rôle et la place de chacun, les relations aux ex-conjoints et aux beaux-enfants, mais, plus concrètement encore, la question de l’espace intime et de l’espace familial. Pouvons-nous envisager de vivre ensemble et où ? Chez toi, chez moi, chez nous, dans un nouveau lieu ? Dans quels meubles ? Les tiens, les miens ? La recomposition d’un ménage complexe met donc au centre de l’histoire conjugale des arbitrages d’un type nouveau concernant la domesticité. Les questions de logement, d’espace, d’aménagement, de préservation de l’intimité, la complexité de la vie quotidienne surdéterminent en quelque sorte l’idée de refaire famille. Dans ces familles dites recomposées, il y a le couple et son espace, les deux familles dissociées, mais qui restent constituées par la circulation des enfants ; la famille composée étant le résultat de cette complexe alchimie, faite du croisement de tous ces éléments de trajectoire et de la projection sur l’avenir.",
+      "llm_response": {
+        "keywords": [
+          "divorce",
+          "espace domestique",
+          "recomposition familiale",
+          "logement",
+          "famille moderne"
+        ]
+      },
+      "reference_keywords": [
+        "espace domestique",
+        "intimité",
+        "recomposition familiale",
+        "trajectoires résidentielles"
+      ],
+      "comparison": {
+        "matched": [
+          "espace domestique",
+          "recomposition familiale"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1168,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Quitter ses parents",
+      "subtitle": "Trouver la bonne distance",
+      "input_text": "Quitter ses parents Trouver la bonne distance Comment évoluent les rencontres parents-enfants après le départ de ceux-ci de la maison familiale ? Elles prennent tout d’abord pour les jeunes le sens d’un retour. La maison des parents est encore considérée comme le chez-soi où ils souhaitent retrouver leur espace – notamment celui de leur « chambre » – ainsi que leur rôle et leur place d’enfant. Puis, progressivement, les rencontres se transforment, prenant davantage la forme d’une visite. La maison familiale est plus considérée comme un lieu de rencontre où l’on prend plaisir à voir ses parents que comme un chez-soi. Cette transformation accompagne la modification des relations intergénérationnelles de la dépendance à l’indépendance et à l’établissement de nouveaux rapports d’adulte à adulte, fondés sur le registre des relations affectives et électives. Le franchissement d’étapes introduisant à des rôles sociaux d’adulte – l’entrée dans la vie professionnelle et surtout la formation d’un couple – soutient ces réajustements et y contribue. Cette individualisation des relations intergénérationnelles ne signifie pas une rupture des liens, elle ne nie pas le maintien d’une proximité affective importante mais librement consentie.",
+      "llm_response": {
+        "keywords": [
+          "dépendance",
+          "relations intergénérationnelles",
+          "relations familiales",
+          "vie adulte"
+        ]
+      },
+      "reference_keywords": [
+        "autonomie",
+        "départ",
+        "dépendance",
+        "espace",
+        "relations intergénérationnelles"
+      ],
+      "comparison": {
+        "matched": [
+          "dependance",
+          "relations intergenerationnelles"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1180,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Dénouer les noces",
+      "subtitle": null,
+      "input_text": "Dénouer les noces En pleine modernité urbaine, au cœur des grands ensembles, l’exigence des mères d’origine algérienne concernant le mariage de leurs filles se réduit à deux critères : que ce mariage soit licite et que leurs filles choisissent un musulman. De manière très paradoxale, sous l’apparence d’un « bon mariage », accepté et permettant d’accéder au « trône de la mariée », les noces les plus conformes à la tradition sont déjà porteuses d’un projet de rupture. Celui-ci détermine même le choix du conjoint, et les manipulations qu’opèrent mères et filles – parfois séparément, parfois de concert – révèlent la « face cachée » du mariage. Le mariage en deux temps et selon deux modèles d’union (civil dans un pays et religieux dans l’autre) offre en effet la possibilité de manipuler le rite des noces. « Dénouer les noces » devient alors un parcours complexe. Reste à savoir de quel mariage on divorce dans ce contexte et les possibles conséquences sur une nouvelle alliance.",
+      "llm_response": {
+        "keywords": [
+          "mariage",
+          "tradition",
+          "femme",
+          "Algérie",
+          "modernité urbaine"
+        ]
+      },
+      "reference_keywords": [
+        "France-Algérie",
+        "famille",
+        "femme",
+        "manipulation",
+        "mariage",
+        "parenté et alliance",
+        "rite",
+        "rituels",
+        "séparation"
+      ],
+      "comparison": {
+        "matched": [
+          "femme",
+          "mariage"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1202,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La médiation redécouverte",
+      "subtitle": "La transformation du divorce en Angleterre",
+      "input_text": "La médiation redécouverte La transformation du divorce en Angleterre Cet article retrace l’émergence de la médiation en tant que nouvelle approche de la gestion des conflits familiaux ; il traite également de la manière dont les conjoints en cours de divorce ont expérimenté la médiation. Objet de nombreuses pressions, la médiation survivra-t-elle en tant que mode d’intervention autonome ou sera-t-elle incorporée dans le processus traditionnel de règlement des conflits ? Cette question reste ouverte.",
+      "llm_response": {
+        "keywords": [
+          "médiation",
+          "divorce",
+          "Angleterre",
+          "conflits familiaux",
+          "droit de la famille"
+        ]
+      },
+      "reference_keywords": [
+        "Grande-Bretagne",
+        "divorce",
+        "médiation"
+      ],
+      "comparison": {
+        "matched": [
+          "divorce",
+          "mediation"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1203,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le veuvage, une séparation inachevée",
+      "subtitle": null,
+      "input_text": "Le veuvage, une séparation inachevée Cet article se propose d’étudier l’expérience contemporaine du veuvage, à partir d’entretiens réalisés avec des veufs et des veuves ayant perdu leur conjoint après la retraite (ou peu de temps avant). Dans un premier temps, il décrit comment ces veufs et ces veuves font face à cette disparition : en s’efforçant de trouver un sens à leur situation de survivant ; en cherchant de nouvelles occupations et de nouveaux investissements ; grâce au soutien des proches. Dans un second temps, il se penche sur les mécanismes qui conduisent au repli sur soi, mais aussi sur les nouvelles relations privilégiées qui se développent parfois : plutôt avec une amie pour les veuves, avec une nouvelle conjointe pour les veufs. Enfin, il s’attache à montrer que, contrairement à l’évidence, le décès du conjoint ne marque pas la fin du lien conjugal : le travail de la mémoire amène à trouver une « bonne distance » avec le défunt qui, dans la plupart des cas, reste très présent dans la vie du survivant.",
+      "llm_response": {
+        "keywords": [
+          "veuvage",
+          "deuil",
+          "relations sociales",
+          "vieillesse"
+        ]
+      },
+      "reference_keywords": [
+        "couple",
+        "mort",
+        "objets",
+        "soutien",
+        "veuvage"
+      ],
+      "comparison": {
+        "matched": [
+          "veuvage"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1229,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Faire et défaire les « monuments »",
+      "subtitle": "Traduit de l’italien par Françoise Guicharde",
+      "input_text": "Faire et défaire les « monuments » Traduit de l’italien par Françoise Guicharde L’auteur propose une lecture ethnographique de certains textes d’histoire locale qui, au cours des quatre derniers siècles, ont décrit les « monuments » de Catalfaro, un centre urbain de l’intérieur de la Sicile du Sud-Est. Son attention porte en particulier sur les églises de S. Nicola-S.S. Salvatore et de S. Maria della Stella, édifices qui, de la moitié du xvi e siècle à aujourd’hui, ont été le siège de ces églises, et sur les écrits qui leur ont été consacrés par des savants locaux. Il montre comment sépultures, cadavres, temples grecs et autels romains, églises de rite grec et églises latines s’inscrivent dans un régime d’historicité marqué par l’emploi de stratégies rhétoriques qui permettent un jeu continu et toujours politique de construction-déconstruction des rapports entre antériorité et postériorité, entre authenticité et non-authenticité, entre histoire et mémoire. La dimension « monumentale » des églises de Catalfaro découle donc du fait qu’elles soient des lieux perturbés et perturbants, des espaces topologiques de mémoire, soumis à des manipulations constantes.",
+      "llm_response": {
+        "keywords": [
+          "histoire locale",
+          "monuments",
+          "Sicile",
+          "architecture religieuse"
+        ]
+      },
+      "reference_keywords": [
+        "histoire",
+        "identité",
+        "mémoire",
+        "patrimoine",
+        "politique"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1239,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’invention patronale d’une industrie artisanale",
+      "subtitle": "La production d’un ouvrier exemplaire à la faïencerie de Sarreguemines (1848-1913)",
+      "input_text": "L’invention patronale d’une industrie artisanale La production d’un ouvrier exemplaire à la faïencerie de Sarreguemines (1848-1913) Cet article s’intéresse aux politiques patronales mises en œuvre durant la seconde moitié du xix e siècle dans une grande entreprise paternaliste de l’est de la France : la faïencerie de Sarreguemines. Le travail de ses dirigeants est ici abordé sous un angle original, à partir d’un matériau singulier : les assiettes à décors historiés réalisées à la fabrique. Au moment même où la faïencerie se transforme en une entreprise industrielle, ses directeurs engagent un véritable travail d’invention de ce qui serait une « industrie artisanale ». Dans cette perspective, c’est la construction de la figure d’un ouvrier exemplaire, avec pour support la production même de la fabrique, qui nous retient : les patrons jouent sur le contenu des décors des assiettes qui sont réalisées par la main-d’œuvre céramiste pour lui proposer par ce canal des modèles de vie conformes à leurs aspirations.",
+      "llm_response": {
+        "keywords": [
+          "ouvrier",
+          "paternalisme",
+          "faïencerie",
+          "Sarreguemines",
+          "industrie artisanale"
+        ]
+      },
+      "reference_keywords": [
+        "artisanat",
+        "encadrement social",
+        "faïence",
+        "industrialisation",
+        "morale",
+        "paternalisme"
+      ],
+      "comparison": {
+        "matched": [
+          "paternalisme"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1256,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La domestication du tourisme",
+      "subtitle": "Le ski de fond dans le haut Jura (1900-1996) 1",
+      "input_text": "La domestication du tourisme Le ski de fond dans le haut Jura (1900-1996) 1 Depuis la fin des années 60, le massif du Jura, qui semblait voué à un déclin socio-économique, apparaît comme le support de nouveaux usages parmi lesquels une pratique emblématique du ski. Celle-ci n’est plus seulement pensée comme utilitaire ou comme strictement locale, mais construite comme une ressource économique, un facteur de développement et un élément identitaire. On peut isoler, de ce point de vue, deux périodes dans l’histoire récente du tourisme d’hiver jurassien. La première, qui voit sa naissance puis son développement, s’articule principalement autour du ski alpin et d’aménagements lourds. Durant la seconde, la pratique du ski de fond est développée. Elle s’insère dans une vision de l’aménagement touristique où l’argument aménageur se fait en termes de préservation des sites, de tourisme diffus, d’aménagement intégré.",
+      "llm_response": {
+        "keywords": [
+          "ski de fond",
+          "Haut Jura",
+          "aménagement touristique",
+          "tourisme hivernal",
+          "développement local"
+        ]
+      },
+      "reference_keywords": [
+        "Jura",
+        "aménagement externalisé",
+        "localisation",
+        "ski",
+        "tourisme"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1270,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "En « Arlésienne » ou « le voile islamique » à l’envers 1 ?",
+      "subtitle": "Espace géographique, espace social du costume en Provence",
+      "input_text": "En « Arlésienne » ou « le voile islamique » à l’envers 1 ? Espace géographique, espace social du costume en Provence Le volontarisme culturel provençal est examiné au fil d’un siècle à partir de la notion de « frontières » géoculturelles ou sociales et de l’exemple du vêtement local. L’auteur montre d’abord l’endo-ethnographie en train de construire, assez loin de la réalité dont elle est censée rendre compte, sa propre géographie du costume. Il s’arrête ensuite sur des moments où le volontarisme culturel et le domaine politique interfèrent. Une première coupe est proposée avec l’analyse de la notion de « pays d’Arles », recouvrant l’aire vestimentaire, telle qu’elle est développée dans le cadre du régime de Vichy. Une seconde est fournie par une observation de terrain au moment des élections municipales de 1995. Des mainteneurs de tradition s’interrogent sur l’accès au costume de deux jeunes beurs intégrées dans un groupe folklorique.",
+      "llm_response": {
+        "keywords": [
+          "costume",
+          "arlésienne",
+          "Provence",
+          "Vichy",
+          "identité culturelle"
+        ]
+      },
+      "reference_keywords": [
+        "arlésienne",
+        "costume",
+        "identité"
+      ],
+      "comparison": {
+        "matched": [
+          "arlesienne",
+          "costume"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1280,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Musiques et émotions",
+      "subtitle": null,
+      "input_text": "Musiques et émotions L’inchoavité de l’objet « musique » a suscité deux types d’approche : réductionnisme et surinterprétation. D’un côté, les techniques d’enquête décontextualisent les sonorités musicales des situations qui les produisent pour reconstruire un « code » cohérent censé gouverner de part en part les pratiques. De l’autre côté, les œuvres sont réduites à de simples écrans des valeurs collectives, sans causes, effets ni dynamiques propres. Langage ou miroir, « la musique » est à la fois réifiée et désincarnée. Les usages concrets et variés de sonorités organisées en deviennent inaudibles. Les travaux ici rassemblés voudraient au contraire y revenir.",
+      "llm_response": {
+        "keywords": [
+          "musique",
+          "émotions",
+          "esthétique",
+          "pratiques musicales",
+          "réception musicale"
+        ]
+      },
+      "reference_keywords": [
+        "ethnomusicologie",
+        "formes symboliques",
+        "usages de la musique",
+        "émotions"
+      ],
+      "comparison": {
+        "matched": [
+          "emotions"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1289,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "De la « machine parlante » à l’auditeur",
+      "subtitle": "Le disque et la naissance d’une nouvelle culture musicale dans les années 1920-1930",
+      "input_text": "De la « machine parlante » à l’auditeur Le disque et la naissance d’une nouvelle culture musicale dans les années 1920-1930 « Observer » les amateurs de musique qui, dans les années 1920 et 1930, élaborent l’art d’écouter le phonographe permet de saisir des ressorts de l’émotion musicale : présence d’objets techniques qui appellent choix et réglages multiples et stimulent le développement d’une écoute « aurale », situation d’écoute nouvelle et « disponibilité » accrue de la musique par lesquelles l’amateur devient acteur de ses émotions, découverte de l’évolution de celles-ci par la répétition et la constitution de « prises ». Cette étude de cas incite à reconsidérer les traditionnelles dichotomies rationnel/émotionnel, objectif/subjectif, social/individuel, ainsi que l’esthétisation trop exclusive d’une « musique en soi » : l’émotion apparaît ici comme processus dynamique dans un dispositif complexe où objets, discours et corps fonctionnent comme médiateurs.",
+      "llm_response": {
+        "keywords": [
+          "phonographe",
+          "objet technique",
+          "écoute",
+          "années",
+          "culture musicale"
+        ]
+      },
+      "reference_keywords": [
+        "musique",
+        "médiateurs",
+        "objet technique",
+        "phonographe",
+        "émotion"
+      ],
+      "comparison": {
+        "matched": [
+          "objet technique",
+          "phonographe"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1293,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Lyriques apprentissages",
+      "subtitle": "Les métamorphoses de l’émotion",
+      "input_text": "Lyriques apprentissages Les métamorphoses de l’émotion L’art lyrique n’existe que par et pour l’émotion et le patient labeur de la technique vocale qui façonne le corps du chanteur a pour finalité la transmission des émotions, c’est-à-dire leur expression. A partir de la scène privée de la leçon de chant jusqu’à la scène publique – la représentation –, il s’agira de mettre en évidence, étape après étape, du chanteur au spectateur, la construction de cette émotion lyrique. Le travail de la technique construit une voix, un corps « en-chanté » ; il permet au chanteur de mettre à distance, de maîtriser ses propres émotions tout en les utilisant, en les réintégrant à son chant. Dans la riche partition des émotions lyriques, la peur semble jouer un rôle central : toujours présente au cœur du chant, dans l’apprentissage, avant et – sous une forme différente – après la scène, elle est l’émotion fondamentale ; une matrice, en quelque sorte, de toutes les émotions.",
+      "llm_response": {
+        "keywords": [
+          "émotion",
+          "chant",
+          "art lyrique",
+          "technique vocale",
+          "performance"
+        ]
+      },
+      "reference_keywords": [
+        "apprentissage",
+        "art lyrique",
+        "technique vocale",
+        "émotion"
+      ],
+      "comparison": {
+        "matched": [
+          "art lyrique",
+          "emotion",
+          "technique vocale"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1297,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Emportés par le mix »",
+      "subtitle": "Les DJ et le travail de l’émotion",
+      "input_text": "« Emportés par le mix » Les DJ et le travail de l’émotion Figure centrale de l’univers des musiques électroniques, le dj est responsable du scénario indissociablement émotionnel et musical qui rassemble les auditeurs sur les pistes de danse. Les choix qui décident de la forme de son « mix » entraînent à examiner les règles et les modèles véhiculés par ce « monde de l’art » en formation, dans lequel la paternité des performances musicales se distribue de manière frappante, suivant un ensemble d’hypothèses communes sur la musique et ses effets. Le partage musical s’effectue néanmoins en situation sur le canevas de l’« histoire » que compose le dj à partir de morceaux de musique épars. Le jeu entre les représentations (qui fondent par exemple les intentions du dj) et le surgissement des émotions nous amène à conclure à une hétérogénéité confondante des tenants d’une expérience de la musique.",
+      "llm_response": {
+        "keywords": [
+          "émotion",
+          "DJ",
+          "musique électronique",
+          "performance musicale",
+          "piste de danse"
+        ]
+      },
+      "reference_keywords": [
+        "auteur",
+        "improvisation",
+        "musique électronique",
+        "représentations",
+        "émotions"
+      ],
+      "comparison": {
+        "matched": [
+          "musique electronique"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1300,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La voix d’Elvis…",
+      "subtitle": null,
+      "input_text": "La voix d’Elvis… Les fans d’Elvis Presley écoutent très régulièrement et fréquemment leurs disques de ce chanteur aujourd’hui disparu. Sa voix, sa musique les remplissent d’émotion, les aident à affronter un quotidien parfois difficile, les apaisent, les dynamisent, les régénèrent. Cette émotion trouve sa source dans les diverses significations que revêt la voix de Presley pour ses fans. Celle-ci est devenue, au cours de la relation particulière qui s’est établie entre eux et le chanteur, la voix d’un proche, d’un intime, objet d’un grand investissement affectif. La voix de Presley symbolise également la communauté émotionnelle à laquelle appartiennent les fans, source de chaleur et de réconfort, de ferveur et d’émotion collective. C’est une voix, enfin, qui rappelle à chacun d’eux tous les instants de bonheur trouvés dans le culte, les sacrifices réalisés, les investissements consentis et leurs récompenses : une identité individuelle et collective, une nouvelle existence perçue comme la quête enfin réalisée du bonheur.",
+      "llm_response": {
+        "keywords": [
+          "fans",
+          "musique",
+          "culte",
+          "Elvis Presley",
+          "émotion collective"
+        ]
+      },
+      "reference_keywords": [
+        "Elvis",
+        "culte",
+        "fans",
+        "musique",
+        "voix",
+        "émotion"
+      ],
+      "comparison": {
+        "matched": [
+          "culte",
+          "fans",
+          "musique"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1310,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Quand la musique de fond entre en action",
+      "subtitle": null,
+      "input_text": "Quand la musique de fond entre en action Les recherches actuelles en sociologie et psychologie sociale de la musique présentent celle-ci comme un moyen de transmettre des ordres à notre corps. En analysant trois exemples de musiques entendues dans la vie quotidienne (dans les magasins et pendant des cours de gymnastique), il est montré comment la musique est utilisée et peut être diffusée dans certains contextes pour entretenir ou modifier des sentiments, ou encore afin de nous remémorer et faire revivre des expériences émotionnelles passées. L’article suggère en conclusion que « nous faisons les choses en musique », d’une manière consciente ou inconsciente. La musique constitue un ingrédient actif dans la formation d’une action et d’une efficacité sociales et esthétiques, en temps réel et dans tout un éventail de contextes sociaux.",
+      "llm_response": {
+        "keywords": [
+          "musique de fond",
+          "contextes sociaux",
+          "sociologie de la musique",
+          "influence émotionnelle",
+          "pratiques corporelles"
+        ]
+      },
+      "reference_keywords": [
+        "Royaume-Uni",
+        "commerce",
+        "corps",
+        "gymnastique",
+        "musique de fond",
+        "émotions"
+      ],
+      "comparison": {
+        "matched": [
+          "musique de fond"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1322,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Chanter l’amour »",
+      "subtitle": "Musique, fierté et pouvoir",
+      "input_text": "« Chanter l’amour » Musique, fierté et pouvoir Les chansons populaires évoquent souvent, chez ceux qui les chantent comme parmi leurs auditeurs, un fort sentiment d’appartenance. Cet article étudie plusieurs cas (Afrique du Sud, Jamaïque, Trinité-et-Tobago, Brésil, Zimbabwe) dans lesquels l’émotion ainsi ressentie vient donner une dimension affective aux représentations sociales de la société et du système politique. Cette émotion nourrit des sentiments d’appartenance et de fierté sur lesquels sont bâties des identifications sociales et politiques. Quant au penchant amoureux, il évoque presque toujours métaphoriquement les relations sociales et politiques.",
+      "llm_response": {
+        "keywords": [
+          "politique",
+          "Jamaïque",
+          "Afrique du Sud",
+          "chansons populaires",
+          "identité sociale"
+        ]
+      },
+      "reference_keywords": [
+        "Afrique",
+        "Amérique latine",
+        "fierté",
+        "identité",
+        "politique",
+        "émotion"
+      ],
+      "comparison": {
+        "matched": [
+          "politique"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1332,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Exotiquement vôtres",
+      "subtitle": "Les inventaires de la tradition en pays dogon",
+      "input_text": "Exotiquement vôtres Les inventaires de la tradition en pays dogon En 1956, à la mort en France de l’ethnologue Marcel Griaule, des funérailles symboliques furent organisées en son honneur à Sangha, agglomération de villages du pays dogon, région de l’actuelle République du Mali. A partir de la présentation des allocutions prononcées durant cette cérémonie, l’auteur de l’article analyse les procédures discursives constitutives de la relation entre le devenir d’un mythe ethnologique et sa conservation in loco. Dans le contexte qui fait l’objet de sa réflexion, le déploiement et l’impact de cette production érudite auprès des élites nationales et régionales indiquent la présence et le poids, au sein de la société malienne, d’opérations d’inventaire d’une mémoire qui se trouve, d’une manière ou d’une autre, être suscitée et réappropriée comme ressource matérielle et symbolique. Autour de ce thème, les documents émanant d’intellectuels et des responsables maliens à la tutelle et à la valorisation de la tradition relèvent d’une économie générale de l’exotisme, illustrant la complexe modernité patrimoniale et touristique de l’animisme dogon et de son paysage culturel.",
+      "llm_response": {
+        "keywords": [
+          "dogon",
+          "tradition",
+          "Mali",
+          "ethnologie"
+        ]
+      },
+      "reference_keywords": [
+        "Afrique",
+        "animisme",
+        "culture",
+        "dogon",
+        "mythe ethnologique",
+        "mémoire",
+        "patrimoine",
+        "paysage culturel"
+      ],
+      "comparison": {
+        "matched": [
+          "dogon"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1344,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le goût du passé",
+      "subtitle": "Erudition locale et appropriation du territoire",
+      "input_text": "Le goût du passé Erudition locale et appropriation du territoire Pourquoi certaines personnes s’intéressent-elles à l’histoire du lieu où elles vivent ? A partir d’une enquête sur les sociétés d’histoire locale dans une petite ville française, cet article esquisse une analyse de la façon dont le passé et son récit sous forme d’histoire sont mobilisés comme une ressource dans les processus de construction des identités individuelles et collectives. L’érudition, caractérisée par sa dimension concrète et personnalisée, permet aussi à certains de se faire les porte-parole du passé local et d’intervenir dans la politique locale. En même temps, dans la mesure où elle croise les histoires privées des familles, l’histoire locale constitue potentiellement un terrain de conflits.",
+      "llm_response": {
+        "keywords": [
+          "histoire locale",
+          "territoire",
+          "sociétés d'histoire",
+          "politique locale",
+          "identité collective"
+        ]
+      },
+      "reference_keywords": [
+        "histoire locale",
+        "identités",
+        "sociétés savantes"
+      ],
+      "comparison": {
+        "matched": [
+          "histoire locale"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1350,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Rituels scolaires en Grèce : de l’histoire nationale aux pratiques religieuses locales",
+      "subtitle": null,
+      "input_text": "Rituels scolaires en Grèce : de l’histoire nationale aux pratiques religieuses locales Cet article analyse, à partir d’enquêtes de terrain conduites dans les îles cycladiques de Tinos et de Sifnos, la manière dont s’articulent l’histoire nationale, l’histoire sainte et l’histoire locale dans la Grèce contemporaine. Quand l’Etat grec s’est constitué, saint Basile, saint Grégoire de Nazianze et saint Jean Chrysostome ont été érigés au rang de saints patrons de l’Education nationale : ils ont été choisis parce qu’ils auraient concilié la culture de la Grèce antique avec la théologie chrétienne. Néanmoins, sur les îles de Tinos et de Sifnos, la fête scolaire des Trois Hiérarques, qui est célébrée sur tout le territoire national, a été investie d’une signification nouvelle : étant intégrée à des pratiques religieuses spécifiques de ces communautés, elle est devenue l’outil qui permet à l’identité locale de s’affirmer.",
+      "llm_response": {
+        "keywords": [
+          "Grèce",
+          "Pratiques religieuses",
+          "Identité locale",
+          "Rituels scolaires",
+          "Cyclades"
+        ]
+      },
+      "reference_keywords": [
+        "Grèce",
+        "Vierge",
+        "icône",
+        "nationalisme",
+        "éducation"
+      ],
+      "comparison": {
+        "matched": [
+          "grece"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1364,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Objet et ordre social",
+      "subtitle": "D’une canne de roseau à mesurer l’eau aux principes de fonctionnement d’une communauté rurale portugaise",
+      "input_text": "Objet et ordre social D’une canne de roseau à mesurer l’eau aux principes de fonctionnement d’une communauté rurale portugaise La lecture cognitive d’un instrument de mesure de l’eau, une canne de roseau graduée utilisée dans le nord-ouest du Portugal en période estivale d’irrigation, permet de dégager les principes et valeurs structurants d’une communauté rurale. La distribution de l’eau ne répond ni d’une logique physique d’écoulement, ni d’une logique économique de rentabilité, mais d’une logique sociale de distribution de la population sur le territoire et de principes revendiqués tels que l’ancienneté, l’authenticité, la hiérarchie, la déférence et l’équité.",
+      "llm_response": {
+        "keywords": [
+          "Portugal",
+          "ordre social",
+          "instrument de mesure",
+          "distribution de l'eau",
+          "communauté rurale"
+        ]
+      },
+      "reference_keywords": [
+        "Portugal",
+        "déférence",
+        "hiérarchie",
+        "irrigation",
+        "technique de mesure",
+        "équité"
+      ],
+      "comparison": {
+        "matched": [
+          "portugal"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1391,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Et il paraît qu’ils ne sont pas tous sourds ? »",
+      "subtitle": "Le travail comme exploit et résistance au quotidien",
+      "input_text": "« Et il paraît qu’ils ne sont pas tous sourds ? » Le travail comme exploit et résistance au quotidien Quelles représentations ont de leur travail les salariés des usines d’une entreprise de maroquinerie qui fabrique des articles de luxe et cultive une image de marque opposant implicitement qualité artisanale et production industrielle ? L’auteur examine cette question en montrant l’interprétation ou l’utilisation que les ouvriers font de cette image pour exprimer leur conception du métier. Son analyse porte sur la façon dont cette conception se manifeste au quotidien à travers des exploits et des comportements de résistance susceptibles de se lire comme autant de modes d’affirmation de soi.",
+      "llm_response": {
+        "keywords": [
+          "travail",
+          "résistance",
+          "ouvrier",
+          "maroquinerie",
+          "production industrielle"
+        ]
+      },
+      "reference_keywords": [
+        "comportements de résistance",
+        "exploits",
+        "industrie de luxe",
+        "représentations du travail"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1415,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La pause casse-croûte",
+      "subtitle": "Quand les chaînes s’arrêtent à Peugeot-Sochaux",
+      "input_text": "La pause casse-croûte Quand les chaînes s’arrêtent à Peugeot-Sochaux Les jeux qui s’effectuent à la marge de la production renvoient au cœur de celle-ci. La participation aux moments de casse-croûte et de repos sur les chaînes de montage d’une usine automobile, au cours de périodes de travail ouvrier, fait apparaître des tensions inattendues. Loin d’être de simples temps de relâchement, ces instants sont pour les ouvriers des moments de reprise d’eux-mêmes, de mise à distance de l’organisation. Mais l’encadrement ne l’entend pas ainsi. L’examen précis des espaces et de leur usage montre les dispositifs mis en place pour intégrer toujours plus étroitement et toujours plus manifestement le repos dans le fonctionnement de la production. D’où une palette de comportements d’évitement et de résistance parmi les ouvriers. Cette tension correspond aux mutations du travail lui-même : au-delà du pouvoir, l’intégration renvoie aux modalités nouvelles de la production.",
+      "llm_response": {
+        "keywords": [
+          "chaîne de montage",
+          "pause",
+          "travail ouvrier",
+          "production automobile",
+          "conditions de travail"
+        ]
+      },
+      "reference_keywords": [
+        "Peugeot-Sochaux",
+        "chaîne de montage",
+        "comportements de résistance",
+        "production",
+        "temps de repos"
+      ],
+      "comparison": {
+        "matched": [
+          "chaine de montage"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1426,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Un rayon de soleil dans l’atelier… »",
+      "subtitle": "Le quotidien du travail dans une usine nucléaire",
+      "input_text": "« Un rayon de soleil dans l’atelier… » Le quotidien du travail dans une usine nucléaire Associée à la filière du nucléaire, l’usine SFC forme un vaste complexe industriel, campé à proximité d’une petite ville de province traditionnellement vouée à la production de la chaussure. Avec des conditions d’emploi privilégiées, l’usine a stabilisé une population ouvrière destinée à une production standardisée, soumise à de rigoureux impératifs de fiabilité. Dans les ateliers, la rationalisation du travail et l’encadrement sont extrêmes. Déjouant le quotidien, les ouvriers font l’« usine buissonnière » : ils négocient continuellement avec la discipline industrielle et bricolent avec les ficelles du métier des espaces d’autonomie. Finalement, l’ordre industriel doit composer avec ces « passants-travailleurs » qui ne cessent de rêver d’ailleurs…",
+      "llm_response": {
+        "keywords": [
+          "industrie",
+          "usine nucléaire",
+          "conditions d'emploi",
+          "travail ouvrier",
+          "vie locale"
+        ]
+      },
+      "reference_keywords": [
+        "autonomie",
+        "hors-travail",
+        "identité",
+        "nucléaire",
+        "travail"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1433,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Tout ce qui ferait fuir un âne… »",
+      "subtitle": "L’amour du métier chez les électriciens du bâtiment",
+      "input_text": "« Tout ce qui ferait fuir un âne… » L’amour du métier chez les électriciens du bâtiment A partir d’une enquête de terrain menée en région parisienne et en Lorraine, l’auteur s’interroge sur les représentations du travail chez les électriciens du bâtiment. Il en ressort que l’activité professionnelle marque fortement les membres de ce corps d’état, y compris en dehors de leurs heures de travail. Cependant, la satisfaction que procure (ou non) le travail dépend moins de la nature des gestes accomplis que de considérations liées à la construction des identités collectives (sentiment d’appartenance à un corps d’état prestigieux, élite du BTP) et au sentiment de disposer ou non de la maîtrise de son temps.",
+      "llm_response": {
+        "keywords": [
+          "travail",
+          "électriciens",
+          "BTP",
+          "région parisienne",
+          "identité professionnelle"
+        ]
+      },
+      "reference_keywords": [
+        "ethnologie appliquée",
+        "métier",
+        "travail",
+        "électriciens"
+      ],
+      "comparison": {
+        "matched": [
+          "electriciens",
+          "travail"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1441,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "24 heures sur 24 à la mine. Porion et ingénieur : le travail comme art de vivre",
+      "subtitle": null,
+      "input_text": "24 heures sur 24 à la mine. Porion et ingénieur : le travail comme art de vivre Les chantiers des mines de charbon ont posé de manière particulière l’articulation des savoirs pratiques et des sciences de l’ingénieur. Pour constituer et entretenir ces deux registres de connaissance, les houillères lorraines ont imaginé un double système de recrutement, de formation, de promotion, d’avantages, inscrivant les agents de maîtrise et les cadres supérieurs dans deux modèles d’existence spécifiques. Le face-à-face de ces deux catégories de personnel est explosif, mais les tensions se dénouent partiellement par la constitution d’un tandem hiérarchique, le chef porion et l’ingénieur d’exécution, capable de partager les différents savoirs nécessaires au fonctionnement de l’exploitation minière. Cette économie politique complexe emporte les hommes dans des existences de travail lourdes d’exigences et empreintes de rigidité.",
+      "llm_response": {
+        "keywords": [
+          "travail",
+          "ingénieur",
+          "charbon",
+          "Lorraine",
+          "exploitation minière"
+        ]
+      },
+      "reference_keywords": [
+        "entreprise",
+        "formation",
+        "hiérarchie",
+        "mines",
+        "travail"
+      ],
+      "comparison": {
+        "matched": [
+          "travail"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1447,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Ceux du « chaud », ceux du « froid ». Fabriquer des outils à Sheffield",
+      "subtitle": null,
+      "input_text": "Ceux du « chaud », ceux du « froid ». Fabriquer des outils à Sheffield L’auteur montre comment, au moyen de différents narratifs du travail, les deux catégories d’ouvriers d’une fabrique d’outils négocient l’organisation de celui-ci. Il analyse notamment les diverses manières dont les ouvriers contrôlent le processus de production en traduisant le système technique en formes de connaissance inégalement distribuées dans l’atelier. Il fait l’hypothèse que ces narratifs conflictuels ont une fonction de reproduction des bénéfices du propriétaire de l’usine.",
+      "llm_response": {
+        "keywords": [
+          "production",
+          "ouvrier",
+          "travail",
+          "Sheffield",
+          "organisation industrielle"
+        ]
+      },
+      "reference_keywords": [
+        "Grande-Bretagne",
+        "distribution sociale du savoir",
+        "narratifs du travail",
+        "organisation du travail",
+        "technologie de production"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1457,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« On ne sait plus qui est le chef »",
+      "subtitle": "Travailler et diriger dans l’industrie spatiale",
+      "input_text": "« On ne sait plus qui est le chef » Travailler et diriger dans l’industrie spatiale L’organisation matricielle substitue au modèle hiérarchique traditionnel le principe d’une coopération horizontale entre différentes autorités (techniques, administratives, organisationnelles…). Interdépendantes, celles-ci sont contraintes de négocier en permanence leurs objectifs respectifs pour aboutir à un résultat (une décision, un produit…) jugé acceptable. En observant le déroulement de réunions de coordination ou de direction, on comprend comment, selon ce modèle, le conflit peut être envisagé comme principe de fonctionnement pour atteindre les objectifs de production. Cet article s’intéresse à la façon dont les acteurs se comportent dans de telles situations et interroge quel sens peut avoir pour eux cette forme de mise au travail.",
+      "llm_response": {
+        "keywords": [
+          "organisation matricielle",
+          "coopération horizontale",
+          "industrie spatiale",
+          "management",
+          "prise de décision"
+        ]
+      },
+      "reference_keywords": [
+        "cadres",
+        "comité de direction",
+        "conflit",
+        "entreprise",
+        "organisation matricielle",
+        "pouvoir"
+      ],
+      "comparison": {
+        "matched": [
+          "organisation matricielle"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1467,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Du bagne des champs aux riantes usines",
+      "subtitle": "Le travail dans une entreprise sidérurgique indienne",
+      "input_text": "Du bagne des champs aux riantes usines Le travail dans une entreprise sidérurgique indienne A un niveau ethnographique, cet article est centré sur le travail et les ouvriers d’une immense usine sidérurgique indienne du secteur public. Il présente également une rapide comparaison avec le travail agricole et le secteur industriel privé. Au niveau théorique, l’auteur propose une critique de la thèse d’E.P. Thompson, selon laquelle la production industrielle moderne exige et développe un nouveau concept du temps ainsi qu’une discipline différente de travail, soutenant que non seulement cette thèse idéalise le travail agricole à la tâche mais gomme également la nature extrêmement variée de la production industrielle. L’auteur avance aussi que, tout du moins dans le secteur public, l’emploi joue un rôle de « melting pot », créant entre les ouvriers d’importantes solidarités qui transcendent les barrières de caste, de religion et d’ethnicité régionale, tandis que les procédures de recrutement et la composition des groupes de travail dans le secteur privé tendent à reproduire de telles fidélités « primordiales ».",
+      "llm_response": {
+        "keywords": [
+          "secteur public",
+          "Inde",
+          "sidérurgie",
+          "travail ouvrier",
+          "solidarité sociale"
+        ]
+      },
+      "reference_keywords": [
+        "Inde",
+        "industrie",
+        "secteur public",
+        "solidarité",
+        "travail"
+      ],
+      "comparison": {
+        "matched": [
+          "inde",
+          "secteur public"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1476,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’anthropologie en France",
+      "subtitle": null,
+      "input_text": "L’anthropologie en France En France comme ailleurs, l’anthropologie s’est d’abord développée en tant que discipline autonome vouée à l’étude des sociétés lointaines, primitives ou « exotiques », mais, au cours des dernières décennies, son horizon s’est élargi jusqu’à inclure les sociétés plus proches de la nôtre, dans le temps et l’espace. A considérer l’abondante littérature produite durant les trente dernières années par les anthropologues français travaillant sur la France, on comprend que les façons de percevoir et d’affronter ces changements dépendent largement des spécificités des traditions nationales de la discipline. On montrera comment la position actuelle de l’anthropologie au sein du cadre institutionnel de la vie scientifique et universitaire française tout autant que les traditions intellectuelles qui ont pesé sur l’approche ethnologique de la France (en particulier les héritages de pensée sociale durkheimienne et du folklore) ont modelé la production des connaissances anthropologiques de la France – et en France – en même temps que les débats sur leur pertinence pour l’avenir de la discipline.",
+      "llm_response": {
+        "keywords": [
+          "anthropologie",
+          "société française",
+          "Ethnologie",
+          "Traditions intellectuelles",
+          "Institution universitaire"
+        ]
+      },
+      "reference_keywords": [
+        "anthropologie de l’Europe",
+        "folklore",
+        "histoire de l’anthropologie",
+        "institutions de recherche",
+        "société française"
+      ],
+      "comparison": {
+        "matched": [
+          "societe francaise"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1502,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le charme discret des entreprises",
+      "subtitle": "L’ethnologie en milieu industriel",
+      "input_text": "Le charme discret des entreprises L’ethnologie en milieu industriel En guise d’introduction, les auteurs proposent un repérage des enjeux et des perspectives qui structurent ce dossier. Tout d’abord, ils retracent la diversité des recherches ethnologiques développées en entreprise au cours des vingt dernières années. Ils exposent ensuite les questions méthodologiques et épistémologiques que soulève la démarche ethnologique dans le secteur industriel et présentent les thèmes dominants qui animent le dossier : les représentations du travail, les formes du pouvoir, les modes de perception et d’évaluation des savoirs et des savoir-faire, enfin le jeu des relations entre les espaces du travail, du non-travail et du hors-travail.",
+      "llm_response": {
+        "keywords": [
+          "pouvoir",
+          "représentations du travail",
+          "milieu industriel",
+          "espaces du travail",
+          "ethnologie"
+        ]
+      },
+      "reference_keywords": [
+        "espaces du travail",
+        "formes de pouvoir",
+        "hors-travail",
+        "milieu industriel",
+        "représentations du travail"
+      ],
+      "comparison": {
+        "matched": [
+          "espaces du travail",
+          "milieu industriel",
+          "representations du travail"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1515,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Apprentissage culturel et nature humaine",
+      "subtitle": null,
+      "input_text": "Apprentissage culturel et nature humaine Selon une conception répandue en sciences sociales, et notamment en anthropologie, l’enfant apprendrait tout ce qu’il sait des adultes et de l’environnement culturel qui est le sien à sa naissance. Les recherches menées dans le domaine de la cognition remettent en cause ce point de vue en montrant que le succès de l’apprentissage repose largement sur la contribution qu’y apporte l’enfant. D’une part, pour apprendre, il faut savoir apprendre et donc disposer de certaines capacités ; d’autre part, tout ce qui est su n’est pas nécessairement enseigné.",
+      "llm_response": {
+        "keywords": [
+          "nature humaine",
+          "anthropologie",
+          "cognition",
+          "apprentissage culturel",
+          "développement de l'enfant"
+        ]
+      },
+      "reference_keywords": [
+        "anthropologie",
+        "apprentissage",
+        "culture",
+        "enfant",
+        "esprit"
+      ],
+      "comparison": {
+        "matched": [
+          "anthropologie"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1522,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Pourquoi les anthropologues n’aiment-ils pas les enfants ?",
+      "subtitle": null,
+      "input_text": "Pourquoi les anthropologues n’aiment-ils pas les enfants ? Très peu de travaux majeurs en anthropologie s’intéressent prioritairement aux enfants. On peut s’en étonner étant donné que presque toute l’anthropologie contemporaine est fondée sur la présupposition selon laquelle la culture est acquise et non innée. Cet essai examine les raisons de cette regrettable lacune et propose des motifs, à la fois théoriques et empiriques, pour y remédier. Selon l’auteur, la réticence à donner la première place aux enfants dans la recherche résulte de la conjonction de deux erreurs : d’une part, une conception appauvrie de l’apprentissage culturel qui surestime le rôle joué par les adultes et sous-estime la contribution des enfants dans la reproduction culturelle ; d’autre part, un manque d’appréciation de l’étendue et de la force de la culture des enfants, particulièrement dans le façonnage de la culture des adultes. L’auteur souhaite mettre en évidence le fait que cette marginalisation des enfants et de l’enfance empêche de comprendre l’émergence et la continuité des formes culturelles. Deux études de cas, qui explorent les croyances des enfants nord-américains en matière de contamination sociale, serviront à illustrer ce propos.",
+      "llm_response": {
+        "keywords": [
+          "enfants",
+          "anthropologie",
+          "apprentissage",
+          "enfance"
+        ]
+      },
+      "reference_keywords": [
+        "acquisition de savoirs culturels",
+        "anthropologie de l’enfance",
+        "culture enfantine",
+        "race"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1534,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Etre enfant à Rome",
+      "subtitle": "Le dur apprentissage de la vie civique",
+      "input_text": "Etre enfant à Rome Le dur apprentissage de la vie civique L’enfance est à Rome le temps du jeu et des apprentissages. Etre sauvage et informe, caractérisé par une faiblesse tant physique que morale, l’enfant romain ne pourra accéder à l’humanité et à la culture qu’avec l’aide d’éducateurs – la nourrice, le père de famille, le maître d’école – qui vont à la fois par un façonnage du corps et du caractère et par un enseignement par l’exemple contribuer à faire de lui un homme libre et un parfait citoyen. Dans ce long apprentissage, l’écriture, la lecture et la mémorisation des grands textes jouent un rôle central.",
+      "llm_response": {
+        "keywords": [
+          "apprentissage",
+          "éducation romaine",
+          "culture romaine",
+          "enfance romaine",
+          "citoyenneté"
+        ]
+      },
+      "reference_keywords": [
+        "Rome",
+        "apprentissage",
+        "enfant",
+        "vie civique"
+      ],
+      "comparison": {
+        "matched": [
+          "apprentissage"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1540,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Langage et apprentissage des nombres en Chine et à Taïwan",
+      "subtitle": null,
+      "input_text": "Langage et apprentissage des nombres en Chine et à Taïwan Cet article décrit le développement des savoirs relatifs aux nombres en Chine et à Taïwan. Les enfants des communautés rurales y sont rapidement immergés dans une « culture numérique » comparativement complexe. Cette complexité même soulève des questions fondamentales sur les significations (extrêmement variables) attachées aux nombres – tant en Chine qu’ailleurs – et sur le processus par lequel les enfants commencent à acquérir les différents types de savoirs numériques. Le rôle joué, dans l’apprentissage numérique, par certaines caractéristiques du langage chinois fait l’objet d’une attention particulière. Dans la seconde partie de l’article, les transactions commerciales sont décrites comme un cas spécifique d’apprentissage numérique (par l’expérience précoce du marchandage). On y suggère que les usages arithmétiques des nombres sont inextricablement mêlés à leurs usages moraux et « fatidiques ».",
+      "llm_response": {
+        "keywords": [
+          "nombres",
+          "Chine",
+          "Taïwan",
+          "apprentissage numérique",
+          "langage chinois"
+        ]
+      },
+      "reference_keywords": [
+        "Chine",
+        "apprentissage",
+        "enfant",
+        "nombres"
+      ],
+      "comparison": {
+        "matched": [
+          "chine",
+          "nombres"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1548,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les dieux, les ancêtres et les enfants",
+      "subtitle": null,
+      "input_text": "Les dieux, les ancêtres et les enfants L’approche orthodoxe du développement cognitif postule que les enfants acquièrent progressivement une conception du monde de plus en plus objective. Or cette idée s’applique mal à l’étude des concepts religieux chez les enfants, car il n’existe pas de mesure évidente qui permette de déterminer ce qui est plus ou moins objectif dans le domaine religieux. Les anthropologues cognitifs se sont donné un programme différent. Ils se sont demandé si le mélange des éléments familiers et contre-intuitifs qui caractérise un grand nombre des concepts religieux les rendait plus facilement transmissibles d’une génération à l’autre. Des travaux récents dans le domaine de la psychologie cognitive ont fortement confirmé cette hypothèse. Même les enfants de 5 ans semblent réaliser que Dieu, tout en possédant certaines qualités humaines, n’en est pas moins un être extraordinaire. Pourquoi les enfants acceptent-ils de telles propositions contre-intuitives ? Aussi peu compatibles que soient ces propositions avec la réalité quotidienne telle qu’ils la perçoivent, leur acceptation permet aux enfants de donner un sens à certaines paroles ou pratiques rituelles des adultes qui les entourent. Forcés de faire un choix délicat entre la possibilité de considérer les adultes comme les victimes d’une illusion et celle de placer leur foi dans une ontologie contre-intuitive, les enfants optent typiquement pour la seconde possibilité.",
+      "llm_response": {
+        "keywords": [
+          "rituel",
+          "ancêtres",
+          "religion",
+          "enfance",
+          "cognition"
+        ]
+      },
+      "reference_keywords": [
+        "concepts religieux",
+        "développement cognitif",
+        "enfants"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1555,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Culture enfantine et règles de vie",
+      "subtitle": "Jeux et enjeux de la cour de récréation",
+      "input_text": "Culture enfantine et règles de vie Jeux et enjeux de la cour de récréation Apprendre est une nécessité pour devenir un adulte compétent. Au jour le jour, chaque enfant doit acquérir et maîtriser un savoir enfantin pour s’intégrer au groupe de ses pairs. L’observation de cours de récréation, à l’école maternelle et élémentaire, laisse apparaître une culture enfantine, ensemble de savoirs et savoir-faire, qui s’apprend au sein du groupe d’âge grâce à une complicité permettant l’initiation.Cet apprentissage de savoirs ludiques et de règles entre pairs est vécu dans une égalité de statut, loin de toute intention éducative, fournissant aux enfants l’occasion de s’approprier les enjeux sociaux et culturels propres à toute vie collective.",
+      "llm_response": {
+        "keywords": [
+          "culture enfantine",
+          "cours de récréation",
+          "jeux",
+          "école maternelle",
+          "règles sociales"
+        ]
+      },
+      "reference_keywords": [
+        "apprentissage",
+        "cours de récréation",
+        "culture enfantine",
+        "savoirs ludiques"
+      ],
+      "comparison": {
+        "matched": [
+          "cours de recreation",
+          "culture enfantine"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1562,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’acquisition du langage",
+      "subtitle": "Ce que l’enfant nous apprend sur l’homme",
+      "input_text": "L’acquisition du langage Ce que l’enfant nous apprend sur l’homme L’acquisition du langage est une étape majeure de la vie des enfants. Partout dans le monde, tout enfant apprenant à parler doit se construire, pendant la petite enfance, par lui-même et pour lui-même, ses propres connaissances de la langue afin d’être à même de communiquer. La relation entre les aspects universels de ce processus d’acquisition et les aspects spécifiques d’une langue et d’une culture données est au centre des recherches sur le langage des enfants. Tous les enfants ont accès à un flux continu de paroles comme facteur d’apprentissage d’une langue. Je décris d’abord ici les caractéristiques de ce signal continu, en portant une attention particulière aux différences transculturelles dans les discours adressés par les adultes aux enfants. Puis j’aborde la manière dont les enfants acquérant différents langages segmentent en unités significatives le flux du discours. Enfin, je m’intéresse à la relation entre les développements conceptuel et linguistique. L’acquisition du langage structure fortement l’appartenance à une communauté humaine.",
+      "llm_response": {
+        "keywords": [
+          "acquisition du langage",
+          "communication",
+          "petite enfance",
+          "développement linguistique"
+        ]
+      },
+      "reference_keywords": [
+        "acquisition du langage",
+        "développement conceptuel",
+        "morphologie",
+        "socialisation"
+      ],
+      "comparison": {
+        "matched": [
+          "acquisition du langage"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1573,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Quand les filles ne se taisent plus",
+      "subtitle": "Un aspect du changement postcolonial en Nouvelle-Calédonie",
+      "input_text": "Quand les filles ne se taisent plus Un aspect du changement postcolonial en Nouvelle-Calédonie Depuis les années 1990, l’explosion des dénonciations et le recours au droit français des femmes kanakes pour pénaliser les violences sexuelles et domestiques dont elles sont victimes apparaît en Nouvelle-Calédonie comme un indicateur d’une renégociation des rapports sociaux de sexe qui, au-delà d’une élite éduquée et urbaine, touche aussi les femmes de milieux ruraux. Les transformations induites par la revendication indépendantiste et le tournant politique des accords de Matignon permettent de comprendre le changement rapide dans le seuil des violences tolérées et la mise en cause de leur légitimation dans le droit coutumier. Que les femmes kanakes soient de plus en plus nombreuses à revendiquer la nécessité du consentement dans les relations sexuelles, à affirmer le droit des victimes de viol, à contester l’indissolubilité du mariage et à dénoncer les brutalités des conjoints, constitue un fait social qui exprime la progression d’un nouvel idéal relationnel d’égalité.",
+      "llm_response": {
+        "keywords": [
+          "Nouvelle-Calédonie",
+          "violences sexuelles",
+          "droits des femmes",
+          "féminisme",
+          "postcolonialisme"
+        ]
+      },
+      "reference_keywords": [
+        "coutume",
+        "dénonciation",
+        "femmes kanakes",
+        "tribunal",
+        "violences"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1598,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Quand la jeunesse devient une compétence",
+      "subtitle": null,
+      "input_text": "Quand la jeunesse devient une compétence Le dispositif « emploi jeune » a été mis en place pour lutter contre le chômage des jeunes qui se voient attribuer un titre ou une étiquette en apparence anodine, mais au fond source de complexité. En se penchant ici sur le domaine de la médiation sociale, il apparaît que la prédominance accordée à la jeunesse entrave en partie l’atteinte des objectifs fixés par la législation. En effet, les termes de la loi de 1997 sur les emplois jeunes incitent à la création de nouveaux métiers et à la professionnalisation de ces activités. Mais comment satisfaire à ces exigences quand il est fait appel à des compétences « naturelles » telles que l’âge ou la familiarité avec un milieu social ou ethnique dans le cadre de la pratique professionnelle ? L’examen du cas des médiateurs tente d’amener des éléments de réponse à cette question et met en lumière des facteurs qui nuisent à leur reconnaissance en tant que professionnels.",
+      "llm_response": {
+        "keywords": [
+          "emploi jeune",
+          "médiation sociale",
+          "professionnalisation",
+          "jeunesse",
+          "chômage"
+        ]
+      },
+      "reference_keywords": [
+        "catégorie d’âge",
+        "emploi jeune",
+        "médiation sociale",
+        "professionnalisation",
+        "socialisation"
+      ],
+      "comparison": {
+        "matched": [
+          "emploi jeune",
+          "mediation sociale",
+          "professionnalisation"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1599,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Solitaire et solidaire » Entretien avec Edouard Glissant",
+      "subtitle": null,
+      "input_text": "« Solitaire et solidaire » Entretien avec Edouard Glissant Dans cet entretien, le poète et écrivain martiniquais Edouard Glissant revient sur sa pratique poétique qu’il lie de manière fondamentale avec ses engagements politiques et principalement l’anticolonialisme. Dire le paysage, conter l’histoire, et écrire en présence de toutes les langues du monde sont quelques-unes des fonctions qu’assigne Glissant à la poésie. Le poète du « chaos-monde », dit-il, fait œuvre de libération et doit contribuer à changer les imaginaires.",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "Edouard Glissant",
+          "langues",
+          "Martinique",
+          "anticolonialisme"
+        ]
+      },
+      "reference_keywords": [
+        "Antilles",
+        "colonialisme",
+        "engagement politique",
+        "langage",
+        "poésie"
+      ],
+      "comparison": {
+        "matched": [
+          "poesie"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1610,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Poésie officielle, poésie partisane pendant les guerres de Religion",
+      "subtitle": null,
+      "input_text": "Poésie officielle, poésie partisane pendant les guerres de Religion Un examen des représentations du rôle de la poésie dans la sphère politique et de ses usages pendant les guerres de Religion (1562-1598) montre l’existence d’un code officiel d’écriture poétique, une écriture qui doit contribuer à la consolidation des liens sociaux et à la réunion des sujets autour du roi. Ce code est souvent transgressé par l’engagement partisan des auteurs et notamment par le recours à la critique nominale. Le conflit entre ces deux pratiques est aggravé par la reconnaissance du pouvoir mystique de la parole poétique, capable d’entrer en contact avec une surréalité, de faire redescendre l’harmonie dans la cité ou, au contraire, d’attirer la colère divine sur l’ennemi. L’auteur s’intéresse aux formes officielles de l’intervention de la poésie dans la vie politique, puis à ses moyens discursifs afin d’essayer de comprendre les raisons de l’efficacité de sa mise en service partisane et de définir la spécificité de ses usages.",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "guerres de Religion",
+          "politique",
+          "Sphère publique",
+          "XVIe siècle"
+        ]
+      },
+      "reference_keywords": [
+        "guerres de Religion",
+        "politique",
+        "poésie"
+      ],
+      "comparison": {
+        "matched": [
+          "guerres de religion",
+          "poesie",
+          "politique"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1615,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les prêtres de la langue",
+      "subtitle": "Poésie, nation et politique en Serbie",
+      "input_text": "Les prêtres de la langue Poésie, nation et politique en Serbie Les nationalistes serbes vivent mal les frontières qui séparent aujourd’hui les Etats issus de l’ex-Yougoslavie car ils rêveraient que celles-ci coïncident avec les frontières ethniques. Leur action se focalise ces dernières années sur la défense de l’unité de ce qu’ils appellent l’« espace spirituel de la nation ». Ils ont remis à l’ordre du jour la vieille conception d’une âme de la nation préservée par la langue dont la poésie est la mieux à même d’exprimer l’essence. La langue serbe est ainsi célébrée comme une « église invisible », et les poètes nationaux se considèrent comme des « prêtres de la langue ». Quant aux monuments érigés autrefois à la gloire de poètes serbes dans les Etats voisins, ils sont mis au service de la circonscription de l’« espace spirituel » serbe.",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "Serbie",
+          "nationalisme",
+          "identité nationale",
+          "langue serbe"
+        ]
+      },
+      "reference_keywords": [
+        "Culte de la langue",
+        "Herder",
+        "Serbie",
+        "espace spirituel",
+        "nationalisme",
+        "poésie"
+      ],
+      "comparison": {
+        "matched": [
+          "nationalisme",
+          "poesie",
+          "serbie"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1627,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Une politique qui vole sur les ailes de la poésie »",
+      "subtitle": "Pratiques politico-poétiques au sein de la Ligue du Nord",
+      "input_text": "« Une politique qui vole sur les ailes de la poésie » Pratiques politico-poétiques au sein de la Ligue du Nord La Ligue du Nord, parti italien bien connu pour ses positions xénophobes et ses velléités sécessionnistes, utilise pourtant la poésie pour dire et faire sa politique. En effet, l’indépendance de la Padanie, nation virtuelle à laquelle les non-léguistes dénient toute existence, est un « rêve » que la poésie peut parfaitement incarner. Mais la poésie incarne également l’idée que la Ligue se fait de la participation politique. Basée sur une appartenance forte des militants, la politique léguiste utilise la poésie pour susciter l’émotion (déclamation de poèmes lors des meetings), mais aussi pour encourager la participation (concours de poésie durant lesquels les militants clament leur adhésion léguiste en vers).",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "politique",
+          "Ligue du Nord",
+          "Italie",
+          "militantisme"
+        ]
+      },
+      "reference_keywords": [
+        "Italie",
+        "Ligue du Nord",
+        "politique",
+        "poésie",
+        "régionalisme"
+      ],
+      "comparison": {
+        "matched": [
+          "italie",
+          "ligue du nord",
+          "poesie",
+          "politique"
+        ],
+        "matched_count": 4
+      }
+    },
+    {
+      "article_id": 1635,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Poésie idéologique et espace de liberté en Roumanie",
+      "subtitle": null,
+      "input_text": "Poésie idéologique et espace de liberté en Roumanie Le cénacle itinérant Flacara, manifestation de musique et de poésie organisée à la suite d’une proposition du comité central de la Jeunesse communiste, a eu un impact énorme sur les jeunes générations durant les années 1970-1980 dans la Roumanie communiste. Nous avons tenté ici de comprendre comment fut perçue à l’époque cette manifestation, et quel fut le rôle de la poésie dans la vie des jeunes gens sous un régime autoritaire. Cette poésie promue dans le cadre du cénacle Flacara était, conformément au désir exprimé par ses organisateurs, au service de la propagande communiste. On s’aperçoit cependant qu’elle a aussi été vécue comme une « soupape de liberté » dans un contexte idéologique étouffant.",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "Roumanie",
+          "propagande",
+          "communisme",
+          "Jeunesse"
+        ]
+      },
+      "reference_keywords": [
+        "Roumanie",
+        "communisme",
+        "folklore",
+        "militantisme",
+        "nationalisme",
+        "propagande"
+      ],
+      "comparison": {
+        "matched": [
+          "communisme",
+          "propagande",
+          "roumanie"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1645,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Poésie et civisme » en Trégor",
+      "subtitle": null,
+      "input_text": "« Poésie et civisme » en Trégor Il s’agit ici de restituer et de comprendre les modalités selon lesquelles, en Trégor (Bretagne Nord), la poésie existe comme pratique et mode d’expression au sein d’une société donnée. Qu’ils soient confirmés ou amateurs, les poètes étudiés ont en commun de s’investir dans la vie politique et culturelle locale. Ressources poétiques et politiques sont ainsi conjointement utilisées à des fins tant individuelles que collectives.",
+      "llm_response": {
+        "keywords": [
+          "poésie",
+          "Bretagne",
+          "Trégor",
+          "Civisme",
+          "Pratique culturelle"
+        ]
+      },
+      "reference_keywords": [
+        "Bretagne",
+        "engagement",
+        "poésie",
+        "régionalisme",
+        "écriture"
+      ],
+      "comparison": {
+        "matched": [
+          "bretagne",
+          "poesie"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1652,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Révolutionnaire ou nationaliste ?",
+      "subtitle": "La poésie occitane après 1968",
+      "input_text": "Révolutionnaire ou nationaliste ? La poésie occitane après 1968 Que ce soit au xix e siècle, du temps de Mistral, ou par la suite au service d’autres causes, le politique n’est pas étranger à la poésie occitane. Les années qui suivent immédiatement Mai 68 constituent un temps particulièrement fort dans cette production politique en langue d’oc. Pendant quelques années s’y développe une poésie contestataire, qui peut prendre la forme d’une chanson de combat, capable de toucher un public qui dépasse largement celui de la littérature d’oc. Sont ici analysées les modalités et les thématiques de cette poésie politique qui oscille entre ferveur révolutionnaire et aspirations nationalistes.",
+      "llm_response": {
+        "keywords": [
+          "politique",
+          "nationalisme",
+          "années",
+          "poésie occitane",
+          "contestataire"
+        ]
+      },
+      "reference_keywords": [
+        "Occitanie",
+        "chant",
+        "politique",
+        "poésie",
+        "révolution"
+      ],
+      "comparison": {
+        "matched": [
+          "politique"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1660,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Qui sait danser sur cette chanson, nous lui donnerons la cadence. 1",
+      "subtitle": "Musique, poésie et politique chez les Touaregs",
+      "input_text": "Qui sait danser sur cette chanson, nous lui donnerons la cadence. 1 Musique, poésie et politique chez les Touaregs Cet article analyse un genre musical nouveau et désormais prépondérant au sein de la société touarègue, que ce soit au Mali, au Niger, en Algérie ou en Libye. A travers des textes de poésies chantées par les Tinariwen, groupe fondateur de ce genre, l’auteur étudie les différentes étapes de formation du mouvement politique et armé touareg qui sera officiellement reconnu à partir de 1990. Ce mouvement est communément désigné par l’expression « Rébellion touarègue de 1990 ». Est proposée ensuite une description des dynamiques sociales et politiques qui se sont créées autour de la performance et de la réception de ces chants. Enfin, l’auteur montre l’évolution du statut de ce genre musical entre 1978 et 1994.",
+      "llm_response": {
+        "keywords": [
+          "politique",
+          "poésie",
+          "touaregs",
+          "musique",
+          "Mali"
+        ]
+      },
+      "reference_keywords": [
+        "histoire",
+        "performance",
+        "poésie chantée",
+        "rébellion",
+        "touaregs"
+      ],
+      "comparison": {
+        "matched": [
+          "touaregs"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1670,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’esprit ensorcelé",
+      "subtitle": "Les racines cognitives de la sorcellerie",
+      "input_text": "L’esprit ensorcelé Les racines cognitives de la sorcellerie La sorcellerie peut être définie comme la croyance selon laquelle le malheur inexpliqué est dû à l’intention maléfique d’individus dotés de pouvoirs surnaturels. Si des croyances de ce type existent aux quatre coins du monde, peu de travaux ont tenté de rendre compte de cette très large diffusion, qui semble dépendre de certaines constantes de l’esprit humain. L’objectif de cet essai consiste à puiser dans le corpus de plus en plus riche des sciences cognitives afin de mettre en évidence les mécanismes psychologiques qui assurent à la sorcellerie son « succès » culturel. Les « penchants » de l’esprit qui sont discutés concernent l’appréhension du déroulement normal des événements naturels, la détection des actions intentionnelles et les mécanismes sous-tendant la régulation de la coopération. La combinaison de ces attentes spontanées explique pourquoi la sorcellerie est souvent à même de jouer un rôle d’« attracteur représentationnel ».",
+      "llm_response": {
+        "keywords": [
+          "sorcellerie",
+          "croyance",
+          "malheur",
+          "psychologie",
+          "cognition"
+        ]
+      },
+      "reference_keywords": [
+        "croyance",
+        "malheur",
+        "sciences cognitives",
+        "sorcellerie"
+      ],
+      "comparison": {
+        "matched": [
+          "croyance",
+          "malheur",
+          "sorcellerie"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1681,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Urbanisme et quartier",
+      "subtitle": "Ce que nous apprend Paris Rive gauche",
+      "input_text": "Urbanisme et quartier Ce que nous apprend Paris Rive gauche Une enquête menée dans le nouveau quartier de Paris Rive gauche auprès de producteurs de la ville et d’habitants permet de mieux cerner les ambiguïtés dans l’usage de la notion de quartier. Pour tous, celle-ci renvoie à l’habitat, à la convivialité, à l’animation et à l’idée d’un espace maîtrisé par ceux qui l’occupent. Mais les producteurs y voient le cadre dans lequel se développe un ordre social correspondant à une collectivité réelle, alors que les usagers le considèrent plutôt comme une offre : ils ne veulent pas former un groupe local, mais trouver à proximité la facilité d’usage, la familiarité et la maîtrise. Leur perception est marquée par le goût du spectacle de la ville et de la diversité des ambiances, quitte à appauvrir le sens de la ville. Alors que des processus de coproduction de celle-ci, impliquant une forte intercompréhension des acteurs, se développent, de telles différences d’interprétations peuvent devenir dangereuses.",
+      "llm_response": {
+        "keywords": [
+          "quartier",
+          "Paris",
+          "Urbanisme",
+          "Habitation",
+          "Sociabilité"
+        ]
+      },
+      "reference_keywords": [
+        "ambiance",
+        "aménagement urbain",
+        "maîtrise",
+        "proximité",
+        "quartier"
+      ],
+      "comparison": {
+        "matched": [
+          "quartier"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1694,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le territoire urbain",
+      "subtitle": "Divisions et spatialisations",
+      "input_text": "Le territoire urbain Divisions et spatialisations Il s’agit ici de comprendre la manière dont les citadins d’une grande ville (spécifiquement les habitants du XIII e arrondissement de Paris) divisent l’espace urbain et selon quel régime classificatoire. Quels critères retiennent leur attention, quels éléments font sens ? De quelles ressources disposent-ils pour ce faire ? Parmi les entités qu’ils distinguent, certaines ont une origine administrative ou historique, d’autres sont construites à partir de leur connaissance du terrain. L’arrondissement apparaît comme l’entité d’inclusion principale pour une majorité d’habitants, tandis que le quartier, plus apprécié pour ses potentialités que par ce qui s’y passe réellement, s’apparente à une réalité virtuelle.",
+      "llm_response": {
+        "keywords": [
+          "Paris",
+          "quartier",
+          "territoire urbain",
+          "arrondissement",
+          "spatialisation"
+        ]
+      },
+      "reference_keywords": [
+        "Paris XIIIe",
+        "espace et société",
+        "quartier",
+        "régime de division",
+        "territoire urbain"
+      ],
+      "comparison": {
+        "matched": [
+          "quartier",
+          "territoire urbain"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1703,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’autisme : une forme extrême du cerveau masculin ?",
+      "subtitle": null,
+      "input_text": "L’autisme : une forme extrême du cerveau masculin ? Les capacités verbales et spatiales sont les domaines clés du fonctionnement cérébral à travers lesquels ont été jusqu’ici étudiées les différences entre sexes. Dans cet article, j’avance l’hypothèse que deux dimensions négligées dans la compréhension de ces différences entre les sexes sont l’« empathisation » et la « systémisation ». Le cerveau masculin y est défini, de manière psychométrique, comme celui des individus chez lesquels la systémisation est, de manière significative, meilleure que l’empathisation. Tandis que le cerveau féminin est défini par le profil cognitif opposé. En se basant sur ces définitions, l’autisme peut être considéré comme une forme extrême du profil masculin normal. De plus en plus de données issues des recherches en psychologie confortent la théorie de l’autisme comme forme extrême du cerveau masculin.",
+      "llm_response": {
+        "keywords": [
+          "autisme",
+          "psychologie",
+          "différences sexuelles",
+          "cognition",
+          "neurodiversité"
+        ]
+      },
+      "reference_keywords": [
+        "autisme",
+        "cerveau féminin",
+        "cerveau masculin",
+        "empathisation",
+        "systémisation"
+      ],
+      "comparison": {
+        "matched": [
+          "autisme"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1714,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Nouveaux pères » et « dernières épouses ».",
+      "subtitle": "Les formes de la parenté en France à travers le droit de la famille (1999-2003)",
+      "input_text": "« Nouveaux pères » et « dernières épouses ». Les formes de la parenté en France à travers le droit de la famille (1999-2003) Cet article propose une analyse ethnologique des formes de la parenté en France à travers l’évolution du droit de la famille, du Code Napoléon aux derniers grands chantiers législatifs qui ont marqué la fin du xx e siècle. Les différentes lois promulguées entre 1999 et 2002 (le pacte civil de solidarité, la réforme de la prestation compensatoire, les droits du conjoint survivant et des enfants adultérins, l’accès aux origines des personnes adoptées et pupilles de l’Etat, l’autorité parentale, le nom de famille) ainsi que le projet de réforme de la loi de 1975 relative au divorce participent de la distanciation croissante de l’alliance et de la filiation qui suivent dorénavant deux chemins bien distincts alors que la famille traditionnelle les juxtaposait avec force. Le principe de l’égalité (des sexes, des couples, des époux, des mariages successifs, des enfants, des générations), que compense parfois celui de la liberté, sous-tend l’ensemble du processus. L’amour est réhabilité parmi les motifs honnêtes d’alliance et de filiation.",
+      "llm_response": {
+        "keywords": [
+          "filiation",
+          "parenté",
+          "France",
+          "Droit de la famille",
+          "Législation"
+        ]
+      },
+      "reference_keywords": [
+        "alliance",
+        "droit",
+        "famille",
+        "filiation",
+        "occident",
+        "parenté"
+      ],
+      "comparison": {
+        "matched": [
+          "filiation",
+          "parente"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1724,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Etre une veuve dans la Russie traditionnelle",
+      "subtitle": null,
+      "input_text": "Etre une veuve dans la Russie traditionnelle Des veuves célèbres (Olga, princesse de Kiev, Marfa la bourgmestre, Catherine II…) ont illustré l’histoire de la Russie. Qu’en est-il d’une façon générale de la situation de la veuve dans ce pays ? Toutes lacunaires qu’elles soient, les sources permettent cependant d’établir qu’en Russie les veuves ne sont pas sous tutelle, mais exercent au contraire la tutelle sur leurs enfants, qu’elles gèrent les biens du mari et même en héritent dans certaines conditions, peuvent parfois devenir chef de famille et le rester. Dans les familles nobles ou régnantes, l’accès aux plus hautes responsabilités leur est ouvert. Cette analyse infirme le terme de « patriarcat » employé pour la vie traditionnelle russe, si ce terme implique que la domination de l’homme sur la femme est un héritage exclusivement masculin.",
+      "llm_response": {
+        "keywords": [
+          "Russie",
+          "famille",
+          "veuves",
+          "femme",
+          "noblesse"
+        ]
+      },
+      "reference_keywords": [
+        "Russie",
+        "aristocratie",
+        "droit",
+        "paysannerie",
+        "représentations",
+        "veuves"
+      ],
+      "comparison": {
+        "matched": [
+          "russie",
+          "veuves"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1735,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "L’égalité : une vaine quête ?",
+      "subtitle": "Hommes, femmes et congé parental en Suède",
+      "input_text": "L’égalité : une vaine quête ? Hommes, femmes et congé parental en Suède La mise en place d’une assurance parentale en Suède en 1974, comportant un congé parental de longue durée, répondait à une volonté politique de réajuster le partage des responsabilités familiales. Telle que cette assurance parentale est formulée, pères et mères sont considérés comme égaux dans la parentalité, voire interchangeables. Depuis les années 70, de nombreuses campagnes de sensibilisation cherchent à inciter les pères à prendre un congé parental, et l’idée que ce congé doit être partagé entre les deux parents fait l’objet d’un réel consensus dans l’opinion publique. Or, les statistiques officielles montrent que la participation des pères reste encore secondaire dans ce domaine, les mères étant plus nombreuses à être en congé parental mais aussi sur des périodes plus longues que les pères. Une enquête à la fois quantitative et qualitative sur l’usage du congé parental a mis en évidence que la façon d’utiliser le congé diffère également selon le sexe du parent, ainsi que les objectifs recherchés.",
+      "llm_response": {
+        "keywords": [
+          "congé parental",
+          "Suède",
+          "parentalité",
+          "politique familiale",
+          "égalité hommes femmes"
+        ]
+      },
+      "reference_keywords": [
+        "Suède",
+        "assurance parentale",
+        "congé parental",
+        "genre",
+        "parentalité",
+        "égalité des sexes"
+      ],
+      "comparison": {
+        "matched": [
+          "conge parental",
+          "parentalite",
+          "suede"
+        ],
+        "matched_count": 3
+      }
+    },
+    {
+      "article_id": 1748,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "D’un genre à l’autre.",
+      "subtitle": "Identité refusée, identité abandonnée",
+      "input_text": "D’un genre à l’autre. Identité refusée, identité abandonnée Harold Garfinkel a mis en évidence le processus par lequel un individu apprend à « passer » en s’employant à maintenir le sens de la réalité de ce qu’il se dit être. Pour maintenir le sens de ce qu’ils sont pour eux-mêmes et pour autrui, les transsexuels et les transgenres ne font pas qu’intervenir sur l’image de leur apparence physique, ils élaborent aussi a posteriori un récit de vie subjectif dont la narration permet l’enracinement de la « nouvelle » identité de genre. Les degrés d’intervention sur l’apparence en public ou en privé et les spécificités de la narration de l’histoire personnelle sont en partie contingents, mais ils sont aussi fonction d’un ordre social inscrit dans les institutions – institutions qui façonnent les individus – auxquelles les transsexuels et les transgenres sont confrontés. Les tensions entre les attentes individuelles et les exigences des institutions médicales et juridiques ont contribué à la formation de l’ébauche d’une identité collective transgenre.",
+      "llm_response": {
+        "keywords": [
+          "genre",
+          "transgenre",
+          "identité de genre",
+          "institutions médicales",
+          "narrations subjectives"
+        ]
+      },
+      "reference_keywords": [
+        "corps",
+        "genre",
+        "identité",
+        "narration",
+        "transgenre",
+        "transsexuel"
+      ],
+      "comparison": {
+        "matched": [
+          "genre",
+          "transgenre"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1756,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Constituer des hommes et des femmes : la procédure de transsexualisation",
+      "subtitle": null,
+      "input_text": "Constituer des hommes et des femmes : la procédure de transsexualisation A travers une analyse du programme de transsexualisation, entendu comme procédure de fabrication d’un homme d’origine femelle ou inversement d’une femme d’origine mâle, il s’agit de comprendre comment un programme médicalisé se montre capable de fournir les ingrédients nécessaires à la fabrication et à la stabilité d’un être sexué. Sont examinés notamment les effets et les enjeux de trois étapes importantes du programme transsexuel (les consultations psychiatrique et endocrinologique puis le traitement hormono-chirurgical) au regard de la définition sexuée des corps opérés.",
+      "llm_response": {
+        "keywords": [
+          "corps",
+          "genre",
+          "identité sexuelle",
+          "transsexualisation",
+          "médecine"
+        ]
+      },
+      "reference_keywords": [
+        "consultation psychiatrique",
+        "hormonothérapie",
+        "identité sexuelle",
+        "traitement chirurgical",
+        "transsexualité"
+      ],
+      "comparison": {
+        "matched": [
+          "identite sexuelle"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1767,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le déploiement du genre",
+      "subtitle": null,
+      "input_text": "Le déploiement du genre En transposant le concept éthologique de paradeà l’analyse des situations sociales, Goffman étudie ici l’utilisation par les hommes et les femmes des ressources de représentations disponibles au sein des parades. Dans ces moments stratégiques, ils donnent à voir une version d’eux-mêmes et de leurs relations. Les programmes de présentation du genre exprimés à travers l’utilisation de séquences de parade ne renvoient pas directement à la structure sociale ni même aux relations générales entre les sexes. Néanmoins, les parades, qui sont transmises d’une génération à la suivante, font partie d’un système de croyance que l’on peut appeler la doctrine de l’expression naturelle. Selon cette doctrine culturellement datée, les contenus des parades répartis entre les femmes et les hommes sont interprétés comme des propriétés d’une « nature essentielle » masculine et féminine. Cette doctrine est si bien intégrée dans la culture qu’elle justifie l’ordonnancement dissymétrique implicite entre les sexes et qu’elle empêche toute remise en question de celui-ci.",
+      "llm_response": {
+        "keywords": [
+          "parade",
+          "genre",
+          "sexe",
+          "représentation sociale"
+        ]
+      },
+      "reference_keywords": [
+        "cérémonie",
+        "genre",
+        "parade",
+        "représentation",
+        "rituel",
+        "situation sociale"
+      ],
+      "comparison": {
+        "matched": [
+          "genre",
+          "parade"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1776,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Obstacle aux recherches sur les camps de la mort.",
+      "subtitle": "Une pensée scientifique prise entre l’insignifiance et l’offense",
+      "input_text": "Obstacle aux recherches sur les camps de la mort. Une pensée scientifique prise entre l’insignifiance et l’offense Les violences perpétrées dans les camps de la mort nazis peuvent-elles être pensées par des scientifiques ? Si la question des génocides et des camps est abondamment traitée dans des ouvrages philosophiques ou littéraires, si l’histoire du processus politico-administratif de l’extermination des Juifs est à ce jour réalisée, en revanche, l’approche ethnographique des bourreaux piétine pour plusieurs raisons : la forte présence des acteurs qui font primer la protection juridique des événements, le devoir de mémoire, la pudeur autour de la restitution des faits ; des essayistes qui écrivent beaucoup pour dire que seuls les témoins peuvent témoigner ; les chercheurs eux-mêmes qui ont du mal à mettre des mots sur les maux les plus atroces. Décrire les comportements des bourreaux permet pourtant de mieux comprendre l’« homme » à partir de la déshumanisation.",
+      "llm_response": {
+        "keywords": [
+          "bourreaux",
+          "génocide",
+          "camps de la mort",
+          "déshumanisation"
+        ]
+      },
+      "reference_keywords": [
+        "amicales",
+        "méthodologie",
+        "nazisme",
+        "témoignages",
+        "victimes",
+        "violences concentrationnaires"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1791,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La difficile politisation du patrimoine ethnologique",
+      "subtitle": null,
+      "input_text": "La difficile politisation du patrimoine ethnologique Extension récente du domaine patrimonial, le patrimoine ethnologique a bénéficié, au début des années 1980, d’une institution au sein de l’appareil patrimonial d’Etat. A partir de l’expérience professionnelle de son auteur, cet article propose une réflexion sur la fortune de cette rencontre entre science et administration et sur la spécificité de l’action publique en faveur d’une catégorie patrimoniale caractérisée par l’immatérialité de ses objets. Cette spécificité a pu placer ses agents en capacité de sortir des procédures classiques de la patrimonialisation et d’opérer un « tournant réflexif » consacrant une démarche de recherche-action fondée sur un double renversement de perspective : faire du patrimoine ethnologique, voire de tout patrimoine, la matière d’une ethnologie de l’activité patrimoniale ; déplacer la position d’expertise au cœur de la scène patrimoniale de manière à transformer l’expertise documentaire de l’ethnologue en expertise participative.",
+      "llm_response": {
+        "keywords": [
+          "patrimoine ethnologique",
+          "expertise",
+          "immatérialité",
+          "politisation",
+          "action publique"
+        ]
+      },
+      "reference_keywords": [
+        "expertise",
+        "immatérialité",
+        "objet de musée",
+        "patrimoine",
+        "patrimoine ethnologique",
+        "politisation"
+      ],
+      "comparison": {
+        "matched": [
+          "expertise",
+          "immaterialite",
+          "patrimoine ethnologique",
+          "politisation"
+        ],
+        "matched_count": 4
+      }
+    },
+    {
+      "article_id": 1803,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Ethnographier la peur",
+      "subtitle": null,
+      "input_text": "Ethnographier la peur",
+      "llm_response": {
+        "keywords": [
+          "peur",
+          "émotions",
+          "ethnographie",
+          "sociologie"
+        ]
+      },
+      "reference_keywords": [],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1804,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Techniques de la menace",
+      "subtitle": null,
+      "input_text": "Techniques de la menace L’article porte sur une description de l’impossibilité, pour les futures victimes d’une petite ville de Bosnie-Herzégo­vine, quelques jours avant l’entrée des troupes miliciennes dans leur ville, en avril 1992, d’envisager ou de lire les signes d’une menace les concernant sur le lieu même de leur habitation, leur ville, celle qu’ils partagent avec leurs (futurs) boureaux. Il se centre sur deux types de sources, ici artificiellement rapprochées : les récits des femmes d’une association de victimes qui décrivent leur quasi-impossibi­lité à « voir » ce qui va arriver (nos voisins vont nous tuer), leur « surprise » devant ce qui arriva, et, d’autre part, les récits faits devant la cour du TPIY par les exécuteurs des entreprises nationalistes qui préparaient de longue date ­l’attaque précise des villes et villages.",
+      "llm_response": {
+        "keywords": [
+          "menace",
+          "victimes",
+          "Bosnie-Herzégovine",
+          "TPIY",
+          "milices"
+        ]
+      },
+      "reference_keywords": [
+        "Bosnie-Herzégovine",
+        "guerre",
+        "menaces",
+        "épuration ethnique"
+      ],
+      "comparison": {
+        "matched": [
+          "bosnie-herzegovine"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1814,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Des mots pour faire peur",
+      "subtitle": "Des lettres de menace à Paris en 1892",
+      "input_text": "Des mots pour faire peur Des lettres de menace à Paris en 1892 Au cours du printemps 1892, au moment où explosent plusieurs bombes anarchistes dans Paris, se développe une « épidémie » de lettres de menace au sein de la population. Evénements silencieux, ces envois de plusieurs centaines de missives anonymes s’inscrivent dans un climat d’effroi largement nourri par la presse. Ces lettres « pour faire peur » sont l’occasion du dévoilement de tout un ressentiment social, d’un tissu de conflits professionnels, familiaux et individuels. Ils témoignent surtout de pratiques qui mettent à mal l’ordre graphique que la société du xix e siècle s’était employée à établir.",
+      "llm_response": {
+        "keywords": [
+          "Paris",
+          "menaces",
+          "anarchisme",
+          "ressentiment social",
+          "fin XIXe siècle"
+        ]
+      },
+      "reference_keywords": [
+        "Paris",
+        "anarchisme",
+        "anonymat",
+        "menace",
+        "police",
+        "presse",
+        "écriture"
+      ],
+      "comparison": {
+        "matched": [
+          "anarchisme",
+          "paris"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1827,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Peur, méfiance et défi face à la machine",
+      "subtitle": null,
+      "input_text": "Peur, méfiance et défi face à la machine Comment peut-on travailler à proximité (voire sur) des machines dont on reconnaît l’extrême dangerosité sans éprouver de peur apparente ? En plongeant au cœur de l’entreprise, on découvre comment les ouvriers manipulent, au sens premier du terme, cette émotion. La « peur », affirmée ostensiblement, et même brandie, en réalité non éprouvée, est un instrument de résistance à l’autorité, un moyen de signifier une opposition. A l’inverse, la « peur » qu’on pourrait ressentir, en situation de travail, face à une machine dangereuse, est, elle, bannie et comme remplacée par un éventail d’émotions, depuis la méfiance jusqu’à l’imprudence, dont il convient idéalement de faire l’expérience afin de découvrir la juste position à maintenir à l’égard de la machine. C’est au fond le parcours qui transforme le « nouveau » en « ouvrier » qui se dessine ainsi. On comprend alors que ces sentiments et ces attitudes, prescrits ou proscrits, relèvent plus du discours tenu par le groupe des pairs et projeté sur l’impétrant que de l’attitude réelle de ce dernier.",
+      "llm_response": {
+        "keywords": [
+          "peur",
+          "travail",
+          "ouvrier",
+          "résistance",
+          "machine"
+        ]
+      },
+      "reference_keywords": [
+        "danger",
+        "formation",
+        "imprudence",
+        "méfiance",
+        "ouvrier",
+        "émotions"
+      ],
+      "comparison": {
+        "matched": [
+          "ouvrier"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1836,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "En aparté avec les morts…",
+      "subtitle": "Peur, larmes et rire au travail : les métiers du funéraire",
+      "input_text": "En aparté avec les morts… Peur, larmes et rire au travail : les métiers du funéraire Garçons d’amphithéâtre, croque-morts en tout genre, embaumeurs modernes (thanatopracteurs), ils forment la trame professionnelle de la longue chaîne de production des services au défunt. Pour ces multiples métiers qui peuplent l’espace séparant les vivants et les morts, la vie de travail ne saurait composer avec la fragilité. Leur place dans l’arène des émotions autour du défunt s’énonce comme celle de professionnels accoutumés à la mort et aux débordements affectifs qu’elle suscite. Derrière cette rigueur professionnelle qui semble affranchie de tout engagement de soi dans l’activité, on découvre pourtant au fil de l’observation les manifestations à peine visibles de l’embarras, du choc, de la peur, et des jeux rituels composant avec l’assaut des émotions. Face à la peur, les compagnons des morts ont ainsi inventé leur propre genre professionnel, dans une partition où se conjuguent le déni et la ruse, l’honneur viril et la maîtrise professionnelle, la réponse communautaire et l’échappée dans le rire.",
+      "llm_response": {
+        "keywords": [
+          "émotions",
+          "travail",
+          "rituels",
+          "deuil",
+          "métiers funéraires"
+        ]
+      },
+      "reference_keywords": [
+        "corps",
+        "funéraire",
+        "mort",
+        "métier",
+        "peur",
+        "travail",
+        "émotion"
+      ],
+      "comparison": {
+        "matched": [
+          "travail"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1843,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Voleurs de foies, voleurs de cœurs",
+      "subtitle": "Européens et Malgaches occidentalisés vus pas les Betsileos (Madagascar)",
+      "input_text": "Voleurs de foies, voleurs de cœurs Européens et Malgaches occidentalisés vus pas les Betsileos (Madagascar) Les Betsileos du nord des hauts plateaux de Madagascar sont des riziculteurs qui, pour la plupart, ont fait des études poussées les ayant souvent amenés à obtenir des emplois salariés. Ils racontent des histoires effrayantes de voleurs d'organes humains (notamment de foies et de cœurs d'enfants). Ces voleurs sont toujours des Européens ou des Malgaches éduqués. Cet article est centré sur les peurs dont les histoires betsileos sont l'incarnation. On trouve des histoires semblables un peu partout dans le monde. Toutefois, à la différence de la plupart des analyses de ce phénomène global, cet article avance l'hypothèse que ces histoires ne reflètent pas des préoccupations liées à un assujettissement (post-)colonial dû à la colonisation et à l'exploitation des corps mais à la peur du pouvoir et de la richesse acquis via l'éducation et la colonisation des esprits.",
+      "llm_response": {
+        "keywords": [
+          "Madagascar",
+          "colonialisme",
+          "immigration",
+          "Betsileos",
+          "organes humains"
+        ]
+      },
+      "reference_keywords": [
+        "Madagascar",
+        "colonisation",
+        "peur",
+        "rumeur",
+        "éducation"
+      ],
+      "comparison": {
+        "matched": [
+          "madagascar"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1852,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "La peur au ventre ?",
+      "subtitle": "Le risque et le poison",
+      "input_text": "La peur au ventre ? Le risque et le poison Les réactions des « consommateurs » aux récentes alertes sanitaires sont généralement désignées comme relevant de la peur, ce qui ouvre la possibilité de les disqualifier comme largement « irrationnelles ». Mais la logique de l’argumentaire n’est pas celle des mangeurs, dont le comportement se comprend mieux à partir de l’exigence bien connue de « savoir ce qu’on mange », laquelle a pour revers l’évitement de toute nourriture suspecte, dont l’archétype est le poison. La crise dite « de la vache folle » illustre exemplairement ce que les ainsi nommées « peurs alimentaires », qui relèvent plutôt de la méfiance, comportent de permanences structurelles, dont la production industrielle des aliments amplifie les effets, mais qu’elle ne crée pas ni ne modifie essentiellement.",
+      "llm_response": {
+        "keywords": [
+          "poison",
+          "consommation",
+          "peur alimentaire",
+          "risque sanitaire",
+          "alerte sanitaire"
+        ]
+      },
+      "reference_keywords": [
+        "alimentation",
+        "corps",
+        "danger/risque",
+        "méfiance/confiance",
+        "peur",
+        "poison"
+      ],
+      "comparison": {
+        "matched": [
+          "poison"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1864,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Violence de la relation ethnographique.",
+      "subtitle": "L’exemple haïtien",
+      "input_text": "Violence de la relation ethnographique. L’exemple haïtien Actualité politique et entreprise scientifique ne font pas toujours bon ménage. Comment par exemple, en Haïti, développer et conserver les relations cordiales que nécessite a priori le projet ethnographique ? Devant des ambiguïtés qui restent peut-être un des seuls moyens de repli de supposés « Bons Sauvages » face aux incursions de notre désir de tout connaître et de tout contrôler, ne faut-il pas plutôt tenter d’adapter « notre » outillage méthodologique et théorique à ces situations nouvelles et envisager les difficultés du dialogue entre chercheurs du Nord et sondés du Sud comme une réponse en soi à nos interrogations sur les liens qui unissent la culture et la société ?",
+      "llm_response": {
+        "keywords": [
+          "Haïti",
+          "méthodologie",
+          "ethnographie",
+          "relation chercheur"
+        ]
+      },
+      "reference_keywords": [
+        "Haïti",
+        "Nord/Sud",
+        "difficulté de la relation ethnographique",
+        "entreprise scientifique",
+        "sous-développement",
+        "violence dans la civilisation"
+      ],
+      "comparison": {
+        "matched": [
+          "haiti"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1877,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Le théâtre des passions politiques",
+      "subtitle": null,
+      "input_text": "Le théâtre des passions politiques Au Liban, les passions politiques se manifestent par une mise en scène des liens de domination, de clientèle, de compétition, l’exercice du pouvoir n’étant qu’un aspect exacerbé des rapports entre violence verbale et violence physique qui sont inscrites dans toutes les strates de la société. Différents personnages sont présentés à travers leurs performances : le jeune tueur, le beau parleur, le « leader des jeunes », le chef de famille et le seigneur qui est tenté de défier le ciel. Les trois premiers cherchent à s’imposer par leur action et/ou leur maîtrise de la parole en n’ayant qu’une influence limitée sur leurs agnats alors que les deux derniers agissent violemment en s’appuyant sur les relations de dépendance et en manifestant leur volonté de pouvoir. Par sa parole, l’opinion tempère ou exacerbe les tensions politiques, mais elle n’offre aucun moyen de légitimer ou de contrôler les échanges de violence et les affrontements qui ont dérapé et provoqué les massacres de la guerre civile.",
+      "llm_response": {
+        "keywords": [
+          "violence",
+          "pouvoir",
+          "Liban",
+          "guerre civile",
+          "théâtre politique"
+        ]
+      },
+      "reference_keywords": [
+        "Liban",
+        "honneur",
+        "narration comme action politique",
+        "pouvoir",
+        "violence verbale"
+      ],
+      "comparison": {
+        "matched": [
+          "liban",
+          "pouvoir"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1888,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Les sciences sociales face à l’événement",
+      "subtitle": null,
+      "input_text": "Les sciences sociales face à l’événement Les sciences sociales ne font face à l’événement qu’avec hésitation : elles préfèrent les structures, et réduisent l’événement à ses contextes sociaux et à ses constructions médiatiques. En réaction, l’histoire du temps présent tente d’isoler le présent pour exacerber la présence de l’événement. Ce numéro veut montrer comment nos disciplines peuvent, avec Deleuze, considérer l’événement comme ligne de partage, ou rupture d’intelligibilité. Sans renoncer à l’étude des contextes et des constructions, elles renouent avec l’expérience des acteurs sociaux, faisant place au rôle des individus et à la réalité de l’action. Toutefois, leur approche diffère de la manière dont les acteurs créent des récits pour rendre compte de cette fracture du sens : sociologues, anthropologues et historiens confrontent les récits, sans confondre l’événement avec une origine. La signification de l’événement gagne ainsi à être appréhendée par la construction de séries pertinentes, comme le montre l’exemple du 11 septembre 2001.",
+      "llm_response": {
+        "keywords": [
+          "événement",
+          "sciences sociales",
+          "médiatisation",
+          "acteurs sociaux",
+          "histoire contemporaine"
+        ]
+      },
+      "reference_keywords": [
+        "médias et sciences sociales",
+        "présent et ligne de partage",
+        "ruptures d’intelligibilité",
+        "récit et série"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1900,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Evènements sexuels D’une « affaire » l’autre, Clarence Thomas et Monica Lewinsky",
+      "subtitle": null,
+      "input_text": "Evènements sexuels D’une « affaire » l’autre, Clarence Thomas et Monica Lewinsky L’événement marque une rupture des conditions sociales d’intelligibilité : certaines choses perdent leur signification, d’autres acquièrent un sens nouveau. Et les affaires Thomas et Lewinsky peuvent être analysées comme des événements, non seulement en raison de leur impact dans (et sur) les médias dans le présent, mais plus fondamentalement parce qu’elles modifient les représentations de manière plus durable : elles donnent forme à des langages culturels. Loin d’être des instants isolés, elles appartiennent à des séries – tandis que la première inaugure une série sexuelle en 1991, la seconde la clôt en 1998. Pendant cette période, les règles du genre et de la sexualité ont été redéfinies, en particulier en référence au modèle, légal et culturel, du harcèlement sexuel. Les scandales doivent ainsi être replacés dans les séries où ils s’inscrivent (sexuelles, raciales, ou les deux). Ils peuvent aussi paraître perdre leur pertinence si de nouveaux événements, et de nouvelles séries, viennent occuper le devant de la scène, et les supplantent.",
+      "llm_response": {
+        "keywords": [
+          "harcèlement sexuel",
+          "Clarence Thomas",
+          "Monica Lewinsky",
+          "sexualité",
+          "scandale politique"
+        ]
+      },
+      "reference_keywords": [
+        "harcèlement sexuel",
+        "médias",
+        "rupture d’intelligibilité",
+        "série raciale",
+        "série sexuelle",
+        "évènement sexuel"
+      ],
+      "comparison": {
+        "matched": [
+          "harcelement sexuel"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1912,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Apparition de la Vierge et « retour » des disparus",
+      "subtitle": "La constitution d’une identité nationale à Medjugorje (Bosnie-Herzégovine)",
+      "input_text": "Apparition de la Vierge et « retour » des disparus La constitution d’une identité nationale à Medjugorje (Bosnie-Herzégovine) Un an après la mort de Tito, dix ans avant la guerre qui éclata sur le territoire de l’ex-Yougoslavie, la Vierge apparut, et continue d’apparaître, à des jeunes gens d’un village croate de Bosnie-Herzégovine. Il s’agit de montrer ici comment cela eut un « effet d’aubaine » et put faire événement dans une situation socio-politique réputée non favorable, et cela dans des sphères aux intérêts disparates et déconnectés. Comment cette apparition fit-elle apparaître des revendications et des formes de mobilisation auparavant interdites et impensables ? L’article traite également de la question du « mensonge politique », de l’impunité criminelle et de ses conséquences dans certaines des configurations politiques d’Etats issus du communisme.",
+      "llm_response": {
+        "keywords": [
+          "Bosnie-Herzégovine",
+          "Medjugorje",
+          "identité nationale",
+          "apparitions mariales",
+          "post-communisme"
+        ]
+      },
+      "reference_keywords": [
+        "Bosnie-Herzégovine",
+        "affaire",
+        "apparitions de la Vierge",
+        "guerre",
+        "justice pénale internationale",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [
+          "bosnie-herzegovine"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1929,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Penser et définir l’événement en histoire",
+      "subtitle": "Approche des situations et des acteurs sociaux *",
+      "input_text": "Penser et définir l’événement en histoire Approche des situations et des acteurs sociaux * En histoire, l’événement a une durée qui va bien au-delà de la simple temporalité des faits qui le constituent. Quand arrive un événement, il a été chargé par des perceptions et des sensibilités qui se sont formées avant qu’il ne survienne ; l’événement ensuite a son temps propre, mais à l’intérieur de ce temps ceux qui le fabriquent ou le subissent le vivent dans un contexte temporel et historique qui contient à la fois son passé, sa généalogie, sa forme présente et aussi la vision du futur que se font ceux qui y adhèrent ou le refusent. Un événement s’exerce dans une assez longue durée à travers des relations sociales et politiques aux effets structurants ; de plus, il génère une mémoire. L’événement ne peut se définir qu’à l’intérieur d’un système complexe de temporalités.",
+      "llm_response": {
+        "keywords": [
+          "événement",
+          "temporalité",
+          "acteurs sociaux"
+        ]
+      },
+      "reference_keywords": [
+        "mémoire",
+        "réception",
+        "temporalité",
+        "émotion",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [
+          "evenement",
+          "temporalite"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1936,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Nos fleurs et nos cœurs »",
+      "subtitle": "La visite présidentielle en province comme événement institué",
+      "input_text": "« Nos fleurs et nos cœurs » La visite présidentielle en province comme événement institué Les visites présidentielles en province représentent un événement considérable pour les populations visitées durant au moins les deux premiers tiers du xx e siècle. Elles sont en effet l’occasion d’un bouleversement complet des repères sensoriels ordinaires des villes accueillant le chef de l’Etat. Pourtant, leur caractère événementiel est constamment mis en danger. D’une part, l’effervescence qu’elles donnent à voir nécessite un long travail préparatoire fondé sur la mobilisation d’institutions de proximité ayant fait localement leurs preuves. Dès lors, ce travail porte en lui les germes d’une banalisation de l’événement. D’autre part, la visite doit également faire face à un processus de routinisation lié à son intégration dans le voyage.",
+      "llm_response": {
+        "keywords": [
+          "visite présidentielle",
+          "XXe siècle",
+          "événementiel",
+          "province",
+          "institutions"
+        ]
+      },
+      "reference_keywords": [
+        "XXe siècle",
+        "routine",
+        "visite présidentielle",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [
+          "visite presidentielle",
+          "xxe siecle"
+        ],
+        "matched_count": 2
+      }
+    },
+    {
+      "article_id": 1944,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« On a découvert une mouche homosexuelle ! »",
+      "subtitle": "La mise en événement d’un objet scientifique *",
+      "input_text": "« On a découvert une mouche homosexuelle ! » La mise en événement d’un objet scientifique * L’étude ethnologique d’un laboratoire scientifique japonais, travaillant à l’élucidation des mécanismes génétiques qui contrôlent le comportement sexuel des drosophiles, fournit l’occasion de saisir l’agencement des vocables de découverte ou de révolution . La naissance, controversée, d’un mutant homosexuel dans l’enceinte du laboratoire s’accompagne en effet d’une mise en événement de la découverte scientifique sur la scène médiatique japonaise. L’analyse des arguments utilisés dans la controverse laisse apparaître, au bout du compte, des modalités différentes de l’ objet ou du fait scientifique.",
+      "llm_response": {
+        "keywords": [
+          "drosophiles",
+          "comportement sexuel",
+          "laboratoire scientifique",
+          "biologie",
+          "médiatisation"
+        ]
+      },
+      "reference_keywords": [
+        "découverte",
+        "homosexualité",
+        "révolution",
+        "science",
+        "événement"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1955,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Crise de la « vache folle » et déclin de la raison sacrificielle *",
+      "subtitle": null,
+      "input_text": "Crise de la « vache folle » et déclin de la raison sacrificielle * Cet article est centré sur la crise de la « vache folle » et sur les conséquences sociales et symboliques de la manipulation du vivant, particulièrement à travers l’alimentation. Par le truchement de la métaphore cannibale, il s’agit de montrer comment le déclin de la raison sacrificielle dans la société moderne – notamment le déni de dimension symbolique en son sein – met à nu toute une série de problèmes (rapports à l’animal, à la nature, au lien social, à l’altérité, à la catastrophe). Des problèmes que la raison rationnelle et utilitaire n’arrive pas toujours à traiter et auxquels elle parvient encore moins à donner du sens.",
+      "llm_response": {
+        "keywords": [
+          "alimentation",
+          "vache folle",
+          "raison sacrificielle",
+          "société moderne",
+          "animalité"
+        ]
+      },
+      "reference_keywords": [
+        "alimentation",
+        "animal",
+        "cannibalisme",
+        "sacrifice"
+      ],
+      "comparison": {
+        "matched": [
+          "alimentation"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1963,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Réseaux de vivants, solidarités de morts",
+      "subtitle": "Un système symbolique en Islande",
+      "input_text": "Réseaux de vivants, solidarités de morts Un système symbolique en Islande Dans la société islandaise, les morts font pleinement partie de l’espace social des vivants. Représentant l’antériorité des lignages, ils peuplent les foyers domestiques de leurs descendants. Ce « partage des lieux ».se manifeste notamment par l’habitude, revendiquée par les Islandais, de rencontrer les morts. En interrogeant ces formes de « rencontres », l’enquête ethnographique, menée dans la région des grands fjords du Nord-Ouest, conduit à observer comment des réseaux de solidarités sont tissés entre les communautés de vivants et de morts. Mais au travers d’eux, c’est aussi un système généralisé d’échanges qui se dévoile ; celui-ci procède par une coopération des morts et des vivants qui s’inscrivent mutuellement dans leurs communautés respectives. La configuration de ce système symbolique s’avère dès lors doublement heuristique. D’une part, son étude révèle des caractéristiques faisant écho à d’autres systèmes identifiés ailleurs, en Europe. D’autre part, elle fournit une nouvelle illustration des relations morts-vivants dans l’ensemble européen des sociétés chrétiennes.",
+      "llm_response": {
+        "keywords": [
+          "solidarité",
+          "Islande",
+          "système symbolique",
+          "relations morts-vivants",
+          "communautés"
+        ]
+      },
+      "reference_keywords": [
+        "Islande",
+        "christianisme",
+        "lignages",
+        "morts/vivants",
+        "symbolisme"
+      ],
+      "comparison": {
+        "matched": [
+          "islande"
+        ],
+        "matched_count": 1
+      }
+    },
+    {
+      "article_id": 1975,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "« Mieux vaut habiller les saints que déshabiller les ivrognes »",
+      "subtitle": "Vêtir les saints à San Juan de Plan (Aragon)",
+      "input_text": "« Mieux vaut habiller les saints que déshabiller les ivrognes » Vêtir les saints à San Juan de Plan (Aragon) A tour de rôle, à l’occasion de la Saint-Jean et pour l’Assomption, les filles nubiles de San Juan de Plan, village des hautes Pyrénées espagnoles, doivent se soumettre à l’obligation de vestir los santos , parer les statues des saints de l’église paroissiale. L’analyse de ces objets cultuels, indissociable de celle du contexte rituel qui les fait exister, a permis de s’interroger sur la fonction de ces images – et particulièrement de celle de la Vierge – dans les processus identificatoires des jeunes filles. Rôles rituels, figures mythiques et figures chrétiennes de saints et de vierges qui se répondent tout au long des fêtes du cycle annuel semblent tendre leur miroir aux demoiselles pour franchir les étapes successives de leur identification et faire apparaître, sous la diversité des masques empruntés, leur propre visage.",
+      "llm_response": {
+        "keywords": [
+          "costume",
+          "San Juan de Plan",
+          "fêtes religieuses",
+          "rites de passage",
+          "statues religieuses"
+        ]
+      },
+      "reference_keywords": [
+        "Espagne",
+        "Vierge",
+        "garçon",
+        "jeune fille",
+        "saints"
+      ],
+      "comparison": {
+        "matched": [],
+        "matched_count": 0
+      }
+    },
+    {
+      "article_id": 1985,
+      "review_slug": "terrain",
+      "lang": "fr",
+      "title": "Des tuiles, des toits et des couleurs",
+      "subtitle": "De Beaune à Disneyland Paris, une tradition bourguignonne",
+      "input_text": "Des tuiles, des toits et des couleurs De Beaune à Disneyland Paris, une tradition bourguignonne La Bourgogne est une des régions françaises dont l’image de marque est le plus imprégnée par la notion de tradition. Elle est présentée comme un terroir où il fait bon vivre, où la gastronomie demeure à travers les siècles une valeur de base, où les paysages sont majestueux et où la gloire passée est sans cesse rappelée par de somptueux monuments. Parmi quelques emblèmes, l’hôtel-Dieu de Beaune et ses toitures de tuiles colorées sont très souvent mobilisés pour représenter ces valeurs « traditionnelles ». Cet article se propose d’analyser comment, avec une image, des tuiles et des discours, se construit un patrimoine régional qui constitue pour le tourisme, pour l’industrie et pour les institutions politiques un outil efficace de la promotion d’une entité géographique, aussi bien que de la mise en valeur d’un savoir-faire technique.",
+      "llm_response": {
+        "keywords": [
+          "tradition",
+          "Bourgogne",
+          "tourisme",
+          "architecture",
+          "patrimoine régional"
+        ]
+      },
+      "reference_keywords": [
+        "Bourgogne",
+        "industrie",
+        "patrimoine",
+        "région/terroir",
+        "tourisme",
+        "tradition",
+        "tuiles"
+      ],
+      "comparison": {
+        "matched": [
+          "bourgogne",
+          "tourisme",
+          "tradition"
+        ],
+        "matched_count": 3
+      }
+    }
+  ]
+}

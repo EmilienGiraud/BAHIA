@@ -19,6 +19,8 @@ Elle est faite pour expliquer le projet sans entrer trop loin dans les details t
 - [MongoDB](./04_mongodb.md)
 - [Gestion Python avec uv](./05_uv.md)
 - [Organisation des fichiers](./06_fichiers_et_donnees.md)
+- [NLP et evaluation](./07_nlp.md)
+- [LLM local](./08_llm_local.md)
 
 ## Lecture conseillee
 
@@ -29,3 +31,5 @@ Si tu decouvres le projet :
 3. lire [Revues supportees](./03_revues.md)
 4. lire [MongoDB](./04_mongodb.md) si tu veux comprendre la base
 5. lire [Gestion Python avec uv](./05_uv.md) si tu veux relancer le projet
+6. lire [NLP et evaluation](./07_nlp.md) si tu veux comprendre l'extraction automatique de mots-cles
+7. lire [LLM local](./08_llm_local.md) si tu veux tester un modele local comme methode d'indexation
