@@ -1,10 +1,10 @@
 {
   "apps": [
     {
-      "app_id": "app_8191d8cf-094d-44d5-9830-fecc506faaf3",
+      "app_id": "app_0aae7f14-3359-4d9a-a1cc-bc81e82e6849",
       "org_id": "user_b50195f7-97bf-4dce-83f4-dea711d8fdc5",
-      "deploy_url": "https://push-n3-par-clevercloud-customers.services.clever-cloud.com/app_8191d8cf-094d-44d5-9830-fecc506faaf3.git",
-      "git_ssh_url": "git+ssh://git@push-n3-par-clevercloud-customers.services.clever-cloud.com/app_8191d8cf-094d-44d5-9830-fecc506faaf3.git",
+      "deploy_url": "https://push-n3-par-clevercloud-customers.services.clever-cloud.com/app_0aae7f14-3359-4d9a-a1cc-bc81e82e6849.git",
+      "git_ssh_url": "git+ssh://git@push-n3-par-clevercloud-customers.services.clever-cloud.com/app_0aae7f14-3359-4d9a-a1cc-bc81e82e6849.git",
       "name": "BUT3-StageEmilien-streamlit",
       "alias": "BUT3-StageEmilien-streamlit"
     }
