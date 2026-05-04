@@ -13,6 +13,9 @@ from openedition_scraper.db.mongo import MongoBackend
 
 APP_TITLE = "Explorateur de mots-clés OpenEdition"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+V5_GENERAL_SPECIALIZED_RESULT_PATH = (
+    "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json"
+)
 
 METHOD_RESULT_RUNS = [
     {
@@ -92,7 +95,7 @@ METHOD_RESULT_RUNS = [
         "method": "Gemma 4 V5 général/spécialisé",
         "input": "8 paragraphes + 20k, 5 généraux + 5 spécialisés",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json",
+        "path": V5_GENERAL_SPECIALIZED_RESULT_PATH,
         "status": "nouveau test",
     },
 ]
@@ -108,7 +111,7 @@ CONTEXT_COMPARISON_RUNS = [
     },
     {
         "label": "5 généraux + 5 spécialisés (full dataset)",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json",
+        "path": V5_GENERAL_SPECIALIZED_RESULT_PATH,
     },
     {
         "label": "Titre + résumé",
@@ -266,6 +269,75 @@ def load_context_comparison_rows():
             }
         )
     return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_v5_general_specialized_rows():
+    payload = load_result_payload(V5_GENERAL_SPECIALIZED_RESULT_PATH)
+    if payload is None:
+        return pd.DataFrame()
+
+    rows = []
+    for result in payload.get("results", []):
+        llm_response = result.get("llm_response") or {}
+        general_keywords = llm_response.get("general_keywords") or []
+        specialized_keywords = llm_response.get("specialized_keywords") or []
+        final_keywords = llm_response.get("keywords") or []
+        reference_keywords = result.get("reference_keywords") or []
+        matched_keywords = (result.get("comparison") or {}).get("matched") or []
+
+        rows.append(
+            {
+                "article_id": result.get("article_id"),
+                "revue": result.get("review_slug"),
+                "langue": result.get("lang"),
+                "titre": result.get("title"),
+                "mots-clés généraux": ", ".join(general_keywords),
+                "mots-clés spécialisés": ", ".join(specialized_keywords),
+                "mots-clés retenus": ", ".join(final_keywords),
+                "mots-clés de référence": ", ".join(reference_keywords),
+                "matchs": ", ".join(matched_keywords),
+                "nombre de matchs": len(matched_keywords),
+                "nombre général": len(general_keywords),
+                "nombre spécialisé": len(specialized_keywords),
+            }
+        )
+
+    return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_v5_general_specialized_top_keywords():
+    payload = load_result_payload(V5_GENERAL_SPECIALIZED_RESULT_PATH)
+    if payload is None:
+        return pd.DataFrame(), pd.DataFrame()
+
+    general_counts = {}
+    specialized_counts = {}
+    for result in payload.get("results", []):
+        llm_response = result.get("llm_response") or {}
+        for keyword in llm_response.get("general_keywords") or []:
+            keyword = keyword.strip()
+            if keyword:
+                general_counts[keyword] = general_counts.get(keyword, 0) + 1
+        for keyword in llm_response.get("specialized_keywords") or []:
+            keyword = keyword.strip()
+            if keyword:
+                specialized_counts[keyword] = specialized_counts.get(keyword, 0) + 1
+
+    general_frame = pd.DataFrame(
+        [{"mot-clé général": keyword, "articles": count} for keyword, count in general_counts.items()]
+    )
+    specialized_frame = pd.DataFrame(
+        [{"mot-clé spécialisé": keyword, "articles": count} for keyword, count in specialized_counts.items()]
+    )
+
+    if not general_frame.empty:
+        general_frame = general_frame.sort_values(["articles", "mot-clé général"], ascending=[False, True])
+    if not specialized_frame.empty:
+        specialized_frame = specialized_frame.sort_values(["articles", "mot-clé spécialisé"], ascending=[False, True])
+
+    return general_frame.reset_index(drop=True), specialized_frame.reset_index(drop=True)
 
 
 @st.cache_data(show_spinner=False, ttl=300)
@@ -634,6 +706,170 @@ def render_review_focus(review_slugs: tuple[str, ...], year_range: tuple[int, in
     st.dataframe(pivot, width="stretch")
 
 
+def render_v5_general_specialized_results():
+    rows = load_v5_general_specialized_rows()
+    if rows.empty:
+        st.info("Le fichier de résultats Gemma 4 V5 général/spécialisé n'est pas disponible.")
+        return
+
+    st.markdown("**Mots-clés Gemma 4 V5: généraux et spécialisés**")
+    st.write(
+        "Ce run est le meilleur pour la couverture: il retrouve le plus de mots-clés et touche le plus grand nombre "
+        "d'articles. Le tableau ci-dessous montre les deux listes demandées à Gemma 4 pour vérifier la qualité "
+        "documentaire article par article."
+    )
+
+    cols = st.columns(4)
+    cols[0].metric("Articles", format_int(len(rows)))
+    cols[1].metric("Articles avec match", format_int((rows["nombre de matchs"] > 0).sum()))
+    cols[2].metric("Moyenne mots-clés généraux", f"{rows['nombre général'].mean():.1f}")
+    cols[3].metric("Moyenne mots-clés spécialisés", f"{rows['nombre spécialisé'].mean():.1f}")
+
+    general_top, specialized_top = load_v5_general_specialized_top_keywords()
+    top_limit = st.slider("Top mots-clés V5 à afficher", min_value=10, max_value=50, value=20, step=5)
+
+    col_general, col_specialized = st.columns([1, 1])
+    with col_general:
+        st.markdown("**Top mots-clés généraux**")
+        if general_top.empty:
+            st.info("Aucun mot-clé général disponible.")
+        else:
+            st.bar_chart(general_top.head(top_limit).set_index("mot-clé général"))
+            st.dataframe(general_top.head(top_limit), width="stretch", hide_index=True)
+
+    with col_specialized:
+        st.markdown("**Top mots-clés spécialisés**")
+        if specialized_top.empty:
+            st.info("Aucun mot-clé spécialisé disponible.")
+        else:
+            st.bar_chart(specialized_top.head(top_limit).set_index("mot-clé spécialisé"))
+            st.dataframe(specialized_top.head(top_limit), width="stretch", hide_index=True)
+
+    st.markdown("**Détail par article**")
+    query = st.text_input(
+        "Filtrer les articles ou les mots-clés V5",
+        placeholder="ex. patrimoine, migration, Éditorial...",
+    )
+    only_matches = st.checkbox("Afficher seulement les articles avec au moins un match", value=False)
+    row_limit = st.slider("Nombre d'articles à afficher", min_value=25, max_value=300, value=100, step=25)
+
+    display_rows = rows.copy()
+    if query.strip():
+        lowered_query = query.strip().lower()
+        searchable_columns = [
+            "titre",
+            "mots-clés généraux",
+            "mots-clés spécialisés",
+            "mots-clés retenus",
+            "mots-clés de référence",
+            "matchs",
+        ]
+        mask = pd.Series(False, index=display_rows.index)
+        for column in searchable_columns:
+            mask = mask | display_rows[column].fillna("").str.lower().str.contains(lowered_query, regex=False)
+        display_rows = display_rows[mask]
+
+    if only_matches:
+        display_rows = display_rows[display_rows["nombre de matchs"] > 0]
+
+    columns = [
+        "article_id",
+        "revue",
+        "langue",
+        "titre",
+        "mots-clés généraux",
+        "mots-clés spécialisés",
+        "mots-clés retenus",
+        "mots-clés de référence",
+        "matchs",
+        "nombre de matchs",
+    ]
+    st.dataframe(display_rows[columns].head(row_limit), width="stretch", hide_index=True)
+
+
+def render_page_intro(caption: str):
+    st.title(APP_TITLE)
+    st.caption(caption)
+
+
+def load_mongodb_filters() -> tuple[tuple[str, ...], tuple[int, int] | None] | None:
+    try:
+        reviews = load_reviews()
+    except Exception as exc:
+        st.warning(
+            "MongoDB n'est pas joignable. Les pages de résultats restent disponibles dans la navigation."
+        )
+        st.caption(str(exc))
+        return None
+
+    if not reviews:
+        st.warning("Aucune revue n'est disponible en base. Importe d'abord les donnees Mongo.")
+        return None
+
+    review_options = {item["name"]: item["slug"] for item in reviews}
+    review_names = list(review_options)
+    year_bounds = load_year_bounds()
+
+    with st.sidebar:
+        st.header("Filtres")
+        selected_review_names = st.multiselect("Revues", options=review_names, default=review_names)
+        selected_review_slugs = tuple(review_options[name] for name in selected_review_names)
+
+        year_range = None
+        if year_bounds is not None:
+            year_range = st.slider("Periode", min_value=year_bounds[0], max_value=year_bounds[1], value=year_bounds)
+
+    if not selected_review_slugs:
+        st.info("Choisis au moins une revue dans la barre laterale.")
+        return None
+
+    return selected_review_slugs, year_range
+
+
+def render_results_page():
+    render_page_intro("Page de comparaison des méthodes NLP et LLM sur les fichiers de résultats.")
+    render_method_results()
+
+
+def render_mongodb_overview_page():
+    render_page_intro("Page de synthèse des articles et mots-clés importés dans MongoDB.")
+    filters = load_mongodb_filters()
+    if filters is None:
+        return
+    selected_review_slugs, year_range = filters
+    render_metrics(selected_review_slugs, year_range)
+
+
+def render_keyword_search_page():
+    render_page_intro("Page de recherche et d'analyse d'un mot-clé dans la base MongoDB.")
+    filters = load_mongodb_filters()
+    if filters is None:
+        return
+    selected_review_slugs, year_range = filters
+    render_metrics(selected_review_slugs, year_range)
+    render_keyword_search(selected_review_slugs, year_range)
+
+
+def render_top_keywords_page():
+    render_page_intro("Page des mots-clés les plus fréquents dans la base MongoDB.")
+    filters = load_mongodb_filters()
+    if filters is None:
+        return
+    selected_review_slugs, year_range = filters
+    render_metrics(selected_review_slugs, year_range)
+    render_top_keywords(selected_review_slugs, year_range)
+
+
+def render_review_comparison_page():
+    render_page_intro("Page de comparaison des mots-clés dominants par revue.")
+    filters = load_mongodb_filters()
+    if filters is None:
+        return
+    selected_review_slugs, year_range = filters
+    render_metrics(selected_review_slugs, year_range)
+    render_review_focus(selected_review_slugs, year_range)
+
+
 def render_method_results():
     st.subheader("Évolution des méthodes d'extraction")
     st.caption(
@@ -719,67 +955,27 @@ def render_method_results():
         "au prix d'une précision plus faible."
     )
 
+    render_v5_general_specialized_results()
+
 
 def render_app():
     st.set_page_config(page_title=APP_TITLE, layout="wide")
-    st.title(APP_TITLE)
-    st.caption("Interface Streamlit pour explorer les mots-clés et comparer les méthodes d'extraction.")
-
-    with st.sidebar:
-        st.header("Vue")
-        selected_view = st.radio(
-            "Choisir une vue",
-            ["Résultats méthodes", "Exploration MongoDB"],
-            index=0,
-        )
-
-    if selected_view == "Résultats méthodes":
-        render_method_results()
-        return
-
-    try:
-        reviews = load_reviews()
-    except Exception as exc:
-        st.warning(
-            "MongoDB n'est pas joignable. La vue des résultats reste disponible dans le menu latéral."
-        )
-        st.caption(str(exc))
-        return
-
-    if not reviews:
-        st.warning("Aucune revue n'est disponible en base. Importe d'abord les donnees Mongo.")
-        return
-
-    review_options = {item["name"]: item["slug"] for item in reviews}
-    review_names = list(review_options)
-    year_bounds = load_year_bounds()
-
-    with st.sidebar:
-        st.header("Filtres")
-        selected_review_names = st.multiselect("Revues", options=review_names, default=review_names)
-        selected_review_slugs = tuple(review_options[name] for name in selected_review_names)
-
-        year_range = None
-        if year_bounds is not None:
-            year_range = st.slider("Periode", min_value=year_bounds[0], max_value=year_bounds[1], value=year_bounds)
-
-    if not selected_review_slugs:
-        st.info("Choisis au moins une revue dans la barre laterale.")
-        st.stop()
-
-    render_metrics(selected_review_slugs, year_range)
-
-    tab_search, tab_top, tab_review, tab_results = st.tabs(
-        ["Recherche mot-clé", "Top mots-clés", "Comparaison par revue", "Résultats méthodes"]
+    page = st.navigation(
+        {
+            "Résultats": [
+                st.Page(render_results_page, title="Résultats méthodes", url_path="resultats", default=True),
+            ],
+            "MongoDB": [
+                st.Page(render_mongodb_overview_page, title="Vue d'ensemble", url_path="mongodb"),
+                st.Page(render_keyword_search_page, title="Recherche mot-clé", url_path="recherche-mot-cle"),
+                st.Page(render_top_keywords_page, title="Top mots-clés", url_path="top-mots-cles"),
+                st.Page(render_review_comparison_page, title="Comparaison par revue", url_path="comparaison-revue"),
+            ],
+        },
+        position="sidebar",
+        expanded=True,
     )
-    with tab_search:
-        render_keyword_search(selected_review_slugs, year_range)
-    with tab_top:
-        render_top_keywords(selected_review_slugs, year_range)
-    with tab_review:
-        render_review_focus(selected_review_slugs, year_range)
-    with tab_results:
-        render_method_results()
+    page.run()
 
 
 if __name__ == "__main__":
