@@ -1505,8 +1505,10 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
+    { name = "pandas" },
     { name = "pymongo" },
     { name = "requests" },
+    { name = "streamlit" },
 ]
 
 [package.optional-dependencies]
@@ -1532,6 +1534,7 @@ requires-dist = [
     { name = "jupyterlab", marker = "extra == 'stats'", specifier = ">=4.0" },
     { name = "keybert", marker = "extra == 'nlp'", specifier = ">=0.9" },
     { name = "matplotlib", marker = "extra == 'stats'", specifier = ">=3.8" },
+    { name = "pandas", specifier = ">=2.2" },
     { name = "pandas", marker = "extra == 'app'", specifier = ">=2.2" },
     { name = "pandas", marker = "extra == 'stats'", specifier = ">=2.2" },
     { name = "pymongo", specifier = ">=4.6,<4.11" },
@@ -1539,6 +1542,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.31" },
     { name = "scikit-learn", marker = "extra == 'nlp'", specifier = ">=1.5" },
     { name = "seaborn", marker = "extra == 'stats'", specifier = ">=0.13" },
+    { name = "streamlit", specifier = ">=1.43" },
     { name = "streamlit", marker = "extra == 'app'", specifier = ">=1.43" },
 ]
 provides-extras = ["app", "nlp", "stats"]
