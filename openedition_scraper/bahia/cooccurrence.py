@@ -46,12 +46,12 @@ def write_json(path: Path, payload: dict):
 
 def default_input_path(review_slug: str) -> Path:
     review = get_review_config(review_slug)
-    return review.data_dir / "resultats" / "bahia" / f"{review_slug}_bahia_diagnostic_keywords.csv"
+    return review.data_dir / "resultats" / "bahia" / "diagnostic" / f"{review_slug}_bahia_diagnostic_keywords.csv"
 
 
 def default_output_dir(review_slug: str) -> Path:
     review = get_review_config(review_slug)
-    return review.data_dir / "resultats" / "bahia" / "cooccurrence"
+    return review.data_dir / "resultats" / "bahia" / "graphs" / "cooccurrence"
 
 
 def _clean_keyword(value: object) -> str:

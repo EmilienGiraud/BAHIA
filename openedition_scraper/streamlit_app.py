@@ -15,15 +15,15 @@ from openedition_scraper.db.mongo import MongoBackend
 APP_TITLE = "Explorateur de mots-clés OpenEdition"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 V5_GENERAL_SPECIALIZED_RESULT_PATH = (
-    "files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json"
+    "files/terrain/resultats/selected/llm/terrain_gemma4_v5_general_specialized_8p20k_full_dataset.json"
 )
-BAHIA_DIAGNOSTIC_SUMMARY_PATH = "files/terrain/resultats/bahia/terrain_bahia_diagnostic_summary.json"
-BAHIA_DIAGNOSTIC_KEYWORDS_PATH = "files/terrain/resultats/bahia/terrain_bahia_diagnostic_keywords.csv"
-BAHIA_DIAGNOSTIC_ISSUES_PATH = "files/terrain/resultats/bahia/terrain_bahia_diagnostic_issues.csv"
-BAHIA_GEMMA_CLUSTER_DIR = "files/terrain/resultats/bahia/clustering"
-BAHIA_HUMAN_CLUSTER_DIR = "files/terrain/resultats/bahia/clustering_human"
-BAHIA_COOCCURRENCE_DIR = "files/terrain/resultats/bahia/cooccurrence"
-BAHIA_KMEANS_DISTANCE_DIR = "files/terrain/resultats/bahia/kmeans_distance_graphs"
+BAHIA_DIAGNOSTIC_SUMMARY_PATH = "files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_summary.json"
+BAHIA_DIAGNOSTIC_KEYWORDS_PATH = "files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_keywords.csv"
+BAHIA_DIAGNOSTIC_ISSUES_PATH = "files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_issues.csv"
+BAHIA_GEMMA_CLUSTER_DIR = "files/terrain/resultats/bahia/clustering/gemma"
+BAHIA_HUMAN_CLUSTER_DIR = "files/terrain/resultats/bahia/clustering/human"
+BAHIA_COOCCURRENCE_DIR = "files/terrain/resultats/bahia/graphs/cooccurrence"
+BAHIA_KMEANS_DISTANCE_DIR = "files/terrain/resultats/bahia/graphs/kmeans_distance"
 
 BAHIA_SCORE_GUIDE = [
     {
@@ -108,7 +108,7 @@ METHOD_RESULT_RUNS = [
         "method": "Simple",
         "input": "titre + sous-titre + résumé",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/simple/terrain_nlp_simple_full_dataset_rerun.json",
+        "path": "files/terrain/resultats/selected/nlp/simple/terrain_simple_tsa_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -116,7 +116,7 @@ METHOD_RESULT_RUNS = [
         "method": "TF-IDF",
         "input": "titre + sous-titre + résumé",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/tfidf/terrain_nlp_tfidf_tsa_full_dataset_rerun.json",
+        "path": "files/terrain/resultats/selected/nlp/tfidf/terrain_tfidf_tsa_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -124,7 +124,7 @@ METHOD_RESULT_RUNS = [
         "method": "TF-IDF V2",
         "input": "titre + sous-titre + résumé + 8 paragraphes",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/tfidf/terrain_nlp_tfidf_v2_fulltext_8p_full_dataset_rerun.json",
+        "path": "files/terrain/resultats/selected/nlp/tfidf/terrain_tfidf_tsa_fulltext_8p_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -132,7 +132,7 @@ METHOD_RESULT_RUNS = [
         "method": "KeyBERT",
         "input": "titre + sous-titre + résumé",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/keybert/terrain_nlp_keybert_tsa_full_dataset_rerun.json",
+        "path": "files/terrain/resultats/selected/nlp/keybert/terrain_keybert_tsa_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -140,7 +140,7 @@ METHOD_RESULT_RUNS = [
         "method": "KeyBERT fulltext",
         "input": "texte intégral seul",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/keybert/terrain_nlp_keybert_fulltext_all.json",
+        "path": "files/terrain/resultats/archive/nlp/keybert/terrain_keybert_fulltext_all_legacy.json",
         "status": "historique",
     },
     {
@@ -148,7 +148,7 @@ METHOD_RESULT_RUNS = [
         "method": "Gemma 4 sans vocabulaire",
         "input": "contexte large 60k",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_full_database_60k_no_vocab_full_dataset.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_full_database_60k_no_vocab_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -156,7 +156,7 @@ METHOD_RESULT_RUNS = [
         "method": "Gemma 4 V4 vocabulaire",
         "input": "contexte large 60k + vocabulaire contrôlé",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_v4_vocab_60k_full_dataset.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_v4_vocab_60k_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -164,7 +164,7 @@ METHOD_RESULT_RUNS = [
         "method": "Gemma 4 8p/20k",
         "input": "8 paragraphes + 20k caractères",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_best_8p_20k_full_dataset.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json",
         "status": "relancé",
     },
     {
@@ -172,7 +172,7 @@ METHOD_RESULT_RUNS = [
         "method": "Gemma 4 titre + résumé",
         "input": "titre + résumé seulement",
         "scope": "full dataset",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_title_abstract_full_dataset_before_dual_prompt.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_title_abstract_full_dataset.json",
         "status": "test comparatif",
     },
     {
@@ -188,11 +188,11 @@ METHOD_RESULT_RUNS = [
 CONTEXT_COMPARISON_RUNS = [
     {
         "label": "Titre + résumé (full dataset)",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_title_abstract_full_dataset_before_dual_prompt.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_title_abstract_full_dataset.json",
     },
     {
         "label": "8 paragraphes + 20k (full dataset)",
-        "path": "files/terrain/resultats/llm/terrain_llm_gemma4_best_8p_20k_full_dataset.json",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json",
     },
     {
         "label": "5 généraux + 5 spécialisés (full dataset)",
@@ -200,19 +200,19 @@ CONTEXT_COMPARISON_RUNS = [
     },
     {
         "label": "Titre + résumé",
-        "path": "files/terrain/resultats/llm/terrain_gemma4_test_14_title_abstract.json",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_title_abstract_100.json",
     },
     {
         "label": "Titre + sous-titre + résumé",
-        "path": "files/terrain/resultats/llm/terrain_gemma4_test_15_tsa.json",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_tsa_100.json",
     },
     {
         "label": "8 paragraphes + 20k",
-        "path": "files/terrain/resultats/llm/terrain_gemma4_test_12_8p.json",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_8p20k_100.json",
     },
     {
         "label": "Texte intégral seul",
-        "path": "files/terrain/resultats/llm/terrain_llm_litellm_gemma4_fulltext_100.json",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_fulltext_100.json",
     },
 ]
 

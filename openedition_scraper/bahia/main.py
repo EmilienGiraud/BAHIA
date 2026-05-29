@@ -44,8 +44,8 @@ def parse_args():
 
 def default_llm_result_path(review_slug: str) -> Path:
     review = get_review_config(review_slug)
-    return review.data_dir / "resultats" / "llm" / (
-        f"{review_slug}_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json"
+    return review.data_dir / "resultats" / "selected" / "llm" / (
+        f"{review_slug}_gemma4_v5_general_specialized_8p20k_full_dataset.json"
     )
 
 
@@ -54,7 +54,11 @@ def main():
     review = get_review_config(args.review)
     articles_path = Path(args.articles).resolve() if args.articles else review.dataset_dir / "articles.json"
     llm_result_path = Path(args.llm_result).resolve() if args.llm_result else default_llm_result_path(args.review)
-    output_dir = Path(args.output_dir).resolve() if args.output_dir else review.data_dir / "resultats" / "bahia"
+    output_dir = (
+        Path(args.output_dir).resolve()
+        if args.output_dir
+        else review.data_dir / "resultats" / "bahia" / "diagnostic"
+    )
 
     articles = load_json(articles_path)
     llm_payload = load_json(llm_result_path)

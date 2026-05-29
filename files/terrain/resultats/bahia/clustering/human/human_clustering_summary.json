@@ -51,9 +51,9 @@
     0.1265
   ],
   "files": {
-    "model_selection": "files/terrain/resultats/bahia/clustering_human/human_model_selection.csv",
-    "best_profiles": "files/terrain/resultats/bahia/clustering_human/human_cluster_profiles_k5.csv",
-    "best_examples": "files/terrain/resultats/bahia/clustering_human/human_cluster_examples_k5.csv",
-    "best_clusters": "files/terrain/resultats/bahia/clustering_human/human_keyword_clusters_k5.csv"
+    "model_selection": "files/terrain/resultats/bahia/clustering/human/human_model_selection.csv",
+    "best_profiles": "files/terrain/resultats/bahia/clustering/human/human_cluster_profiles_k5.csv",
+    "best_examples": "files/terrain/resultats/bahia/clustering/human/human_cluster_examples_k5.csv",
+    "best_clusters": "files/terrain/resultats/bahia/clustering/human/human_keyword_clusters_k5.csv"
   }
 }

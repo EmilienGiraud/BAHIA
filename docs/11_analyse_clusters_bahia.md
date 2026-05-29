@@ -9,7 +9,7 @@ L'objectif n'est pas de produire une vérité automatique, mais d'utiliser les c
 Les clusters partent du fichier:
 
 ```text
-files/terrain/resultats/bahia/terrain_bahia_diagnostic_keywords.csv
+files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_keywords.csv
 ```
 
 Chaque ligne correspond à:
@@ -26,8 +26,8 @@ Deux clusterisations ont été produites:
 Les sorties sont disponibles ici:
 
 ```text
-files/terrain/resultats/bahia/clustering/
-files/terrain/resultats/bahia/clustering_human/
+files/terrain/resultats/bahia/clustering/gemma/
+files/terrain/resultats/bahia/clustering/human/
 ```
 
 ## Méthode
@@ -303,13 +303,13 @@ Cette annotation permettra de savoir si les clusters correspondent vraiment à d
 Clusters Gemma:
 
 ```text
-files/terrain/resultats/bahia/clustering/
+files/terrain/resultats/bahia/clustering/gemma/
 ```
 
 Clusters humains:
 
 ```text
-files/terrain/resultats/bahia/clustering_human/
+files/terrain/resultats/bahia/clustering/human/
 ```
 
 Fichiers principaux pour les mots-clés humains:
@@ -321,4 +321,3 @@ human_cluster_profiles_k5.csv
 human_cluster_examples_k5.csv
 human_clustering_summary.json
 ```
-

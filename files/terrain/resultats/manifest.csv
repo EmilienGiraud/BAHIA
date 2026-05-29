@@ -1,0 +1,19 @@
+path,category,status,description
+selected/nlp/simple,selected,active,Simple keyword extraction reference result.
+selected/nlp/tfidf,selected,active,TF-IDF reference results including title-subtitle-abstract and 8 paragraph fulltext variant.
+selected/nlp/keybert,selected,active,KeyBERT title-subtitle-abstract reference result.
+selected/llm,selected,active,Main Gemma 4 results used for comparison and Streamlit.
+selected/llm/context_tests,selected,active,Small Gemma 4 context comparison runs on 100 articles.
+archive/nlp/simple,archive,historical,Legacy simple extraction outputs kept for traceability.
+archive/nlp/tfidf,archive,historical,Legacy TF-IDF outputs kept for traceability.
+archive/nlp/keybert,archive,historical,Legacy KeyBERT outputs kept for traceability.
+archive/llm/gemma3_local,archive,historical,Local Gemma 3 tests and small runs.
+archive/llm/gemma4_context_grid,archive,historical,Gemma 4 prompt and context grid experiments.
+archive/llm/gemma4_legacy,archive,historical,Older LiteLLM/Gemma 4 runs.
+archive/llm/gemma4_smoke,archive,historical,Small smoke tests.
+bahia/diagnostic,bahia,active,BAHIA article-keyword diagnostic outputs.
+bahia/interpretation,bahia,active,CSV summaries used to interpret BAHIA scores.
+bahia/clustering/gemma,bahia,active,Clustering outputs for Gemma general and specialized keywords.
+bahia/clustering/human,bahia,active,Clustering outputs for human keywords.
+bahia/graphs/cooccurrence,bahia,active,Human and Gemma cooccurrence graphs with Gephi exports.
+bahia/graphs/kmeans_distance,bahia,active,Human and Gemma KMeans-distance graphs with Gephi exports.

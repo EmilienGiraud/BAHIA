@@ -19,7 +19,7 @@ Tester plusieurs points de vue sur les mots-clés du corpus `terrain`:
 La base de travail est le fichier:
 
 ```text
-files/terrain/resultats/bahia/terrain_bahia_diagnostic_keywords.csv
+files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_keywords.csv
 ```
 
 Chaque ligne correspond à:
@@ -200,7 +200,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.bahia.main \
   --semantic-backend tfidf \
   --embedding-backend none \
   --limit 100 \
-  --output-dir files/terrain/resultats/bahia_test_100
+  --output-dir files/terrain/resultats/archive/bahia_test_100
 ```
 
 Diagnostic avec embeddings, à lancer seulement après installation des dépendances NLP:
@@ -214,7 +214,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.bahia.main \
   --embedding-backend sentence-transformers \
   --embedding-model paraphrase-multilingual-MiniLM-L12-v2 \
   --limit 100 \
-  --output-dir files/terrain/resultats/bahia_embeddings_test_100
+  --output-dir files/terrain/resultats/archive/bahia_embeddings_test_100
 ```
 
 Cette dernière commande calcule `embedding_similarity_score`.  

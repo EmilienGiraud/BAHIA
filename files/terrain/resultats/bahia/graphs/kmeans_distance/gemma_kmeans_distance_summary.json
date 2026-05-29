@@ -1,6 +1,6 @@
 {
   "source": "Gemma keywords",
-  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/keyword_clusters_k8.csv",
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/gemma/keyword_clusters_k8.csv",
   "features": [
     "lexical_score",
     "structural_score_title",

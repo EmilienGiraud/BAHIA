@@ -1,28 +1,28 @@
 {
-  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/terrain_bahia_diagnostic_keywords.csv",
-  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence",
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/diagnostic/terrain_bahia_diagnostic_keywords.csv",
+  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence",
   "files": {
     "human": {
-      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_nodes.csv",
-      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_edges.csv",
-      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_nodes.csv",
-      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_edges.csv",
-      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_filtered_edges.csv",
-      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.gexf",
-      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_summary.json",
-      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.svg",
-      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.html"
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/human_cooccurrence_graph.html"
     },
     "gemma": {
-      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_nodes.csv",
-      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_edges.csv",
-      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_nodes.csv",
-      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_edges.csv",
-      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_filtered_edges.csv",
-      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.gexf",
-      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_summary.json",
-      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.svg",
-      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.html"
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.html"
     }
   },
   "summaries": {

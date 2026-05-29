@@ -52,9 +52,9 @@
     0.1452
   ],
   "files": {
-    "clusters": "files/terrain/resultats/bahia/clustering/keyword_clusters_k8.csv",
-    "profiles": "files/terrain/resultats/bahia/clustering/cluster_profiles_k8.csv",
-    "examples": "files/terrain/resultats/bahia/clustering/cluster_examples_k8.csv",
-    "model_selection": "files/terrain/resultats/bahia/clustering/model_selection.csv"
+    "clusters": "files/terrain/resultats/bahia/clustering/gemma/keyword_clusters_k8.csv",
+    "profiles": "files/terrain/resultats/bahia/clustering/gemma/cluster_profiles_k8.csv",
+    "examples": "files/terrain/resultats/bahia/clustering/gemma/cluster_examples_k8.csv",
+    "model_selection": "files/terrain/resultats/bahia/clustering/gemma/model_selection.csv"
   }
 }

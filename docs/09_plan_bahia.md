@@ -37,7 +37,7 @@ La première semaine doit construire la base d'analyse.
 Travaux à réaliser:
 
 - lire le dataset `files/terrain/dataset/articles.json`;
-- lire le résultat `files/terrain/resultats/llm/terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json`;
+- lire le résultat `files/terrain/resultats/selected/llm/terrain_gemma4_v5_general_specialized_8p20k_full_dataset.json`;
 - produire une table `article × mot-clé`;
 - distinguer clairement trois sources:
   - mots-clés humains;

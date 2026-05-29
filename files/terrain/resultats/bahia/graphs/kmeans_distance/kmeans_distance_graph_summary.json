@@ -1,27 +1,27 @@
 {
-  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs",
+  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance",
   "files": {
     "gemma": {
-      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_nodes.csv",
-      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_edges.csv",
-      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_summary.json",
-      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_graph.gexf",
-      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_graph.svg",
-      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/gemma_kmeans_distance_graph.html"
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_edges.csv",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_summary.json",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_graph.gexf",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/gemma_kmeans_distance_graph.html"
     },
     "human": {
-      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_nodes.csv",
-      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_edges.csv",
-      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_summary.json",
-      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_graph.gexf",
-      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_graph.svg",
-      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/kmeans_distance_graphs/human_kmeans_distance_graph.html"
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_edges.csv",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_summary.json",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_graph.gexf",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/graphs/kmeans_distance/human_kmeans_distance_graph.html"
     }
   },
   "summaries": {
     "gemma": {
       "source": "Gemma keywords",
-      "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/keyword_clusters_k8.csv",
+      "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/gemma/keyword_clusters_k8.csv",
       "features": [
         "lexical_score",
         "structural_score_title",
@@ -850,7 +850,7 @@
     },
     "human": {
       "source": "Human keywords",
-      "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering_human/human_keyword_clusters_k5.csv",
+      "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/human/human_keyword_clusters_k5.csv",
       "features": [
         "lexical_score",
         "structural_score_title",

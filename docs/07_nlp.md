@@ -545,7 +545,7 @@ Les tests les plus complets ont ete faits avec :
 La configuration la plus equilibree est le run :
 
 ```text
-terrain_llm_gemma4_best_8p_20k_full_dataset.json
+files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json
 ```
 
 Resume :
@@ -572,7 +572,7 @@ Par rapport a TF-IDF, Gemma 4 retrouve :
 Une autre variante a ete testee avec un prompt separant les mots-cles generaux et specialises :
 
 ```text
-terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json
+files/terrain/resultats/selected/llm/terrain_gemma4_v5_general_specialized_8p20k_full_dataset.json
 ```
 
 Resume :

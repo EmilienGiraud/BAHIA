@@ -326,15 +326,15 @@ files/<revue>/resultats/
 Pour `terrain`, les sorties LLM vont dans :
 
 ```text
-files/terrain/resultats/llm/
+files/terrain/resultats/selected/llm/
+files/terrain/resultats/archive/llm/
 ```
 
 Les autres methodes sont rangees dans :
 
 ```text
-files/terrain/resultats/tfidf/
-files/terrain/resultats/keybert/
-files/terrain/resultats/simple/
+files/terrain/resultats/selected/nlp/
+files/terrain/resultats/archive/nlp/
 ```
 
 ## Tester le prompt sans appeler le modele
@@ -346,7 +346,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --review terrain \
   --limit 1 \
   --dry-run \
-  --output files/terrain/resultats/llm/terrain_llm_prompt_test.json
+  --output files/terrain/resultats/archive/llm/manual_tests/terrain_llm_prompt_test.json
 ```
 
 ## Test rapide avec Gemma
@@ -367,7 +367,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --controlled-vocabulary \
   --controlled-vocab-fuzzy-threshold 90 \
   --fuzzy-threshold 85 \
-  --output files/terrain/resultats/llm/terrain_llm_gemma3_1b_v4_controlled_10.json
+  --output files/terrain/resultats/archive/llm/gemma3_local/terrain_llm_gemma3_1b_v4_controlled_10.json
 ```
 
 Cette commande est conseillee pour commencer.
@@ -400,7 +400,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --controlled-vocabulary \
   --controlled-vocab-fuzzy-threshold 90 \
   --fuzzy-threshold 85 \
-  --output files/terrain/resultats/llm/terrain_llm_litellm_gemma4_test.json
+  --output files/terrain/resultats/archive/llm/gemma4_legacy/terrain_litellm_gemma4_test.json
 ```
 
 Cette commande fait la meme tache que Gemma via Ollama, mais en passant par l'API distante.
@@ -433,7 +433,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --temperature 0 \
   --num-predict 128 \
   --fuzzy-threshold 85 \
-  --output files/terrain/resultats/llm/terrain_llm_gemma3_1b_fulltext_4.json
+  --output files/terrain/resultats/archive/llm/gemma3_local/terrain_llm_gemma3_1b_fulltext_4.json
 ```
 
 Ce mode est plus lent.

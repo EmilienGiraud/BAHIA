@@ -64,11 +64,11 @@ def default_paths(review_slug: str) -> dict[str, Path]:
     review = get_review_config(review_slug)
     base = review.data_dir / "resultats" / "bahia"
     return {
-        "gemma_clusters": base / "clustering" / "keyword_clusters_k8.csv",
-        "gemma_summary": base / "clustering" / "clustering_summary.json",
-        "human_clusters": base / "clustering_human" / "human_keyword_clusters_k5.csv",
-        "human_summary": base / "clustering_human" / "human_clustering_summary.json",
-        "output_dir": base / "kmeans_distance_graphs",
+        "gemma_clusters": base / "clustering" / "gemma" / "keyword_clusters_k8.csv",
+        "gemma_summary": base / "clustering" / "gemma" / "clustering_summary.json",
+        "human_clusters": base / "clustering" / "human" / "human_keyword_clusters_k5.csv",
+        "human_summary": base / "clustering" / "human" / "human_clustering_summary.json",
+        "output_dir": base / "graphs" / "kmeans_distance",
     }
 
 

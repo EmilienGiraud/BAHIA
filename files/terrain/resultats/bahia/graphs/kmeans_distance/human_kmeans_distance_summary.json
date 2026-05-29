@@ -1,6 +1,6 @@
 {
   "source": "Human keywords",
-  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering_human/human_keyword_clusters_k5.csv",
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/clustering/human/human_keyword_clusters_k5.csv",
   "features": [
     "lexical_score",
     "structural_score_title",
