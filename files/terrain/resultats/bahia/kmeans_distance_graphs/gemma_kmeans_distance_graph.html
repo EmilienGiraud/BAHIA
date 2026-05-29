@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gemma keywords KMeans-Distance Graph</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; background: #f6f4ee; }
+    main { max-width: 1500px; margin: 0 auto; padding: 24px; }
+    .panel { background: white; border: 1px solid #ddd8cb; border-radius: 8px; padding: 18px; margin-bottom: 18px; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; }
+    .metric { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px; }
+    .metric strong { display: block; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 7px 8px; }
+    th { background: #f3f4f6; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>Gemma keywords KMeans-Distance Graph</h1>
+    <p>Edges link nearest keywords inside each KMeans cluster. The edge weight is <code>1 / (1 + distance)</code>, so stronger edges mean smaller metric distance.</p>
+    <div class="metrics">
+      <div class="metric"><span>Nodes</span><strong>3778</strong></div>
+      <div class="metric"><span>Edges</span><strong>12306</strong></div>
+      <div class="metric"><span>Clusters</span><strong>8</strong></div>
+      <div class="metric"><span>Neighbors</span><strong>5</strong></div>
+      <div class="metric"><span>Visual nodes</span><strong>140</strong></div>
+      <div class="metric"><span>Visual edges</span><strong>323</strong></div>
+    </div>
+  </section>
+  <section class="panel"><svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke:#6b7280;stroke-linecap:round}.node{stroke:#fff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1420" height="940" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Gemma keywords KMeans-Distance Graph</text>
+<text x="48" y="76" class="subtitle">Edges link nearest keywords inside the same KMeans cluster. Shorter KMeans distance = stronger edge.</text>
+<line class="edge" x1="1041.8" y1="683.9" x2="1301.0" y2="292.4" stroke-width="0.94" opacity="0.17"><title>Économie - Sociologie: distance 14.732111</title></line>
+<line class="edge" x1="1301.0" y1="292.4" x2="1105.2" y2="754.2" stroke-width="0.94" opacity="0.17"><title>Sociologie - Ethnographie: distance 14.723831</title></line>
+<line class="edge" x1="1166.7" y1="269.7" x2="933.8" y2="615.8" stroke-width="0.94" opacity="0.17"><title>Anthropologie - Ethnologie: distance 14.712361</title></line>
+<line class="edge" x1="1166.7" y1="269.7" x2="1022.3" y2="713.7" stroke-width="0.94" opacity="0.17"><title>Anthropologie - Cognition: distance 14.703825</title></line>
+<line class="edge" x1="1301.0" y1="292.4" x2="1197.1" y2="763.8" stroke-width="0.94" opacity="0.17"><title>Sociologie - Agriculture: distance 14.689187</title></line>
+<line class="edge" x1="1166.7" y1="269.7" x2="1112.5" y2="720.5" stroke-width="0.94" opacity="0.17"><title>Anthropologie - Industrie: distance 14.681457</title></line>
+<line class="edge" x1="1301.0" y1="292.4" x2="1112.5" y2="720.5" stroke-width="0.94" opacity="0.17"><title>Sociologie - Industrie: distance 14.668401</title></line>
+<line class="edge" x1="1166.7" y1="269.7" x2="1041.8" y2="683.9" stroke-width="0.95" opacity="0.17"><title>Anthropologie - Économie: distance 14.634504</title></line>
+<line class="edge" x1="718.7" y1="230.8" x2="984.8" y2="200.2" stroke-width="1.54" opacity="0.25"><title>Mémoire - Identité: distance 5.775398</title></line>
+<line class="edge" x1="718.7" y1="230.8" x2="753.9" y2="189.3" stroke-width="1.58" opacity="0.25"><title>Mémoire - Recherche: distance 5.532359</title></line>
+<line class="edge" x1="174.5" y1="619.0" x2="476.3" y2="631.2" stroke-width="1.59" opacity="0.25"><title>Morale - Risque: distance 5.499163</title></line>
+<line class="edge" x1="447.6" y1="684.4" x2="552.4" y2="536.6" stroke-width="1.64" opacity="0.26"><title>Résistance - France: distance 5.231439</title></line>
+<line class="edge" x1="552.4" y1="536.6" x2="537.4" y2="674.7" stroke-width="1.66" opacity="0.26"><title>France - Nouvelle-Calédonie: distance 5.152817</title></line>
+<line class="edge" x1="718.7" y1="230.8" x2="773.7" y2="343.5" stroke-width="1.66" opacity="0.26"><title>Mémoire - Science: distance 5.149186</title></line>
+<line class="edge" x1="753.9" y1="189.3" x2="773.7" y2="343.5" stroke-width="1.72" opacity="0.27"><title>Recherche - Science: distance 4.871172</title></line>
+<line class="edge" x1="607.5" y1="750.2" x2="552.4" y2="536.6" stroke-width="1.73" opacity="0.27"><title>Diplomatie - France: distance 4.798302</title></line>
+<line class="edge" x1="984.8" y1="200.2" x2="773.7" y2="343.5" stroke-width="1.74" opacity="0.27"><title>Identité - Science: distance 4.792867</title></line>
+<line class="edge" x1="396.3" y1="560.3" x2="607.5" y2="750.2" stroke-width="1.74" opacity="0.27"><title>Musique - Diplomatie: distance 4.768066</title></line>
+<line class="edge" x1="396.3" y1="560.3" x2="184.6" y2="698.5" stroke-width="1.76" opacity="0.27"><title>Musique - Mensonge: distance 4.695903</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="396.3" y2="560.3" stroke-width="1.80" opacity="0.27"><title>Complicité - Musique: distance 4.544568</title></line>
+<line class="edge" x1="907.2" y1="320.3" x2="1021.4" y2="323.0" stroke-width="1.80" opacity="0.28"><title>Vie quotidienne - Philosophie: distance 4.515529</title></line>
+<line class="edge" x1="788.4" y1="137.5" x2="984.8" y2="200.2" stroke-width="1.81" opacity="0.28"><title>Patrimoine - Identité: distance 4.499854</title></line>
+<line class="edge" x1="1045.6" y1="92.8" x2="907.2" y2="320.3" stroke-width="1.85" opacity="0.28"><title>Culture - Vie quotidienne: distance 4.359593</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="907.2" y2="320.3" stroke-width="1.85" opacity="0.28"><title>Société - Vie quotidienne: distance 4.353937</title></line>
+<line class="edge" x1="607.5" y1="750.2" x2="537.4" y2="674.7" stroke-width="1.85" opacity="0.28"><title>Diplomatie - Nouvelle-Calédonie: distance 4.345937</title></line>
+<line class="edge" x1="984.8" y1="200.2" x2="907.2" y2="320.3" stroke-width="1.86" opacity="0.28"><title>Identité - Vie quotidienne: distance 4.32463</title></line>
+<line class="edge" x1="907.2" y1="320.3" x2="753.9" y2="189.3" stroke-width="1.87" opacity="0.28"><title>Vie quotidienne - Recherche: distance 4.281147</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="605.2" y2="542.9" stroke-width="1.89" opacity="0.28"><title>Mariage - Famille: distance 4.210065</title></line>
+<line class="edge" x1="478.5" y1="495.8" x2="487.4" y2="627.0" stroke-width="1.89" opacity="0.28"><title>Corps - Nature: distance 4.20979</title></line>
+<line class="edge" x1="984.8" y1="200.2" x2="797.7" y2="192.7" stroke-width="1.90" opacity="0.29"><title>Identité - Politique: distance 4.173881</title></line>
+<line class="edge" x1="797.7" y1="192.7" x2="753.9" y2="189.3" stroke-width="1.90" opacity="0.29"><title>Politique - Recherche: distance 4.172346</title></line>
+<line class="edge" x1="718.7" y1="230.8" x2="797.7" y2="192.7" stroke-width="1.95" opacity="0.29"><title>Mémoire - Politique: distance 4.009931</title></line>
+<line class="edge" x1="788.4" y1="137.5" x2="773.7" y2="343.5" stroke-width="1.96" opacity="0.29"><title>Patrimoine - Science: distance 3.975546</title></line>
+<line class="edge" x1="607.5" y1="750.2" x2="348.6" y2="666.1" stroke-width="1.97" opacity="0.29"><title>Diplomatie - Madagascar: distance 3.956152</title></line>
+<line class="edge" x1="348.6" y1="666.1" x2="552.4" y2="536.6" stroke-width="1.98" opacity="0.29"><title>Madagascar - France: distance 3.933403</title></line>
+<line class="edge" x1="604.6" y1="669.3" x2="605.2" y2="542.9" stroke-width="1.98" opacity="0.29"><title>Sorcellerie - Famille: distance 3.924155</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="478.5" y2="495.8" stroke-width="2.01" opacity="0.30"><title>Développement - Corps: distance 3.847058</title></line>
+<line class="edge" x1="513.1" y1="565.8" x2="646.0" y2="654.9" stroke-width="2.01" opacity="0.30"><title>Production - Communauté: distance 3.828303</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="646.0" y2="654.9" stroke-width="2.03" opacity="0.30"><title>Développement - Communauté: distance 3.783546</title></line>
+<line class="edge" x1="487.4" y1="627.0" x2="646.0" y2="654.9" stroke-width="2.05" opacity="0.30"><title>Nature - Communauté: distance 3.723399</title></line>
+<line class="edge" x1="788.4" y1="137.5" x2="718.7" y2="230.8" stroke-width="2.08" opacity="0.30"><title>Patrimoine - Mémoire: distance 3.639068</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="646.0" y2="654.9" stroke-width="2.10" opacity="0.31"><title>Ouvriers - Communauté: distance 3.599568</title></line>
+<line class="edge" x1="496.6" y1="525.8" x2="646.0" y2="677.1" stroke-width="2.12" opacity="0.31"><title>Mort - Langage: distance 3.549735</title></line>
+<line class="edge" x1="396.3" y1="560.3" x2="348.6" y2="666.1" stroke-width="2.14" opacity="0.31"><title>Musique - Madagascar: distance 3.505437</title></line>
+<line class="edge" x1="1071.4" y1="735.0" x2="933.8" y2="615.8" stroke-width="2.15" opacity="0.31"><title>Muséologie - Ethnologie: distance 3.462028</title></line>
+<line class="edge" x1="627.5" y1="790.2" x2="476.3" y2="631.2" stroke-width="2.16" opacity="0.31"><title>Écologie - Risque: distance 3.450343</title></line>
+<line class="edge" x1="478.5" y1="495.8" x2="513.1" y2="565.8" stroke-width="2.17" opacity="0.31"><title>Corps - Production: distance 3.41764</title></line>
+<line class="edge" x1="424.4" y1="583.3" x2="646.0" y2="677.1" stroke-width="2.18" opacity="0.31"><title>Émotion - Langage: distance 3.400126</title></line>
+<line class="edge" x1="611.5" y1="532.2" x2="560.5" y2="631.0" stroke-width="2.19" opacity="0.32"><title>Pratiques - Guerre: distance 3.377963</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="487.4" y2="627.0" stroke-width="2.19" opacity="0.32"><title>Développement - Nature: distance 3.374363</title></line>
+<line class="edge" x1="673.1" y1="628.1" x2="503.4" y2="668.9" stroke-width="2.19" opacity="0.32"><title>Tradition - Sciences sociales: distance 3.368467</title></line>
+<line class="edge" x1="788.4" y1="137.5" x2="797.7" y2="192.7" stroke-width="2.21" opacity="0.32"><title>Patrimoine - Politique: distance 3.337788</title></line>
+<line class="edge" x1="673.1" y1="628.1" x2="605.2" y2="542.9" stroke-width="2.21" opacity="0.32"><title>Tradition - Famille: distance 3.330677</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="673.1" y2="628.1" stroke-width="2.21" opacity="0.32"><title>Sport - Tradition: distance 3.326703</title></line>
+<line class="edge" x1="797.7" y1="192.7" x2="773.7" y2="343.5" stroke-width="2.21" opacity="0.32"><title>Politique - Science: distance 3.320793</title></line>
+<line class="edge" x1="933.8" y1="615.8" x2="870.6" y2="645.4" stroke-width="2.22" opacity="0.32"><title>Ethnologie - Communication: distance 3.312647</title></line>
+<line class="edge" x1="560.5" y1="631.0" x2="605.2" y2="542.9" stroke-width="2.22" opacity="0.32"><title>Guerre - Famille: distance 3.309504</title></line>
+<line class="edge" x1="320.3" y1="709.0" x2="646.0" y2="677.1" stroke-width="2.22" opacity="0.32"><title>Catastrophe - Langage: distance 3.303245</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="933.8" y2="615.8" stroke-width="2.23" opacity="0.32"><title>Économie - Ethnologie: distance 3.280961</title></line>
+<line class="edge" x1="1022.3" y1="713.7" x2="933.8" y2="615.8" stroke-width="2.24" opacity="0.32"><title>Cognition - Ethnologie: distance 3.259735</title></line>
+<line class="edge" x1="718.9" y1="623.4" x2="611.5" y2="532.2" stroke-width="2.24" opacity="0.32"><title>Conservation - Pratiques: distance 3.256557</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="645.3" y2="495.8" stroke-width="2.25" opacity="0.32"><title>Représentation - Travail: distance 3.236381</title></line>
+<line class="edge" x1="482.1" y1="604.6" x2="589.3" y2="607.1" stroke-width="2.26" opacity="0.32"><title>Fêtes - Mouvement: distance 3.229854</title></line>
+<line class="edge" x1="589.3" y1="607.1" x2="487.4" y2="627.0" stroke-width="2.27" opacity="0.32"><title>Mouvement - Nature: distance 3.209096</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="645.3" y2="495.8" stroke-width="2.27" opacity="0.32"><title>Culte - Travail: distance 3.192192</title></line>
+<line class="edge" x1="348.6" y1="666.1" x2="231.2" y2="646.9" stroke-width="2.28" opacity="0.33"><title>Madagascar - Coopération: distance 3.170221</title></line>
+<line class="edge" x1="519.7" y1="617.7" x2="446.2" y2="592.3" stroke-width="2.29" opacity="0.33"><title>Pensée - Rêve: distance 3.165893</title></line>
+<line class="edge" x1="184.6" y1="698.5" x2="485.5" y2="726.3" stroke-width="2.30" opacity="0.33"><title>Mensonge - Languedoc: distance 3.143484</title></line>
+<line class="edge" x1="640.5" y1="584.7" x2="645.3" y2="495.8" stroke-width="2.30" opacity="0.33"><title>Esthétique - Travail: distance 3.141241</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="1021.4" y2="323.0" stroke-width="2.30" opacity="0.33"><title>Société - Philosophie: distance 3.133165</title></line>
+<line class="edge" x1="482.1" y1="604.6" x2="564.8" y2="629.3" stroke-width="2.31" opacity="0.33"><title>Fêtes - Laboratoire: distance 3.112202</title></line>
+<line class="edge" x1="755.7" y1="811.0" x2="679.9" y2="850.0" stroke-width="2.32" opacity="0.33"><title>Papouasie-Nouvelle-Guinée - Apocalypse: distance 3.104255</title></line>
+<line class="edge" x1="588.7" y1="595.4" x2="646.0" y2="654.9" stroke-width="2.32" opacity="0.33"><title>Langue - Communauté: distance 3.101083</title></line>
+<line class="edge" x1="485.5" y1="726.3" x2="348.6" y2="666.1" stroke-width="2.33" opacity="0.33"><title>Languedoc - Madagascar: distance 3.083572</title></line>
+<line class="edge" x1="873.9" y1="743.6" x2="962.1" y2="791.4" stroke-width="2.33" opacity="0.33"><title>Thérapie - Administration: distance 3.08282</title></line>
+<line class="edge" x1="519.7" y1="617.7" x2="503.4" y2="668.9" stroke-width="2.34" opacity="0.33"><title>Pensée - Sciences sociales: distance 3.060144</title></line>
+<line class="edge" x1="609.1" y1="628.7" x2="446.2" y2="592.3" stroke-width="2.34" opacity="0.33"><title>Chimpanzés - Rêve: distance 3.059361</title></line>
+<line class="edge" x1="645.3" y1="495.8" x2="836.5" y2="558.4" stroke-width="2.35" opacity="0.33"><title>Travail - Rituel: distance 3.046991</title></line>
+<line class="edge" x1="588.7" y1="595.4" x2="589.3" y2="607.1" stroke-width="2.35" opacity="0.33"><title>Langue - Mouvement: distance 3.040579</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="503.4" y2="668.9" stroke-width="2.36" opacity="0.33"><title>Mariage - Sciences sociales: distance 3.016717</title></line>
+<line class="edge" x1="604.6" y1="669.3" x2="609.1" y2="628.7" stroke-width="2.37" opacity="0.33"><title>Sorcellerie - Chimpanzés: distance 3.005786</title></line>
+<line class="edge" x1="496.6" y1="525.8" x2="419.6" y2="641.7" stroke-width="2.37" opacity="0.33"><title>Mort - Roumanie: distance 2.999611</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="404.2" y2="705.2" stroke-width="2.37" opacity="0.33"><title>Complicité - Football: distance 2.997954</title></line>
+<line class="edge" x1="482.1" y1="604.6" x2="564.8" y2="572.7" stroke-width="2.38" opacity="0.33"><title>Fêtes - Développement: distance 2.991789</title></line>
+<line class="edge" x1="553.0" y1="715.9" x2="373.8" y2="686.1" stroke-width="2.38" opacity="0.33"><title>Possession - Bosnie-Herzégovine: distance 2.990325</title></line>
+<line class="edge" x1="560.5" y1="631.0" x2="503.4" y2="668.9" stroke-width="2.38" opacity="0.34"><title>Guerre - Sciences sociales: distance 2.98041</title></line>
+<line class="edge" x1="611.5" y1="532.2" x2="605.2" y2="542.9" stroke-width="2.40" opacity="0.34"><title>Pratiques - Famille: distance 2.943812</title></line>
+<line class="edge" x1="609.1" y1="628.7" x2="547.7" y2="655.7" stroke-width="2.40" opacity="0.34"><title>Chimpanzés - Réciprocité: distance 2.941358</title></line>
+<line class="edge" x1="788.4" y1="137.5" x2="753.9" y2="189.3" stroke-width="2.41" opacity="0.34"><title>Patrimoine - Recherche: distance 2.933984</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="894.9" y2="664.9" stroke-width="2.41" opacity="0.34"><title>Économie - Justice: distance 2.925864</title></line>
+<line class="edge" x1="1045.6" y1="92.8" x2="1021.4" y2="323.0" stroke-width="2.42" opacity="0.34"><title>Culture - Philosophie: distance 2.91499</title></line>
+<line class="edge" x1="404.2" y1="705.2" x2="348.6" y2="666.1" stroke-width="2.42" opacity="0.34"><title>Football - Madagascar: distance 2.914345</title></line>
+<line class="edge" x1="718.9" y1="623.4" x2="642.1" y2="679.5" stroke-width="2.42" opacity="0.34"><title>Conservation - Lorraine: distance 2.906707</title></line>
+<line class="edge" x1="296.2" y1="639.2" x2="469.7" y2="617.8" stroke-width="2.42" opacity="0.34"><title>Poésie - Violence: distance 2.905118</title></line>
+<line class="edge" x1="476.3" y1="631.2" x2="487.4" y2="627.0" stroke-width="2.43" opacity="0.34"><title>Risque - Nature: distance 2.885121</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="487.4" y2="627.0" stroke-width="2.44" opacity="0.34"><title>Ouvriers - Nature: distance 2.882101</title></line>
+<line class="edge" x1="581.5" y1="560.5" x2="640.5" y2="584.7" stroke-width="2.44" opacity="0.34"><title>Savoir-faire - Esthétique: distance 2.873049</title></line>
+<line class="edge" x1="496.6" y1="525.8" x2="502.4" y2="601.2" stroke-width="2.44" opacity="0.34"><title>Mort - Savoirs: distance 2.867204</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="894.9" y2="664.9" stroke-width="2.45" opacity="0.34"><title>Croyance - Justice: distance 2.864124</title></line>
+<line class="edge" x1="427.7" y1="744.6" x2="320.3" y2="709.0" stroke-width="2.46" opacity="0.34"><title>Imitation - Catastrophe: distance 2.833489</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="621.3" y2="570.8" stroke-width="2.46" opacity="0.34"><title>Mariage - Sport: distance 2.832897</title></line>
+<line class="edge" x1="1330.0" y1="824.8" x2="1158.6" y2="812.2" stroke-width="2.47" opacity="0.34"><title>Urbanisme - Alimentation: distance 2.830984</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="642.1" y2="679.5" stroke-width="2.48" opacity="0.34"><title>Sport - Lorraine: distance 2.812415</title></line>
+<line class="edge" x1="477.4" y1="723.3" x2="320.3" y2="709.0" stroke-width="2.48" opacity="0.34"><title>Apprentissage - Catastrophe: distance 2.805562</title></line>
+<line class="edge" x1="553.0" y1="715.9" x2="679.9" y2="850.0" stroke-width="2.48" opacity="0.34"><title>Possession - Apocalypse: distance 2.803712</title></line>
+<line class="edge" x1="868.3" y1="776.7" x2="873.9" y2="743.6" stroke-width="2.50" opacity="0.35"><title>Géographie - Thérapie: distance 2.769093</title></line>
+<line class="edge" x1="320.3" y1="709.0" x2="424.4" y2="583.3" stroke-width="2.50" opacity="0.35"><title>Catastrophe - Émotion: distance 2.768053</title></line>
+<line class="edge" x1="558.8" y1="782.2" x2="607.5" y2="750.2" stroke-width="2.50" opacity="0.35"><title>Censure - Diplomatie: distance 2.76677</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="609.1" y2="628.7" stroke-width="2.51" opacity="0.35"><title>Sport - Chimpanzés: distance 2.75727</title></line>
+<line class="edge" x1="552.4" y1="661.5" x2="450.6" y2="643.8" stroke-width="2.51" opacity="0.35"><title>Inde - Temporalité: distance 2.753718</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="478.5" y2="495.8" stroke-width="2.51" opacity="0.35"><title>Ouvriers - Corps: distance 2.750354</title></line>
+<line class="edge" x1="836.5" y1="558.4" x2="823.2" y2="601.3" stroke-width="2.52" opacity="0.35"><title>Rituel - Consommation: distance 2.733625</title></line>
+<line class="edge" x1="552.4" y1="661.5" x2="354.1" y2="641.6" stroke-width="2.53" opacity="0.35"><title>Inde - Photographie: distance 2.726247</title></line>
+<line class="edge" x1="836.5" y1="558.4" x2="788.4" y2="594.6" stroke-width="2.53" opacity="0.35"><title>Rituel - Psychologie: distance 2.724242</title></line>
+<line class="edge" x1="552.4" y1="661.5" x2="663.6" y2="671.0" stroke-width="2.53" opacity="0.35"><title>Inde - Psychiatrie: distance 2.722342</title></line>
+<line class="edge" x1="223.7" y1="679.7" x2="194.2" y2="656.0" stroke-width="2.54" opacity="0.35"><title>Nostalgie - Odeur: distance 2.707968</title></line>
+<line class="edge" x1="719.5" y1="585.4" x2="645.3" y2="495.8" stroke-width="2.54" opacity="0.35"><title>Pouvoir - Travail: distance 2.707212</title></line>
+<line class="edge" x1="478.5" y1="495.8" x2="588.7" y2="595.4" stroke-width="2.55" opacity="0.35"><title>Corps - Langue: distance 2.698033</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="348.6" y2="666.1" stroke-width="2.56" opacity="0.35"><title>Complicité - Madagascar: distance 2.681096</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="341.0" y2="690.0" stroke-width="2.56" opacity="0.35"><title>Complicité - Théâtre: distance 2.671244</title></line>
+<line class="edge" x1="870.6" y1="645.4" x2="894.9" y2="664.9" stroke-width="2.58" opacity="0.36"><title>Communication - Justice: distance 2.641709</title></line>
+<line class="edge" x1="560.7" y1="589.4" x2="364.0" y2="608.3" stroke-width="2.58" opacity="0.36"><title>Paris - Passion: distance 2.638063</title></line>
+<line class="edge" x1="611.5" y1="532.2" x2="673.1" y2="628.1" stroke-width="2.59" opacity="0.36"><title>Pratiques - Tradition: distance 2.6323</title></line>
+<line class="edge" x1="552.4" y1="661.5" x2="553.0" y2="715.9" stroke-width="2.59" opacity="0.36"><title>Inde - Possession: distance 2.632258</title></line>
+<line class="edge" x1="404.2" y1="705.2" x2="231.2" y2="646.9" stroke-width="2.59" opacity="0.36"><title>Football - Coopération: distance 2.626686</title></line>
+<line class="edge" x1="868.3" y1="776.7" x2="823.6" y2="728.1" stroke-width="2.60" opacity="0.36"><title>Géographie - Bureaucratie: distance 2.618582</title></line>
+<line class="edge" x1="223.7" y1="679.7" x2="320.3" y2="709.0" stroke-width="2.60" opacity="0.36"><title>Nostalgie - Catastrophe: distance 2.615162</title></line>
+<line class="edge" x1="500.4" y1="697.4" x2="486.6" y2="777.3" stroke-width="2.61" opacity="0.36"><title>Silence - Mexique: distance 2.605084</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="782.1" y2="544.0" stroke-width="2.61" opacity="0.36"><title>Représentation - Culte: distance 2.604613</title></line>
+<line class="edge" x1="341.0" y1="690.0" x2="348.6" y2="666.1" stroke-width="2.61" opacity="0.36"><title>Théâtre - Madagascar: distance 2.601994</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="564.8" y2="629.3" stroke-width="2.62" opacity="0.36"><title>Développement - Laboratoire: distance 2.582376</title></line>
+<line class="edge" x1="513.1" y1="565.8" x2="487.4" y2="627.0" stroke-width="2.63" opacity="0.36"><title>Production - Nature: distance 2.572421</title></line>
+<line class="edge" x1="1330.0" y1="824.8" x2="1197.1" y2="763.8" stroke-width="2.63" opacity="0.36"><title>Urbanisme - Agriculture: distance 2.568174</title></line>
+<line class="edge" x1="223.7" y1="679.7" x2="364.0" y2="608.3" stroke-width="2.63" opacity="0.36"><title>Nostalgie - Passion: distance 2.564499</title></line>
+<line class="edge" x1="873.9" y1="743.6" x2="823.6" y2="728.1" stroke-width="2.67" opacity="0.36"><title>Thérapie - Bureaucratie: distance 2.518918</title></line>
+<line class="edge" x1="354.1" y1="641.6" x2="296.2" y2="639.2" stroke-width="2.67" opacity="0.36"><title>Photographie - Poésie: distance 2.518245</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="560.5" y2="631.0" stroke-width="2.67" opacity="0.36"><title>Mariage - Guerre: distance 2.507721</title></line>
+<line class="edge" x1="663.6" y1="671.0" x2="390.9" y2="589.5" stroke-width="2.68" opacity="0.36"><title>Psychiatrie - Danse: distance 2.50193</title></line>
+<line class="edge" x1="609.1" y1="628.7" x2="519.7" y2="617.7" stroke-width="2.68" opacity="0.36"><title>Chimpanzés - Pensée: distance 2.500857</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="1044.1" y2="754.3" stroke-width="2.68" opacity="0.36"><title>Croyance - Migration: distance 2.499396</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="984.8" y2="200.2" stroke-width="2.68" opacity="0.36"><title>Société - Identité: distance 2.494256</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="823.2" y2="601.3" stroke-width="2.70" opacity="0.37"><title>Représentation - Consommation: distance 2.476426</title></line>
+<line class="edge" x1="731.0" y1="719.4" x2="547.7" y2="655.7" stroke-width="2.70" opacity="0.37"><title>Mali - Réciprocité: distance 2.474625</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="1120.2" y2="760.0" stroke-width="2.70" opacity="0.37"><title>Croyance - XIXe siècle: distance 2.468663</title></line>
+<line class="edge" x1="372.8" y1="675.5" x2="486.6" y2="777.3" stroke-width="2.70" opacity="0.37"><title>Police - Mexique: distance 2.465408</title></line>
+<line class="edge" x1="609.1" y1="628.7" x2="642.1" y2="679.5" stroke-width="2.70" opacity="0.37"><title>Chimpanzés - Lorraine: distance 2.464652</title></line>
+<line class="edge" x1="646.4" y1="701.8" x2="553.0" y2="715.9" stroke-width="2.71" opacity="0.37"><title>Hiérarchie - Possession: distance 2.454465</title></line>
+<line class="edge" x1="364.0" y1="608.3" x2="424.4" y2="583.3" stroke-width="2.72" opacity="0.37"><title>Passion - Émotion: distance 2.445611</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="296.2" y2="639.2" stroke-width="2.73" opacity="0.37"><title>Temporalité - Poésie: distance 2.435989</title></line>
+<line class="edge" x1="320.3" y1="709.0" x2="419.6" y2="641.7" stroke-width="2.73" opacity="0.37"><title>Catastrophe - Roumanie: distance 2.423715</title></line>
+<line class="edge" x1="731.0" y1="719.4" x2="604.6" y2="669.3" stroke-width="2.74" opacity="0.37"><title>Mali - Sorcellerie: distance 2.416721</title></line>
+<line class="edge" x1="341.0" y1="690.0" x2="231.2" y2="646.9" stroke-width="2.74" opacity="0.37"><title>Théâtre - Coopération: distance 2.410373</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="788.4" y2="594.6" stroke-width="2.75" opacity="0.37"><title>Représentation - Psychologie: distance 2.398736</title></line>
+<line class="edge" x1="500.4" y1="697.4" x2="373.8" y2="686.1" stroke-width="2.75" opacity="0.37"><title>Silence - Bosnie-Herzégovine: distance 2.398228</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="611.5" y2="532.2" stroke-width="2.75" opacity="0.37"><title>Sport - Pratiques: distance 2.397633</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="588.7" y2="595.4" stroke-width="2.76" opacity="0.37"><title>Développement - Langue: distance 2.390451</title></line>
+<line class="edge" x1="354.1" y1="641.6" x2="469.7" y2="617.8" stroke-width="2.76" opacity="0.37"><title>Photographie - Violence: distance 2.387022</title></line>
+<line class="edge" x1="552.4" y1="661.5" x2="469.7" y2="617.8" stroke-width="2.77" opacity="0.37"><title>Inde - Violence: distance 2.379901</title></line>
+<line class="edge" x1="513.1" y1="565.8" x2="588.7" y2="595.4" stroke-width="2.78" opacity="0.37"><title>Production - Langue: distance 2.370702</title></line>
+<line class="edge" x1="640.5" y1="584.7" x2="788.4" y2="594.6" stroke-width="2.78" opacity="0.37"><title>Esthétique - Psychologie: distance 2.36759</title></line>
+<line class="edge" x1="184.6" y1="698.5" x2="348.6" y2="666.1" stroke-width="2.79" opacity="0.37"><title>Mensonge - Madagascar: distance 2.357838</title></line>
+<line class="edge" x1="604.6" y1="669.3" x2="560.5" y2="631.0" stroke-width="2.79" opacity="0.38"><title>Sorcellerie - Guerre: distance 2.350026</title></line>
+<line class="edge" x1="1022.3" y1="713.7" x2="870.6" y2="645.4" stroke-width="2.79" opacity="0.38"><title>Cognition - Communication: distance 2.349333</title></line>
+<line class="edge" x1="500.4" y1="697.4" x2="548.3" y2="685.7" stroke-width="2.80" opacity="0.38"><title>Silence - Attente: distance 2.345126</title></line>
+<line class="edge" x1="1071.4" y1="735.0" x2="1120.2" y2="760.0" stroke-width="2.80" opacity="0.38"><title>Muséologie - XIXe siècle: distance 2.340074</title></line>
+<line class="edge" x1="223.7" y1="679.7" x2="419.6" y2="641.7" stroke-width="2.82" opacity="0.38"><title>Nostalgie - Roumanie: distance 2.319194</title></line>
+<line class="edge" x1="500.4" y1="697.4" x2="553.0" y2="715.9" stroke-width="2.82" opacity="0.38"><title>Silence - Possession: distance 2.310583</title></line>
+<line class="edge" x1="560.5" y1="631.0" x2="673.1" y2="628.1" stroke-width="2.83" opacity="0.38"><title>Guerre - Tradition: distance 2.305896</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="519.7" y2="617.7" stroke-width="2.83" opacity="0.38"><title>Sport - Pensée: distance 2.301418</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="870.6" y2="645.4" stroke-width="2.83" opacity="0.38"><title>Économie - Communication: distance 2.296288</title></line>
+<line class="edge" x1="836.5" y1="558.4" x2="792.6" y2="619.9" stroke-width="2.84" opacity="0.38"><title>Rituel - Sexualité: distance 2.294019</title></line>
+<line class="edge" x1="372.8" y1="675.5" x2="373.8" y2="686.1" stroke-width="2.84" opacity="0.38"><title>Police - Bosnie-Herzégovine: distance 2.28997</title></line>
+<line class="edge" x1="553.0" y1="715.9" x2="663.6" y2="671.0" stroke-width="2.84" opacity="0.38"><title>Possession - Psychiatrie: distance 2.288769</title></line>
+<line class="edge" x1="868.3" y1="776.7" x2="962.1" y2="791.4" stroke-width="2.85" opacity="0.38"><title>Géographie - Administration: distance 2.276015</title></line>
+<line class="edge" x1="682.2" y1="769.5" x2="646.0" y2="677.1" stroke-width="2.85" opacity="0.38"><title>Chant - Langage: distance 2.273275</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="553.0" y2="715.9" stroke-width="2.86" opacity="0.38"><title>Temporalité - Possession: distance 2.267887</title></line>
+<line class="edge" x1="901.2" y1="623.7" x2="792.6" y2="619.9" stroke-width="2.86" opacity="0.38"><title>Genre - Sexualité: distance 2.265686</title></line>
+<line class="edge" x1="496.6" y1="525.8" x2="560.7" y2="589.4" stroke-width="2.87" opacity="0.38"><title>Mort - Paris: distance 2.254125</title></line>
+<line class="edge" x1="1166.7" y1="269.7" x2="1301.0" y2="292.4" stroke-width="2.87" opacity="0.38"><title>Anthropologie - Sociologie: distance 2.249068</title></line>
+<line class="edge" x1="668.8" y1="723.4" x2="646.0" y2="677.1" stroke-width="2.88" opacity="0.38"><title>Chine - Langage: distance 2.239967</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="548.3" y2="685.7" stroke-width="2.89" opacity="0.38"><title>Temporalité - Attente: distance 2.230416</title></line>
+<line class="edge" x1="364.0" y1="608.3" x2="194.2" y2="656.0" stroke-width="2.89" opacity="0.39"><title>Passion - Odeur: distance 2.228902</title></line>
+<line class="edge" x1="354.1" y1="641.6" x2="450.6" y2="643.8" stroke-width="2.89" opacity="0.39"><title>Photographie - Temporalité: distance 2.225283</title></line>
+<line class="edge" x1="427.7" y1="744.6" x2="450.5" y2="700.7" stroke-width="2.90" opacity="0.39"><title>Imitation - Mariage arrangé: distance 2.216157</title></line>
+<line class="edge" x1="296.2" y1="639.2" x2="390.9" y2="589.5" stroke-width="2.90" opacity="0.39"><title>Poésie - Danse: distance 2.215817</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="1068.8" y2="212.7" stroke-width="2.91" opacity="0.39"><title>Société - Histoire: distance 2.200649</title></line>
+<line class="edge" x1="519.7" y1="617.7" x2="642.1" y2="679.5" stroke-width="2.92" opacity="0.39"><title>Pensée - Lorraine: distance 2.198844</title></line>
+<line class="edge" x1="646.4" y1="701.8" x2="450.6" y2="643.8" stroke-width="2.92" opacity="0.39"><title>Hiérarchie - Temporalité: distance 2.190637</title></line>
+<line class="edge" x1="901.2" y1="623.7" x2="871.9" y2="687.7" stroke-width="2.93" opacity="0.39"><title>Genre - Architecture: distance 2.185506</title></line>
+<line class="edge" x1="640.5" y1="584.7" x2="719.5" y2="585.4" stroke-width="2.93" opacity="0.39"><title>Esthétique - Pouvoir: distance 2.181303</title></line>
+<line class="edge" x1="184.6" y1="698.5" x2="404.2" y2="705.2" stroke-width="2.93" opacity="0.39"><title>Mensonge - Football: distance 2.178514</title></line>
+<line class="edge" x1="1120.2" y1="760.0" x2="1197.1" y2="763.8" stroke-width="2.94" opacity="0.39"><title>XIXe siècle - Agriculture: distance 2.175821</title></line>
+<line class="edge" x1="477.4" y1="723.3" x2="450.5" y2="700.7" stroke-width="2.94" opacity="0.39"><title>Apprentissage - Mariage arrangé: distance 2.174807</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="589.3" y2="607.1" stroke-width="2.96" opacity="0.39"><title>Ouvriers - Mouvement: distance 2.154184</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="604.6" y2="669.3" stroke-width="2.96" opacity="0.39"><title>Mariage - Sorcellerie: distance 2.151943</title></line>
+<line class="edge" x1="553.0" y1="715.9" x2="469.7" y2="617.8" stroke-width="2.99" opacity="0.39"><title>Possession - Violence: distance 2.121547</title></line>
+<line class="edge" x1="354.1" y1="641.6" x2="390.9" y2="589.5" stroke-width="2.99" opacity="0.39"><title>Photographie - Danse: distance 2.121387</title></line>
+<line class="edge" x1="621.3" y1="570.8" x2="718.9" y2="623.4" stroke-width="2.99" opacity="0.39"><title>Sport - Conservation: distance 2.119825</title></line>
+<line class="edge" x1="511.7" y1="598.1" x2="547.7" y2="655.7" stroke-width="2.99" opacity="0.39"><title>Mariage - Réciprocité: distance 2.114222</title></line>
+<line class="edge" x1="792.6" y1="619.9" x2="871.9" y2="687.7" stroke-width="3.00" opacity="0.40"><title>Sexualité - Architecture: distance 2.105263</title></line>
+<line class="edge" x1="1009.6" y1="635.8" x2="854.5" y2="598.0" stroke-width="3.01" opacity="0.40"><title>Technologie - Relations sociales: distance 2.090735</title></line>
+<line class="edge" x1="1330.0" y1="824.8" x2="1297.3" y2="835.3" stroke-width="3.04" opacity="0.40"><title>Urbanisme - Artisanat: distance 2.067456</title></line>
+<line class="edge" x1="719.5" y1="585.4" x2="745.0" y2="598.3" stroke-width="3.04" opacity="0.40"><title>Pouvoir - Perception: distance 2.062662</title></line>
+<line class="edge" x1="548.3" y1="685.7" x2="663.6" y2="671.0" stroke-width="3.04" opacity="0.40"><title>Attente - Psychiatrie: distance 2.061262</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="184.6" y2="698.5" stroke-width="3.04" opacity="0.40"><title>Complicité - Mensonge: distance 2.058495</title></line>
+<line class="edge" x1="901.2" y1="623.7" x2="836.5" y2="558.4" stroke-width="3.04" opacity="0.40"><title>Genre - Rituel: distance 2.058057</title></line>
+<line class="edge" x1="682.2" y1="769.5" x2="668.8" y2="723.4" stroke-width="3.05" opacity="0.40"><title>Chant - Chine: distance 2.057253</title></line>
+<line class="edge" x1="823.6" y1="728.1" x2="962.1" y2="791.4" stroke-width="3.05" opacity="0.40"><title>Bureaucratie - Administration: distance 2.056987</title></line>
+<line class="edge" x1="823.2" y1="601.3" x2="728.2" y2="586.7" stroke-width="3.05" opacity="0.40"><title>Consommation - Territoire: distance 2.056449</title></line>
+<line class="edge" x1="341.0" y1="690.0" x2="485.5" y2="726.3" stroke-width="3.05" opacity="0.40"><title>Théâtre - Languedoc: distance 2.055729</title></line>
+<line class="edge" x1="1009.6" y1="635.8" x2="1060.1" y2="729.4" stroke-width="3.05" opacity="0.40"><title>Technologie - Habitat: distance 2.053988</title></line>
+<line class="edge" x1="469.7" y1="617.8" x2="663.6" y2="671.0" stroke-width="3.07" opacity="0.40"><title>Violence - Psychiatrie: distance 2.032422</title></line>
+<line class="edge" x1="604.6" y1="669.3" x2="547.7" y2="655.7" stroke-width="3.08" opacity="0.40"><title>Sorcellerie - Réciprocité: distance 2.024466</title></line>
+<line class="edge" x1="351.3" y1="762.3" x2="316.9" y2="675.5" stroke-width="3.09" opacity="0.40"><title>Vietnam - Ville: distance 2.008928</title></line>
+<line class="edge" x1="194.2" y1="656.0" x2="90.0" y2="621.6" stroke-width="3.10" opacity="0.40"><title>Odeur - Toucher: distance 2.005829</title></line>
+<line class="edge" x1="513.1" y1="565.8" x2="589.3" y2="607.1" stroke-width="3.11" opacity="0.41"><title>Production - Mouvement: distance 1.989754</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="1072.7" y2="201.6" stroke-width="3.12" opacity="0.41"><title>Société - Religion: distance 1.983626</title></line>
+<line class="edge" x1="719.5" y1="585.4" x2="788.4" y2="594.6" stroke-width="3.12" opacity="0.41"><title>Pouvoir - Psychologie: distance 1.979447</title></line>
+<line class="edge" x1="364.0" y1="608.3" x2="419.6" y2="641.7" stroke-width="3.12" opacity="0.41"><title>Passion - Roumanie: distance 1.979091</title></line>
+<line class="edge" x1="984.8" y1="200.2" x2="1021.4" y2="323.0" stroke-width="3.13" opacity="0.41"><title>Identité - Philosophie: distance 1.968824</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="823.2" y2="601.3" stroke-width="3.14" opacity="0.41"><title>Culte - Consommation: distance 1.965311</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="513.1" y2="565.8" stroke-width="3.14" opacity="0.41"><title>Développement - Production: distance 1.960136</title></line>
+<line class="edge" x1="396.3" y1="560.3" x2="552.4" y2="536.6" stroke-width="3.15" opacity="0.41"><title>Musique - France: distance 1.95676</title></line>
+<line class="edge" x1="1045.6" y1="92.8" x2="984.8" y2="200.2" stroke-width="3.15" opacity="0.41"><title>Culture - Identité: distance 1.955401</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="728.2" y2="586.7" stroke-width="3.15" opacity="0.41"><title>Culte - Territoire: distance 1.955164</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="1120.2" y2="760.0" stroke-width="3.15" opacity="0.41"><title>Économie - XIXe siècle: distance 1.950518</title></line>
+<line class="edge" x1="1045.6" y1="92.8" x2="1068.8" y2="212.7" stroke-width="3.16" opacity="0.41"><title>Culture - Histoire: distance 1.945282</title></line>
+<line class="edge" x1="184.6" y1="698.5" x2="231.2" y2="646.9" stroke-width="3.17" opacity="0.41"><title>Mensonge - Coopération: distance 1.933637</title></line>
+<line class="edge" x1="820.7" y1="627.0" x2="823.2" y2="601.3" stroke-width="3.18" opacity="0.41"><title>Comportement - Consommation: distance 1.921914</title></line>
+<line class="edge" x1="1072.7" y1="201.6" x2="984.8" y2="200.2" stroke-width="3.18" opacity="0.41"><title>Religion - Identité: distance 1.921657</title></line>
+<line class="edge" x1="398.6" y1="697.2" x2="351.3" y2="762.3" stroke-width="3.18" opacity="0.41"><title>Femmes - Vietnam: distance 1.920341</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="1105.2" y2="754.2" stroke-width="3.18" opacity="0.41"><title>Économie - Ethnographie: distance 1.919482</title></line>
+<line class="edge" x1="1158.6" y1="812.2" x2="1044.1" y2="754.3" stroke-width="3.19" opacity="0.41"><title>Alimentation - Migration: distance 1.918083</title></line>
+<line class="edge" x1="851.7" y1="668.6" x2="871.9" y2="687.7" stroke-width="3.19" opacity="0.41"><title>Institution - Architecture: distance 1.911069</title></line>
+<line class="edge" x1="955.0" y1="650.6" x2="854.5" y2="598.0" stroke-width="3.20" opacity="0.41"><title>Conflit - Relations sociales: distance 1.905518</title></line>
+<line class="edge" x1="1105.2" y1="754.2" x2="1044.1" y2="754.3" stroke-width="3.21" opacity="0.42"><title>Ethnographie - Migration: distance 1.900248</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="719.5" y2="585.4" stroke-width="3.21" opacity="0.42"><title>Culte - Pouvoir: distance 1.89914</title></line>
+<line class="edge" x1="184.6" y1="698.5" x2="341.0" y2="690.0" stroke-width="3.21" opacity="0.42"><title>Mensonge - Théâtre: distance 1.8986</title></line>
+<line class="edge" x1="792.6" y1="619.9" x2="788.4" y2="594.6" stroke-width="3.21" opacity="0.42"><title>Sexualité - Psychologie: distance 1.894601</title></line>
+<line class="edge" x1="1158.6" y1="812.2" x2="1112.5" y2="720.5" stroke-width="3.22" opacity="0.42"><title>Alimentation - Industrie: distance 1.890288</title></line>
+<line class="edge" x1="854.5" y1="598.0" x2="823.2" y2="601.3" stroke-width="3.23" opacity="0.42"><title>Relations sociales - Consommation: distance 1.874285</title></line>
+<line class="edge" x1="404.2" y1="705.2" x2="485.5" y2="726.3" stroke-width="3.24" opacity="0.42"><title>Football - Languedoc: distance 1.868231</title></line>
+<line class="edge" x1="502.4" y1="601.2" x2="424.4" y2="583.3" stroke-width="3.24" opacity="0.42"><title>Savoirs - Émotion: distance 1.867296</title></line>
+<line class="edge" x1="419.6" y1="641.7" x2="424.4" y2="583.3" stroke-width="3.24" opacity="0.42"><title>Roumanie - Émotion: distance 1.86625</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="1022.3" y2="713.7" stroke-width="3.25" opacity="0.42"><title>Croyance - Cognition: distance 1.862745</title></line>
+<line class="edge" x1="788.4" y1="594.6" x2="823.2" y2="601.3" stroke-width="3.26" opacity="0.42"><title>Psychologie - Consommation: distance 1.851547</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="663.6" y2="671.0" stroke-width="3.26" opacity="0.42"><title>Temporalité - Psychiatrie: distance 1.849879</title></line>
+<line class="edge" x1="589.3" y1="607.1" x2="564.8" y2="629.3" stroke-width="3.27" opacity="0.42"><title>Mouvement - Laboratoire: distance 1.843551</title></line>
+<line class="edge" x1="646.4" y1="701.8" x2="548.3" y2="685.7" stroke-width="3.27" opacity="0.42"><title>Hiérarchie - Attente: distance 1.843309</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="854.5" y2="598.0" stroke-width="3.27" opacity="0.42"><title>Représentation - Relations sociales: distance 1.84263</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="745.0" y2="598.3" stroke-width="3.29" opacity="0.42"><title>Culte - Perception: distance 1.82419</title></line>
+<line class="edge" x1="1022.3" y1="713.7" x2="1105.2" y2="754.2" stroke-width="3.29" opacity="0.42"><title>Cognition - Ethnographie: distance 1.823938</title></line>
+<line class="edge" x1="800.0" y1="564.6" x2="836.5" y2="558.4" stroke-width="3.29" opacity="0.42"><title>Représentation - Rituel: distance 1.821279</title></line>
+<line class="edge" x1="792.6" y1="619.9" x2="745.0" y2="598.3" stroke-width="3.30" opacity="0.42"><title>Sexualité - Perception: distance 1.817537</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="1044.1" y2="754.3" stroke-width="3.30" opacity="0.42"><title>Économie - Migration: distance 1.81376</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="588.7" y2="595.4" stroke-width="3.31" opacity="0.42"><title>Ouvriers - Langue: distance 1.80966</title></line>
+<line class="edge" x1="1072.7" y1="201.6" x2="1045.6" y2="92.8" stroke-width="3.31" opacity="0.42"><title>Religion - Culture: distance 1.808747</title></line>
+<line class="edge" x1="1009.6" y1="635.8" x2="1034.1" y2="696.9" stroke-width="3.32" opacity="0.43"><title>Technologie - Culture populaire: distance 1.800886</title></line>
+<line class="edge" x1="984.8" y1="200.2" x2="1068.8" y2="212.7" stroke-width="3.33" opacity="0.43"><title>Identité - Histoire: distance 1.788168</title></line>
+<line class="edge" x1="500.4" y1="697.4" x2="372.8" y2="675.5" stroke-width="3.33" opacity="0.43"><title>Silence - Police: distance 1.786391</title></line>
+<line class="edge" x1="477.4" y1="723.3" x2="427.7" y2="744.6" stroke-width="3.34" opacity="0.43"><title>Apprentissage - Imitation: distance 1.783512</title></line>
+<line class="edge" x1="955.0" y1="650.6" x2="1034.1" y2="696.9" stroke-width="3.35" opacity="0.43"><title>Conflit - Culture populaire: distance 1.774649</title></line>
+<line class="edge" x1="364.0" y1="608.3" x2="502.4" y2="601.2" stroke-width="3.36" opacity="0.43"><title>Passion - Savoirs: distance 1.760102</title></line>
+<line class="edge" x1="560.7" y1="589.4" x2="424.4" y2="583.3" stroke-width="3.37" opacity="0.43"><title>Paris - Émotion: distance 1.758402</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="870.6" y2="645.4" stroke-width="3.38" opacity="0.43"><title>Croyance - Communication: distance 1.747268</title></line>
+<line class="edge" x1="1009.6" y1="635.8" x2="999.3" y2="686.4" stroke-width="3.38" opacity="0.43"><title>Technologie - Médecine: distance 1.74664</title></line>
+<line class="edge" x1="797.0" y1="598.7" x2="745.0" y2="598.3" stroke-width="3.39" opacity="0.43"><title>Santé - Perception: distance 1.739341</title></line>
+<line class="edge" x1="447.6" y1="684.4" x2="537.4" y2="674.7" stroke-width="3.42" opacity="0.44"><title>Résistance - Nouvelle-Calédonie: distance 1.715898</title></line>
+<line class="edge" x1="560.7" y1="589.4" x2="419.6" y2="641.7" stroke-width="3.42" opacity="0.44"><title>Paris - Roumanie: distance 1.714054</title></line>
+<line class="edge" x1="1072.7" y1="201.6" x2="1021.4" y2="323.0" stroke-width="3.43" opacity="0.44"><title>Religion - Philosophie: distance 1.70711</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="1112.5" y2="720.5" stroke-width="3.45" opacity="0.44"><title>Économie - Industrie: distance 1.693516</title></line>
+<line class="edge" x1="646.4" y1="701.8" x2="643.0" y2="738.0" stroke-width="3.46" opacity="0.44"><title>Hiérarchie - Spiritisme: distance 1.679737</title></line>
+<line class="edge" x1="646.4" y1="701.8" x2="663.6" y2="671.0" stroke-width="3.47" opacity="0.44"><title>Hiérarchie - Psychiatrie: distance 1.67335</title></line>
+<line class="edge" x1="1158.6" y1="812.2" x2="1105.2" y2="754.2" stroke-width="3.50" opacity="0.44"><title>Alimentation - Ethnographie: distance 1.650921</title></line>
+<line class="edge" x1="444.6" y1="708.9" x2="398.6" y2="697.2" stroke-width="3.51" opacity="0.44"><title>République - Femmes: distance 1.646914</title></line>
+<line class="edge" x1="1071.4" y1="735.0" x2="1022.3" y2="713.7" stroke-width="3.51" opacity="0.44"><title>Muséologie - Cognition: distance 1.646744</title></line>
+<line class="edge" x1="209.9" y1="690.0" x2="231.2" y2="646.9" stroke-width="3.52" opacity="0.44"><title>Complicité - Coopération: distance 1.64097</title></line>
+<line class="edge" x1="788.4" y1="594.6" x2="820.7" y2="627.0" stroke-width="3.54" opacity="0.45"><title>Psychologie - Comportement: distance 1.625509</title></line>
+<line class="edge" x1="496.6" y1="525.8" x2="424.4" y2="583.3" stroke-width="3.54" opacity="0.45"><title>Mort - Émotion: distance 1.624346</title></line>
+<line class="edge" x1="1044.1" y1="754.3" x2="1112.5" y2="720.5" stroke-width="3.54" opacity="0.45"><title>Migration - Industrie: distance 1.620346</title></line>
+<line class="edge" x1="797.0" y1="598.7" x2="782.1" y2="544.0" stroke-width="3.54" opacity="0.45"><title>Santé - Culte: distance 1.619631</title></line>
+<line class="edge" x1="797.0" y1="598.7" x2="820.7" y2="627.0" stroke-width="3.56" opacity="0.45"><title>Santé - Comportement: distance 1.606797</title></line>
+<line class="edge" x1="797.0" y1="598.7" x2="883.6" y2="617.7" stroke-width="3.56" opacity="0.45"><title>Santé - Littérature: distance 1.605603</title></line>
+<line class="edge" x1="719.5" y1="585.4" x2="728.2" y2="586.7" stroke-width="3.57" opacity="0.45"><title>Pouvoir - Territoire: distance 1.599052</title></line>
+<line class="edge" x1="999.3" y1="686.4" x2="1060.1" y2="729.4" stroke-width="3.58" opacity="0.45"><title>Médecine - Habitat: distance 1.595939</title></line>
+<line class="edge" x1="982.2" y1="664.5" x2="1041.8" y2="683.9" stroke-width="3.58" opacity="0.45"><title>Croyance - Économie: distance 1.595235</title></line>
+<line class="edge" x1="999.3" y1="686.4" x2="1034.1" y2="696.9" stroke-width="3.58" opacity="0.45"><title>Médecine - Culture populaire: distance 1.592563</title></line>
+<line class="edge" x1="1068.8" y1="212.7" x2="1021.4" y2="323.0" stroke-width="3.58" opacity="0.45"><title>Histoire - Philosophie: distance 1.591157</title></line>
+<line class="edge" x1="1071.4" y1="735.0" x2="1112.5" y2="720.5" stroke-width="3.58" opacity="0.45"><title>Muséologie - Industrie: distance 1.589645</title></line>
+<line class="edge" x1="316.9" y1="675.5" x2="447.6" y2="684.4" stroke-width="3.59" opacity="0.45"><title>Ville - Résistance: distance 1.589036</title></line>
+<line class="edge" x1="955.0" y1="650.6" x2="905.0" y2="648.4" stroke-width="3.60" opacity="0.45"><title>Conflit - Christianisme: distance 1.579074</title></line>
+<line class="edge" x1="1105.2" y1="754.2" x2="1112.5" y2="720.5" stroke-width="3.63" opacity="0.45"><title>Ethnographie - Industrie: distance 1.557435</title></line>
+<line class="edge" x1="955.0" y1="650.6" x2="1009.6" y2="635.8" stroke-width="3.67" opacity="0.46"><title>Conflit - Technologie: distance 1.5323</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="564.8" y2="572.7" stroke-width="3.68" opacity="0.46"><title>Ouvriers - Développement: distance 1.525053</title></line>
+<line class="edge" x1="1197.1" y1="763.8" x2="1297.3" y2="835.3" stroke-width="3.68" opacity="0.46"><title>Agriculture - Artisanat: distance 1.521527</title></line>
+<line class="edge" x1="1022.3" y1="713.7" x2="1044.1" y2="754.3" stroke-width="3.69" opacity="0.46"><title>Cognition - Migration: distance 1.517291</title></line>
+<line class="edge" x1="905.0" y1="648.4" x2="851.7" y2="668.6" stroke-width="3.69" opacity="0.46"><title>Christianisme - Institution: distance 1.514998</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="390.9" y2="589.5" stroke-width="3.69" opacity="0.46"><title>Temporalité - Danse: distance 1.513014</title></line>
+<line class="edge" x1="955.0" y1="650.6" x2="999.3" y2="686.4" stroke-width="3.75" opacity="0.47"><title>Conflit - Médecine: distance 1.473618</title></line>
+<line class="edge" x1="560.7" y1="589.4" x2="502.4" y2="601.2" stroke-width="3.77" opacity="0.47"><title>Paris - Savoirs: distance 1.460068</title></line>
+<line class="edge" x1="398.6" y1="697.2" x2="537.4" y2="674.7" stroke-width="3.78" opacity="0.47"><title>Femmes - Nouvelle-Calédonie: distance 1.458384</title></line>
+<line class="edge" x1="450.6" y1="643.8" x2="469.7" y2="617.8" stroke-width="3.78" opacity="0.47"><title>Temporalité - Violence: distance 1.454315</title></line>
+<line class="edge" x1="1158.6" y1="812.2" x2="1197.1" y2="763.8" stroke-width="3.78" opacity="0.47"><title>Alimentation - Agriculture: distance 1.453695</title></line>
+<line class="edge" x1="782.1" y1="544.0" x2="788.4" y2="594.6" stroke-width="3.79" opacity="0.47"><title>Culte - Psychologie: distance 1.45206</title></line>
+<line class="edge" x1="1197.1" y1="763.8" x2="1112.5" y2="720.5" stroke-width="3.82" opacity="0.47"><title>Agriculture - Industrie: distance 1.432357</title></line>
+<line class="edge" x1="469.7" y1="617.8" x2="390.9" y2="589.5" stroke-width="3.85" opacity="0.47"><title>Violence - Danse: distance 1.412468</title></line>
+<line class="edge" x1="1041.8" y1="683.9" x2="1022.3" y2="713.7" stroke-width="3.85" opacity="0.47"><title>Économie - Cognition: distance 1.411389</title></line>
+<line class="edge" x1="444.6" y1="708.9" x2="447.6" y2="684.4" stroke-width="3.93" opacity="0.48"><title>République - Résistance: distance 1.365959</title></line>
+<line class="edge" x1="851.7" y1="668.6" x2="820.7" y2="627.0" stroke-width="3.97" opacity="0.49"><title>Institution - Comportement: distance 1.33866</title></line>
+<line class="edge" x1="398.6" y1="697.2" x2="447.6" y2="684.4" stroke-width="4.00" opacity="0.49"><title>Femmes - Résistance: distance 1.322979</title></line>
+<line class="edge" x1="883.6" y1="617.7" x2="820.7" y2="627.0" stroke-width="4.00" opacity="0.49"><title>Littérature - Comportement: distance 1.321561</title></line>
+<line class="edge" x1="502.4" y1="601.2" x2="419.6" y2="641.7" stroke-width="4.08" opacity="0.50"><title>Savoirs - Roumanie: distance 1.280318</title></line>
+<line class="edge" x1="554.3" y1="544.5" x2="513.1" y2="565.8" stroke-width="4.10" opacity="0.50"><title>Ouvriers - Production: distance 1.265715</title></line>
+<line class="edge" x1="564.8" y1="572.7" x2="589.3" y2="607.1" stroke-width="4.12" opacity="0.50"><title>Développement - Mouvement: distance 1.257527</title></line>
+<line class="edge" x1="1022.3" y1="713.7" x2="1112.5" y2="720.5" stroke-width="4.18" opacity="0.50"><title>Cognition - Industrie: distance 1.223914</title></line>
+<line class="edge" x1="905.0" y1="648.4" x2="883.6" y2="617.7" stroke-width="4.24" opacity="0.51"><title>Christianisme - Littérature: distance 1.193445</title></line>
+<line class="edge" x1="398.6" y1="697.2" x2="316.9" y2="675.5" stroke-width="4.25" opacity="0.51"><title>Femmes - Ville: distance 1.192219</title></line>
+<line class="edge" x1="404.2" y1="705.2" x2="341.0" y2="690.0" stroke-width="4.48" opacity="0.53"><title>Football - Théâtre: distance 1.081957</title></line>
+<line class="edge" x1="788.4" y1="594.6" x2="745.0" y2="598.3" stroke-width="4.48" opacity="0.53"><title>Psychologie - Perception: distance 1.081504</title></line>
+<line class="edge" x1="797.0" y1="598.7" x2="788.4" y2="594.6" stroke-width="4.56" opacity="0.54"><title>Santé - Psychologie: distance 1.047003</title></line>
+<line class="edge" x1="1034.1" y1="696.9" x2="1060.1" y2="729.4" stroke-width="4.78" opacity="0.56"><title>Culture populaire - Habitat: distance 0.954638</title></line>
+<line class="edge" x1="1065.7" y1="90.0" x2="1045.6" y2="92.8" stroke-width="5.52" opacity="0.62"><title>Société - Culture: distance 0.707524</title></line>
+<line class="edge" x1="1072.7" y1="201.6" x2="1068.8" y2="212.7" stroke-width="6.10" opacity="0.67"><title>Religion - Histoire: distance 0.556016</title></line>
+<circle class="node" cx="486.6" cy="777.3" r="6.9" fill="#2f5d8c" opacity="0.88"><title>Mexique | cluster 0 | centroid distance 1.3994</title></circle>
+<circle class="node" cx="643.0" cy="738.0" r="7.1" fill="#2f5d8c" opacity="0.88"><title>Spiritisme | cluster 0 | centroid distance 1.2946</title></circle>
+<circle class="node" cx="372.8" cy="675.5" r="7.1" fill="#2f5d8c" opacity="0.88"><title>Police | cluster 0 | centroid distance 1.6109</title></circle>
+<circle class="node" cx="500.4" cy="697.4" r="7.1" fill="#2f5d8c" opacity="0.88"><title>Silence | cluster 0 | centroid distance 1.8781</title></circle>
+<circle class="node" cx="373.8" cy="686.1" r="7.1" fill="#2f5d8c" opacity="0.88"><title>Bosnie-Herzégovine | cluster 0 | centroid distance 2.8259</title></circle>
+<circle class="node" cx="564.8" cy="629.3" r="7.1" fill="#8f5fbf" opacity="0.88"><title>Laboratoire | cluster 3 | centroid distance 0.9192</title></circle>
+<circle class="node" cx="351.3" cy="762.3" r="7.1" fill="#5f8f3f" opacity="0.88"><title>Vietnam | cluster 5 | centroid distance 1.4863</title></circle>
+<circle class="node" cx="398.6" cy="697.2" r="7.1" fill="#5f8f3f" opacity="0.88"><title>Femmes | cluster 5 | centroid distance 2.019</title></circle>
+<circle class="node" cx="316.9" cy="675.5" r="7.1" fill="#5f8f3f" opacity="0.88"><title>Ville | cluster 5 | centroid distance 2.0519</title></circle>
+<circle class="node" cx="341.0" cy="690.0" r="7.1" fill="#5f8f3f" opacity="0.88"><title>Théâtre | cluster 5 | centroid distance 2.1832</title></circle>
+<circle class="node" cx="444.6" cy="708.9" r="7.1" fill="#5f8f3f" opacity="0.88"><title>République | cluster 5 | centroid distance 2.2304</title></circle>
+<circle class="node" cx="404.2" cy="705.2" r="7.1" fill="#5f8f3f" opacity="0.88"><title>Football | cluster 5 | centroid distance 2.3489</title></circle>
+<circle class="node" cx="194.2" cy="656.0" r="7.1" fill="#c49102" opacity="0.88"><title>Odeur | cluster 6 | centroid distance 2.1616</title></circle>
+<circle class="node" cx="450.5" cy="700.7" r="7.1" fill="#c49102" opacity="0.88"><title>Mariage arrangé | cluster 6 | centroid distance 2.1809</title></circle>
+<circle class="node" cx="755.7" cy="811.0" r="7.4" fill="#2f5d8c" opacity="0.88"><title>Papouasie-Nouvelle-Guinée | cluster 0 | centroid distance 2.5842</title></circle>
+<circle class="node" cx="679.9" cy="850.0" r="7.4" fill="#2f5d8c" opacity="0.88"><title>Apocalypse | cluster 0 | centroid distance 2.787</title></circle>
+<circle class="node" cx="482.1" cy="604.6" r="7.4" fill="#8f5fbf" opacity="0.88"><title>Fêtes | cluster 3 | centroid distance 1.9845</title></circle>
+<circle class="node" cx="627.5" cy="790.2" r="7.4" fill="#8f5fbf" opacity="0.88"><title>Écologie | cluster 3 | centroid distance 2.4714</title></circle>
+<circle class="node" cx="174.5" cy="619.0" r="7.4" fill="#8f5fbf" opacity="0.88"><title>Morale | cluster 3 | centroid distance 3.0847</title></circle>
+<circle class="node" cx="519.7" cy="617.7" r="7.4" fill="#b33f62" opacity="0.88"><title>Pensée | cluster 4 | centroid distance 1.4914</title></circle>
+<circle class="node" cx="547.7" cy="655.7" r="7.4" fill="#b33f62" opacity="0.88"><title>Réciprocité | cluster 4 | centroid distance 1.4956</title></circle>
+<circle class="node" cx="642.1" cy="679.5" r="7.4" fill="#b33f62" opacity="0.88"><title>Lorraine | cluster 4 | centroid distance 1.7663</title></circle>
+<circle class="node" cx="731.0" cy="719.4" r="7.4" fill="#b33f62" opacity="0.88"><title>Mali | cluster 4 | centroid distance 2.2531</title></circle>
+<circle class="node" cx="451.3" cy="652.0" r="7.4" fill="#b33f62" opacity="0.88"><title>Objets | cluster 4 | centroid distance 2.6507</title></circle>
+<circle class="node" cx="447.6" cy="684.4" r="7.4" fill="#5f8f3f" opacity="0.88"><title>Résistance | cluster 5 | centroid distance 1.9941</title></circle>
+<circle class="node" cx="485.5" cy="726.3" r="7.4" fill="#5f8f3f" opacity="0.88"><title>Languedoc | cluster 5 | centroid distance 2.4741</title></circle>
+<circle class="node" cx="537.4" cy="674.7" r="7.4" fill="#5f8f3f" opacity="0.88"><title>Nouvelle-Calédonie | cluster 5 | centroid distance 2.725</title></circle>
+<circle class="node" cx="558.8" cy="782.2" r="7.4" fill="#5f8f3f" opacity="0.88"><title>Censure | cluster 5 | centroid distance 3.2225</title></circle>
+<circle class="node" cx="427.7" cy="744.6" r="7.4" fill="#c49102" opacity="0.88"><title>Imitation | cluster 6 | centroid distance 2.2542</title></circle>
+<circle class="node" cx="311.3" cy="658.0" r="7.4" fill="#c49102" opacity="0.88"><title>Marseille | cluster 6 | centroid distance 2.5068</title></circle>
+<circle class="node" cx="90.0" cy="621.6" r="7.4" fill="#c49102" opacity="0.88"><title>Toucher | cluster 6 | centroid distance 2.6026</title></circle>
+<circle class="node" cx="477.4" cy="723.3" r="7.4" fill="#c49102" opacity="0.88"><title>Apprentissage | cluster 6 | centroid distance 3.13</title></circle>
+<circle class="node" cx="646.4" cy="701.8" r="7.6" fill="#2f5d8c" opacity="0.88"><title>Hiérarchie | cluster 0 | centroid distance 1.797</title></circle>
+<circle class="node" cx="548.3" cy="685.7" r="7.6" fill="#2f5d8c" opacity="0.88"><title>Attente | cluster 0 | centroid distance 1.9634</title></circle>
+<circle class="node" cx="476.3" cy="631.2" r="7.6" fill="#8f5fbf" opacity="0.88"><title>Risque | cluster 3 | centroid distance 1.801</title></circle>
+<circle class="node" cx="873.9" cy="743.6" r="7.6" fill="#8f5fbf" opacity="0.88"><title>Thérapie | cluster 3 | centroid distance 2.3231</title></circle>
+<circle class="node" cx="868.3" cy="776.7" r="7.6" fill="#8f5fbf" opacity="0.88"><title>Géographie | cluster 3 | centroid distance 2.6036</title></circle>
+<circle class="node" cx="609.1" cy="628.7" r="7.6" fill="#b33f62" opacity="0.88"><title>Chimpanzés | cluster 4 | centroid distance 1.1605</title></circle>
+<circle class="node" cx="184.6" cy="698.5" r="7.6" fill="#5f8f3f" opacity="0.88"><title>Mensonge | cluster 5 | centroid distance 2.6562</title></circle>
+<circle class="node" cx="231.2" cy="646.9" r="7.6" fill="#5f8f3f" opacity="0.88"><title>Coopération | cluster 5 | centroid distance 3.2194</title></circle>
+<circle class="node" cx="364.0" cy="608.3" r="7.6" fill="#c49102" opacity="0.88"><title>Passion | cluster 6 | centroid distance 3.0943</title></circle>
+<circle class="node" cx="668.8" cy="723.4" r="7.6" fill="#c49102" opacity="0.88"><title>Chine | cluster 6 | centroid distance 3.656</title></circle>
+<circle class="node" cx="682.2" cy="769.5" r="7.6" fill="#c49102" opacity="0.88"><title>Chant | cluster 6 | centroid distance 3.882</title></circle>
+<circle class="node" cx="553.0" cy="715.9" r="7.8" fill="#2f5d8c" opacity="0.88"><title>Possession | cluster 0 | centroid distance 2.2822</title></circle>
+<circle class="node" cx="718.9" cy="623.4" r="7.8" fill="#b33f62" opacity="0.88"><title>Conservation | cluster 4 | centroid distance 1.6696</title></circle>
+<circle class="node" cx="900.3" cy="756.6" r="7.8" fill="#b33f62" opacity="0.88"><title>Société rurale | cluster 4 | centroid distance 2.3544</title></circle>
+<circle class="node" cx="446.2" cy="592.3" r="7.8" fill="#b33f62" opacity="0.88"><title>Rêve | cluster 4 | centroid distance 2.5626</title></circle>
+<circle class="node" cx="209.9" cy="690.0" r="7.8" fill="#5f8f3f" opacity="0.88"><title>Complicité | cluster 5 | centroid distance 2.763</title></circle>
+<circle class="node" cx="320.3" cy="709.0" r="7.8" fill="#c49102" opacity="0.88"><title>Catastrophe | cluster 6 | centroid distance 3.1255</title></circle>
+<circle class="node" cx="907.2" cy="320.3" r="7.8" fill="#3f7cac" opacity="0.88"><title>Vie quotidienne | cluster 7 | centroid distance 2.042</title></circle>
+<circle class="node" cx="487.4" cy="627.0" r="8.0" fill="#8f5fbf" opacity="0.88"><title>Nature | cluster 3 | centroid distance 1.3183</title></circle>
+<circle class="node" cx="589.3" cy="607.1" r="8.0" fill="#8f5fbf" opacity="0.88"><title>Mouvement | cluster 3 | centroid distance 1.4796</title></circle>
+<circle class="node" cx="511.7" cy="598.1" r="8.0" fill="#b33f62" opacity="0.88"><title>Mariage | cluster 4 | centroid distance 1.4511</title></circle>
+<circle class="node" cx="604.6" cy="669.3" r="8.0" fill="#b33f62" opacity="0.88"><title>Sorcellerie | cluster 4 | centroid distance 1.6371</title></circle>
+<circle class="node" cx="503.4" cy="668.9" r="8.0" fill="#b33f62" opacity="0.88"><title>Sciences sociales | cluster 4 | centroid distance 2.0144</title></circle>
+<circle class="node" cx="419.6" cy="641.7" r="8.0" fill="#c49102" opacity="0.88"><title>Roumanie | cluster 6 | centroid distance 3.0046</title></circle>
+<circle class="node" cx="502.4" cy="601.2" r="8.0" fill="#c49102" opacity="0.88"><title>Savoirs | cluster 6 | centroid distance 3.2456</title></circle>
+<circle class="node" cx="223.7" cy="679.7" r="8.0" fill="#c49102" opacity="0.88"><title>Nostalgie | cluster 6 | centroid distance 3.3519</title></circle>
+<circle class="node" cx="296.2" cy="639.2" r="8.2" fill="#2f5d8c" opacity="0.88"><title>Poésie | cluster 0 | centroid distance 2.0154</title></circle>
+<circle class="node" cx="962.1" cy="791.4" r="8.2" fill="#8f5fbf" opacity="0.88"><title>Administration | cluster 3 | centroid distance 2.8491</title></circle>
+<circle class="node" cx="621.3" cy="570.8" r="8.2" fill="#b33f62" opacity="0.88"><title>Sport | cluster 4 | centroid distance 1.7664</title></circle>
+<circle class="node" cx="348.6" cy="666.1" r="8.2" fill="#5f8f3f" opacity="0.88"><title>Madagascar | cluster 5 | centroid distance 2.35</title></circle>
+<circle class="node" cx="773.7" cy="343.5" r="8.2" fill="#3f7cac" opacity="0.88"><title>Science | cluster 7 | centroid distance 2.1242</title></circle>
+<circle class="node" cx="450.6" cy="643.8" r="8.4" fill="#2f5d8c" opacity="0.88"><title>Temporalité | cluster 0 | centroid distance 1.8447</title></circle>
+<circle class="node" cx="663.6" cy="671.0" r="8.4" fill="#2f5d8c" opacity="0.88"><title>Psychiatrie | cluster 0 | centroid distance 2.1952</title></circle>
+<circle class="node" cx="564.8" cy="572.7" r="8.6" fill="#8f5fbf" opacity="0.88"><title>Développement | cluster 3 | centroid distance 1.3708</title></circle>
+<circle class="node" cx="823.6" cy="728.1" r="8.6" fill="#8f5fbf" opacity="0.88"><title>Bureaucratie | cluster 3 | centroid distance 2.1639</title></circle>
+<circle class="node" cx="607.5" cy="750.2" r="8.6" fill="#5f8f3f" opacity="0.88"><title>Diplomatie | cluster 5 | centroid distance 3.032</title></circle>
+<circle class="node" cx="552.4" cy="661.5" r="8.7" fill="#2f5d8c" opacity="0.88"><title>Inde | cluster 0 | centroid distance 2.0887</title></circle>
+<circle class="node" cx="354.1" cy="641.6" r="8.7" fill="#2f5d8c" opacity="0.88"><title>Photographie | cluster 0 | centroid distance 2.1101</title></circle>
+<circle class="node" cx="469.7" cy="617.8" r="8.7" fill="#2f5d8c" opacity="0.88"><title>Violence | cluster 0 | centroid distance 2.4243</title></circle>
+<circle class="node" cx="513.1" cy="565.8" r="8.7" fill="#8f5fbf" opacity="0.88"><title>Production | cluster 3 | centroid distance 1.6942</title></circle>
+<circle class="node" cx="560.5" cy="631.0" r="8.7" fill="#b33f62" opacity="0.88"><title>Guerre | cluster 4 | centroid distance 1.8868</title></circle>
+<circle class="node" cx="646.0" cy="677.1" r="8.7" fill="#c49102" opacity="0.88"><title>Langage | cluster 6 | centroid distance 3.5846</title></circle>
+<circle class="node" cx="646.0" cy="654.9" r="8.9" fill="#8f5fbf" opacity="0.88"><title>Communauté | cluster 3 | centroid distance 1.9483</title></circle>
+<circle class="node" cx="560.7" cy="589.4" r="8.9" fill="#c49102" opacity="0.88"><title>Paris | cluster 6 | centroid distance 3.5409</title></circle>
+<circle class="node" cx="390.9" cy="589.5" r="9.0" fill="#2f5d8c" opacity="0.88"><title>Danse | cluster 0 | centroid distance 2.3305</title></circle>
+<circle class="node" cx="424.4" cy="583.3" r="9.0" fill="#c49102" opacity="0.88"><title>Émotion | cluster 6 | centroid distance 3.0539</title></circle>
+<circle class="node" cx="820.7" cy="627.0" r="9.2" fill="#2a9d8f" opacity="0.88"><title>Comportement | cluster 2 | centroid distance 0.9103</title></circle>
+<circle class="node" cx="905.0" cy="648.4" r="9.2" fill="#2a9d8f" opacity="0.88"><title>Christianisme | cluster 2 | centroid distance 0.9385</title></circle>
+<circle class="node" cx="851.7" cy="668.6" r="9.2" fill="#2a9d8f" opacity="0.88"><title>Institution | cluster 2 | centroid distance 1.0836</title></circle>
+<circle class="node" cx="554.3" cy="544.5" r="9.2" fill="#8f5fbf" opacity="0.88"><title>Ouvriers | cluster 3 | centroid distance 1.4646</title></circle>
+<circle class="node" cx="1297.3" cy="835.3" r="9.3" fill="#d66a2c" opacity="0.88"><title>Artisanat | cluster 1 | centroid distance 0.9315</title></circle>
+<circle class="node" cx="883.6" cy="617.7" r="9.3" fill="#2a9d8f" opacity="0.88"><title>Littérature | cluster 2 | centroid distance 0.8121</title></circle>
+<circle class="node" cx="797.0" cy="598.7" r="9.3" fill="#2a9d8f" opacity="0.88"><title>Santé | cluster 2 | centroid distance 1.1093</title></circle>
+<circle class="node" cx="871.9" cy="687.7" r="9.3" fill="#2a9d8f" opacity="0.88"><title>Architecture | cluster 2 | centroid distance 1.3545</title></circle>
+<circle class="node" cx="588.7" cy="595.4" r="9.3" fill="#8f5fbf" opacity="0.88"><title>Langue | cluster 3 | centroid distance 1.8368</title></circle>
+<circle class="node" cx="673.1" cy="628.1" r="9.3" fill="#b33f62" opacity="0.88"><title>Tradition | cluster 4 | centroid distance 2.0837</title></circle>
+<circle class="node" cx="894.9" cy="664.9" r="9.4" fill="#d66a2c" opacity="0.88"><title>Justice | cluster 1 | centroid distance 2.9654</title></circle>
+<circle class="node" cx="999.3" cy="686.4" r="9.4" fill="#2a9d8f" opacity="0.88"><title>Médecine | cluster 2 | centroid distance 1.3819</title></circle>
+<circle class="node" cx="792.6" cy="619.9" r="9.5" fill="#2a9d8f" opacity="0.88"><title>Sexualité | cluster 2 | centroid distance 1.4089</title></circle>
+<circle class="node" cx="728.2" cy="586.7" r="9.5" fill="#2a9d8f" opacity="0.88"><title>Territoire | cluster 2 | centroid distance 1.4688</title></circle>
+<circle class="node" cx="745.0" cy="598.3" r="9.5" fill="#2a9d8f" opacity="0.88"><title>Perception | cluster 2 | centroid distance 1.4811</title></circle>
+<circle class="node" cx="1060.1" cy="729.4" r="9.5" fill="#2a9d8f" opacity="0.88"><title>Habitat | cluster 2 | centroid distance 1.6951</title></circle>
+<circle class="node" cx="1120.2" cy="760.0" r="9.7" fill="#d66a2c" opacity="0.88"><title>XIXe siècle | cluster 1 | centroid distance 1.6187</title></circle>
+<circle class="node" cx="1044.1" cy="754.3" r="9.7" fill="#d66a2c" opacity="0.88"><title>Migration | cluster 1 | centroid distance 2.0658</title></circle>
+<circle class="node" cx="640.5" cy="584.7" r="9.7" fill="#2a9d8f" opacity="0.88"><title>Esthétique | cluster 2 | centroid distance 1.6735</title></circle>
+<circle class="node" cx="581.5" cy="560.5" r="9.7" fill="#2a9d8f" opacity="0.88"><title>Savoir-faire | cluster 2 | centroid distance 2.1263</title></circle>
+<circle class="node" cx="1071.4" cy="735.0" r="9.8" fill="#d66a2c" opacity="0.88"><title>Muséologie | cluster 1 | centroid distance 1.9385</title></circle>
+<text class="label" x="1057.6" y="739.0" text-anchor="end">Muséologie</text>
+<circle class="node" cx="788.4" cy="594.6" r="9.8" fill="#2a9d8f" opacity="0.88"><title>Psychologie | cluster 2 | centroid distance 1.2137</title></circle>
+<text class="label" x="802.2" y="598.6" text-anchor="start">Psychologie</text>
+<circle class="node" cx="719.5" cy="585.4" r="9.8" fill="#2a9d8f" opacity="0.88"><title>Pouvoir | cluster 2 | centroid distance 1.6244</title></circle>
+<text class="label" x="733.2" y="589.4" text-anchor="start">Pouvoir</text>
+<circle class="node" cx="584.9" cy="569.1" r="9.8" fill="#2a9d8f" opacity="0.88"><title>Parenté | cluster 2 | centroid distance 2.0239</title></circle>
+<text class="label" x="598.7" y="573.1" text-anchor="start">Parenté</text>
+<circle class="node" cx="611.5" cy="532.2" r="9.8" fill="#b33f62" opacity="0.88"><title>Pratiques | cluster 4 | centroid distance 1.8938</title></circle>
+<text class="label" x="625.3" y="536.2" text-anchor="start">Pratiques</text>
+<circle class="node" cx="1158.6" cy="812.2" r="9.9" fill="#d66a2c" opacity="0.88"><title>Alimentation | cluster 1 | centroid distance 1.4193</title></circle>
+<text class="label" x="1144.7" y="816.2" text-anchor="end">Alimentation</text>
+<circle class="node" cx="1034.1" cy="696.9" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Culture populaire | cluster 2 | centroid distance 1.5419</title></circle>
+<text class="label" x="1020.2" y="700.9" text-anchor="end">Culture populaire</text>
+<circle class="node" cx="955.0" cy="650.6" r="10.1" fill="#2a9d8f" opacity="0.88"><title>Conflit | cluster 2 | centroid distance 1.4462</title></circle>
+<text class="label" x="969.1" y="654.6" text-anchor="start">Conflit</text>
+<circle class="node" cx="823.2" cy="601.3" r="10.3" fill="#2a9d8f" opacity="0.88"><title>Consommation | cluster 2 | centroid distance 1.4231</title></circle>
+<text class="label" x="837.5" y="605.3" text-anchor="start">Consommation</text>
+<circle class="node" cx="496.6" cy="525.8" r="10.3" fill="#c49102" opacity="0.88"><title>Mort | cluster 6 | centroid distance 3.4542</title></circle>
+<text class="label" x="510.9" y="529.8" text-anchor="start">Mort</text>
+<circle class="node" cx="1021.4" cy="323.0" r="10.3" fill="#3f7cac" opacity="0.88"><title>Philosophie | cluster 7 | centroid distance 1.6261</title></circle>
+<text class="label" x="1035.6" y="327.0" text-anchor="start">Philosophie</text>
+<circle class="node" cx="1197.1" cy="763.8" r="10.4" fill="#d66a2c" opacity="0.88"><title>Agriculture | cluster 1 | centroid distance 1.3554</title></circle>
+<text class="label" x="1182.8" y="767.8" text-anchor="end">Agriculture</text>
+<circle class="node" cx="1022.3" cy="713.7" r="10.6" fill="#d66a2c" opacity="0.88"><title>Cognition | cluster 1 | centroid distance 2.1798</title></circle>
+<text class="label" x="1036.9" y="717.7" text-anchor="start">Cognition</text>
+<circle class="node" cx="870.6" cy="645.4" r="10.6" fill="#d66a2c" opacity="0.88"><title>Communication | cluster 1 | centroid distance 3.0197</title></circle>
+<text class="label" x="885.2" y="649.4" text-anchor="start">Communication</text>
+<circle class="node" cx="901.2" cy="623.7" r="10.6" fill="#2a9d8f" opacity="0.88"><title>Genre | cluster 2 | centroid distance 1.4274</title></circle>
+<text class="label" x="915.7" y="627.7" text-anchor="start">Genre</text>
+<circle class="node" cx="782.1" cy="544.0" r="10.6" fill="#2a9d8f" opacity="0.88"><title>Culte | cluster 2 | centroid distance 1.4664</title></circle>
+<text class="label" x="796.6" y="548.0" text-anchor="start">Culte</text>
+<circle class="node" cx="396.3" cy="560.3" r="10.8" fill="#5f8f3f" opacity="0.88"><title>Musique | cluster 5 | centroid distance 3.1423</title></circle>
+<text class="label" x="411.0" y="564.3" text-anchor="start">Musique</text>
+<circle class="node" cx="753.9" cy="189.3" r="10.8" fill="#3f7cac" opacity="0.88"><title>Recherche | cluster 7 | centroid distance 1.568</title></circle>
+<text class="label" x="768.7" y="193.3" text-anchor="start">Recherche</text>
+<circle class="node" cx="1330.0" cy="824.8" r="10.9" fill="#d66a2c" opacity="0.88"><title>Urbanisme | cluster 1 | centroid distance 0.8492</title></circle>
+<text class="label" x="1315.1" y="828.8" text-anchor="end">Urbanisme</text>
+<circle class="node" cx="552.4" cy="536.6" r="10.9" fill="#5f8f3f" opacity="0.88"><title>France | cluster 5 | centroid distance 3.1921</title></circle>
+<text class="label" x="567.3" y="540.6" text-anchor="start">France</text>
+<circle class="node" cx="605.2" cy="542.9" r="11.0" fill="#b33f62" opacity="0.88"><title>Famille | cluster 4 | centroid distance 2.1866</title></circle>
+<text class="label" x="620.2" y="546.9" text-anchor="start">Famille</text>
+<circle class="node" cx="1105.2" cy="754.2" r="11.1" fill="#d66a2c" opacity="0.88"><title>Ethnographie | cluster 1 | centroid distance 1.7227</title></circle>
+<text class="label" x="1090.1" y="758.2" text-anchor="end">Ethnographie</text>
+<circle class="node" cx="1112.5" cy="720.5" r="11.1" fill="#d66a2c" opacity="0.88"><title>Industrie | cluster 1 | centroid distance 1.8095</title></circle>
+<text class="label" x="1097.5" y="724.5" text-anchor="end">Industrie</text>
+<circle class="node" cx="982.2" cy="664.5" r="11.2" fill="#d66a2c" opacity="0.88"><title>Croyance | cluster 1 | centroid distance 2.5113</title></circle>
+<text class="label" x="997.3" y="668.5" text-anchor="start">Croyance</text>
+<circle class="node" cx="478.5" cy="495.8" r="11.3" fill="#8f5fbf" opacity="0.88"><title>Corps | cluster 3 | centroid distance 1.7326</title></circle>
+<text class="label" x="493.9" y="499.8" text-anchor="start">Corps</text>
+<circle class="node" cx="718.7" cy="230.8" r="11.4" fill="#3f7cac" opacity="0.88"><title>Mémoire | cluster 7 | centroid distance 1.8031</title></circle>
+<text class="label" x="734.2" y="234.8" text-anchor="start">Mémoire</text>
+<circle class="node" cx="854.5" cy="598.0" r="11.7" fill="#2a9d8f" opacity="0.88"><title>Relations sociales | cluster 2 | centroid distance 1.706</title></circle>
+<text class="label" x="870.2" y="602.0" text-anchor="start">Relations sociales</text>
+<circle class="node" cx="1009.6" cy="635.8" r="11.8" fill="#2a9d8f" opacity="0.88"><title>Technologie | cluster 2 | centroid distance 1.7409</title></circle>
+<text class="label" x="1025.4" y="639.8" text-anchor="start">Technologie</text>
+<circle class="node" cx="1041.8" cy="683.9" r="11.9" fill="#d66a2c" opacity="0.88"><title>Économie | cluster 1 | centroid distance 2.1218</title></circle>
+<text class="label" x="1025.9" y="687.9" text-anchor="end">Économie</text>
+<circle class="node" cx="836.5" cy="558.4" r="12.7" fill="#2a9d8f" opacity="0.88"><title>Rituel | cluster 2 | centroid distance 1.7786</title></circle>
+<text class="label" x="853.3" y="562.4" text-anchor="start">Rituel</text>
+<circle class="node" cx="645.3" cy="495.8" r="12.7" fill="#2a9d8f" opacity="0.88"><title>Travail | cluster 2 | centroid distance 2.3611</title></circle>
+<text class="label" x="662.1" y="499.8" text-anchor="start">Travail</text>
+<circle class="node" cx="800.0" cy="564.6" r="12.9" fill="#2a9d8f" opacity="0.88"><title>Représentation | cluster 2 | centroid distance 1.7917</title></circle>
+<text class="label" x="816.9" y="568.6" text-anchor="start">Représentation</text>
+<circle class="node" cx="933.8" cy="615.8" r="13.7" fill="#d66a2c" opacity="0.88"><title>Ethnologie | cluster 1 | centroid distance 2.9036</title></circle>
+<text class="label" x="951.5" y="619.8" text-anchor="start">Ethnologie</text>
+<circle class="node" cx="797.7" cy="192.7" r="14.2" fill="#3f7cac" opacity="0.88"><title>Politique | cluster 7 | centroid distance 1.3903</title></circle>
+<text class="label" x="815.9" y="196.7" text-anchor="start">Politique</text>
+<circle class="node" cx="788.4" cy="137.5" r="15.2" fill="#3f7cac" opacity="0.88"><title>Patrimoine | cluster 7 | centroid distance 1.1573</title></circle>
+<text class="label" x="807.5" y="141.5" text-anchor="start">Patrimoine</text>
+<circle class="node" cx="984.8" cy="200.2" r="15.7" fill="#3f7cac" opacity="0.88"><title>Identité | cluster 7 | centroid distance 0.9636</title></circle>
+<text class="label" x="1004.5" y="204.2" text-anchor="start">Identité</text>
+<circle class="node" cx="1068.8" cy="212.7" r="15.8" fill="#3f7cac" opacity="0.88"><title>Histoire | cluster 7 | centroid distance 1.1278</title></circle>
+<text class="label" x="1048.9" y="216.7" text-anchor="end">Histoire</text>
+<circle class="node" cx="1072.7" cy="201.6" r="16.6" fill="#3f7cac" opacity="0.88"><title>Religion | cluster 7 | centroid distance 1.0946</title></circle>
+<text class="label" x="1052.1" y="205.6" text-anchor="end">Religion</text>
+<circle class="node" cx="1166.7" cy="269.7" r="18.0" fill="#d66a2c" opacity="0.88"><title>Anthropologie | cluster 1 | centroid distance 2.9793</title></circle>
+<text class="label" x="1144.7" y="273.7" text-anchor="end">Anthropologie</text>
+<circle class="node" cx="1301.0" cy="292.4" r="18.5" fill="#d66a2c" opacity="0.88"><title>Sociologie | cluster 1 | centroid distance 2.6747</title></circle>
+<text class="label" x="1278.4" y="296.4" text-anchor="end">Sociologie</text>
+<circle class="node" cx="1045.6" cy="92.8" r="24.9" fill="#3f7cac" opacity="0.88"><title>Culture | cluster 7 | centroid distance 0.822</title></circle>
+<text class="label" x="1016.6" y="96.8" text-anchor="end">Culture</text>
+<circle class="node" cx="1065.7" cy="90.0" r="25.0" fill="#3f7cac" opacity="0.88"><title>Société | cluster 7 | centroid distance 0.8833</title></circle>
+<text class="label" x="1036.7" y="94.0" text-anchor="end">Société</text>
+<text x="48" y="906" class="small">Node position = mean PCA coordinates from the clustering output. Color = KMeans cluster.</text>
+</svg></section>
+  <section class="grid">
+    <div class="panel"><h2>Most central keywords</h2><table><thead><tr><th>label</th><th>cluster</th><th>article_count</th><th>kmeans_distance_to_centroid</th></tr></thead><tbody><tr><td>Linguistique</td><td>2</td><td>4</td><td>0.502</td></tr><tr><td>Archipel</td><td>2</td><td>2</td><td>0.5288</td></tr><tr><td>Cabinet de curiosités</td><td>2</td><td>2</td><td>0.5341</td></tr><tr><td>Politique étrangère</td><td>2</td><td>2</td><td>0.5353</td></tr><tr><td>Développement durable</td><td>2</td><td>3</td><td>0.5483</td></tr><tr><td>Paysage agraire</td><td>2</td><td>2</td><td>0.555</td></tr><tr><td>Grasse</td><td>2</td><td>2</td><td>0.567</td></tr><tr><td>Paysannerie</td><td>2</td><td>2</td><td>0.569</td></tr><tr><td>Cryptographie</td><td>2</td><td>2</td><td>0.5728</td></tr><tr><td>Rationalité</td><td>2</td><td>2</td><td>0.5745</td></tr><tr><td>Reconstitution</td><td>2</td><td>2</td><td>0.5768</td></tr><tr><td>Contre-Réforme</td><td>2</td><td>2</td><td>0.5783</td></tr><tr><td>Négociation</td><td>2</td><td>2</td><td>0.5783</td></tr><tr><td>Biotechnologie</td><td>2</td><td>2</td><td>0.5814</td></tr></tbody></table></div>
+    <div class="panel"><h2>Closest KMeans links</h2><table><thead><tr><th>source_label</th><th>target_label</th><th>cluster</th><th>kmeans_distance</th><th>Weight</th></tr></thead><tbody><tr><td>Animaux</td><td>Réglementation</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Barrage</td><td>Industrie manufacturière</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Barrage</td><td>Conflit foncier</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Déplacement</td><td>Avant-garde</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Histoire urbaine</td><td>Arts martiaux</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Industrie manufacturière</td><td>Conflit foncier</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Motocyclisme</td><td>Autodéfinition</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Métissage</td><td>Hérésie</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>OM</td><td>CPSA</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Post-communisme</td><td>Audiences</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Pression</td><td>Alimentation animale</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Relations interculturelles</td><td>Archéologie navale</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>Uchronie</td><td>Narratologie</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>autosubsistance</td><td>Hétérogénéité</td><td>1</td><td>0.0</td><td>1.0</td></tr></tbody></table></div>
+  </section>
+</main>
+</body>
+</html>

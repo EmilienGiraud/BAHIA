@@ -1,0 +1,101 @@
+issue_type,article_id,keyword,related_keyword,detail,severity
+duplicate_exact,944.0,intentionnalité,Intentionnalité,Doublon normalisé: intentionnalite,medium
+duplicate_exact,944.0,représentation,Représentation,Doublon normalisé: representation,medium
+duplicate_exact,951.0,chimpanzé,Chimpanzés,Doublon normalisé: chimpanze,medium
+duplicate_exact,951.0,culture,Culture,Doublon normalisé: culture,medium
+duplicate_exact,951.0,technique,Technique,Doublon normalisé: technique,medium
+duplicate_exact,951.0,techniques du corps,Techniques du corps,Doublon normalisé: technique corp,medium
+duplicate_exact,963.0,dauphin,Dauphin,Doublon normalisé: dauphin,medium
+duplicate_exact,985.0,Madagascar,Madagascar,Doublon normalisé: madagascar,medium
+duplicate_exact,996.0,philosophie,Philosophie,Doublon normalisé: philosophie,medium
+duplicate_exact,1005.0,pensée animale,Pensée animale,Doublon normalisé: pensee animale,medium
+duplicate_exact,1005.0,relations homme-animal,Relations homme-animal,Doublon normalisé: relation homme-animal,medium
+duplicate_exact,1027.0,Grande Guerre,Grande Guerre,Doublon normalisé: grande guerre,medium
+duplicate_exact,1027.0,clichés,Cliché,Doublon normalisé: cliche,medium
+duplicate_exact,1027.0,histoire,Histoire,Doublon normalisé: histoire,medium
+duplicate_exact,1027.0,mémoire,Mémoire,Doublon normalisé: memoire,medium
+duplicate_exact,1039.0,danse,Danse,Doublon normalisé: danse,medium
+duplicate_exact,1039.0,voyage,Voyage,Doublon normalisé: voyage,medium
+duplicate_exact,1055.0,Cuba,Cuba,Doublon normalisé: cuba,medium
+duplicate_exact,1055.0,Toulouse,Toulouse,Doublon normalisé: toulouse,medium
+duplicate_exact,1055.0,danse,Danse,Doublon normalisé: danse,medium
+duplicate_exact,1055.0,salsa,Salsa,Doublon normalisé: salsa,medium
+duplicate_exact,1065.0,danse,Danse,Doublon normalisé: danse,medium
+duplicate_exact,1065.0,rituel,Rituel,Doublon normalisé: rituel,medium
+duplicate_exact,1075.0,inconscient,Inconscient,Doublon normalisé: inconscient,medium
+duplicate_exact,1087.0,danse contemporaine,Danse contemporaine,Doublon normalisé: danse contemporaine,medium
+duplicate_exact,1094.0,féminité,Féminité,Doublon normalisé: feminite,medium
+duplicate_exact,1103.0,danse,Danse,Doublon normalisé: danse,medium
+duplicate_exact,1103.0,nudité,Nudité,Doublon normalisé: nudite,medium
+duplicate_exact,1113.0,danse,Danse,Doublon normalisé: danse,medium
+duplicate_exact,1113.0,violence,Violence,Doublon normalisé: violence,medium
+duplicate_exact,1123.0,contrefaçon,Contrefaçon,Doublon normalisé: contrefacon,medium
+duplicate_exact,1123.0,image de marque,Image de marque,Doublon normalisé: image marque,medium
+duplicate_exact,1123.0,luxe,Luxe,Doublon normalisé: luxe,medium
+duplicate_exact,1133.0,Strasbourg,Strasbourg,Doublon normalisé: strasbourg,medium
+duplicate_exact,1133.0,Turcs,Turcs,Doublon normalisé: turc,medium
+duplicate_exact,1133.0,identité,Identité,Doublon normalisé: identite,medium
+duplicate_exact,1133.0,immigration,Immigration,Doublon normalisé: immigration,medium
+duplicate_exact,1133.0,pilosité,Pilosité,Doublon normalisé: pilosite,medium
+duplicate_exact,1147.0,famille,Famille,Doublon normalisé: famille,medium
+duplicate_exact,1147.0,liens,Lien,Doublon normalisé: lien,medium
+duplicate_exact,1147.0,séparation,Séparation,Doublon normalisé: separation,medium
+duplicate_exact,1157.0,recomposition familiale,Recomposition familiale,Doublon normalisé: recomposition familiale,medium
+duplicate_exact,1168.0,autonomie,Autonomie,Doublon normalisé: autonomie,medium
+duplicate_exact,1168.0,dépendance,Dépendance,Doublon normalisé: dependance,medium
+duplicate_exact,1168.0,relations intergénérationnelles,Relations intergénérationnelles,Doublon normalisé: relation intergenerationnelle,medium
+variant_lexical,1168.0,Indépendance,Dépendance,Similarité lexicale: 90,medium
+duplicate_exact,1180.0,famille,Famille,Doublon normalisé: famille,medium
+duplicate_exact,1180.0,mariage,Mariage,Doublon normalisé: mariage,medium
+duplicate_exact,1202.0,divorce,Divorce,Doublon normalisé: divorce,medium
+duplicate_exact,1202.0,médiation,Médiation,Doublon normalisé: mediation,medium
+duplicate_exact,1203.0,veuvage,Veuvage,Doublon normalisé: veuvage,medium
+duplicate_exact,1229.0,mémoire,Mémoire,Doublon normalisé: memoire,medium
+duplicate_exact,1239.0,paternalisme,Paternalisme,Doublon normalisé: paternalisme,medium
+duplicate_exact,1256.0,Jura,Jura,Doublon normalisé: jura,medium
+duplicate_exact,1256.0,tourisme,Tourisme,Doublon normalisé: tourisme,medium
+duplicate_exact,1270.0,arlésienne,Arlésienne,Doublon normalisé: arlesienne,medium
+duplicate_exact,1270.0,costume,Costume,Doublon normalisé: costume,medium
+duplicate_exact,1270.0,identité,Identité,Doublon normalisé: identite,medium
+duplicate_exact,1280.0,ethnomusicologie,Ethnomusicologie,Doublon normalisé: ethnomusicologie,medium
+duplicate_exact,1289.0,musique,Musique,Doublon normalisé: musique,medium
+duplicate_exact,1289.0,phonographe,Phonographe,Doublon normalisé: phonographe,medium
+duplicate_exact,1289.0,émotion,Émotion,Doublon normalisé: emotion,medium
+duplicate_exact,1293.0,technique vocale,Technique vocale,Doublon normalisé: technique vocale,medium
+duplicate_exact,1293.0,émotion,Émotion,Doublon normalisé: emotion,medium
+duplicate_exact,1297.0,musique électronique,Musique électronique,Doublon normalisé: musique electronique,medium
+duplicate_exact,1300.0,fans,Fans,Doublon normalisé: fan,medium
+duplicate_exact,1300.0,musique,Musique,Doublon normalisé: musique,medium
+duplicate_exact,1300.0,émotion,Émotion,Doublon normalisé: emotion,medium
+duplicate_exact,1310.0,gymnastique,Gymnastique,Doublon normalisé: gymnastique,medium
+duplicate_exact,1310.0,musique de fond,Musique de fond,Doublon normalisé: musique fond,medium
+duplicate_exact,1322.0,identité,Identité,Doublon normalisé: identite,medium
+duplicate_exact,1322.0,politique,Politique,Doublon normalisé: politique,medium
+duplicate_exact,1332.0,culture,Culture,Doublon normalisé: culture,medium
+duplicate_exact,1332.0,dogon,Dogon,Doublon normalisé: dogon,medium
+duplicate_exact,1332.0,patrimoine,Patrimoine,Doublon normalisé: patrimoine,medium
+duplicate_exact,1344.0,histoire locale,Histoire locale,Doublon normalisé: histoire locale,medium
+duplicate_exact,1344.0,identités,Identité,Doublon normalisé: identite,medium
+duplicate_exact,1344.0,sociétés savantes,Sociétés savantes,Doublon normalisé: societe savante,medium
+duplicate_exact,1350.0,Grèce,Grèce,Doublon normalisé: grece,medium
+duplicate_exact,1350.0,éducation,Education,Doublon normalisé: education,medium
+duplicate_exact,1364.0,irrigation,Irrigation,Doublon normalisé: irrigation,medium
+duplicate_exact,1415.0,Peugeot-Sochaux,Peugeot-Sochaux,Doublon normalisé: peugeot-sochal,medium
+duplicate_exact,1415.0,chaîne de montage,Chaîne de montage,Doublon normalisé: chaine montage,medium
+duplicate_exact,1415.0,production,Production,Doublon normalisé: production,medium
+duplicate_exact,1426.0,nucléaire,Nucléaire,Doublon normalisé: nucleaire,medium
+duplicate_exact,1426.0,travail,Travail,Doublon normalisé: travail,medium
+duplicate_exact,1433.0,travail,Travail,Doublon normalisé: travail,medium
+duplicate_exact,1433.0,électriciens,Électriciens,Doublon normalisé: electricien,medium
+duplicate_exact,1441.0,hiérarchie,Hiérarchie,Doublon normalisé: hierarchie,medium
+duplicate_exact,1441.0,mines,Mine,Doublon normalisé: mine,medium
+duplicate_exact,1441.0,travail,Travail,Doublon normalisé: travail,medium
+duplicate_exact,1467.0,Inde,Inde,Doublon normalisé: inde,medium
+duplicate_exact,1467.0,industrie,Industrie,Doublon normalisé: industrie,medium
+duplicate_exact,1467.0,travail,Travail,Doublon normalisé: travail,medium
+duplicate_exact,1515.0,anthropologie,Anthropologie,Doublon normalisé: anthropologie,medium
+duplicate_exact,1515.0,apprentissage,Apprentissage,Doublon normalisé: apprentissage,medium
+duplicate_exact,1515.0,culture,Culture,Doublon normalisé: culture,medium
+duplicate_exact,1515.0,enfant,Enfant,Doublon normalisé: enfant,medium
+duplicate_exact,1534.0,Rome,Rome,Doublon normalisé: rome,medium
+duplicate_exact,1534.0,vie civique,Vie civique,Doublon normalisé: vie civique,medium

@@ -1,0 +1,416 @@
+{
+  "source": "Gemma keywords",
+  "article_count": 891,
+  "node_count": 3778,
+  "edge_count": 33652,
+  "filtered_edge_count": 150,
+  "gephi_edge_count": 33652,
+  "visual_node_count": 58,
+  "visual_edge_count": 139,
+  "min_edge_weight": 8,
+  "max_nodes": 80,
+  "top_nodes": [
+    {
+      "normalized_keyword": "societe",
+      "keyword": "Société",
+      "article_count": 348,
+      "row_count": 348,
+      "degree": 1623,
+      "weighted_degree": 3132,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "culture",
+      "keyword": "Culture",
+      "article_count": 346,
+      "row_count": 346,
+      "degree": 1548,
+      "weighted_degree": 3114,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "sociologie",
+      "keyword": "Sociologie",
+      "article_count": 159,
+      "row_count": 159,
+      "degree": 841,
+      "weighted_degree": 1431,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "anthropologie",
+      "keyword": "Anthropologie",
+      "article_count": 146,
+      "row_count": 146,
+      "degree": 743,
+      "weighted_degree": 1314,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "religion",
+      "keyword": "Religion",
+      "article_count": 117,
+      "row_count": 117,
+      "degree": 623,
+      "weighted_degree": 1054,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "histoire",
+      "keyword": "Histoire",
+      "article_count": 102,
+      "row_count": 102,
+      "degree": 558,
+      "weighted_degree": 918,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "identite",
+      "keyword": "Identité",
+      "article_count": 99,
+      "row_count": 99,
+      "degree": 540,
+      "weighted_degree": 891,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "patrimoine",
+      "keyword": "Patrimoine",
+      "article_count": 90,
+      "row_count": 90,
+      "degree": 472,
+      "weighted_degree": 810,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "politique",
+      "keyword": "Politique",
+      "article_count": 73,
+      "row_count": 73,
+      "degree": 410,
+      "weighted_degree": 657,
+      "source_categories": "general",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "ethnologie",
+      "keyword": "Ethnologie",
+      "article_count": 66,
+      "row_count": 66,
+      "degree": 334,
+      "weighted_degree": 594,
+      "source_categories": "general; specialized",
+      "keyword_types": "a_verifier; extractif; reformulatif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "representation",
+      "keyword": "Représentation",
+      "article_count": 54,
+      "row_count": 54,
+      "degree": 333,
+      "weighted_degree": 486,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "travail",
+      "keyword": "Travail",
+      "article_count": 52,
+      "row_count": 52,
+      "degree": 311,
+      "weighted_degree": 468,
+      "source_categories": "general",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "rituel",
+      "keyword": "Rituel",
+      "article_count": 52,
+      "row_count": 52,
+      "degree": 306,
+      "weighted_degree": 468,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "economie",
+      "keyword": "Économie",
+      "article_count": 41,
+      "row_count": 41,
+      "degree": 255,
+      "weighted_degree": 369,
+      "source_categories": "general",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "technologie",
+      "keyword": "Technologie",
+      "article_count": 40,
+      "row_count": 40,
+      "degree": 265,
+      "weighted_degree": 360,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "relation sociale",
+      "keyword": "Relations sociales",
+      "article_count": 39,
+      "row_count": 39,
+      "degree": 260,
+      "weighted_degree": 351,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "memoire",
+      "keyword": "Mémoire",
+      "article_count": 36,
+      "row_count": 36,
+      "degree": 227,
+      "weighted_degree": 324,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; theorique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "corp",
+      "keyword": "Corps",
+      "article_count": 35,
+      "row_count": 35,
+      "degree": 224,
+      "weighted_degree": 315,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "croyance",
+      "keyword": "Croyance",
+      "article_count": 33,
+      "row_count": 33,
+      "degree": 202,
+      "weighted_degree": 297,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "industrie",
+      "keyword": "Industrie",
+      "article_count": 32,
+      "row_count": 32,
+      "degree": 188,
+      "weighted_degree": 288,
+      "source_categories": "general; specialized",
+      "keyword_types": "extractif; strategique; theorique",
+      "visualized": true
+    }
+  ],
+  "top_edges": [
+    {
+      "source_normalized": "culture",
+      "target_normalized": "societe",
+      "source_keyword": "Culture",
+      "target_keyword": "Société",
+      "weight": 170,
+      "source_article_count": 346,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "anthropologie",
+      "target_normalized": "culture",
+      "source_keyword": "Anthropologie",
+      "target_keyword": "Culture",
+      "weight": 87,
+      "source_article_count": 146,
+      "target_article_count": 346
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "sociologie",
+      "source_keyword": "Culture",
+      "target_keyword": "Sociologie",
+      "weight": 74,
+      "source_article_count": 346,
+      "target_article_count": 159
+    },
+    {
+      "source_normalized": "religion",
+      "target_normalized": "societe",
+      "source_keyword": "Religion",
+      "target_keyword": "Société",
+      "weight": 60,
+      "source_article_count": 117,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "anthropologie",
+      "target_normalized": "societe",
+      "source_keyword": "Anthropologie",
+      "target_keyword": "Société",
+      "weight": 56,
+      "source_article_count": 146,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "anthropologie",
+      "target_normalized": "sociologie",
+      "source_keyword": "Anthropologie",
+      "target_keyword": "Sociologie",
+      "weight": 54,
+      "source_article_count": 146,
+      "target_article_count": 159
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "identite",
+      "source_keyword": "Culture",
+      "target_keyword": "Identité",
+      "weight": 53,
+      "source_article_count": 346,
+      "target_article_count": 99
+    },
+    {
+      "source_normalized": "politique",
+      "target_normalized": "societe",
+      "source_keyword": "Politique",
+      "target_keyword": "Société",
+      "weight": 51,
+      "source_article_count": 73,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "identite",
+      "target_normalized": "societe",
+      "source_keyword": "Identité",
+      "target_keyword": "Société",
+      "weight": 49,
+      "source_article_count": 99,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "histoire",
+      "target_normalized": "societe",
+      "source_keyword": "Histoire",
+      "target_keyword": "Société",
+      "weight": 48,
+      "source_article_count": 102,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "patrimoine",
+      "source_keyword": "Culture",
+      "target_keyword": "Patrimoine",
+      "weight": 46,
+      "source_article_count": 346,
+      "target_article_count": 90
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "religion",
+      "source_keyword": "Culture",
+      "target_keyword": "Religion",
+      "weight": 46,
+      "source_article_count": 346,
+      "target_article_count": 117
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "histoire",
+      "source_keyword": "Culture",
+      "target_keyword": "Histoire",
+      "weight": 45,
+      "source_article_count": 346,
+      "target_article_count": 102
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "ethnologie",
+      "source_keyword": "Culture",
+      "target_keyword": "Ethnologie",
+      "weight": 41,
+      "source_article_count": 346,
+      "target_article_count": 66
+    },
+    {
+      "source_normalized": "patrimoine",
+      "target_normalized": "societe",
+      "source_keyword": "Patrimoine",
+      "target_keyword": "Société",
+      "weight": 35,
+      "source_article_count": 90,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "ethnologie",
+      "target_normalized": "patrimoine",
+      "source_keyword": "Ethnologie",
+      "target_keyword": "Patrimoine",
+      "weight": 31,
+      "source_article_count": 66,
+      "target_article_count": 90
+    },
+    {
+      "source_normalized": "ethnologie",
+      "target_normalized": "societe",
+      "source_keyword": "Ethnologie",
+      "target_keyword": "Société",
+      "weight": 29,
+      "source_article_count": 66,
+      "target_article_count": 348
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "rituel",
+      "source_keyword": "Culture",
+      "target_keyword": "Rituel",
+      "weight": 28,
+      "source_article_count": 346,
+      "target_article_count": 52
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "politique",
+      "source_keyword": "Culture",
+      "target_keyword": "Politique",
+      "weight": 27,
+      "source_article_count": 346,
+      "target_article_count": 73
+    },
+    {
+      "source_normalized": "culture",
+      "target_normalized": "representation",
+      "source_keyword": "Culture",
+      "target_keyword": "Représentation",
+      "weight": 27,
+      "source_article_count": 346,
+      "target_article_count": 54
+    }
+  ]
+}

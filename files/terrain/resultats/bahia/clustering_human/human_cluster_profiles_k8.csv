@@ -1,0 +1,9 @@
+cluster,rows,generic_rate,lexical_score,structural_score_title,structural_score_subtitle,structural_score_abstract,structural_score_introduction,structural_score_conclusion,structural_score_fulltext,tfidf_similarity_score,text_distance,log_global_frequency,is_generic_candidate,a_verifier,extractif,reformulatif,strategique,interpretation
+0,198,0.0,1.0,0.042,0.042,0.593,0.679,0.3,0.448,0.195,0.205,1.293,0.0,0.0,1.0,0.0,0.0,humain fortement ancré dans le résumé
+1,253,0.0,0.023,0.0,0.001,0.001,0.002,0.001,0.01,0.083,0.912,1.027,0.0,0.96,0.0,0.02,0.02,humain éloigné du texte à relire
+2,605,0.0,0.995,0.007,0.011,0.126,0.021,0.033,0.448,0.123,0.532,1.172,0.0,0.002,0.988,0.0,0.01,humain surtout présent dans le texte intégral
+3,472,0.0,1.0,0.013,0.014,0.733,0.01,0.368,0.43,0.177,0.163,1.135,0.0,0.0,1.0,0.0,0.0,humain fortement ancré dans le résumé
+4,197,0.0,0.99,0.921,0.027,0.691,0.229,0.402,0.438,0.451,0.044,1.231,0.0,0.0,0.975,0.025,0.0,humain fortement ancré dans le titre
+5,50,1.0,0.932,0.092,0.112,0.319,0.153,0.139,0.419,0.206,0.363,2.222,1.0,0.06,0.92,0.02,0.0,humain générique ou très fréquent
+6,284,0.0,0.997,0.003,0.855,0.632,0.197,0.284,0.434,0.406,0.121,1.126,0.0,0.0,0.993,0.007,0.0,humain fortement ancré dans le résumé
+7,326,0.0,0.554,0.032,0.035,0.225,0.052,0.093,0.243,0.18,0.638,0.841,0.0,0.58,0.0,0.42,0.0,humain profil mixte à examiner

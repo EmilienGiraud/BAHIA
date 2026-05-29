@@ -1,0 +1,6 @@
+issue_type,count,percent
+distant_suggested_keyword,2188,47.8
+human_keyword_not_retrieved,1436,31.3
+duplicate_exact,938,20.5
+variant_lexical,14,0.3
+frequent_suggested_not_human,6,0.1

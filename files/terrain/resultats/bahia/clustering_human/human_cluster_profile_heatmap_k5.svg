@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1442" height="402" viewBox="0 0 1442 402">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif}.title{font-size:24px;font-weight:700}.small{font-size:12px;fill:#444}.cell{stroke:#fff;stroke-width:1}.rowlabel{font-size:13px;font-weight:700}.value{font-size:12px;fill:#111}</style>
+<text x="40" y="36" class="title">Profil moyen des clusters humains</text>
+<text x="40" y="58" class="small">Les valeurs élevées en distance/générique/à vérifier signalent des cas à relire; les autres valeurs élevées signalent un ancrage plus fort.</text>
+<text x="312.0" y="78" transform="rotate(-35 312.0 78)" text-anchor="end" class="small">générique</text>
+<text x="396.0" y="78" transform="rotate(-35 396.0 78)" text-anchor="end" class="small">lexical</text>
+<text x="480.0" y="78" transform="rotate(-35 480.0 78)" text-anchor="end" class="small">titre</text>
+<text x="564.0" y="78" transform="rotate(-35 564.0 78)" text-anchor="end" class="small">sous-titre</text>
+<text x="648.0" y="78" transform="rotate(-35 648.0 78)" text-anchor="end" class="small">résumé</text>
+<text x="732.0" y="78" transform="rotate(-35 732.0 78)" text-anchor="end" class="small">intro</text>
+<text x="816.0" y="78" transform="rotate(-35 816.0 78)" text-anchor="end" class="small">concl.</text>
+<text x="900.0" y="78" transform="rotate(-35 900.0 78)" text-anchor="end" class="small">fulltext</text>
+<text x="984.0" y="78" transform="rotate(-35 984.0 78)" text-anchor="end" class="small">TF-IDF</text>
+<text x="1068.0" y="78" transform="rotate(-35 1068.0 78)" text-anchor="end" class="small">distance</text>
+<text x="1152.0" y="78" transform="rotate(-35 1152.0 78)" text-anchor="end" class="small">à vérifier</text>
+<text x="1236.0" y="78" transform="rotate(-35 1236.0 78)" text-anchor="end" class="small">extractif</text>
+<text x="1320.0" y="78" transform="rotate(-35 1320.0 78)" text-anchor="end" class="small">reform.</text>
+<rect x="40" y="100" width="14" height="14" fill="#2E86AB"/>
+<text x="62" y="113" class="rowlabel">C0 · 214 · humain fortement ancré dans le ti</text>
+<rect x="270" y="92" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="312.0" y="121" text-anchor="middle" class="value">0.00</text>
+<rect x="354" y="92" width="84" height="48" class="cell" fill="#618ad2"/>
+<text x="396.0" y="121" text-anchor="middle" class="value">0.98</text>
+<rect x="438" y="92" width="84" height="48" class="cell" fill="#6e94d6"/>
+<text x="480.0" y="121" text-anchor="middle" class="value">0.89</text>
+<rect x="522" y="92" width="84" height="48" class="cell" fill="#f1f4fd"/>
+<text x="564.0" y="121" text-anchor="middle" class="value">0.03</text>
+<rect x="606" y="92" width="84" height="48" class="cell" fill="#8dabdf"/>
+<text x="648.0" y="121" text-anchor="middle" class="value">0.69</text>
+<rect x="690" y="92" width="84" height="48" class="cell" fill="#cedbf3"/>
+<text x="732.0" y="121" text-anchor="middle" class="value">0.25</text>
+<rect x="774" y="92" width="84" height="48" class="cell" fill="#b8caec"/>
+<text x="816.0" y="121" text-anchor="middle" class="value">0.40</text>
+<rect x="858" y="92" width="84" height="48" class="cell" fill="#b3c7eb"/>
+<text x="900.0" y="121" text-anchor="middle" class="value">0.44</text>
+<rect x="942" y="92" width="84" height="48" class="cell" fill="#b3c6eb"/>
+<text x="984.0" y="121" text-anchor="middle" class="value">0.44</text>
+<rect x="1026" y="92" width="84" height="48" class="cell" fill="#46ac4d"/>
+<text x="1068.0" y="121" text-anchor="middle" class="value">0.06</text>
+<rect x="1110" y="92" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="1152.0" y="121" text-anchor="middle" class="value">0.00</text>
+<rect x="1194" y="92" width="84" height="48" class="cell" fill="#648dd3"/>
+<text x="1236.0" y="121" text-anchor="middle" class="value">0.96</text>
+<rect x="1278" y="92" width="84" height="48" class="cell" fill="#eff2fd"/>
+<text x="1320.0" y="121" text-anchor="middle" class="value">0.04</text>
+<rect x="40" y="148" width="14" height="14" fill="#D62828"/>
+<text x="62" y="161" class="rowlabel">C1 · 487 · humain éloigné du texte à relire</text>
+<rect x="270" y="140" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="312.0" y="169" text-anchor="middle" class="value">0.00</text>
+<rect x="354" y="140" width="84" height="48" class="cell" fill="#ccd9f2"/>
+<text x="396.0" y="169" text-anchor="middle" class="value">0.27</text>
+<rect x="438" y="140" width="84" height="48" class="cell" fill="#f3f5fe"/>
+<text x="480.0" y="169" text-anchor="middle" class="value">0.01</text>
+<rect x="522" y="140" width="84" height="48" class="cell" fill="#f3f5fe"/>
+<text x="564.0" y="169" text-anchor="middle" class="value">0.01</text>
+<rect x="606" y="140" width="84" height="48" class="cell" fill="#ebf0fc"/>
+<text x="648.0" y="169" text-anchor="middle" class="value">0.06</text>
+<rect x="690" y="140" width="84" height="48" class="cell" fill="#f2f5fe"/>
+<text x="732.0" y="169" text-anchor="middle" class="value">0.01</text>
+<rect x="774" y="140" width="84" height="48" class="cell" fill="#f0f3fd"/>
+<text x="816.0" y="169" text-anchor="middle" class="value">0.03</text>
+<rect x="858" y="140" width="84" height="48" class="cell" fill="#e3eaf9"/>
+<text x="900.0" y="169" text-anchor="middle" class="value">0.12</text>
+<rect x="942" y="140" width="84" height="48" class="cell" fill="#e3eaf9"/>
+<text x="984.0" y="169" text-anchor="middle" class="value">0.12</text>
+<rect x="1026" y="140" width="84" height="48" class="cell" fill="#cd4a2f"/>
+<text x="1068.0" y="169" text-anchor="middle" class="value">0.81</text>
+<rect x="1110" y="140" width="84" height="48" class="cell" fill="#dc402c"/>
+<text x="1152.0" y="169" text-anchor="middle" class="value">0.89</text>
+<rect x="1194" y="140" width="84" height="48" class="cell" fill="#f5f7ff"/>
+<text x="1236.0" y="169" text-anchor="middle" class="value">0.00</text>
+<rect x="1278" y="140" width="84" height="48" class="cell" fill="#e6ecfa"/>
+<text x="1320.0" y="169" text-anchor="middle" class="value">0.09</text>
+<rect x="40" y="196" width="14" height="14" fill="#8D99AE"/>
+<text x="62" y="209" class="rowlabel">C2 · 1326 · humain profil mixte à examiner</text>
+<rect x="270" y="188" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="312.0" y="217" text-anchor="middle" class="value">0.00</text>
+<rect x="354" y="188" width="84" height="48" class="cell" fill="#638bd3"/>
+<text x="396.0" y="217" text-anchor="middle" class="value">0.97</text>
+<rect x="438" y="188" width="84" height="48" class="cell" fill="#f3f5fe"/>
+<text x="480.0" y="217" text-anchor="middle" class="value">0.01</text>
+<rect x="522" y="188" width="84" height="48" class="cell" fill="#f3f5fe"/>
+<text x="564.0" y="217" text-anchor="middle" class="value">0.01</text>
+<rect x="606" y="188" width="84" height="48" class="cell" fill="#b6c8ec"/>
+<text x="648.0" y="217" text-anchor="middle" class="value">0.42</text>
+<rect x="690" y="188" width="84" height="48" class="cell" fill="#e4ebfa"/>
+<text x="732.0" y="217" text-anchor="middle" class="value">0.11</text>
+<rect x="774" y="188" width="84" height="48" class="cell" fill="#d8e2f6"/>
+<text x="816.0" y="217" text-anchor="middle" class="value">0.19</text>
+<rect x="858" y="188" width="84" height="48" class="cell" fill="#b4c7eb"/>
+<text x="900.0" y="217" text-anchor="middle" class="value">0.43</text>
+<rect x="942" y="188" width="84" height="48" class="cell" fill="#dde5f7"/>
+<text x="984.0" y="217" text-anchor="middle" class="value">0.16</text>
+<rect x="1026" y="188" width="84" height="48" class="cell" fill="#7c8541"/>
+<text x="1068.0" y="217" text-anchor="middle" class="value">0.36</text>
+<rect x="1110" y="188" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="1152.0" y="217" text-anchor="middle" class="value">0.00</text>
+<rect x="1194" y="188" width="84" height="48" class="cell" fill="#6990d5"/>
+<text x="1236.0" y="217" text-anchor="middle" class="value">0.93</text>
+<rect x="1278" y="188" width="84" height="48" class="cell" fill="#ebeffc"/>
+<text x="1320.0" y="217" text-anchor="middle" class="value">0.07</text>
+<rect x="40" y="244" width="14" height="14" fill="#E9C46A"/>
+<text x="62" y="257" class="rowlabel">C3 · 50 · humain générique ou très fréquent</text>
+<rect x="270" y="236" width="84" height="48" class="cell" fill="#f03228"/>
+<text x="312.0" y="265" text-anchor="middle" class="value">1.00</text>
+<rect x="354" y="236" width="84" height="48" class="cell" fill="#6990d5"/>
+<text x="396.0" y="265" text-anchor="middle" class="value">0.93</text>
+<rect x="438" y="236" width="84" height="48" class="cell" fill="#e7ecfa"/>
+<text x="480.0" y="265" text-anchor="middle" class="value">0.09</text>
+<rect x="522" y="236" width="84" height="48" class="cell" fill="#e4eaf9"/>
+<text x="564.0" y="265" text-anchor="middle" class="value">0.11</text>
+<rect x="606" y="236" width="84" height="48" class="cell" fill="#c5d3f0"/>
+<text x="648.0" y="265" text-anchor="middle" class="value">0.32</text>
+<rect x="690" y="236" width="84" height="48" class="cell" fill="#dee6f8"/>
+<text x="732.0" y="265" text-anchor="middle" class="value">0.15</text>
+<rect x="774" y="236" width="84" height="48" class="cell" fill="#e0e7f8"/>
+<text x="816.0" y="265" text-anchor="middle" class="value">0.14</text>
+<rect x="858" y="236" width="84" height="48" class="cell" fill="#b6c8ec"/>
+<text x="900.0" y="265" text-anchor="middle" class="value">0.42</text>
+<rect x="942" y="236" width="84" height="48" class="cell" fill="#d6e0f5"/>
+<text x="984.0" y="265" text-anchor="middle" class="value">0.21</text>
+<rect x="1026" y="236" width="84" height="48" class="cell" fill="#7d8441"/>
+<text x="1068.0" y="265" text-anchor="middle" class="value">0.36</text>
+<rect x="1110" y="236" width="84" height="48" class="cell" fill="#46ac4d"/>
+<text x="1152.0" y="265" text-anchor="middle" class="value">0.06</text>
+<rect x="1194" y="236" width="84" height="48" class="cell" fill="#6b91d5"/>
+<text x="1236.0" y="265" text-anchor="middle" class="value">0.92</text>
+<rect x="1278" y="236" width="84" height="48" class="cell" fill="#f2f4fe"/>
+<text x="1320.0" y="265" text-anchor="middle" class="value">0.02</text>
+<rect x="40" y="292" width="14" height="14" fill="#2A9D8F"/>
+<text x="62" y="305" class="rowlabel">C4 · 308 · humain fortement ancré dans le ré</text>
+<rect x="270" y="284" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="312.0" y="313" text-anchor="middle" class="value">0.00</text>
+<rect x="354" y="284" width="84" height="48" class="cell" fill="#608ad2"/>
+<text x="396.0" y="313" text-anchor="middle" class="value">0.99</text>
+<rect x="438" y="284" width="84" height="48" class="cell" fill="#f4f6fe"/>
+<text x="480.0" y="313" text-anchor="middle" class="value">0.00</text>
+<rect x="522" y="284" width="84" height="48" class="cell" fill="#789bd9"/>
+<text x="564.0" y="313" text-anchor="middle" class="value">0.83</text>
+<rect x="606" y="284" width="84" height="48" class="cell" fill="#95b1e2"/>
+<text x="648.0" y="313" text-anchor="middle" class="value">0.63</text>
+<rect x="690" y="284" width="84" height="48" class="cell" fill="#d4dff5"/>
+<text x="732.0" y="313" text-anchor="middle" class="value">0.21</text>
+<rect x="774" y="284" width="84" height="48" class="cell" fill="#c9d6f1"/>
+<text x="816.0" y="313" text-anchor="middle" class="value">0.29</text>
+<rect x="858" y="284" width="84" height="48" class="cell" fill="#b4c7eb"/>
+<text x="900.0" y="313" text-anchor="middle" class="value">0.43</text>
+<rect x="942" y="284" width="84" height="48" class="cell" fill="#b9cbed"/>
+<text x="984.0" y="313" text-anchor="middle" class="value">0.40</text>
+<rect x="1026" y="284" width="84" height="48" class="cell" fill="#53a24a"/>
+<text x="1068.0" y="313" text-anchor="middle" class="value">0.13</text>
+<rect x="1110" y="284" width="84" height="48" class="cell" fill="#3cb450"/>
+<text x="1152.0" y="313" text-anchor="middle" class="value">0.00</text>
+<rect x="1194" y="284" width="84" height="48" class="cell" fill="#628bd3"/>
+<text x="1236.0" y="313" text-anchor="middle" class="value">0.97</text>
+<rect x="1278" y="284" width="84" height="48" class="cell" fill="#f1f4fd"/>
+<text x="1320.0" y="313" text-anchor="middle" class="value">0.03</text>
+</svg>

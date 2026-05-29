@@ -1,0 +1,51 @@
+article_id,title,year,keyword,keyword_type,text_distance,tfidf_similarity_score,embedding_similarity_score,lexical_score,structural_score_title,structural_score_abstract,structural_score_fulltext
+5641,Toucher,2007,Toucher,extractif,0.0,1.0,0.0,1.0,1.0,0.0,0.45
+15566,Virus,2015,Virus,extractif,0.0,1.0,0.0,1.0,1.0,0.9,0.45
+16269,Musicopathies,2017,Musicopathies,extractif,0.0,1.0,0.0,1.0,1.0,0.0,0.0
+17046,Écritures recyclées,2018,Écritures recyclées,extractif,0.0,1.0,0.0,1.0,1.0,0.0,0.135
+17079,Écritures martiennes,2018,Écritures martiennes,extractif,0.0,1.0,0.0,1.0,1.0,0.54,0.45
+21591,Babu Farari,2021,Babu Farari,extractif,0.0,1.0,0.0,1.0,1.0,0.9,0.45
+21899,Syncope,2021,Syncope,extractif,0.0,1.0,0.0,1.0,1.0,0.9,0.0
+21928,Bureaumancie,2021,Bureaumancie,extractif,0.0,1.0,0.0,1.0,1.0,0.9,0.45
+22235,La spirale interprétative d’un serpent mississippien,2021,Amants aquatiques,extractif,0.0,1.0,0.0,1.0,0.0,0.54,0.27
+14672,Le scarabée conducteur,2012,Scarabée conducteur,extractif,0.0,0.9833,0.0,1.0,1.0,0.27,0.135
+2934,Ce Renard d'Hainard,1988,Renard d'Hainard,extractif,0.0,0.9755,0.0,1.0,1.0,0.0,0.27
+1039,La danse traversière,2000,Danse traversière,extractif,0.0,0.9717,0.0,1.0,1.0,0.27,0.27
+13593,La personne intermédiaire,2009,Personne intermédiaire,extractif,0.0,0.9669,0.0,1.0,1.0,0.9,0.27
+13639,La monnaie de farine,2009,Monnaie de farine,extractif,0.0,0.9664,0.0,1.0,1.0,0.27,0.27
+3076,Le double mariage,1993,Double mariage,extractif,0.0,0.966,0.0,1.0,1.0,0.0,0.45
+1415,La pause casse-croûte,2002,Pause casse-croûte,extractif,0.0,0.9644,0.0,1.0,1.0,0.27,0.45
+2775,Un capital dormant,1999,Capital dormant,extractif,0.0,0.9604,0.0,1.0,1.0,0.54,0.45
+3131,La pureté du corps,1998,Pureté du corps,extractif,0.0,0.9528,0.0,1.0,1.0,0.0,0.45
+2892,Les pierres aux oiseaux,1986,Pierres aux oiseaux,extractif,0.0,0.9482,0.0,1.0,1.0,0.0,0.27
+25291,La part sauvage,2023,Part sauvage,extractif,0.0,0.9468,0.0,1.0,1.0,0.9,0.45
+9953,Le procès Papon,2002,Procès Papon,extractif,0.0,0.943,0.0,1.0,1.0,0.9,0.45
+2929,Les coqs combattants,1988,Coqs combattants,extractif,0.0,0.9365,0.0,1.0,1.0,0.0,0.27
+18745,Du taire au faire taire,2019,Faire taire,extractif,0.0,0.9282,0.0,1.0,1.0,0.54,0.45
+8693,Le Diable,2008,Diable,extractif,0.0,0.9059,0.0,1.0,1.0,0.0,0.45
+13566,La mémoire autobiographique et le Soi,2009,Mémoire autobiographique,extractif,0.0,0.8987,0.0,1.0,1.0,0.9,0.45
+4997,La morale,2007,Morale,extractif,0.0,0.884,0.0,1.0,1.0,0.0,0.45
+3119,Miracle et miracles,1995,Miracle,extractif,0.0,0.878,0.0,1.0,1.0,0.0,0.45
+3188,"Peau de bois, peau de pierre",1987,Peau de pierre,extractif,0.0,0.8362,0.0,1.0,1.0,0.0,0.27
+19584,Anthropologie et diplomatie,2020,Anthropologie,extractif,0.0,0.8185,0.0,1.0,1.0,0.0,0.45
+2743,La « glocalisation » du beau,1999,Glocalisation,extractif,0.0,0.8009,0.0,1.0,1.0,0.9,0.45
+23687,Le complot des Empoisonneurs de juin 1908,2022,Complot des Empoisonneurs,extractif,0.0,0.7979,0.0,1.0,1.0,0.9,0.45
+15372,Thanatos et Eros,2014,Thanatos,extractif,0.0,0.7968,0.0,1.0,1.0,0.0,0.0
+3395,Du mariage arrangé au mariage d'amour,1996,Mariage arrangé,extractif,0.0,0.7873,0.0,1.0,1.0,0.0,0.45
+2938,L'industrie de la pince à Montecheroux,1988,Pince à Montecheroux,extractif,0.0,0.7747,0.0,1.0,1.0,0.0,0.27
+2927,Les chats du Père-Lachaise,1988,Père-Lachaise,extractif,0.0,0.7745,0.0,1.0,1.0,0.0,0.45
+2895,Les taillandiers de la Fure,1986,Taillandiers,extractif,0.0,0.7702,0.0,1.0,1.0,0.0,0.45
+3048,Du feu purificateur au Purgatoire,1992,Feu purificateur,extractif,0.0,0.7652,0.0,1.0,1.0,0.0,0.45
+1087,La downtown dance à New York,2000,Downtown dance,extractif,0.0,0.7479,0.0,1.0,1.0,0.9,0.45
+3057,La fouille des champs d'honneur,1993,Champs d'honneur,extractif,0.0,0.7427,0.0,1.0,1.0,0.0,0.45
+3196,Les monuments historiques demain...,1987,Monuments historiques,extractif,0.0,0.7413,0.0,1.0,1.0,0.0,0.45
+3314,Pêcheurs et prud'hommes,1988,Prud'hommes,extractif,0.0,0.7399,0.0,1.0,1.0,0.0,0.45
+2990,Intégration et naturalisation,1990,Naturalisation,extractif,0.0,0.7321,0.0,1.0,1.0,0.0,0.45
+16183,Du divan à la boîte à orgone,2017,Boîte à orgone,extractif,0.0,0.7315,0.0,1.0,1.0,0.18,0.27
+2937,Les arts du feu en Franche-Comté,1988,Franche-Comté,extractif,0.0,0.7214,0.0,1.0,1.0,0.0,0.45
+8813,Images du mal ou images maléfiques ?,2008,Images du mal,extractif,0.0,0.7164,0.0,1.0,1.0,0.9,0.45
+2978,Paraître en public,1990,Paraître,extractif,0.0,0.7163,0.0,1.0,1.0,0.0,0.45
+2786,L'ardoise des Hautes-Pyrénées,1983,Hautes-Pyrénées,extractif,0.0,0.7146,0.0,1.0,1.0,0.0,0.45
+15578,Dr Popp et la disquette Sida,2015,Disquette Sida,extractif,0.0,0.7103,0.0,1.0,1.0,0.9,0.45
+3186,Maisons du nord des Hautes-Alpes,1987,Hautes-Alpes,extractif,0.0,0.7094,0.0,1.0,1.0,0.0,0.45
+14003,Une rumeur à la Guadeloupe,2010,Guadeloupe,extractif,0.0,0.7089,0.0,1.0,1.0,0.9,0.45

@@ -4,6 +4,7 @@ import unittest
 from unittest.mock import patch
 
 from openedition_scraper.llm.pipeline import extract_keywords_from_response, process_articles
+from openedition_scraper.llm.prompts import PROMPT_VERSION, build_keyword_prompt
 from openedition_scraper.llm.vocabulary import align_keyword_to_vocabulary, build_controlled_vocabulary
 
 
@@ -54,6 +55,21 @@ class ControlledVocabularyTests(unittest.TestCase):
 
 
 class LlmPipelineV4Tests(unittest.TestCase):
+    def test_prompt_requests_selection_explanation_block(self):
+        prompt = build_keyword_prompt(
+            title="Recomposer l'espace domestique",
+            subtitle="",
+            language="fr",
+            input_text="Le texte traite de la famille, de l'intimité et du logement.",
+            top_n=5,
+            max_input_chars=1000,
+        )
+
+        self.assertEqual(PROMPT_VERSION, "documentary_keywords_v6_general_specialized_explained")
+        self.assertIn('"selection_explanation"', prompt)
+        self.assertIn('"selection_method"', prompt)
+        self.assertIn("pas d'explication hors du JSON", prompt)
+
     def test_extract_keywords_from_response_keeps_raw_and_cleaned(self):
         raw, cleaned = extract_keywords_from_response(
             {"keywords": ["1. article", "article", "famille", "familles"]},
@@ -68,6 +84,11 @@ class LlmPipelineV4Tests(unittest.TestCase):
             {
                 "general_keywords": ["parenté", "jeunesse", "société", "article", "autonomie"],
                 "specialized_keywords": ["départ du foyer", "logement familial", "parenté"],
+                "selection_explanation": {
+                    "general_keywords": "Les catégories situent l'article.",
+                    "specialized_keywords": "Les termes précis viennent du contenu central.",
+                    "selection_method": "Choix par centralité documentaire.",
+                },
             },
             top_n=5,
             language="fr",
@@ -115,7 +136,7 @@ class LlmPipelineV4Tests(unittest.TestCase):
             },
         ]
         mock_generate.side_effect = [
-            '{"keywords": ["famille", "espaces domestiques", "intimite"]}',
+            '{"keywords": ["famille", "espaces domestiques", "intimite"], "selection_explanation": {"general_keywords": "Catégories larges.", "specialized_keywords": "Termes centraux.", "selection_method": "Centralité et présence dans le texte."}}',
             '{"keywords": ["autonomie", "jeunes", "depart"]}',
         ]
 
@@ -129,6 +150,10 @@ class LlmPipelineV4Tests(unittest.TestCase):
 
         first_result = payload["results"][0]
         self.assertEqual(set(first_result["final_keywords"]), {"espace domestique", "intimité", "famille"})
+        self.assertEqual(
+            first_result["llm_response"]["selection_explanation"]["selection_method"],
+            "Centralité et présence dans le texte.",
+        )
         self.assertEqual(first_result["alignment_details"][1]["match_type"], "aggressive")
         self.assertGreater(payload["summary"]["pipeline"]["controlled_alignment_rate"], 0.0)
         self.assertIn("pipeline", payload["summary"])

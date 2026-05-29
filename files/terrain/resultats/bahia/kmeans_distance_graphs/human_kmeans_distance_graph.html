@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Human keywords KMeans-Distance Graph</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; background: #f6f4ee; }
+    main { max-width: 1500px; margin: 0 auto; padding: 24px; }
+    .panel { background: white; border: 1px solid #ddd8cb; border-radius: 8px; padding: 18px; margin-bottom: 18px; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; }
+    .metric { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px; }
+    .metric strong { display: block; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 7px 8px; }
+    th { background: #f3f4f6; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>Human keywords KMeans-Distance Graph</h1>
+    <p>Edges link nearest keywords inside each KMeans cluster. The edge weight is <code>1 / (1 + distance)</code>, so stronger edges mean smaller metric distance.</p>
+    <div class="metrics">
+      <div class="metric"><span>Nodes</span><strong>1604</strong></div>
+      <div class="metric"><span>Edges</span><strong>5225</strong></div>
+      <div class="metric"><span>Clusters</span><strong>5</strong></div>
+      <div class="metric"><span>Neighbors</span><strong>5</strong></div>
+      <div class="metric"><span>Visual nodes</span><strong>140</strong></div>
+      <div class="metric"><span>Visual edges</span><strong>364</strong></div>
+    </div>
+  </section>
+  <section class="panel"><svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke:#6b7280;stroke-linecap:round}.node{stroke:#fff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1420" height="940" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Human keywords KMeans-Distance Graph</text>
+<text x="48" y="76" class="subtitle">Edges link nearest keywords inside the same KMeans cluster. Shorter KMeans distance = stronger edge.</text>
+<line class="edge" x1="447.1" y1="170.6" x2="578.3" y2="296.9" stroke-width="1.24" opacity="0.21"><title>patrimoine - sociologie: distance 5.945823</title></line>
+<line class="edge" x1="771.2" y1="598.5" x2="640.8" y2="689.3" stroke-width="1.25" opacity="0.21"><title>esthétique - capitalisme: distance 5.847319</title></line>
+<line class="edge" x1="447.1" y1="170.6" x2="792.1" y2="305.7" stroke-width="1.28" opacity="0.22"><title>patrimoine - philosophie: distance 5.578539</title></line>
+<line class="edge" x1="579.1" y1="90.0" x2="849.6" y2="386.1" stroke-width="1.28" opacity="0.22"><title>mémoire - vie quotidienne: distance 5.570606</title></line>
+<line class="edge" x1="792.1" y1="305.7" x2="578.3" y2="296.9" stroke-width="1.28" opacity="0.22"><title>philosophie - sociologie: distance 5.56679</title></line>
+<line class="edge" x1="849.6" y1="386.1" x2="624.5" y2="157.6" stroke-width="1.34" opacity="0.22"><title>vie quotidienne - histoire: distance 5.172546</title></line>
+<line class="edge" x1="623.7" y1="254.7" x2="955.9" y2="215.3" stroke-width="1.34" opacity="0.22"><title>science - anthropologie: distance 5.171883</title></line>
+<line class="edge" x1="792.1" y1="305.7" x2="624.5" y2="157.6" stroke-width="1.36" opacity="0.23"><title>philosophie - histoire: distance 5.03839</title></line>
+<line class="edge" x1="642.9" y1="625.2" x2="640.8" y2="689.3" stroke-width="1.36" opacity="0.23"><title>culture enfantine - capitalisme: distance 4.990552</title></line>
+<line class="edge" x1="578.3" y1="296.9" x2="579.1" y2="90.0" stroke-width="1.37" opacity="0.23"><title>sociologie - mémoire: distance 4.980284</title></line>
+<line class="edge" x1="286.6" y1="598.9" x2="515.6" y2="558.1" stroke-width="1.37" opacity="0.23"><title>travail - sorcellerie: distance 4.959554</title></line>
+<line class="edge" x1="955.9" y1="215.3" x2="624.5" y2="157.6" stroke-width="1.39" opacity="0.23"><title>anthropologie - histoire: distance 4.83648</title></line>
+<line class="edge" x1="955.9" y1="215.3" x2="579.1" y2="90.0" stroke-width="1.39" opacity="0.23"><title>anthropologie - mémoire: distance 4.829056</title></line>
+<line class="edge" x1="854.2" y1="583.3" x2="642.9" y2="625.2" stroke-width="1.39" opacity="0.23"><title>espace domestique - culture enfantine: distance 4.797054</title></line>
+<line class="edge" x1="642.9" y1="625.2" x2="898.3" y2="628.7" stroke-width="1.40" opacity="0.23"><title>culture enfantine - profession: distance 4.745197</title></line>
+<line class="edge" x1="515.6" y1="558.1" x2="480.1" y2="615.1" stroke-width="1.41" opacity="0.23"><title>sorcellerie - Madagascar: distance 4.718788</title></line>
+<line class="edge" x1="640.8" y1="689.3" x2="687.5" y2="562.6" stroke-width="1.43" opacity="0.23"><title>capitalisme - don: distance 4.606188</title></line>
+<line class="edge" x1="623.7" y1="254.7" x2="579.1" y2="90.0" stroke-width="1.43" opacity="0.23"><title>science - mémoire: distance 4.59047</title></line>
+<line class="edge" x1="792.1" y1="305.7" x2="849.6" y2="386.1" stroke-width="1.43" opacity="0.23"><title>philosophie - vie quotidienne: distance 4.57601</title></line>
+<line class="edge" x1="490.0" y1="659.7" x2="564.3" y2="601.0" stroke-width="1.44" opacity="0.23"><title>don de sang - funérailles: distance 4.544392</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="955.9" y2="215.3" stroke-width="1.44" opacity="0.23"><title>culture - anthropologie: distance 4.529594</title></line>
+<line class="edge" x1="642.9" y1="625.2" x2="687.5" y2="562.6" stroke-width="1.45" opacity="0.24"><title>culture enfantine - don: distance 4.464949</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="849.6" y2="386.1" stroke-width="1.45" opacity="0.24"><title>culture - vie quotidienne: distance 4.455726</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="792.1" y2="305.7" stroke-width="1.46" opacity="0.24"><title>culture - philosophie: distance 4.439884</title></line>
+<line class="edge" x1="792.1" y1="305.7" x2="579.1" y2="90.0" stroke-width="1.46" opacity="0.24"><title>philosophie - mémoire: distance 4.42193</title></line>
+<line class="edge" x1="490.0" y1="659.7" x2="286.6" y2="598.9" stroke-width="1.47" opacity="0.24"><title>don de sang - travail: distance 4.372</title></line>
+<line class="edge" x1="955.9" y1="215.3" x2="849.6" y2="386.1" stroke-width="1.48" opacity="0.24"><title>anthropologie - vie quotidienne: distance 4.345778</title></line>
+<line class="edge" x1="771.2" y1="598.5" x2="642.9" y2="625.2" stroke-width="1.49" opacity="0.24"><title>esthétique - culture enfantine: distance 4.29517</title></line>
+<line class="edge" x1="623.7" y1="254.7" x2="624.5" y2="157.6" stroke-width="1.51" opacity="0.24"><title>science - histoire: distance 4.182403</title></line>
+<line class="edge" x1="771.2" y1="598.5" x2="907.3" y2="574.5" stroke-width="1.51" opacity="0.24"><title>esthétique - censure: distance 4.154648</title></line>
+<line class="edge" x1="578.3" y1="296.9" x2="624.5" y2="157.6" stroke-width="1.52" opacity="0.24"><title>sociologie - histoire: distance 4.130343</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="907.3" y2="574.5" stroke-width="1.52" opacity="0.24"><title>islam - censure: distance 4.109777</title></line>
+<line class="edge" x1="907.3" y1="574.5" x2="898.3" y2="628.7" stroke-width="1.55" opacity="0.25"><title>censure - profession: distance 4.014486</title></line>
+<line class="edge" x1="771.2" y1="598.5" x2="854.2" y2="583.3" stroke-width="1.55" opacity="0.25"><title>esthétique - espace domestique: distance 3.985741</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="578.3" y2="296.9" stroke-width="1.56" opacity="0.25"><title>culture - sociologie: distance 3.954813</title></line>
+<line class="edge" x1="286.6" y1="598.9" x2="227.5" y2="736.1" stroke-width="1.58" opacity="0.25"><title>travail - complicités: distance 3.877792</title></line>
+<line class="edge" x1="771.2" y1="598.5" x2="953.6" y2="633.2" stroke-width="1.58" opacity="0.25"><title>esthétique - écologie: distance 3.858354</title></line>
+<line class="edge" x1="623.7" y1="254.7" x2="615.7" y2="168.6" stroke-width="1.58" opacity="0.25"><title>science - culture: distance 3.857512</title></line>
+<line class="edge" x1="490.0" y1="659.7" x2="227.5" y2="736.1" stroke-width="1.59" opacity="0.25"><title>don de sang - complicités: distance 3.830844</title></line>
+<line class="edge" x1="898.3" y1="628.7" x2="953.6" y2="633.2" stroke-width="1.60" opacity="0.25"><title>profession - écologie: distance 3.771969</title></line>
+<line class="edge" x1="854.2" y1="583.3" x2="953.6" y2="633.2" stroke-width="1.61" opacity="0.25"><title>espace domestique - écologie: distance 3.760083</title></line>
+<line class="edge" x1="792.1" y1="305.7" x2="955.9" y2="215.3" stroke-width="1.61" opacity="0.25"><title>philosophie - anthropologie: distance 3.742605</title></line>
+<line class="edge" x1="227.5" y1="736.1" x2="480.1" y2="615.1" stroke-width="1.62" opacity="0.25"><title>complicités - Madagascar: distance 3.714443</title></line>
+<line class="edge" x1="447.1" y1="170.6" x2="615.7" y2="168.6" stroke-width="1.62" opacity="0.26"><title>patrimoine - culture: distance 3.703789</title></line>
+<line class="edge" x1="854.2" y1="583.3" x2="907.3" y2="574.5" stroke-width="1.62" opacity="0.26"><title>espace domestique - censure: distance 3.698938</title></line>
+<line class="edge" x1="286.6" y1="598.9" x2="390.8" y2="625.1" stroke-width="1.64" opacity="0.26"><title>travail - peur: distance 3.624856</title></line>
+<line class="edge" x1="965.9" y1="575.4" x2="854.2" y2="583.3" stroke-width="1.68" opacity="0.26"><title>Amazonie - espace domestique: distance 3.475149</title></line>
+<line class="edge" x1="447.1" y1="170.6" x2="624.5" y2="157.6" stroke-width="1.69" opacity="0.26"><title>patrimoine - histoire: distance 3.461745</title></line>
+<line class="edge" x1="1127.3" y1="712.8" x2="898.3" y2="628.7" stroke-width="1.69" opacity="0.26"><title>masculinité - profession: distance 3.448276</title></line>
+<line class="edge" x1="965.9" y1="575.4" x2="771.2" y2="598.5" stroke-width="1.70" opacity="0.26"><title>Amazonie - esthétique: distance 3.420804</title></line>
+<line class="edge" x1="1013.5" y1="636.2" x2="898.3" y2="628.7" stroke-width="1.71" opacity="0.26"><title>symbolisme - profession: distance 3.387675</title></line>
+<line class="edge" x1="514.1" y1="642.8" x2="314.5" y2="591.9" stroke-width="1.74" opacity="0.27"><title>apprentissage - poésie: distance 3.279222</title></line>
+<line class="edge" x1="417.3" y1="682.6" x2="437.0" y2="669.5" stroke-width="1.74" opacity="0.27"><title>langue - partage: distance 3.278115</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="506.3" y2="600.2" stroke-width="1.75" opacity="0.27"><title>folie - catastrophe: distance 3.271021</title></line>
+<line class="edge" x1="417.3" y1="682.6" x2="479.0" y2="644.3" stroke-width="1.75" opacity="0.27"><title>langue - Cap-Vert: distance 3.26016</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="506.3" y2="600.2" stroke-width="1.75" opacity="0.27"><title>tradition - catastrophe: distance 3.253163</title></line>
+<line class="edge" x1="506.3" y1="600.2" x2="494.5" y2="631.6" stroke-width="1.76" opacity="0.27"><title>catastrophe - dette: distance 3.229258</title></line>
+<line class="edge" x1="459.6" y1="553.8" x2="485.5" y2="553.7" stroke-width="1.78" opacity="0.27"><title>nostalgie - enfant: distance 3.183562</title></line>
+<line class="edge" x1="514.1" y1="642.8" x2="494.5" y2="631.6" stroke-width="1.78" opacity="0.27"><title>apprentissage - dette: distance 3.169999</title></line>
+<line class="edge" x1="348.5" y1="565.3" x2="391.9" y2="553.2" stroke-width="1.80" opacity="0.27"><title>temps - toucher: distance 3.103196</title></line>
+<line class="edge" x1="965.9" y1="575.4" x2="1120.4" y2="599.2" stroke-width="1.81" opacity="0.28"><title>Amazonie - évolution: distance 3.093446</title></line>
+<line class="edge" x1="314.5" y1="591.9" x2="506.3" y2="600.2" stroke-width="1.81" opacity="0.28"><title>poésie - catastrophe: distance 3.071579</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="564.3" y2="601.0" stroke-width="1.83" opacity="0.28"><title>Venezuela - funérailles: distance 3.027347</title></line>
+<line class="edge" x1="564.3" y1="601.0" x2="457.2" y2="636.4" stroke-width="1.84" opacity="0.28"><title>funérailles - métier: distance 2.988358</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="564.3" y2="601.0" stroke-width="1.84" opacity="0.28"><title>droit - funérailles: distance 2.988254</title></line>
+<line class="edge" x1="348.5" y1="565.3" x2="507.7" y2="545.8" stroke-width="1.85" opacity="0.28"><title>temps - tourisme: distance 2.984254</title></line>
+<line class="edge" x1="1039.5" y1="625.6" x2="1114.2" y2="673.9" stroke-width="1.85" opacity="0.28"><title>régionalisme - culture visuelle: distance 2.973488</title></line>
+<line class="edge" x1="514.9" y1="612.5" x2="710.1" y2="616.6" stroke-width="1.85" opacity="0.28"><title>psychologie - fin du monde: distance 2.969126</title></line>
+<line class="edge" x1="417.3" y1="682.6" x2="408.9" y2="638.8" stroke-width="1.86" opacity="0.28"><title>langue - tradition: distance 2.959936</title></line>
+<line class="edge" x1="417.3" y1="682.6" x2="356.8" y2="616.8" stroke-width="1.86" opacity="0.28"><title>langue - liens: distance 2.959725</title></line>
+<line class="edge" x1="1048.2" y1="616.9" x2="1114.2" y2="673.9" stroke-width="1.86" opacity="0.28"><title>industrie - culture visuelle: distance 2.939939</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1114.2" y2="673.9" stroke-width="1.87" opacity="0.28"><title>égalité - culture visuelle: distance 2.933478</title></line>
+<line class="edge" x1="854.2" y1="583.3" x2="898.3" y2="628.7" stroke-width="1.87" opacity="0.28"><title>espace domestique - profession: distance 2.920647</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="1202.6" y2="649.7" stroke-width="1.88" opacity="0.28"><title>islam - hindouisme: distance 2.890285</title></line>
+<line class="edge" x1="659.4" y1="566.6" x2="710.1" y2="616.6" stroke-width="1.88" opacity="0.28"><title>Mali - fin du monde: distance 2.883317</title></line>
+<line class="edge" x1="417.3" y1="682.6" x2="434.7" y2="614.0" stroke-width="1.89" opacity="0.28"><title>langue - Roumanie: distance 2.876824</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="497.5" y2="543.1" stroke-width="1.89" opacity="0.28"><title>musique - photographie: distance 2.876727</title></line>
+<line class="edge" x1="447.1" y1="170.6" x2="579.1" y2="90.0" stroke-width="1.89" opacity="0.28"><title>patrimoine - mémoire: distance 2.866256</title></line>
+<line class="edge" x1="499.8" y1="605.7" x2="515.6" y2="558.1" stroke-width="1.89" opacity="0.28"><title>banlieue - sorcellerie: distance 2.860736</title></line>
+<line class="edge" x1="672.0" y1="505.8" x2="485.5" y2="553.7" stroke-width="1.90" opacity="0.28"><title>genre - enfant: distance 2.854149</title></line>
+<line class="edge" x1="507.7" y1="545.8" x2="485.5" y2="553.7" stroke-width="1.90" opacity="0.29"><title>tourisme - enfant: distance 2.848041</title></line>
+<line class="edge" x1="544.6" y1="622.5" x2="710.1" y2="616.6" stroke-width="1.90" opacity="0.29"><title>musée du quai Branly - fin du monde: distance 2.839927</title></line>
+<line class="edge" x1="497.5" y1="543.1" x2="623.8" y2="448.9" stroke-width="1.92" opacity="0.29"><title>photographie - identité: distance 2.808435</title></line>
+<line class="edge" x1="356.8" y1="616.8" x2="314.5" y2="591.9" stroke-width="1.92" opacity="0.29"><title>liens - poésie: distance 2.808011</title></line>
+<line class="edge" x1="479.0" y1="644.3" x2="376.7" y2="657.6" stroke-width="1.92" opacity="0.29"><title>Cap-Vert - folie: distance 2.80466</title></line>
+<line class="edge" x1="238.5" y1="654.7" x2="356.8" y2="616.8" stroke-width="1.92" opacity="0.29"><title>Diable - liens: distance 2.800841</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="515.6" y2="558.1" stroke-width="1.93" opacity="0.29"><title>nature - sorcellerie: distance 2.777807</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1114.2" y2="673.9" stroke-width="1.93" opacity="0.29"><title>protestantisme - culture visuelle: distance 2.77764</title></line>
+<line class="edge" x1="479.0" y1="644.3" x2="408.9" y2="638.8" stroke-width="1.93" opacity="0.29"><title>Cap-Vert - tradition: distance 2.774175</title></line>
+<line class="edge" x1="390.8" y1="625.1" x2="480.1" y2="615.1" stroke-width="1.93" opacity="0.29"><title>peur - Madagascar: distance 2.773619</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="624.5" y2="157.6" stroke-width="1.93" opacity="0.29"><title>culture - histoire: distance 2.770291</title></line>
+<line class="edge" x1="490.0" y1="659.7" x2="480.1" y2="615.1" stroke-width="1.93" opacity="0.29"><title>don de sang - Madagascar: distance 2.766938</title></line>
+<line class="edge" x1="544.6" y1="622.5" x2="515.6" y2="558.1" stroke-width="1.94" opacity="0.29"><title>musée du quai Branly - sorcellerie: distance 2.756539</title></line>
+<line class="edge" x1="1127.3" y1="712.8" x2="930.4" y2="606.8" stroke-width="1.94" opacity="0.29"><title>masculinité - expertise: distance 2.746308</title></line>
+<line class="edge" x1="238.5" y1="654.7" x2="434.7" y2="614.0" stroke-width="1.94" opacity="0.29"><title>Diable - Roumanie: distance 2.745971</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="356.8" y2="616.8" stroke-width="1.94" opacity="0.29"><title>tradition - liens: distance 2.741395</title></line>
+<line class="edge" x1="238.5" y1="654.7" x2="376.7" y2="657.6" stroke-width="1.95" opacity="0.29"><title>Diable - folie: distance 2.73726</title></line>
+<line class="edge" x1="689.0" y1="733.4" x2="710.1" y2="616.6" stroke-width="1.95" opacity="0.29"><title>évolution culturelle - fin du monde: distance 2.733838</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="514.1" y2="642.8" stroke-width="1.95" opacity="0.29"><title>folie - apprentissage: distance 2.727716</title></line>
+<line class="edge" x1="544.6" y1="622.5" x2="564.3" y2="601.0" stroke-width="1.95" opacity="0.29"><title>musée du quai Branly - funérailles: distance 2.722303</title></line>
+<line class="edge" x1="412.8" y1="530.5" x2="497.5" y2="543.1" stroke-width="1.95" opacity="0.29"><title>danse - photographie: distance 2.717928</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="314.5" y2="591.9" stroke-width="1.96" opacity="0.29"><title>folie - poésie: distance 2.705949</title></line>
+<line class="edge" x1="314.5" y1="591.9" x2="239.9" y2="716.4" stroke-width="1.97" opacity="0.29"><title>poésie - regard: distance 2.691734</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="434.5" y2="624.1" stroke-width="1.97" opacity="0.29"><title>folie - martyr: distance 2.689356</title></line>
+<line class="edge" x1="965.9" y1="575.4" x2="907.3" y2="574.5" stroke-width="1.97" opacity="0.29"><title>Amazonie - censure: distance 2.685268</title></line>
+<line class="edge" x1="550.4" y1="536.8" x2="535.9" y2="583.5" stroke-width="1.97" opacity="0.29"><title>femmes - diplomatie: distance 2.681963</title></line>
+<line class="edge" x1="515.6" y1="558.1" x2="457.2" y2="636.4" stroke-width="1.98" opacity="0.29"><title>sorcellerie - métier: distance 2.663456</title></line>
+<line class="edge" x1="672.0" y1="505.8" x2="509.0" y2="522.0" stroke-width="1.98" opacity="0.29"><title>genre - morale: distance 2.655648</title></line>
+<line class="edge" x1="535.9" y1="583.5" x2="512.9" y2="499.9" stroke-width="1.99" opacity="0.29"><title>diplomatie - famille: distance 2.647586</title></line>
+<line class="edge" x1="685.0" y1="562.5" x2="710.1" y2="616.6" stroke-width="1.99" opacity="0.29"><title>hallucination - fin du monde: distance 2.647527</title></line>
+<line class="edge" x1="497.5" y1="543.1" x2="599.8" y2="467.6" stroke-width="1.99" opacity="0.29"><title>photographie - Inde: distance 2.639066</title></line>
+<line class="edge" x1="390.8" y1="625.1" x2="227.5" y2="736.1" stroke-width="1.99" opacity="0.29"><title>peur - complicités: distance 2.637747</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="1142.6" y2="621.2" stroke-width="1.99" opacity="0.29"><title>islam - agentivité: distance 2.637178</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="514.1" y2="642.8" stroke-width="2.00" opacity="0.30"><title>tradition - apprentissage: distance 2.623242</title></line>
+<line class="edge" x1="672.0" y1="505.8" x2="552.6" y2="488.3" stroke-width="2.01" opacity="0.30"><title>genre - silence: distance 2.590753</title></line>
+<line class="edge" x1="286.6" y1="598.9" x2="480.1" y2="615.1" stroke-width="2.01" opacity="0.30"><title>travail - Madagascar: distance 2.586805</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="1161.7" y2="607.3" stroke-width="2.01" opacity="0.30"><title>islam - idéologie: distance 2.58676</title></line>
+<line class="edge" x1="490.0" y1="659.7" x2="390.8" y2="625.1" stroke-width="2.02" opacity="0.30"><title>don de sang - peur: distance 2.576627</title></line>
+<line class="edge" x1="412.8" y1="530.5" x2="599.8" y2="467.6" stroke-width="2.02" opacity="0.30"><title>danse - Inde: distance 2.566291</title></line>
+<line class="edge" x1="412.8" y1="530.5" x2="410.1" y2="567.1" stroke-width="2.04" opacity="0.30"><title>danse - mensonge: distance 2.528435</title></line>
+<line class="edge" x1="512.9" y1="499.9" x2="599.8" y2="467.6" stroke-width="2.04" opacity="0.30"><title>famille - Inde: distance 2.52333</title></line>
+<line class="edge" x1="479.0" y1="644.3" x2="543.4" y2="599.5" stroke-width="2.06" opacity="0.30"><title>Cap-Vert - livres: distance 2.493035</title></line>
+<line class="edge" x1="579.1" y1="90.0" x2="624.5" y2="157.6" stroke-width="2.06" opacity="0.30"><title>mémoire - histoire: distance 2.491541</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="1071.4" y2="558.0" stroke-width="2.06" opacity="0.30"><title>islam - cinéma: distance 2.490536</title></line>
+<line class="edge" x1="792.9" y1="733.3" x2="689.0" y2="733.4" stroke-width="2.07" opacity="0.30"><title>charité - évolution culturelle: distance 2.481137</title></line>
+<line class="edge" x1="432.1" y1="670.0" x2="434.7" y2="614.0" stroke-width="2.07" opacity="0.30"><title>imitation - Roumanie: distance 2.473009</title></line>
+<line class="edge" x1="479.0" y1="644.3" x2="356.8" y2="616.8" stroke-width="2.08" opacity="0.30"><title>Cap-Vert - liens: distance 2.45917</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="494.5" y2="631.6" stroke-width="2.08" opacity="0.30"><title>folie - dette: distance 2.458961</title></line>
+<line class="edge" x1="535.9" y1="583.5" x2="412.8" y2="530.5" stroke-width="2.09" opacity="0.30"><title>diplomatie - danse: distance 2.438313</title></line>
+<line class="edge" x1="1071.4" y1="558.0" x2="1120.4" y2="599.2" stroke-width="2.09" opacity="0.31"><title>cinéma - évolution: distance 2.4269</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="581.1" y2="461.2" stroke-width="2.09" opacity="0.31"><title>musique - transmission: distance 2.425334</title></line>
+<line class="edge" x1="433.7" y1="528.4" x2="497.5" y2="543.1" stroke-width="2.09" opacity="0.31"><title>événement - photographie: distance 2.42528</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="640.3" y2="557.8" stroke-width="2.10" opacity="0.31"><title>musique - chant: distance 2.421861</title></line>
+<line class="edge" x1="433.7" y1="528.4" x2="599.8" y2="467.6" stroke-width="2.11" opacity="0.31"><title>événement - Inde: distance 2.386595</title></line>
+<line class="edge" x1="965.9" y1="575.4" x2="953.6" y2="633.2" stroke-width="2.12" opacity="0.31"><title>Amazonie - écologie: distance 2.38233</title></line>
+<line class="edge" x1="499.8" y1="605.7" x2="457.2" y2="636.4" stroke-width="2.12" opacity="0.31"><title>banlieue - métier: distance 2.375784</title></line>
+<line class="edge" x1="672.0" y1="505.8" x2="507.7" y2="545.8" stroke-width="2.12" opacity="0.31"><title>genre - tourisme: distance 2.373242</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="433.7" y2="528.4" stroke-width="2.12" opacity="0.31"><title>parenté - événement: distance 2.370004</title></line>
+<line class="edge" x1="356.8" y1="616.8" x2="239.9" y2="716.4" stroke-width="2.13" opacity="0.31"><title>liens - regard: distance 2.358299</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="459.6" y2="553.8" stroke-width="2.14" opacity="0.31"><title>parenté - nostalgie: distance 2.34803</title></line>
+<line class="edge" x1="633.0" y1="424.1" x2="599.8" y2="467.6" stroke-width="2.14" opacity="0.31"><title>corps - Inde: distance 2.338779</title></line>
+<line class="edge" x1="433.7" y1="528.4" x2="410.1" y2="567.1" stroke-width="2.15" opacity="0.31"><title>événement - mensonge: distance 2.329981</title></line>
+<line class="edge" x1="490.1" y1="527.7" x2="640.3" y2="557.8" stroke-width="2.15" opacity="0.31"><title>attente - chant: distance 2.32391</title></line>
+<line class="edge" x1="434.7" y1="614.0" x2="239.9" y2="716.4" stroke-width="2.15" opacity="0.31"><title>Roumanie - regard: distance 2.317496</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="494.5" y2="631.6" stroke-width="2.15" opacity="0.31"><title>tradition - dette: distance 2.317268</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="239.9" y2="716.4" stroke-width="2.16" opacity="0.31"><title>tradition - regard: distance 2.299234</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="238.5" y2="654.7" stroke-width="2.17" opacity="0.31"><title>sang - Diable: distance 2.291736</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="535.9" y2="583.5" stroke-width="2.17" opacity="0.31"><title>parenté - diplomatie: distance 2.285412</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="434.7" y2="614.0" stroke-width="2.17" opacity="0.31"><title>tradition - Roumanie: distance 2.282972</title></line>
+<line class="edge" x1="910.0" y1="552.6" x2="771.8" y2="539.8" stroke-width="2.18" opacity="0.31"><title>initiation - cognition: distance 2.276824</title></line>
+<line class="edge" x1="672.0" y1="505.8" x2="724.6" y2="537.8" stroke-width="2.18" opacity="0.31"><title>genre - écriture: distance 2.27194</title></line>
+<line class="edge" x1="388.0" y1="674.7" x2="457.2" y2="636.4" stroke-width="2.19" opacity="0.32"><title>Jivaro - métier: distance 2.248869</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="685.0" y2="562.5" stroke-width="2.20" opacity="0.32"><title>Venezuela - hallucination: distance 2.238991</title></line>
+<line class="edge" x1="854.2" y1="583.3" x2="930.4" y2="606.8" stroke-width="2.20" opacity="0.32"><title>espace domestique - expertise: distance 2.236042</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="314.5" y2="591.9" stroke-width="2.20" opacity="0.32"><title>tradition - poésie: distance 2.228119</title></line>
+<line class="edge" x1="437.0" y1="669.5" x2="494.5" y2="631.6" stroke-width="2.21" opacity="0.32"><title>partage - dette: distance 2.224735</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="685.0" y2="562.5" stroke-width="2.21" opacity="0.32"><title>droit - hallucination: distance 2.21967</title></line>
+<line class="edge" x1="434.7" y1="614.0" x2="543.4" y2="599.5" stroke-width="2.21" opacity="0.32"><title>Roumanie - livres: distance 2.214353</title></line>
+<line class="edge" x1="514.9" y1="612.5" x2="685.0" y2="562.5" stroke-width="2.21" opacity="0.32"><title>psychologie - hallucination: distance 2.211664</title></line>
+<line class="edge" x1="432.1" y1="670.0" x2="494.5" y2="631.6" stroke-width="2.22" opacity="0.32"><title>imitation - dette: distance 2.206988</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="512.9" y2="499.9" stroke-width="2.22" opacity="0.32"><title>musique - famille: distance 2.203613</title></line>
+<line class="edge" x1="394.6" y1="630.1" x2="417.6" y2="629.1" stroke-width="2.22" opacity="0.32"><title>catastrophe naturelle - Tsiganes: distance 2.197433</title></line>
+<line class="edge" x1="514.1" y1="642.8" x2="506.3" y2="600.2" stroke-width="2.22" opacity="0.32"><title>apprentissage - catastrophe: distance 2.194813</title></line>
+<line class="edge" x1="552.6" y1="488.3" x2="535.7" y2="450.6" stroke-width="2.22" opacity="0.32"><title>silence - mort: distance 2.194031</title></line>
+<line class="edge" x1="535.9" y1="583.5" x2="512.9" y2="539.0" stroke-width="2.24" opacity="0.32"><title>diplomatie - image: distance 2.175795</title></line>
+<line class="edge" x1="434.5" y1="624.1" x2="543.4" y2="599.5" stroke-width="2.25" opacity="0.32"><title>martyr - livres: distance 2.151342</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="552.6" y2="488.3" stroke-width="2.25" opacity="0.32"><title>transmission - silence: distance 2.150758</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="535.7" y2="450.6" stroke-width="2.26" opacity="0.32"><title>musique - mort: distance 2.142573</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="499.8" y2="605.7" stroke-width="2.26" opacity="0.32"><title>nature - banlieue: distance 2.134137</title></line>
+<line class="edge" x1="544.6" y1="622.5" x2="417.6" y2="629.1" stroke-width="2.26" opacity="0.32"><title>musée du quai Branly - Tsiganes: distance 2.13349</title></line>
+<line class="edge" x1="1161.7" y1="607.3" x2="1120.4" y2="599.2" stroke-width="2.27" opacity="0.32"><title>idéologie - évolution: distance 2.12655</title></line>
+<line class="edge" x1="623.7" y1="254.7" x2="578.3" y2="296.9" stroke-width="2.27" opacity="0.32"><title>science - sociologie: distance 2.122287</title></line>
+<line class="edge" x1="376.7" y1="657.6" x2="239.9" y2="716.4" stroke-width="2.27" opacity="0.32"><title>folie - regard: distance 2.122049</title></line>
+<line class="edge" x1="450.8" y1="479.2" x2="601.9" y2="460.6" stroke-width="2.27" opacity="0.32"><title>politique - émotion: distance 2.115694</title></line>
+<line class="edge" x1="662.9" y1="473.1" x2="690.1" y2="540.2" stroke-width="2.28" opacity="0.32"><title>deuil - possession: distance 2.112407</title></line>
+<line class="edge" x1="457.2" y1="636.4" x2="420.3" y2="672.0" stroke-width="2.28" opacity="0.32"><title>métier - Vietnam: distance 2.112186</title></line>
+<line class="edge" x1="659.4" y1="566.6" x2="521.1" y2="650.1" stroke-width="2.28" opacity="0.32"><title>Mali - Islande: distance 2.109311</title></line>
+<line class="edge" x1="512.9" y1="499.9" x2="535.7" y2="450.6" stroke-width="2.28" opacity="0.32"><title>famille - mort: distance 2.108269</title></line>
+<line class="edge" x1="1202.6" y1="649.7" x2="1120.4" y2="599.2" stroke-width="2.28" opacity="0.32"><title>hindouisme - évolution: distance 2.10713</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="434.5" y2="624.1" stroke-width="2.28" opacity="0.32"><title>tradition - martyr: distance 2.104211</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="514.9" y2="612.5" stroke-width="2.28" opacity="0.32"><title>Venezuela - psychologie: distance 2.102187</title></line>
+<line class="edge" x1="394.6" y1="630.1" x2="397.8" y2="629.9" stroke-width="2.28" opacity="0.33"><title>catastrophe naturelle - chasse: distance 2.100364</title></line>
+<line class="edge" x1="898.3" y1="628.7" x2="930.4" y2="606.8" stroke-width="2.29" opacity="0.33"><title>profession - expertise: distance 2.086961</title></line>
+<line class="edge" x1="459.0" y1="630.7" x2="432.1" y2="670.0" stroke-width="2.29" opacity="0.33"><title>Russie - imitation: distance 2.086355</title></line>
+<line class="edge" x1="907.3" y1="574.5" x2="953.6" y2="633.2" stroke-width="2.30" opacity="0.33"><title>censure - écologie: distance 2.080224</title></line>
+<line class="edge" x1="459.0" y1="630.7" x2="543.4" y2="599.5" stroke-width="2.30" opacity="0.33"><title>Russie - livres: distance 2.076409</title></line>
+<line class="edge" x1="90.0" y1="850.0" x2="214.9" y2="746.3" stroke-width="2.30" opacity="0.33"><title>virus - odeurs: distance 2.076033</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="711.1" y2="539.5" stroke-width="2.30" opacity="0.33"><title>temporalité - croyance: distance 2.075978</title></line>
+<line class="edge" x1="615.7" y1="168.6" x2="579.1" y2="90.0" stroke-width="2.30" opacity="0.33"><title>culture - mémoire: distance 2.075497</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="549.0" y2="585.7" stroke-width="2.30" opacity="0.33"><title>Venezuela - droit: distance 2.068106</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="690.1" y2="540.2" stroke-width="2.31" opacity="0.33"><title>temporalité - possession: distance 2.067379</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="210.9" y2="769.0" stroke-width="2.31" opacity="0.33"><title>sang - voix: distance 2.054162</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="550.4" y2="536.8" stroke-width="2.31" opacity="0.33"><title>parenté - femmes: distance 2.053171</title></line>
+<line class="edge" x1="601.9" y1="460.6" x2="621.8" y2="438.2" stroke-width="2.32" opacity="0.33"><title>émotion - violence: distance 2.051804</title></line>
+<line class="edge" x1="685.0" y1="562.5" x2="544.6" y2="622.5" stroke-width="2.33" opacity="0.33"><title>hallucination - musée du quai Branly: distance 2.037839</title></line>
+<line class="edge" x1="238.5" y1="654.7" x2="314.5" y2="591.9" stroke-width="2.33" opacity="0.33"><title>Diable - poésie: distance 2.035756</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="434.5" y2="624.1" stroke-width="2.33" opacity="0.33"><title>sang - martyr: distance 2.033667</title></line>
+<line class="edge" x1="665.8" y1="420.9" x2="621.8" y2="438.2" stroke-width="2.33" opacity="0.33"><title>rituel - violence: distance 2.023729</title></line>
+<line class="edge" x1="341.8" y1="675.0" x2="239.9" y2="716.4" stroke-width="2.34" opacity="0.33"><title>quartier - regard: distance 2.023242</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="598.0" y2="442.4" stroke-width="2.34" opacity="0.33"><title>temporalité - représentation: distance 2.022624</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="633.0" y2="424.1" stroke-width="2.34" opacity="0.33"><title>temporalité - corps: distance 2.013934</title></line>
+<line class="edge" x1="370.9" y1="623.4" x2="459.0" y2="630.7" stroke-width="2.35" opacity="0.33"><title>mal - Russie: distance 2.002743</title></line>
+<line class="edge" x1="665.8" y1="420.9" x2="535.7" y2="450.6" stroke-width="2.35" opacity="0.33"><title>rituel - mort: distance 2.001212</title></line>
+<line class="edge" x1="238.5" y1="654.7" x2="239.9" y2="716.4" stroke-width="2.35" opacity="0.33"><title>Diable - regard: distance 1.998956</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="659.4" y2="566.6" stroke-width="2.35" opacity="0.33"><title>droit - Mali: distance 1.9973</title></line>
+<line class="edge" x1="450.8" y1="479.2" x2="509.0" y2="522.0" stroke-width="2.36" opacity="0.33"><title>politique - morale: distance 1.992008</title></line>
+<line class="edge" x1="348.5" y1="565.3" x2="485.5" y2="553.7" stroke-width="2.36" opacity="0.33"><title>temps - enfant: distance 1.991229</title></line>
+<line class="edge" x1="370.9" y1="623.4" x2="341.8" y2="675.0" stroke-width="2.36" opacity="0.33"><title>mal - quartier: distance 1.989207</title></line>
+<line class="edge" x1="391.9" y1="553.2" x2="552.6" y2="488.3" stroke-width="2.36" opacity="0.33"><title>toucher - silence: distance 1.988388</title></line>
+<line class="edge" x1="633.0" y1="424.1" x2="598.0" y2="442.4" stroke-width="2.36" opacity="0.33"><title>corps - représentation: distance 1.983618</title></line>
+<line class="edge" x1="479.0" y1="644.3" x2="434.7" y2="614.0" stroke-width="2.37" opacity="0.33"><title>Cap-Vert - Roumanie: distance 1.978752</title></line>
+<line class="edge" x1="499.8" y1="605.7" x2="428.8" y2="645.6" stroke-width="2.37" opacity="0.33"><title>banlieue - pèlerinage: distance 1.975425</title></line>
+<line class="edge" x1="571.8" y1="496.4" x2="665.8" y2="420.9" stroke-width="2.37" opacity="0.33"><title>musique - rituel: distance 1.974036</title></line>
+<line class="edge" x1="1142.6" y1="621.2" x2="1120.4" y2="599.2" stroke-width="2.37" opacity="0.33"><title>agentivité - évolution: distance 1.968105</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1013.5" y2="636.2" stroke-width="2.38" opacity="0.33"><title>protestantisme - symbolisme: distance 1.966678</title></line>
+<line class="edge" x1="432.1" y1="670.0" x2="434.5" y2="624.1" stroke-width="2.38" opacity="0.33"><title>imitation - martyr: distance 1.962274</title></line>
+<line class="edge" x1="521.1" y1="650.1" x2="499.8" y2="605.7" stroke-width="2.38" opacity="0.33"><title>Islande - banlieue: distance 1.957705</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="512.9" y2="499.9" stroke-width="2.39" opacity="0.34"><title>transmission - famille: distance 1.951649</title></line>
+<line class="edge" x1="550.4" y1="536.8" x2="412.8" y2="530.5" stroke-width="2.39" opacity="0.34"><title>femmes - danse: distance 1.948577</title></line>
+<line class="edge" x1="1073.8" y1="545.8" x2="1120.4" y2="599.2" stroke-width="2.39" opacity="0.34"><title>islam - évolution: distance 1.943372</title></line>
+<line class="edge" x1="499.8" y1="605.7" x2="544.6" y2="622.5" stroke-width="2.39" opacity="0.34"><title>banlieue - musée du quai Branly: distance 1.941831</title></line>
+<line class="edge" x1="521.1" y1="650.1" x2="457.2" y2="636.4" stroke-width="2.39" opacity="0.34"><title>Islande - métier: distance 1.939772</title></line>
+<line class="edge" x1="564.3" y1="601.0" x2="515.6" y2="558.1" stroke-width="2.40" opacity="0.34"><title>funérailles - sorcellerie: distance 1.938946</title></line>
+<line class="edge" x1="450.8" y1="479.2" x2="391.9" y2="553.2" stroke-width="2.40" opacity="0.34"><title>politique - toucher: distance 1.929383</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="601.9" y2="460.6" stroke-width="2.40" opacity="0.34"><title>transmission - émotion: distance 1.926278</title></line>
+<line class="edge" x1="459.6" y1="553.8" x2="507.7" y2="545.8" stroke-width="2.41" opacity="0.34"><title>nostalgie - tourisme: distance 1.925121</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="601.9" y2="460.6" stroke-width="2.41" opacity="0.34"><title>temporalité - émotion: distance 1.920491</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="521.1" y2="650.1" stroke-width="2.41" opacity="0.34"><title>Venezuela - Islande: distance 1.919613</title></line>
+<line class="edge" x1="659.4" y1="566.6" x2="685.0" y2="562.5" stroke-width="2.41" opacity="0.34"><title>Mali - hallucination: distance 1.917913</title></line>
+<line class="edge" x1="426.5" y1="679.7" x2="457.2" y2="636.4" stroke-width="2.42" opacity="0.34"><title>Mongolie - métier: distance 1.909669</title></line>
+<line class="edge" x1="394.6" y1="630.1" x2="499.8" y2="605.7" stroke-width="2.42" opacity="0.34"><title>catastrophe naturelle - banlieue: distance 1.908338</title></line>
+<line class="edge" x1="662.9" y1="473.1" x2="623.8" y2="448.9" stroke-width="2.42" opacity="0.34"><title>deuil - identité: distance 1.90202</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1241.6" y2="754.6" stroke-width="2.42" opacity="0.34"><title>protestantisme - ex-Yougoslavie: distance 1.899242</title></line>
+<line class="edge" x1="601.9" y1="460.6" x2="598.0" y2="442.4" stroke-width="2.43" opacity="0.34"><title>émotion - représentation: distance 1.896761</title></line>
+<line class="edge" x1="910.0" y1="552.6" x2="986.7" y2="524.2" stroke-width="2.43" opacity="0.34"><title>initiation - nationalisme: distance 1.895723</title></line>
+<line class="edge" x1="1202.6" y1="649.7" x2="1262.5" y2="743.8" stroke-width="2.43" opacity="0.34"><title>hindouisme - ostentation: distance 1.889796</title></line>
+<line class="edge" x1="1071.4" y1="558.0" x2="1039.5" y2="625.6" stroke-width="2.45" opacity="0.34"><title>cinéma - régionalisme: distance 1.869132</title></line>
+<line class="edge" x1="1202.6" y1="649.7" x2="1314.9" y2="716.7" stroke-width="2.45" opacity="0.34"><title>hindouisme - héroïsme: distance 1.867309</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="514.9" y2="612.5" stroke-width="2.45" opacity="0.34"><title>droit - psychologie: distance 1.86439</title></line>
+<line class="edge" x1="90.0" y1="850.0" x2="210.9" y2="769.0" stroke-width="2.45" opacity="0.34"><title>virus - voix: distance 1.863887</title></line>
+<line class="edge" x1="550.3" y1="636.6" x2="499.8" y2="605.7" stroke-width="2.45" opacity="0.34"><title>grippe aviaire - banlieue: distance 1.860819</title></line>
+<line class="edge" x1="595.2" y1="462.3" x2="661.7" y2="502.0" stroke-width="2.46" opacity="0.34"><title>animal - temporalité: distance 1.854705</title></line>
+<line class="edge" x1="724.6" y1="537.8" x2="711.1" y2="539.5" stroke-width="2.46" opacity="0.34"><title>écriture - croyance: distance 1.85385</title></line>
+<line class="edge" x1="433.7" y1="528.4" x2="412.8" y2="530.5" stroke-width="2.48" opacity="0.34"><title>événement - danse: distance 1.834069</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="535.7" y2="450.6" stroke-width="2.48" opacity="0.34"><title>transmission - mort: distance 1.826865</title></line>
+<line class="edge" x1="450.8" y1="479.2" x2="552.6" y2="488.3" stroke-width="2.49" opacity="0.35"><title>politique - silence: distance 1.811702</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="499.8" y2="605.7" stroke-width="2.50" opacity="0.35"><title>Venezuela - banlieue: distance 1.803542</title></line>
+<line class="edge" x1="550.3" y1="636.6" x2="659.4" y2="566.6" stroke-width="2.50" opacity="0.35"><title>grippe aviaire - Mali: distance 1.802916</title></line>
+<line class="edge" x1="944.4" y1="556.4" x2="986.7" y2="524.2" stroke-width="2.53" opacity="0.35"><title>États-Unis - nationalisme: distance 1.770837</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="417.6" y2="629.1" stroke-width="2.53" opacity="0.35"><title>droit - Tsiganes: distance 1.765617</title></line>
+<line class="edge" x1="1241.6" y1="754.6" x2="1322.0" y2="713.0" stroke-width="2.53" opacity="0.35"><title>ex-Yougoslavie - odorat: distance 1.762295</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="598.0" y2="442.4" stroke-width="2.53" opacity="0.35"><title>France - représentation: distance 1.761643</title></line>
+<line class="edge" x1="599.8" y1="467.6" x2="623.8" y2="448.9" stroke-width="2.54" opacity="0.35"><title>Inde - identité: distance 1.758616</title></line>
+<line class="edge" x1="370.9" y1="623.4" x2="337.0" y2="692.4" stroke-width="2.55" opacity="0.35"><title>mal - Grèce: distance 1.740525</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="412.8" y2="530.5" stroke-width="2.55" opacity="0.35"><title>parenté - danse: distance 1.737497</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1161.7" y2="607.3" stroke-width="2.56" opacity="0.35"><title>égalité - idéologie: distance 1.733514</title></line>
+<line class="edge" x1="595.2" y1="462.3" x2="662.9" y2="473.1" stroke-width="2.58" opacity="0.35"><title>animal - deuil: distance 1.71238</title></line>
+<line class="edge" x1="550.3" y1="636.6" x2="544.6" y2="622.5" stroke-width="2.58" opacity="0.35"><title>grippe aviaire - musée du quai Branly: distance 1.710444</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1142.6" y2="621.2" stroke-width="2.58" opacity="0.35"><title>égalité - agentivité: distance 1.708971</title></line>
+<line class="edge" x1="633.0" y1="424.1" x2="665.8" y2="420.9" stroke-width="2.58" opacity="0.36"><title>corps - rituel: distance 1.704902</title></line>
+<line class="edge" x1="459.0" y1="630.7" x2="434.5" y2="624.1" stroke-width="2.58" opacity="0.36"><title>Russie - martyr: distance 1.703247</title></line>
+<line class="edge" x1="576.6" y1="624.5" x2="494.5" y2="631.6" stroke-width="2.59" opacity="0.36"><title>politisation - dette: distance 1.698401</title></line>
+<line class="edge" x1="601.9" y1="460.6" x2="665.8" y2="420.9" stroke-width="2.59" opacity="0.36"><title>émotion - rituel: distance 1.694496</title></line>
+<line class="edge" x1="1048.2" y1="616.9" x2="1071.4" y2="558.0" stroke-width="2.59" opacity="0.36"><title>industrie - cinéma: distance 1.693813</title></line>
+<line class="edge" x1="514.9" y1="612.5" x2="499.8" y2="605.7" stroke-width="2.60" opacity="0.36"><title>psychologie - banlieue: distance 1.690115</title></line>
+<line class="edge" x1="661.7" y1="502.0" x2="621.8" y2="438.2" stroke-width="2.60" opacity="0.36"><title>temporalité - violence: distance 1.688264</title></line>
+<line class="edge" x1="640.3" y1="557.8" x2="711.1" y2="539.5" stroke-width="2.60" opacity="0.36"><title>chant - croyance: distance 1.681634</title></line>
+<line class="edge" x1="550.3" y1="636.6" x2="514.9" y2="612.5" stroke-width="2.62" opacity="0.36"><title>grippe aviaire - psychologie: distance 1.658802</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="581.1" y2="461.2" stroke-width="2.63" opacity="0.36"><title>France - transmission: distance 1.648766</title></line>
+<line class="edge" x1="450.8" y1="479.2" x2="490.1" y2="527.7" stroke-width="2.66" opacity="0.36"><title>politique - attente: distance 1.61534</title></line>
+<line class="edge" x1="337.0" y1="692.4" x2="214.9" y2="746.3" stroke-width="2.67" opacity="0.36"><title>Grèce - odeurs: distance 1.614194</title></line>
+<line class="edge" x1="633.0" y1="424.1" x2="623.8" y2="448.9" stroke-width="2.67" opacity="0.36"><title>corps - identité: distance 1.612535</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="550.3" y2="636.6" stroke-width="2.67" opacity="0.36"><title>Venezuela - grippe aviaire: distance 1.608635</title></line>
+<line class="edge" x1="1241.6" y1="754.6" x2="1314.9" y2="716.7" stroke-width="2.67" opacity="0.36"><title>ex-Yougoslavie - héroïsme: distance 1.606268</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="512.9" y2="499.9" stroke-width="2.68" opacity="0.36"><title>parenté - famille: distance 1.603489</title></line>
+<line class="edge" x1="512.9" y1="499.9" x2="412.8" y2="530.5" stroke-width="2.70" opacity="0.37"><title>famille - danse: distance 1.581564</title></line>
+<line class="edge" x1="512.9" y1="499.9" x2="512.9" y2="539.0" stroke-width="2.71" opacity="0.37"><title>famille - image: distance 1.57136</title></line>
+<line class="edge" x1="514.9" y1="612.5" x2="544.6" y2="622.5" stroke-width="2.72" opacity="0.37"><title>psychologie - musée du quai Branly: distance 1.558944</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="621.8" y2="438.2" stroke-width="2.73" opacity="0.37"><title>France - violence: distance 1.546901</title></line>
+<line class="edge" x1="509.0" y1="522.0" x2="391.9" y2="553.2" stroke-width="2.73" opacity="0.37"><title>morale - toucher: distance 1.544353</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="623.8" y2="448.9" stroke-width="2.74" opacity="0.37"><title>France - identité: distance 1.536708</title></line>
+<line class="edge" x1="434.7" y1="614.0" x2="356.8" y2="616.8" stroke-width="2.74" opacity="0.37"><title>Roumanie - liens: distance 1.536178</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="394.6" y2="630.1" stroke-width="2.75" opacity="0.37"><title>nature - catastrophe naturelle: distance 1.532191</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1039.5" y2="625.6" stroke-width="2.75" opacity="0.37"><title>protestantisme - régionalisme: distance 1.529618</title></line>
+<line class="edge" x1="640.3" y1="557.8" x2="724.6" y2="537.8" stroke-width="2.75" opacity="0.37"><title>chant - écriture: distance 1.528774</title></line>
+<line class="edge" x1="432.1" y1="670.0" x2="437.0" y2="669.5" stroke-width="2.75" opacity="0.37"><title>imitation - partage: distance 1.5279</title></line>
+<line class="edge" x1="490.1" y1="527.7" x2="552.6" y2="488.3" stroke-width="2.76" opacity="0.37"><title>attente - silence: distance 1.523005</title></line>
+<line class="edge" x1="771.8" y1="539.8" x2="690.1" y2="540.2" stroke-width="2.76" opacity="0.37"><title>cognition - possession: distance 1.522971</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="214.9" y2="746.3" stroke-width="2.76" opacity="0.37"><title>sang - odeurs: distance 1.51677</title></line>
+<line class="edge" x1="640.2" y1="453.5" x2="669.1" y2="453.9" stroke-width="2.77" opacity="0.37"><title>justice - langage: distance 1.509851</title></line>
+<line class="edge" x1="434.5" y1="624.1" x2="437.0" y2="669.5" stroke-width="2.77" opacity="0.37"><title>martyr - partage: distance 1.509216</title></line>
+<line class="edge" x1="391.9" y1="553.2" x2="490.1" y2="527.7" stroke-width="2.78" opacity="0.37"><title>toucher - attente: distance 1.502703</title></line>
+<line class="edge" x1="659.4" y1="566.6" x2="544.6" y2="622.5" stroke-width="2.79" opacity="0.38"><title>Mali - musée du quai Branly: distance 1.493155</title></line>
+<line class="edge" x1="471.0" y1="544.3" x2="512.9" y2="539.0" stroke-width="2.79" opacity="0.38"><title>parenté - image: distance 1.492174</title></line>
+<line class="edge" x1="394.6" y1="630.1" x2="428.8" y2="645.6" stroke-width="2.79" opacity="0.38"><title>catastrophe naturelle - pèlerinage: distance 1.492126</title></line>
+<line class="edge" x1="595.2" y1="462.3" x2="598.0" y2="442.4" stroke-width="2.79" opacity="0.38"><title>animal - représentation: distance 1.488382</title></line>
+<line class="edge" x1="426.5" y1="679.7" x2="420.3" y2="672.0" stroke-width="2.80" opacity="0.38"><title>Mongolie - Vietnam: distance 1.483503</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="417.6" y2="629.1" stroke-width="2.80" opacity="0.38"><title>nature - Tsiganes: distance 1.478974</title></line>
+<line class="edge" x1="1330.0" y1="708.8" x2="1262.5" y2="743.8" stroke-width="2.80" opacity="0.38"><title>ethnomusicologie - ostentation: distance 1.478836</title></line>
+<line class="edge" x1="640.2" y1="453.5" x2="670.2" y2="453.1" stroke-width="2.80" opacity="0.38"><title>justice - folklore: distance 1.477785</title></line>
+<line class="edge" x1="633.0" y1="424.1" x2="621.8" y2="438.2" stroke-width="2.80" opacity="0.38"><title>corps - violence: distance 1.476648</title></line>
+<line class="edge" x1="408.9" y1="638.8" x2="376.7" y2="657.6" stroke-width="2.81" opacity="0.38"><title>tradition - folie: distance 1.474199</title></line>
+<line class="edge" x1="412.8" y1="530.5" x2="512.9" y2="539.0" stroke-width="2.81" opacity="0.38"><title>danse - image: distance 1.467673</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1161.7" y2="607.3" stroke-width="2.82" opacity="0.38"><title>protestantisme - idéologie: distance 1.465118</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1202.6" y2="649.7" stroke-width="2.82" opacity="0.38"><title>protestantisme - hindouisme: distance 1.463309</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="337.0" y2="692.4" stroke-width="2.83" opacity="0.38"><title>sang - Grèce: distance 1.453518</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1048.2" y2="616.9" stroke-width="2.83" opacity="0.38"><title>protestantisme - industrie: distance 1.452751</title></line>
+<line class="edge" x1="370.9" y1="623.4" x2="434.5" y2="624.1" stroke-width="2.83" opacity="0.38"><title>mal - martyr: distance 1.450586</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="428.8" y2="645.6" stroke-width="2.84" opacity="0.38"><title>nature - pèlerinage: distance 1.44772</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1013.5" y2="636.2" stroke-width="2.84" opacity="0.38"><title>égalité - symbolisme: distance 1.447344</title></line>
+<line class="edge" x1="550.4" y1="536.8" x2="512.9" y2="539.0" stroke-width="2.84" opacity="0.38"><title>femmes - image: distance 1.446118</title></line>
+<line class="edge" x1="780.6" y1="463.5" x2="670.2" y2="453.1" stroke-width="2.86" opacity="0.38"><title>sexualité - folklore: distance 1.426513</title></line>
+<line class="edge" x1="595.2" y1="462.3" x2="581.1" y2="461.2" stroke-width="2.86" opacity="0.38"><title>animal - transmission: distance 1.422149</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1071.4" y2="558.0" stroke-width="2.87" opacity="0.38"><title>égalité - cinéma: distance 1.413113</title></line>
+<line class="edge" x1="434.5" y1="624.1" x2="494.5" y2="631.6" stroke-width="2.88" opacity="0.38"><title>martyr - dette: distance 1.404215</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="621.8" y2="438.2" stroke-width="2.90" opacity="0.39"><title>transmission - violence: distance 1.388837</title></line>
+<line class="edge" x1="1167.2" y1="654.5" x2="1142.6" y2="621.2" stroke-width="2.91" opacity="0.39"><title>protestantisme - agentivité: distance 1.385974</title></line>
+<line class="edge" x1="669.1" y1="453.9" x2="780.6" y2="463.5" stroke-width="2.91" opacity="0.39"><title>langage - sexualité: distance 1.385486</title></line>
+<line class="edge" x1="549.0" y1="585.7" x2="544.6" y2="622.5" stroke-width="2.91" opacity="0.39"><title>droit - musée du quai Branly: distance 1.380947</title></line>
+<line class="edge" x1="550.3" y1="636.6" x2="521.1" y2="650.1" stroke-width="2.92" opacity="0.39"><title>grippe aviaire - Islande: distance 1.374113</title></line>
+<line class="edge" x1="595.2" y1="462.3" x2="621.8" y2="438.2" stroke-width="2.93" opacity="0.39"><title>animal - violence: distance 1.36537</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="623.8" y2="448.9" stroke-width="2.94" opacity="0.39"><title>transmission - identité: distance 1.359001</title></line>
+<line class="edge" x1="623.8" y1="448.9" x2="621.8" y2="438.2" stroke-width="2.95" opacity="0.39"><title>identité - violence: distance 1.349023</title></line>
+<line class="edge" x1="621.8" y1="438.2" x2="598.0" y2="442.4" stroke-width="2.95" opacity="0.39"><title>violence - représentation: distance 1.347173</title></line>
+<line class="edge" x1="509.0" y1="522.0" x2="490.1" y2="527.7" stroke-width="2.96" opacity="0.39"><title>morale - attente: distance 1.338485</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="544.6" y2="622.5" stroke-width="2.96" opacity="0.39"><title>Venezuela - musée du quai Branly: distance 1.336005</title></line>
+<line class="edge" x1="419.7" y1="632.1" x2="397.8" y2="629.9" stroke-width="2.97" opacity="0.39"><title>nature - chasse: distance 1.330771</title></line>
+<line class="edge" x1="615.8" y1="490.0" x2="595.2" y2="462.3" stroke-width="2.98" opacity="0.39"><title>psychiatrie - animal: distance 1.324513</title></line>
+<line class="edge" x1="733.2" y1="551.6" x2="690.1" y2="540.2" stroke-width="2.99" opacity="0.39"><title>migration - possession: distance 1.314364</title></line>
+<line class="edge" x1="623.8" y1="448.9" x2="598.0" y2="442.4" stroke-width="3.00" opacity="0.40"><title>identité - représentation: distance 1.309994</title></line>
+<line class="edge" x1="1262.5" y1="743.8" x2="1322.0" y2="713.0" stroke-width="3.00" opacity="0.40"><title>ostentation - odorat: distance 1.30416</title></line>
+<line class="edge" x1="509.0" y1="522.0" x2="552.6" y2="488.3" stroke-width="3.01" opacity="0.40"><title>morale - silence: distance 1.296503</title></line>
+<line class="edge" x1="550.4" y1="536.8" x2="512.9" y2="499.9" stroke-width="3.01" opacity="0.40"><title>femmes - famille: distance 1.296351</title></line>
+<line class="edge" x1="1071.4" y1="558.0" x2="1142.6" y2="621.2" stroke-width="3.06" opacity="0.40"><title>cinéma - agentivité: distance 1.262833</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1167.2" y2="654.5" stroke-width="3.06" opacity="0.40"><title>égalité - protestantisme: distance 1.261885</title></line>
+<line class="edge" x1="910.0" y1="552.6" x2="944.4" y2="556.4" stroke-width="3.08" opacity="0.40"><title>initiation - États-Unis: distance 1.24433</title></line>
+<line class="edge" x1="388.0" y1="674.7" x2="426.5" y2="679.7" stroke-width="3.10" opacity="0.40"><title>Jivaro - Mongolie: distance 1.233178</title></line>
+<line class="edge" x1="615.8" y1="490.0" x2="670.2" y2="453.1" stroke-width="3.12" opacity="0.41"><title>psychiatrie - folklore: distance 1.212441</title></line>
+<line class="edge" x1="299.1" y1="669.6" x2="370.9" y2="623.4" stroke-width="3.12" opacity="0.41"><title>sang - mal: distance 1.212045</title></line>
+<line class="edge" x1="615.8" y1="490.0" x2="669.1" y2="453.9" stroke-width="3.13" opacity="0.41"><title>psychiatrie - langage: distance 1.209091</title></line>
+<line class="edge" x1="1071.4" y1="558.0" x2="1161.7" y2="607.3" stroke-width="3.19" opacity="0.41"><title>cinéma - idéologie: distance 1.163834</title></line>
+<line class="edge" x1="1262.5" y1="743.8" x2="1314.9" y2="716.7" stroke-width="3.21" opacity="0.42"><title>ostentation - héroïsme: distance 1.148133</title></line>
+<line class="edge" x1="581.1" y1="461.2" x2="598.0" y2="442.4" stroke-width="3.24" opacity="0.42"><title>transmission - représentation: distance 1.132698</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="662.9" y2="473.1" stroke-width="3.26" opacity="0.42"><title>France - deuil: distance 1.118007</title></line>
+<line class="edge" x1="459.0" y1="630.7" x2="437.0" y2="669.5" stroke-width="3.31" opacity="0.42"><title>Russie - partage: distance 1.086721</title></line>
+<line class="edge" x1="214.9" y1="746.3" x2="210.9" y2="769.0" stroke-width="3.47" opacity="0.44"><title>odeurs - voix: distance 0.986799</title></line>
+<line class="edge" x1="646.8" y1="446.7" x2="595.2" y2="462.3" stroke-width="3.48" opacity="0.44"><title>France - animal: distance 0.983935</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1039.5" y2="625.6" stroke-width="3.55" opacity="0.45"><title>égalité - régionalisme: distance 0.941469</title></line>
+<line class="edge" x1="388.0" y1="674.7" x2="420.3" y2="672.0" stroke-width="3.67" opacity="0.46"><title>Jivaro - Vietnam: distance 0.877283</title></line>
+<line class="edge" x1="1202.6" y1="649.7" x2="1161.7" y2="607.3" stroke-width="3.82" opacity="0.47"><title>hindouisme - idéologie: distance 0.807884</title></line>
+<line class="edge" x1="1013.5" y1="636.2" x2="1048.2" y2="616.9" stroke-width="3.88" opacity="0.48"><title>symbolisme - industrie: distance 0.777021</title></line>
+<line class="edge" x1="1202.6" y1="649.7" x2="1142.6" y2="621.2" stroke-width="4.00" opacity="0.49"><title>hindouisme - agentivité: distance 0.725338</title></line>
+<line class="edge" x1="1077.8" y1="600.0" x2="1048.2" y2="616.9" stroke-width="4.14" opacity="0.50"><title>égalité - industrie: distance 0.670478</title></line>
+<line class="edge" x1="417.6" y1="629.1" x2="397.8" y2="629.9" stroke-width="4.21" opacity="0.51"><title>Tsiganes - chasse: distance 0.643644</title></line>
+<line class="edge" x1="1013.5" y1="636.2" x2="1039.5" y2="625.6" stroke-width="4.46" opacity="0.53"><title>symbolisme - régionalisme: distance 0.552579</title></line>
+<line class="edge" x1="630.6" y1="582.8" x2="659.4" y2="566.6" stroke-width="4.52" opacity="0.53"><title>Venezuela - Mali: distance 0.533097</title></line>
+<line class="edge" x1="771.8" y1="539.8" x2="733.2" y2="551.6" stroke-width="4.57" opacity="0.54"><title>cognition - migration: distance 0.516687</title></line>
+<line class="edge" x1="1142.6" y1="621.2" x2="1161.7" y2="607.3" stroke-width="4.62" opacity="0.54"><title>agentivité - idéologie: distance 0.499668</title></line>
+<line class="edge" x1="1241.6" y1="754.6" x2="1262.5" y2="743.8" stroke-width="4.76" opacity="0.56"><title>ex-Yougoslavie - ostentation: distance 0.458134</title></line>
+<line class="edge" x1="1330.0" y1="708.8" x2="1314.9" y2="716.7" stroke-width="5.25" opacity="0.60"><title>ethnomusicologie - héroïsme: distance 0.330702</title></line>
+<line class="edge" x1="1048.2" y1="616.9" x2="1039.5" y2="625.6" stroke-width="5.36" opacity="0.61"><title>industrie - régionalisme: distance 0.304485</title></line>
+<line class="edge" x1="669.1" y1="453.9" x2="670.2" y2="453.1" stroke-width="5.53" opacity="0.62"><title>langage - folklore: distance 0.267338</title></line>
+<line class="edge" x1="1330.0" y1="708.8" x2="1322.0" y2="713.0" stroke-width="6.00" opacity="0.66"><title>ethnomusicologie - odorat: distance 0.174675</title></line>
+<line class="edge" x1="1314.9" y1="716.7" x2="1322.0" y2="713.0" stroke-width="6.10" opacity="0.67"><title>héroïsme - odorat: distance 0.156027</title></line>
+<circle class="node" cx="849.6" cy="386.1" r="10.0" fill="#8f5fbf" opacity="0.88"><title>vie quotidienne | cluster 3 | centroid distance 3.3571</title></circle>
+<circle class="node" cx="623.7" cy="254.7" r="10.0" fill="#8f5fbf" opacity="0.88"><title>science | cluster 3 | centroid distance 3.7479</title></circle>
+<circle class="node" cx="578.3" cy="296.9" r="10.0" fill="#8f5fbf" opacity="0.88"><title>sociologie | cluster 3 | centroid distance 3.7704</title></circle>
+<circle class="node" cx="333.1" cy="741.8" r="12.1" fill="#2f5d8c" opacity="0.88"><title>complot | cluster 0 | centroid distance 1.3099</title></circle>
+<circle class="node" cx="214.9" cy="746.3" r="12.1" fill="#2f5d8c" opacity="0.88"><title>odeurs | cluster 0 | centroid distance 1.4978</title></circle>
+<circle class="node" cx="210.9" cy="769.0" r="12.1" fill="#2f5d8c" opacity="0.88"><title>voix | cluster 0 | centroid distance 1.7435</title></circle>
+<circle class="node" cx="337.0" cy="692.4" r="12.1" fill="#2f5d8c" opacity="0.88"><title>Grèce | cluster 0 | centroid distance 1.8365</title></circle>
+<circle class="node" cx="341.8" cy="675.0" r="12.1" fill="#2f5d8c" opacity="0.88"><title>quartier | cluster 0 | centroid distance 2.0402</title></circle>
+<circle class="node" cx="90.0" cy="850.0" r="12.1" fill="#2f5d8c" opacity="0.88"><title>virus | cluster 0 | centroid distance 2.2061</title></circle>
+<circle class="node" cx="432.1" cy="670.0" r="12.1" fill="#2f5d8c" opacity="0.88"><title>imitation | cluster 0 | centroid distance 2.2099</title></circle>
+<circle class="node" cx="437.0" cy="669.5" r="12.1" fill="#2f5d8c" opacity="0.88"><title>partage | cluster 0 | centroid distance 2.2928</title></circle>
+<circle class="node" cx="564.9" cy="755.0" r="12.1" fill="#2f5d8c" opacity="0.88"><title>primates | cluster 0 | centroid distance 2.4639</title></circle>
+<circle class="node" cx="459.0" cy="630.7" r="12.1" fill="#2f5d8c" opacity="0.88"><title>Russie | cluster 0 | centroid distance 2.6407</title></circle>
+<circle class="node" cx="576.6" cy="624.5" r="12.1" fill="#2f5d8c" opacity="0.88"><title>politisation | cluster 0 | centroid distance 2.787</title></circle>
+<circle class="node" cx="417.3" cy="682.6" r="12.1" fill="#2f5d8c" opacity="0.88"><title>langue | cluster 0 | centroid distance 2.8439</title></circle>
+<circle class="node" cx="479.0" cy="644.3" r="12.1" fill="#2f5d8c" opacity="0.88"><title>Cap-Vert | cluster 0 | centroid distance 2.919</title></circle>
+<circle class="node" cx="543.4" cy="599.5" r="12.1" fill="#2f5d8c" opacity="0.88"><title>livres | cluster 0 | centroid distance 2.9759</title></circle>
+<circle class="node" cx="1167.2" cy="654.5" r="12.1" fill="#d66a2c" opacity="0.88"><title>protestantisme | cluster 1 | centroid distance 0.4053</title></circle>
+<circle class="node" cx="1114.2" cy="673.9" r="12.1" fill="#d66a2c" opacity="0.88"><title>culture visuelle | cluster 1 | centroid distance 0.7172</title></circle>
+<circle class="node" cx="1127.3" cy="712.8" r="12.1" fill="#d66a2c" opacity="0.88"><title>masculinité | cluster 1 | centroid distance 1.1054</title></circle>
+<circle class="node" cx="1048.2" cy="616.9" r="12.1" fill="#d66a2c" opacity="0.88"><title>industrie | cluster 1 | centroid distance 1.132</title></circle>
+<circle class="node" cx="1039.5" cy="625.6" r="12.1" fill="#d66a2c" opacity="0.88"><title>régionalisme | cluster 1 | centroid distance 1.1439</title></circle>
+<circle class="node" cx="1077.8" cy="600.0" r="12.1" fill="#d66a2c" opacity="0.88"><title>égalité | cluster 1 | centroid distance 1.1496</title></circle>
+<circle class="node" cx="1262.5" cy="743.8" r="12.1" fill="#d66a2c" opacity="0.88"><title>ostentation | cluster 1 | centroid distance 1.2163</title></circle>
+<circle class="node" cx="1013.5" cy="636.2" r="12.1" fill="#d66a2c" opacity="0.88"><title>symbolisme | cluster 1 | centroid distance 1.2785</title></circle>
+<circle class="node" cx="1241.6" cy="754.6" r="12.1" fill="#d66a2c" opacity="0.88"><title>ex-Yougoslavie | cluster 1 | centroid distance 1.2796</title></circle>
+<circle class="node" cx="1314.9" cy="716.7" r="12.1" fill="#d66a2c" opacity="0.88"><title>héroïsme | cluster 1 | centroid distance 1.3041</title></circle>
+<circle class="node" cx="1322.0" cy="713.0" r="12.1" fill="#d66a2c" opacity="0.88"><title>odorat | cluster 1 | centroid distance 1.3412</title></circle>
+<circle class="node" cx="1330.0" cy="708.8" r="12.1" fill="#d66a2c" opacity="0.88"><title>ethnomusicologie | cluster 1 | centroid distance 1.3886</title></circle>
+<circle class="node" cx="388.0" cy="674.7" r="12.1" fill="#b33f62" opacity="0.88"><title>Jivaro | cluster 4 | centroid distance 1.1427</title></circle>
+<circle class="node" cx="420.3" cy="672.0" r="12.1" fill="#b33f62" opacity="0.88"><title>Vietnam | cluster 4 | centroid distance 1.1573</title></circle>
+<circle class="node" cx="426.5" cy="679.7" r="12.1" fill="#b33f62" opacity="0.88"><title>Mongolie | cluster 4 | centroid distance 1.4036</title></circle>
+<circle class="node" cx="521.1" cy="650.1" r="12.1" fill="#b33f62" opacity="0.88"><title>Islande | cluster 4 | centroid distance 1.7302</title></circle>
+<circle class="node" cx="428.8" cy="645.6" r="12.1" fill="#b33f62" opacity="0.88"><title>pèlerinage | cluster 4 | centroid distance 1.8432</title></circle>
+<circle class="node" cx="544.6" cy="622.5" r="12.1" fill="#b33f62" opacity="0.88"><title>musée du quai Branly | cluster 4 | centroid distance 1.859</title></circle>
+<circle class="node" cx="419.7" cy="632.1" r="12.1" fill="#b33f62" opacity="0.88"><title>nature | cluster 4 | centroid distance 1.89</title></circle>
+<circle class="node" cx="499.8" cy="605.7" r="12.1" fill="#b33f62" opacity="0.88"><title>banlieue | cluster 4 | centroid distance 1.9709</title></circle>
+<circle class="node" cx="550.3" cy="636.6" r="12.1" fill="#b33f62" opacity="0.88"><title>grippe aviaire | cluster 4 | centroid distance 2.1308</title></circle>
+<circle class="node" cx="394.6" cy="630.1" r="12.1" fill="#b33f62" opacity="0.88"><title>catastrophe naturelle | cluster 4 | centroid distance 2.2672</title></circle>
+<circle class="node" cx="514.9" cy="612.5" r="12.1" fill="#b33f62" opacity="0.88"><title>psychologie | cluster 4 | centroid distance 2.3364</title></circle>
+<circle class="node" cx="397.8" cy="629.9" r="12.1" fill="#b33f62" opacity="0.88"><title>chasse | cluster 4 | centroid distance 2.3797</title></circle>
+<circle class="node" cx="417.6" cy="629.1" r="12.1" fill="#b33f62" opacity="0.88"><title>Tsiganes | cluster 4 | centroid distance 2.3858</title></circle>
+<circle class="node" cx="689.0" cy="733.4" r="12.1" fill="#b33f62" opacity="0.88"><title>évolution culturelle | cluster 4 | centroid distance 2.433</title></circle>
+<circle class="node" cx="630.6" cy="582.8" r="12.1" fill="#b33f62" opacity="0.88"><title>Venezuela | cluster 4 | centroid distance 2.4351</title></circle>
+<circle class="node" cx="549.0" cy="585.7" r="12.1" fill="#b33f62" opacity="0.88"><title>droit | cluster 4 | centroid distance 2.5501</title></circle>
+<circle class="node" cx="659.4" cy="566.6" r="12.1" fill="#b33f62" opacity="0.88"><title>Mali | cluster 4 | centroid distance 2.6526</title></circle>
+<circle class="node" cx="710.1" cy="616.6" r="12.1" fill="#b33f62" opacity="0.88"><title>fin du monde | cluster 4 | centroid distance 2.8155</title></circle>
+<circle class="node" cx="685.0" cy="562.5" r="12.1" fill="#b33f62" opacity="0.88"><title>hallucination | cluster 4 | centroid distance 2.9677</title></circle>
+<circle class="node" cx="792.9" cy="733.3" r="12.1" fill="#b33f62" opacity="0.88"><title>charité | cluster 4 | centroid distance 3.178</title></circle>
+<circle class="node" cx="299.1" cy="669.6" r="13.7" fill="#2f5d8c" opacity="0.88"><title>sang | cluster 0 | centroid distance 1.3868</title></circle>
+<circle class="node" cx="434.5" cy="624.1" r="13.7" fill="#2f5d8c" opacity="0.88"><title>martyr | cluster 0 | centroid distance 1.9484</title></circle>
+<circle class="node" cx="494.5" cy="631.6" r="13.7" fill="#2f5d8c" opacity="0.88"><title>dette | cluster 0 | centroid distance 1.966</title></circle>
+<circle class="node" cx="239.9" cy="716.4" r="13.7" fill="#2f5d8c" opacity="0.88"><title>regard | cluster 0 | centroid distance 1.998</title></circle>
+<circle class="node" cx="370.9" cy="623.4" r="13.7" fill="#2f5d8c" opacity="0.88"><title>mal | cluster 0 | centroid distance 2.1174</title></circle>
+<circle class="node" cx="434.7" cy="614.0" r="13.7" fill="#2f5d8c" opacity="0.88"><title>Roumanie | cluster 0 | centroid distance 2.7796</title></circle>
+<circle class="node" cx="356.8" cy="616.8" r="13.7" fill="#2f5d8c" opacity="0.88"><title>liens | cluster 0 | centroid distance 3.3189</title></circle>
+<circle class="node" cx="812.5" cy="608.9" r="13.7" fill="#2f5d8c" opacity="0.88"><title>paysage | cluster 0 | centroid distance 3.9554</title></circle>
+<circle class="node" cx="1142.6" cy="621.2" r="13.7" fill="#d66a2c" opacity="0.88"><title>agentivité | cluster 1 | centroid distance 0.8366</title></circle>
+<circle class="node" cx="1202.6" cy="649.7" r="13.7" fill="#d66a2c" opacity="0.88"><title>hindouisme | cluster 1 | centroid distance 0.8481</title></circle>
+<circle class="node" cx="1161.7" cy="607.3" r="13.7" fill="#d66a2c" opacity="0.88"><title>idéologie | cluster 1 | centroid distance 0.9542</title></circle>
+<circle class="node" cx="1071.4" cy="558.0" r="13.7" fill="#d66a2c" opacity="0.88"><title>cinéma | cluster 1 | centroid distance 1.5075</title></circle>
+<circle class="node" cx="930.4" cy="606.8" r="13.7" fill="#d66a2c" opacity="0.88"><title>expertise | cluster 1 | centroid distance 1.8021</title></circle>
+<circle class="node" cx="898.3" cy="628.7" r="13.7" fill="#d66a2c" opacity="0.88"><title>profession | cluster 1 | centroid distance 1.9307</title></circle>
+<circle class="node" cx="854.2" cy="583.3" r="13.7" fill="#d66a2c" opacity="0.88"><title>espace domestique | cluster 1 | centroid distance 2.3674</title></circle>
+<circle class="node" cx="687.5" cy="562.6" r="13.7" fill="#d66a2c" opacity="0.88"><title>don | cluster 1 | centroid distance 3.569</title></circle>
+<circle class="node" cx="640.8" cy="689.3" r="13.7" fill="#d66a2c" opacity="0.88"><title>capitalisme | cluster 1 | centroid distance 3.587</title></circle>
+<circle class="node" cx="792.1" cy="305.7" r="13.7" fill="#8f5fbf" opacity="0.88"><title>philosophie | cluster 3 | centroid distance 2.2518</title></circle>
+<circle class="node" cx="457.2" cy="636.4" r="13.7" fill="#b33f62" opacity="0.88"><title>métier | cluster 4 | centroid distance 1.2712</title></circle>
+<circle class="node" cx="227.5" cy="736.1" r="13.7" fill="#b33f62" opacity="0.88"><title>complicités | cluster 4 | centroid distance 1.9615</title></circle>
+<circle class="node" cx="390.8" cy="625.1" r="13.7" fill="#b33f62" opacity="0.88"><title>peur | cluster 4 | centroid distance 2.7894</title></circle>
+<circle class="node" cx="490.0" cy="659.7" r="13.7" fill="#b33f62" opacity="0.88"><title>don de sang | cluster 4 | centroid distance 2.87</title></circle>
+<circle class="node" cx="376.7" cy="657.6" r="15.0" fill="#2f5d8c" opacity="0.88"><title>folie | cluster 0 | centroid distance 2.2303</title></circle>
+<circle class="node" cx="408.9" cy="638.8" r="15.0" fill="#2f5d8c" opacity="0.88"><title>tradition | cluster 0 | centroid distance 2.3935</title></circle>
+<circle class="node" cx="642.9" cy="625.2" r="15.0" fill="#d66a2c" opacity="0.88"><title>culture enfantine | cluster 1 | centroid distance 3.6089</title></circle>
+<circle class="node" cx="564.3" cy="601.0" r="15.0" fill="#b33f62" opacity="0.88"><title>funérailles | cluster 4 | centroid distance 2.0929</title></circle>
+<circle class="node" cx="515.6" cy="558.1" r="15.0" fill="#b33f62" opacity="0.88"><title>sorcellerie | cluster 4 | centroid distance 2.256</title></circle>
+<circle class="node" cx="238.5" cy="654.7" r="16.2" fill="#2f5d8c" opacity="0.88"><title>Diable | cluster 0 | centroid distance 2.2014</title></circle>
+<circle class="node" cx="1120.4" cy="599.2" r="16.2" fill="#d66a2c" opacity="0.88"><title>évolution | cluster 1 | centroid distance 1.4561</title></circle>
+<circle class="node" cx="1073.8" cy="545.8" r="16.2" fill="#d66a2c" opacity="0.88"><title>islam | cluster 1 | centroid distance 1.7893</title></circle>
+<circle class="node" cx="953.6" cy="633.2" r="16.2" fill="#d66a2c" opacity="0.88"><title>écologie | cluster 1 | centroid distance 1.9733</title></circle>
+<circle class="node" cx="771.2" cy="598.5" r="16.2" fill="#d66a2c" opacity="0.88"><title>esthétique | cluster 1 | centroid distance 3.0253</title></circle>
+<circle class="node" cx="615.8" cy="490.0" r="16.2" fill="#2a9d8f" opacity="0.88"><title>psychiatrie | cluster 2 | centroid distance 1.2552</title></circle>
+<circle class="node" cx="669.1" cy="453.9" r="16.2" fill="#2a9d8f" opacity="0.88"><title>langage | cluster 2 | centroid distance 1.3297</title></circle>
+<circle class="node" cx="662.9" cy="473.1" r="16.2" fill="#2a9d8f" opacity="0.88"><title>deuil | cluster 2 | centroid distance 1.3732</title></circle>
+<circle class="node" cx="670.2" cy="453.1" r="16.2" fill="#2a9d8f" opacity="0.88"><title>folklore | cluster 2 | centroid distance 1.3747</title></circle>
+<circle class="node" cx="711.1" cy="539.5" r="16.2" fill="#2a9d8f" opacity="0.88"><title>croyance | cluster 2 | centroid distance 1.4386</title></circle>
+<circle class="node" cx="780.6" cy="463.5" r="16.2" fill="#2a9d8f" opacity="0.88"><title>sexualité | cluster 2 | centroid distance 1.4934</title></circle>
+<circle class="node" cx="690.1" cy="540.2" r="16.2" fill="#2a9d8f" opacity="0.88"><title>possession | cluster 2 | centroid distance 1.5133</title></circle>
+<circle class="node" cx="733.2" cy="551.6" r="16.2" fill="#2a9d8f" opacity="0.88"><title>migration | cluster 2 | centroid distance 1.7393</title></circle>
+<circle class="node" cx="509.0" cy="522.0" r="16.2" fill="#2a9d8f" opacity="0.88"><title>morale | cluster 2 | centroid distance 1.863</title></circle>
+<circle class="node" cx="771.8" cy="539.8" r="16.2" fill="#2a9d8f" opacity="0.88"><title>cognition | cluster 2 | centroid distance 1.8792</title></circle>
+<circle class="node" cx="640.2" cy="453.5" r="16.2" fill="#2a9d8f" opacity="0.88"><title>justice | cluster 2 | centroid distance 2.0486</title></circle>
+<circle class="node" cx="391.9" cy="553.2" r="16.2" fill="#2a9d8f" opacity="0.88"><title>toucher | cluster 2 | centroid distance 2.446</title></circle>
+<circle class="node" cx="944.4" cy="556.4" r="16.2" fill="#2a9d8f" opacity="0.88"><title>États-Unis | cluster 2 | centroid distance 2.4759</title></circle>
+<circle class="node" cx="615.7" cy="168.6" r="16.2" fill="#8f5fbf" opacity="0.88"><title>culture | cluster 3 | centroid distance 0.948</title></circle>
+<circle class="node" cx="955.9" cy="215.3" r="16.2" fill="#8f5fbf" opacity="0.88"><title>anthropologie | cluster 3 | centroid distance 2.3142</title></circle>
+<circle class="node" cx="480.1" cy="615.1" r="16.2" fill="#b33f62" opacity="0.88"><title>Madagascar | cluster 4 | centroid distance 2.8072</title></circle>
+<circle class="node" cx="514.1" cy="642.8" r="17.2" fill="#2f5d8c" opacity="0.88"><title>apprentissage | cluster 0 | centroid distance 2.7452</title></circle>
+<circle class="node" cx="965.9" cy="575.4" r="17.2" fill="#d66a2c" opacity="0.88"><title>Amazonie | cluster 1 | centroid distance 2.1412</title></circle>
+<text class="label" x="987.1" y="579.4" text-anchor="start">Amazonie</text>
+<circle class="node" cx="907.3" cy="574.5" r="17.2" fill="#d66a2c" opacity="0.88"><title>censure | cluster 1 | centroid distance 2.3093</title></circle>
+<text class="label" x="928.5" y="578.5" text-anchor="start">censure</text>
+<circle class="node" cx="552.6" cy="488.3" r="17.2" fill="#2a9d8f" opacity="0.88"><title>silence | cluster 2 | centroid distance 1.6519</title></circle>
+<text class="label" x="573.9" y="492.3" text-anchor="start">silence</text>
+<circle class="node" cx="640.3" cy="557.8" r="17.2" fill="#2a9d8f" opacity="0.88"><title>chant | cluster 2 | centroid distance 1.7297</title></circle>
+<text class="label" x="661.6" y="561.8" text-anchor="start">chant</text>
+<circle class="node" cx="512.9" cy="539.0" r="17.2" fill="#2a9d8f" opacity="0.88"><title>image | cluster 2 | centroid distance 1.9369</title></circle>
+<text class="label" x="534.1" y="543.0" text-anchor="start">image</text>
+<circle class="node" cx="672.0" cy="505.8" r="17.2" fill="#2a9d8f" opacity="0.88"><title>genre | cluster 2 | centroid distance 1.9405</title></circle>
+<text class="label" x="693.2" y="509.8" text-anchor="start">genre</text>
+<circle class="node" cx="724.6" cy="537.8" r="17.2" fill="#2a9d8f" opacity="0.88"><title>écriture | cluster 2 | centroid distance 1.9592</title></circle>
+<text class="label" x="745.8" y="541.8" text-anchor="start">écriture</text>
+<circle class="node" cx="490.1" cy="527.7" r="17.2" fill="#2a9d8f" opacity="0.88"><title>attente | cluster 2 | centroid distance 2.0005</title></circle>
+<text class="label" x="511.3" y="531.7" text-anchor="start">attente</text>
+<circle class="node" cx="550.4" cy="536.8" r="17.2" fill="#2a9d8f" opacity="0.88"><title>femmes | cluster 2 | centroid distance 2.0458</title></circle>
+<text class="label" x="571.7" y="540.8" text-anchor="start">femmes</text>
+<circle class="node" cx="507.7" cy="545.8" r="17.2" fill="#2a9d8f" opacity="0.88"><title>tourisme | cluster 2 | centroid distance 2.1174</title></circle>
+<text class="label" x="528.9" y="549.8" text-anchor="start">tourisme</text>
+<circle class="node" cx="471.0" cy="544.3" r="17.2" fill="#2a9d8f" opacity="0.88"><title>parenté | cluster 2 | centroid distance 2.1372</title></circle>
+<text class="label" x="492.2" y="548.3" text-anchor="start">parenté</text>
+<circle class="node" cx="910.0" cy="552.6" r="17.2" fill="#2a9d8f" opacity="0.88"><title>initiation | cluster 2 | centroid distance 2.5296</title></circle>
+<text class="label" x="931.2" y="556.6" text-anchor="start">initiation</text>
+<circle class="node" cx="410.1" cy="567.1" r="17.2" fill="#2a9d8f" opacity="0.88"><title>mensonge | cluster 2 | centroid distance 2.581</title></circle>
+<text class="label" x="431.3" y="571.1" text-anchor="start">mensonge</text>
+<circle class="node" cx="506.3" cy="600.2" r="18.2" fill="#2f5d8c" opacity="0.88"><title>catastrophe | cluster 0 | centroid distance 2.4307</title></circle>
+<text class="label" x="528.5" y="604.2" text-anchor="start">catastrophe</text>
+<circle class="node" cx="314.5" cy="591.9" r="18.2" fill="#2f5d8c" opacity="0.88"><title>poésie | cluster 0 | centroid distance 2.5543</title></circle>
+<text class="label" x="336.7" y="595.9" text-anchor="start">poésie</text>
+<circle class="node" cx="595.2" cy="462.3" r="18.2" fill="#2a9d8f" opacity="0.88"><title>animal | cluster 2 | centroid distance 1.7056</title></circle>
+<text class="label" x="617.4" y="466.3" text-anchor="start">animal</text>
+<circle class="node" cx="646.8" cy="446.7" r="18.2" fill="#2a9d8f" opacity="0.88"><title>France | cluster 2 | centroid distance 1.7982</title></circle>
+<text class="label" x="669.0" y="450.7" text-anchor="start">France</text>
+<circle class="node" cx="433.7" cy="528.4" r="18.2" fill="#2a9d8f" opacity="0.88"><title>événement | cluster 2 | centroid distance 2.385</title></circle>
+<text class="label" x="455.9" y="532.4" text-anchor="start">événement</text>
+<circle class="node" cx="535.9" cy="583.5" r="18.2" fill="#2a9d8f" opacity="0.88"><title>diplomatie | cluster 2 | centroid distance 2.506</title></circle>
+<text class="label" x="558.1" y="587.5" text-anchor="start">diplomatie</text>
+<circle class="node" cx="485.5" cy="553.7" r="18.2" fill="#2a9d8f" opacity="0.88"><title>enfant | cluster 2 | centroid distance 2.6578</title></circle>
+<text class="label" x="507.7" y="557.7" text-anchor="start">enfant</text>
+<circle class="node" cx="986.7" cy="524.2" r="18.2" fill="#2a9d8f" opacity="0.88"><title>nationalisme | cluster 2 | centroid distance 2.9173</title></circle>
+<text class="label" x="1009.0" y="528.2" text-anchor="start">nationalisme</text>
+<circle class="node" cx="348.5" cy="565.3" r="18.2" fill="#2a9d8f" opacity="0.88"><title>temps | cluster 2 | centroid distance 3.0244</title></circle>
+<text class="label" x="370.7" y="569.3" text-anchor="start">temps</text>
+<circle class="node" cx="624.5" cy="157.6" r="18.2" fill="#8f5fbf" opacity="0.88"><title>histoire | cluster 3 | centroid distance 0.8207</title></circle>
+<text class="label" x="646.7" y="161.6" text-anchor="start">histoire</text>
+<circle class="node" cx="286.6" cy="598.9" r="18.2" fill="#b33f62" opacity="0.88"><title>travail | cluster 4 | centroid distance 3.0194</title></circle>
+<text class="label" x="308.8" y="602.9" text-anchor="start">travail</text>
+<circle class="node" cx="661.7" cy="502.0" r="19.1" fill="#2a9d8f" opacity="0.88"><title>temporalité | cluster 2 | centroid distance 1.9412</title></circle>
+<text class="label" x="684.9" y="506.0" text-anchor="start">temporalité</text>
+<circle class="node" cx="512.9" cy="499.9" r="19.1" fill="#2a9d8f" opacity="0.88"><title>famille | cluster 2 | centroid distance 2.2749</title></circle>
+<text class="label" x="536.0" y="503.9" text-anchor="start">famille</text>
+<circle class="node" cx="412.8" cy="530.5" r="19.1" fill="#2a9d8f" opacity="0.88"><title>danse | cluster 2 | centroid distance 2.5805</title></circle>
+<text class="label" x="435.9" y="534.5" text-anchor="start">danse</text>
+<circle class="node" cx="581.1" cy="461.2" r="20.0" fill="#2a9d8f" opacity="0.88"><title>transmission | cluster 2 | centroid distance 2.0632</title></circle>
+<text class="label" x="605.1" y="465.2" text-anchor="start">transmission</text>
+<circle class="node" cx="450.8" cy="479.2" r="20.0" fill="#2a9d8f" opacity="0.88"><title>politique | cluster 2 | centroid distance 2.6309</title></circle>
+<text class="label" x="474.8" y="483.2" text-anchor="start">politique</text>
+<circle class="node" cx="459.6" cy="553.8" r="20.0" fill="#2a9d8f" opacity="0.88"><title>nostalgie | cluster 2 | centroid distance 2.6884</title></circle>
+<text class="label" x="483.6" y="557.8" text-anchor="start">nostalgie</text>
+<circle class="node" cx="621.8" cy="438.2" r="20.8" fill="#2a9d8f" opacity="0.88"><title>violence | cluster 2 | centroid distance 2.194</title></circle>
+<text class="label" x="646.6" y="442.2" text-anchor="start">violence</text>
+<circle class="node" cx="623.8" cy="448.9" r="20.8" fill="#2a9d8f" opacity="0.88"><title>identité | cluster 2 | centroid distance 2.2416</title></circle>
+<text class="label" x="648.6" y="452.9" text-anchor="start">identité</text>
+<circle class="node" cx="599.8" cy="467.6" r="20.8" fill="#2a9d8f" opacity="0.88"><title>Inde | cluster 2 | centroid distance 2.4317</title></circle>
+<text class="label" x="624.7" y="471.6" text-anchor="start">Inde</text>
+<circle class="node" cx="497.5" cy="543.1" r="20.8" fill="#2a9d8f" opacity="0.88"><title>photographie | cluster 2 | centroid distance 2.9788</title></circle>
+<text class="label" x="522.3" y="547.1" text-anchor="start">photographie</text>
+<circle class="node" cx="598.0" cy="442.4" r="21.6" fill="#2a9d8f" opacity="0.88"><title>représentation | cluster 2 | centroid distance 2.3653</title></circle>
+<text class="label" x="623.6" y="446.4" text-anchor="start">représentation</text>
+<circle class="node" cx="535.7" cy="450.6" r="21.6" fill="#2a9d8f" opacity="0.88"><title>mort | cluster 2 | centroid distance 2.4982</title></circle>
+<text class="label" x="561.3" y="454.6" text-anchor="start">mort</text>
+<circle class="node" cx="447.1" cy="170.6" r="22.3" fill="#8f5fbf" opacity="0.88"><title>patrimoine | cluster 3 | centroid distance 1.2596</title></circle>
+<text class="label" x="473.4" y="174.6" text-anchor="start">patrimoine</text>
+<circle class="node" cx="601.9" cy="460.6" r="23.0" fill="#2a9d8f" opacity="0.88"><title>émotion | cluster 2 | centroid distance 2.6466</title></circle>
+<text class="label" x="628.9" y="464.6" text-anchor="start">émotion</text>
+<circle class="node" cx="633.0" cy="424.1" r="23.0" fill="#2a9d8f" opacity="0.88"><title>corps | cluster 2 | centroid distance 2.6791</title></circle>
+<text class="label" x="660.0" y="428.1" text-anchor="start">corps</text>
+<circle class="node" cx="571.8" cy="496.4" r="23.7" fill="#2a9d8f" opacity="0.88"><title>musique | cluster 2 | centroid distance 2.9089</title></circle>
+<text class="label" x="599.5" y="500.4" text-anchor="start">musique</text>
+<circle class="node" cx="579.1" cy="90.0" r="24.4" fill="#8f5fbf" opacity="0.88"><title>mémoire | cluster 3 | centroid distance 1.0303</title></circle>
+<text class="label" x="607.4" y="94.0" text-anchor="start">mémoire</text>
+<circle class="node" cx="665.8" cy="420.9" r="25.0" fill="#2a9d8f" opacity="0.88"><title>rituel | cluster 2 | centroid distance 2.9331</title></circle>
+<text class="label" x="694.8" y="424.9" text-anchor="start">rituel</text>
+<text x="48" y="906" class="small">Node position = mean PCA coordinates from the clustering output. Color = KMeans cluster.</text>
+</svg></section>
+  <section class="grid">
+    <div class="panel"><h2>Most central keywords</h2><table><thead><tr><th>label</th><th>cluster</th><th>article_count</th><th>kmeans_distance_to_centroid</th></tr></thead><tbody><tr><td>protestantisme</td><td>1</td><td>2</td><td>0.4053</td></tr><tr><td>danse contemporaine</td><td>2</td><td>2</td><td>0.5501</td></tr><tr><td>transmissions patrimoniales</td><td>1</td><td>1</td><td>0.551</td></tr><tr><td>histoire environnementale</td><td>1</td><td>1</td><td>0.5653</td></tr><tr><td>politique des corps</td><td>1</td><td>1</td><td>0.5667</td></tr><tr><td>bactéries intestinales</td><td>1</td><td>1</td><td>0.576</td></tr><tr><td>épuration ethnique</td><td>1</td><td>1</td><td>0.5842</td></tr><tr><td>région parisienne</td><td>1</td><td>1</td><td>0.5857</td></tr><tr><td>politiquement correct</td><td>1</td><td>1</td><td>0.5861</td></tr><tr><td>Algérie française</td><td>1</td><td>1</td><td>0.6093</td></tr><tr><td>impact des médias</td><td>1</td><td>1</td><td>0.6126</td></tr><tr><td>relations interconfessionnelles</td><td>1</td><td>1</td><td>0.6698</td></tr><tr><td>anthropologie de l’alphabétisation</td><td>1</td><td>1</td><td>0.6769</td></tr><tr><td>archéologie (Mississippi)</td><td>1</td><td>1</td><td>0.6796</td></tr></tbody></table></div>
+    <div class="panel"><h2>Closest KMeans links</h2><table><thead><tr><th>source_label</th><th>target_label</th><th>cluster</th><th>kmeans_distance</th><th>Weight</th></tr></thead><tbody><tr><td>aristocratie</td><td>mathématiques</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>bureaucratie</td><td>navigation.</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>décor</td><td>post-vérité.</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>exil</td><td>métissage culturel</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>indianité</td><td>légitimité politique</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>paysage en ruine</td><td>ethnicité</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>témoin moral</td><td>métissages</td><td>1</td><td>0.0</td><td>1.0</td></tr><tr><td>archives</td><td>crime organisé</td><td>2</td><td>0.0</td><td>1.0</td></tr><tr><td>merveilleux</td><td>affaire</td><td>2</td><td>0.0</td><td>1.0</td></tr><tr><td>naissance</td><td>spirites</td><td>2</td><td>0.0</td><td>1.0</td></tr><tr><td>parasite</td><td>recompositions</td><td>2</td><td>0.0</td><td>1.0</td></tr><tr><td>tribunal</td><td>Pays-Bas</td><td>2</td><td>0.0</td><td>1.0</td></tr><tr><td>culture numérique</td><td>Apocalypse de Jean</td><td>1</td><td>0.001012</td><td>0.998989</td></tr><tr><td>univers numérique</td><td>psychologie du développement</td><td>1</td><td>0.001012</td><td>0.998989</td></tr></tbody></table></div>
+  </section>
+</main>
+</body>
+</html>

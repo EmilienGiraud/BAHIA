@@ -132,11 +132,12 @@ Par exemple, cela evite qu'un simple ecart de casse ou d'accent fasse rater une 
 
 Le module a ete concu pour accepter plusieurs methodes.
 
-Trois modes existent dans cette version :
+Plusieurs modes existent dans cette version :
 
 - `simple`
 - `tfidf`
 - `keybert`
+- `llm`, avec des modeles Gemma via Ollama ou LiteLLM
 
 ### Methode `simple`
 
@@ -234,6 +235,69 @@ Pour prendre vraiment tout le texte integral, il faut passer :
 ```
 
 Dans ce cas, le traitement sera plus long.
+
+### Methode `llm` avec Gemma
+
+Une autre approche a ete ajoutee avec le dossier `openedition_scraper/llm`.
+
+L'objectif n'est pas seulement d'extraire les mots les plus frequents ou les plus proches du texte.
+L'objectif est de demander a un modele de langage de produire des mots-cles documentaires, c'est-a-dire des termes proches de ceux qu'on pourrait trouver dans un index OpenEdition.
+
+Deux usages de Gemma ont ete prevus :
+
+- `gemma3:1b` avec Ollama, pour tester localement le pipeline sur de petits lots
+- `google/gemma-4-E4B-it` via LiteLLM, pour les tests plus complets sur la revue `terrain`
+
+Le pipeline LLM suit les memes grandes etapes que les autres methodes :
+
+1. construire le texte d'entree a partir du titre, du sous-titre, du resume et parfois du texte integral
+2. envoyer un prompt demandant des mots-cles documentaires
+3. forcer une reponse JSON
+4. nettoyer les mots-cles obtenus
+5. aligner les propositions avec un vocabulaire controle issu des `source_keywords`
+6. comparer les resultats aux mots-cles humains
+
+Le prompt a ete progressivement rendu plus strict.
+
+Il demande notamment au modele :
+
+- de ne pas faire un resume
+- de produire des mots-cles courts
+- de repondre uniquement en JSON
+- d'eviter les termes vagues comme `article`, `texte`, `analyse` ou `recherche`
+- de privilegier des notions d'indexation, des lieux, des periodes, des populations, des pratiques ou des objets culturels
+
+Une version plus recente du prompt separe aussi :
+
+- les mots-cles generaux
+- les mots-cles specialises
+
+Cette separation permet d'analyser si Gemma propose plutot des categories larges ou des termes precis.
+
+Le post-traitement est indispensable, parce qu'un LLM peut :
+
+- produire un JSON invalide
+- proposer trop de mots-cles
+- repeter plusieurs fois la meme idee
+- proposer des termes pertinents mais absents du vocabulaire documentaire humain
+- etre trop general par rapport aux mots-cles OpenEdition
+
+Pour limiter ces problemes, le pipeline applique :
+
+- une suppression des doublons
+- une normalisation des mots-cles
+- un filtrage des termes trop generiques
+- un alignement vers le vocabulaire controle construit avec les mots-cles humains
+- un reranking des candidats selon plusieurs signaux
+- une limite stricte du nombre de mots-cles conserves
+
+Cette partie Gemma est donc une extension du pipeline NLP, mais elle reste evaluee avec les memes indicateurs :
+
+- precision
+- recall
+- F1
+- evaluation stricte
+- evaluation relachee
 
 ## Etape 4 : comparer avec les mots-cles de reference
 
@@ -466,44 +530,143 @@ Mais ici, plusieurs facteurs peuvent l'expliquer :
 - les mots-cles OpenEdition relevent d'une logique documentaire particuliere
 - les meilleurs termes semantiques d'un resume ne sont pas forcement les mots-cles documentaires choisis par la revue
 
-## Comparaison TF-IDF / KeyBERT
+## Resultats Gemma 4
+
+Les tests les plus complets ont ete faits avec :
+
+- modele : `google/gemma-4-E4B-it`
+- fournisseur : `litellm`
+- corpus : revue `terrain`
+- entree : titre, sous-titre, resume et texte integral limite
+- contexte principal : `8` paragraphes et `20000` caracteres maximum
+- temperature : `0.0`
+- vocabulaire controle : active
+
+La configuration la plus equilibree est le run :
+
+```text
+terrain_llm_gemma4_best_8p_20k_full_dataset.json
+```
+
+Resume :
+
+- `article_count`: `891`
+- `articles_with_reference_keywords`: `478`
+- `articles_with_matches`: `406`
+- `total_reference_keywords`: `2385`
+- `total_predicted_keywords`: `4353`
+- `total_matched_keywords`: `717`
+- `mean_precision`: `0.1646`
+- `mean_recall`: `0.1666`
+- `mean_f1`: `0.1635`
+- `mean_f1` relache : `0.1686`
+
+Ces resultats sont nettement superieurs aux methodes classiques testees precedemment.
+
+Par rapport a TF-IDF, Gemma 4 retrouve :
+
+- plus d'articles avec au moins un match : `406` contre `291`
+- plus de mots-cles humains : `717` contre `430`
+- un F1 moyen plus eleve : `0.1635` contre `0.0741`
+
+Une autre variante a ete testee avec un prompt separant les mots-cles generaux et specialises :
+
+```text
+terrain_llm_gemma4_v5_general_specialized_best_8p_20k_full_dataset.json
+```
+
+Resume :
+
+- `article_count`: `891`
+- `articles_with_reference_keywords`: `478`
+- `articles_with_matches`: `437`
+- `total_reference_keywords`: `2385`
+- `total_predicted_keywords`: `8858`
+- `total_matched_keywords`: `939`
+- `mean_precision`: `0.1058`
+- `mean_recall`: `0.2148`
+- `mean_f1`: `0.1405`
+- `mean_f1` relache : `0.1445`
+
+Cette variante couvre plus d'articles et retrouve plus de mots-cles humains.
+En revanche, elle propose presque deux fois plus de mots-cles, ce qui fait baisser la precision et donc le F1.
+
+Cela montre un compromis important :
+
+- demander plus de mots-cles augmente le recall
+- mais cela ajoute aussi du bruit
+- le meilleur choix depend donc de l'objectif : assistance large a l'indexation ou evaluation stricte
+
+### Role du vocabulaire controle
+
+Le vocabulaire controle a ete construit a partir des mots-cles humains deja presents dans le corpus.
+
+Il permet de rapprocher une proposition libre de Gemma d'une forme documentaire connue.
+
+Exemple de logique :
+
+- Gemma peut proposer une variante lexicale
+- le pipeline cherche une forme proche dans les `source_keywords`
+- si la similarite est suffisante, la proposition est remappee vers le mot-cle documentaire
+
+Sur le run `8p/20k`, environ `47,2 %` des mots-cles finaux sont alignes avec le vocabulaire controle.
+
+Cela confirme que Gemma produit souvent des termes proches du vocabulaire documentaire, mais pas toujours sous la forme exacte attendue.
+
+## Comparaison TF-IDF / KeyBERT / Gemma
 
 Dans l'etat actuel des tests, TF-IDF est meilleur que KeyBERT sur tous les indicateurs principaux.
+Mais Gemma 4 depasse les deux methodes classiques sur la plupart des indicateurs.
 
 ### Sur les articles avec au moins un match
 
 - TF-IDF : `291`
 - KeyBERT : `132`
+- Gemma 4 8p/20k : `406`
+- Gemma 4 V5 general/specialise : `437`
 
-TF-IDF retrouve plus souvent au moins une bonne reponse.
+TF-IDF retrouve plus souvent au moins une bonne reponse que KeyBERT.
+Gemma retrouve encore plus souvent au moins un mot-cle humain.
 
 ### Sur le nombre total de mots-cles correctement retrouves
 
 - TF-IDF : `430`
 - KeyBERT : `143`
+- Gemma 4 8p/20k : `717`
+- Gemma 4 V5 general/specialise : `939`
 
-TF-IDF retrouve environ trois fois plus de mots-cles corrects.
+TF-IDF retrouve environ trois fois plus de mots-cles corrects que KeyBERT.
+Gemma retrouve davantage de mots-cles documentaires, surtout quand le prompt demande a la fois des termes generaux et specialises.
 
 ### Sur la precision moyenne
 
 - TF-IDF : `0.0603`
 - KeyBERT : `0.0201`
+- Gemma 4 8p/20k : `0.1646`
+- Gemma 4 V5 general/specialise : `0.1058`
 
-TF-IDF fait moins de bruit relatif.
+TF-IDF fait moins de bruit relatif que KeyBERT.
+Gemma 4 8p/20k obtient la meilleure precision, tandis que la variante V5 baisse en precision parce qu'elle propose beaucoup plus de mots-cles.
 
 ### Sur le recall moyen
 
 - TF-IDF : `0.0987`
 - KeyBERT : `0.0337`
+- Gemma 4 8p/20k : `0.1666`
+- Gemma 4 V5 general/specialise : `0.2148`
 
-TF-IDF retrouve une plus grande partie des mots-cles humains.
+TF-IDF retrouve une plus grande partie des mots-cles humains que KeyBERT.
+Gemma augmente nettement le recall, surtout avec le prompt general/specialise.
 
 ### Sur le F1 moyen
 
 - TF-IDF : `0.0741`
 - KeyBERT : `0.0249`
+- Gemma 4 8p/20k : `0.1635`
+- Gemma 4 V5 general/specialise : `0.1405`
 
-TF-IDF reste devant sur la mesure synthetique.
+TF-IDF reste devant KeyBERT sur la mesure synthetique.
+Gemma 4 8p/20k donne le meilleur compromis global dans les tests actuels.
 
 ## Ce que disent vraiment ces experiences
 
@@ -536,37 +699,58 @@ Les mots-cles de reference sont souvent :
 Dans ce corpus et avec cette evaluation :
 
 - KeyBERT ne depasse pas TF-IDF
+- Gemma 4 depasse nettement les methodes classiques, mais reste dependant du prompt et du post-traitement
 
 Cela rappelle qu'il faut toujours mesurer les performances dans le contexte reel du projet.
 
-## Limites de cette premiere version
+### 4. Gemma est utile, mais pas magique
 
-Le module ajoute est une V1.
+Les resultats Gemma sont meilleurs, mais ils ne reglent pas tout.
 
-Il permet de travailler proprement, mais il reste plusieurs limites.
+Le modele peut proposer des mots-cles pertinents pour comprendre l'article, mais differents des mots-cles humains d'OpenEdition.
+
+Il faut donc analyser deux niveaux :
+
+- le score automatique, qui mesure la proximite avec les `source_keywords`
+- la qualite documentaire reelle, qui demande parfois une lecture humaine
+
+Dans le projet, Gemma sert donc surtout d'outil d'assistance a l'indexation et d'experimentation.
+Il aide a produire des suggestions plus riches que TF-IDF, mais il doit rester controle par :
+
+- un prompt strict
+- une sortie JSON validee
+- un vocabulaire controle
+- une evaluation article par article
+
+## Limites actuelles
+
+Le module permet de travailler proprement, mais il reste plusieurs limites.
 
 - pas de lemmatisation
 - pas de thesaurus ou de dictionnaire de synonymes
 - pas de normalisation documentaire avancee
 - pas de strategie multilingue fine
-- pas encore d'ecriture Mongo pour les resultats NLP
-- pas encore d'interface dediee dans Streamlit
+- pas encore d'ecriture Mongo systematique pour tous les resultats NLP/LLM
+- interface Streamlit surtout orientee comparaison et diagnostic, encore perfectible pour l'annotation
+- temps d'execution plus eleve avec Gemma qu'avec TF-IDF
+- dependance forte a la qualite du prompt pour les sorties LLM
 
-Il faut donc voir ces premiers resultats comme :
+Il faut donc voir ces resultats comme :
 
 - une base de travail
 - une baseline methodologique
-- un point de depart pour des comparaisons plus ambitieuses
+- un point de depart pour des comparaisons plus ambitieuses entre methodes classiques et LLM
 
 ## Suite logique
 
 Les prochaines etapes les plus utiles seraient :
 
-1. comparer systematiquement `simple`, `tfidf` et `keybert`
+1. comparer systematiquement `simple`, `tfidf`, `keybert` et `llm`
 2. analyser des exemples article par article
 3. ajouter une comparaison plus souple avec synonymes ou fuzzy matching
 4. tester une vraie strategie multilingue
-5. stocker les runs NLP pour suivre les experiences dans le temps
+5. stocker les runs NLP et LLM pour suivre les experiences dans le temps
+6. utiliser l'interface Streamlit pour relire les cas ou Gemma est proche du vocabulaire documentaire sans retrouver exactement le mot-cle humain
 
 ## En resume
 
@@ -583,8 +767,9 @@ Le pipeline mis en place :
 
 Dans l'etat actuel des tests sur `terrain` :
 
-- TF-IDF fournit la meilleure baseline
+- TF-IDF fournit la meilleure baseline classique
 - KeyBERT reste plus faible dans cette configuration
+- Gemma 4 donne les meilleurs resultats globaux, surtout avec texte integral limite et vocabulaire controle
 
 Le principal resultat n'est donc pas seulement un score.
 

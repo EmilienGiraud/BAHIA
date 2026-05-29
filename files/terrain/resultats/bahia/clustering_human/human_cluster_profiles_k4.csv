@@ -1,0 +1,5 @@
+cluster,rows,generic_rate,lexical_score,structural_score_title,structural_score_subtitle,structural_score_abstract,structural_score_introduction,structural_score_conclusion,structural_score_fulltext,tfidf_similarity_score,text_distance,log_global_frequency,is_generic_candidate,a_verifier,extractif,reformulatif,strategique,interpretation
+0,483,0.0,0.267,0.012,0.011,0.062,0.015,0.029,0.116,0.114,0.813,0.958,0.0,0.896,0.0,0.087,0.017,humain éloigné du texte à relire
+1,1233,0.0,0.97,0.009,0.013,0.383,0.081,0.16,0.429,0.147,0.377,1.123,0.0,0.0,0.924,0.074,0.002,humain profil mixte à examiner
+2,50,1.0,0.932,0.092,0.112,0.319,0.153,0.139,0.419,0.206,0.363,2.222,1.0,0.06,0.92,0.02,0.0,humain générique ou très fréquent
+3,619,0.0,0.99,0.314,0.419,0.689,0.264,0.375,0.435,0.395,0.102,1.211,0.0,0.0,0.974,0.026,0.0,humain fortement ancré dans le résumé

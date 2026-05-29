@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Clusters BAHIA K8</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 32px; color: #1f2933; }
+    h1 { margin-bottom: 0; }
+    .note { color: #52606d; margin-top: 6px; }
+    iframe { border: 1px solid #d9e2ec; width: 100%; min-height: 620px; margin: 18px 0 32px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 32px; font-size: 14px; }
+    th, td { border: 1px solid #d9e2ec; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f0f4f8; }
+  </style>
+</head>
+<body>
+  <h1>Représentation graphique des clusters BAHIA</h1>
+  <p class="note">Projection PCA, taille des clusters et profil moyen des métriques. Données: mots-clés Gemma, KMeans k=8.</p>
+  <h2>Projection PCA</h2>
+  <iframe src="cluster_pca_scatter_k8.svg"></iframe>
+  <h2>Taille des clusters</h2>
+  <iframe src="cluster_sizes_k8.svg" style="min-height:520px"></iframe>
+  <h2>Heatmap des profils</h2>
+  <iframe src="cluster_profile_heatmap_k8.svg" style="min-height:620px"></iframe>
+  <h2>Résumé des profils</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>rows</th>
+      <th>interpretation</th>
+      <th>text_distance</th>
+      <th>tfidf_similarity_score</th>
+      <th>generic_rate</th>
+      <th>matched_human_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>582</td>
+      <td>fortement ancrés titre/résumé</td>
+      <td>0.329</td>
+      <td>0.192</td>
+      <td>0.041</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>1552</td>
+      <td>à vérifier: éloignés du texte</td>
+      <td>0.902</td>
+      <td>0.085</td>
+      <td>0.264</td>
+      <td>0.032</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>2622</td>
+      <td>profil mixte à examiner</td>
+      <td>0.582</td>
+      <td>0.116</td>
+      <td>0.000</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>822</td>
+      <td>fortement ancrés titre/résumé</td>
+      <td>0.170</td>
+      <td>0.167</td>
+      <td>0.013</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>946</td>
+      <td>ancrés surtout dans le texte intégral</td>
+      <td>0.333</td>
+      <td>0.159</td>
+      <td>0.004</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>715</td>
+      <td>profil mixte à examiner</td>
+      <td>0.122</td>
+      <td>0.406</td>
+      <td>0.053</td>
+      <td>0.274</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>628</td>
+      <td>fortement ancrés titre/résumé</td>
+      <td>0.021</td>
+      <td>0.492</td>
+      <td>0.086</td>
+      <td>0.177</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>1044</td>
+      <td>catégories générales fréquentes</td>
+      <td>0.474</td>
+      <td>0.099</td>
+      <td>1.000</td>
+      <td>0.012</td>
+    </tr>
+  </tbody>
+</table>
+  <h2>Exemples par cluster</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>top_keywords</th>
+      <th>distant_examples</th>
+      <th>close_examples</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>Musique, Mémoire, Famille, Photographie, Inde, Temporalité, Rituel, Patrimoine, Politique, Mort</td>
+      <td>Relations homme-animal (0.73) | Protection de la nature (0.73) | Exil (0.73) | XIXe siècle (0.73) | Conflit armé (0.73)</td>
+      <td>Représentation (0.10) | Yaowang (0.10) | Capitalisme (0.10) | Syriens (0.10) | Phonographe (0.10)</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Sociologie, Anthropologie, Culture, Société, Religion, Urbanisme, Ethnologie, Histoire, Ethnographie, Économie</td>
+      <td>Conscience (1.00) | Liminalité (1.00) | OM (1.00) | Mythologie (1.00) | Symbolisme (1.00)</td>
+      <td>Ethnographie (0.28) | Industrie spatiale (0.44) | Management (0.44) | Haliotide (0.46) | Hiérarchie (0.46)</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Relations sociales, Ethnologie, Représentation, Technologie, Travail, Rituel, Industrie, Genre, Littérature, Psychologie</td>
+      <td>Période fin XIXe siècle (0.80) | Nationalisme (0.73) | Hongrie (0.73) | Genre (0.73) | Figures religieuses (0.73)</td>
+      <td>Auto-anthropologie (0.22) | Maroc (0.40) | Nationalisme (0.40) | Moulin (0.40) | Eure (0.40)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Travail, Corps, Relations sociales, Représentation, Bureaucratie, Culte, Ouvriers, Ethnologie, Communication, Genre</td>
+      <td>Initiation lobi (0.55) | Bijoux de valeur (0.55) | Relations sociales (0.55) | Relations sociales (0.55) | Relations sociales (0.55)</td>
+      <td>Ethnographie (0.10) | Rituel (0.10) | Démonologie (0.10) | Satan (0.10) | Christianisme populaire (0.10)</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Travail, Famille, Territoire, Culte, Mort, Pratiques, Consommation, Pouvoir, France, Corps</td>
+      <td>Ipiampats (0.55) | Fonctions exécutives (0.55) | Biên Hòa (0.55) | Implant cérébral (0.55) | Psychiatrie (0.55)</td>
+      <td>Abidjan (0.10) | Montrimond (0.10) | Données (0.10) | Shanghai (0.10) | Ouvriers (0.10)</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>France, Politique, Musique, Patrimoine, Travail, Corps, Famille, Inde, Société, Diplomatie</td>
+      <td>Amazigh (0.46) | Attachement (0.46) | Imaginaire (0.46) | Fonctions graphiques (0.46) | Sémiotique (0.46)</td>
+      <td>Amants aquatiques (0.00) | Diplomatie (0.00) | Shoah des Tziganes (0.02) | Funérailles (0.10) | Sud marocain (0.10)</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Patrimoine, Ethnologie, Anthropologie, Culture, Mémoire, Identité, Mort, Politique, Musique, Corps</td>
+      <td>Poudrier (0.40) | Savoirs techniques (0.40) | Boire un coup (0.40) | Lumières (0.40) | Généalogie (0.40)</td>
+      <td>Languedoc (0.00) | Mariage arrangé (0.00) | Congélateur (0.00) | Décor domestique (0.00) | Margeride (0.00)</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Société, Culture, Religion, Histoire, Identité, Patrimoine, Anthropologie, Sociologie, Politique, Recherche</td>
+      <td>Culture (0.73) | Société (0.73) | Culture (0.73) | Culture (0.73) | Société (0.73)</td>
+      <td>Société (0.10) | Société (0.10) | Culture (0.10) | Culture (0.10) | Culture (0.10)</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

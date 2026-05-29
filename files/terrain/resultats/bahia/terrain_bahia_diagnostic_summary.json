@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "review_slug": "terrain",
+    "source_result_prompt_version": "documentary_keywords_v5_general_specialized",
+    "semantic_backend_requested": "tfidf",
+    "semantic_backend_used": "tfidf",
+    "tfidf_backend_requested": "tfidf",
+    "tfidf_backend_used": "tfidf",
+    "embedding_backend_requested": "none",
+    "embedding_backend_used": "none",
+    "semantic_model": "",
+    "embedding_model": "",
+    "variant_threshold": 88,
+    "distant_threshold": 0.7
+  },
+  "summary": {
+    "row_count": 11296,
+    "article_count": 891,
+    "source_counts": {
+      "general": 4456,
+      "human": 2385,
+      "specialized": 4455
+    },
+    "keyword_type_counts": {
+      "a_verifier": 1541,
+      "extractif": 8056,
+      "reformulatif": 488,
+      "strategique": 669,
+      "theorique": 542
+    },
+    "issue_counts": {
+      "distant_suggested_keyword": 2188,
+      "duplicate_exact": 938,
+      "frequent_suggested_not_human": 6,
+      "human_keyword_not_retrieved": 1436,
+      "variant_lexical": 14
+    },
+    "suggested_keyword_count": 8911,
+    "distant_suggested_keyword_count": 2188,
+    "mean_lexical_score": 0.7937260977337111,
+    "mean_structural_score": 0.5352873583569405,
+    "mean_structural_score_title": 0.08094015580736544,
+    "mean_structural_score_subtitle": 0.08726558073654392,
+    "mean_structural_score_abstract": 0.22810251416430596,
+    "mean_structural_score_introduction": 0.13738292315864023,
+    "mean_structural_score_conclusion": 0.13937809844192633,
+    "mean_structural_score_fulltext": 0.34923720786118984,
+    "mean_tfidf_similarity_score": 0.17960690509915014,
+    "mean_embedding_similarity_score": 0.0,
+    "mean_semantic_score": 0.17960690509915014,
+    "mean_text_distance": 0.45211593484419266
+  }
+}

@@ -1,0 +1,1605 @@
+article_count,degree,keyword,keyword_types,normalized_keyword,row_count,source_categories,visualized,weighted_degree
+16,62,rituel,extractif; strategique,rituel,16,human,True,68
+15,56,mémoire,extractif,memoire,15,human,True,65
+14,56,musique,extractif; strategique,musique,14,human,True,58
+13,54,émotion,extractif; strategique,emotion,13,human,True,56
+12,50,patrimoine,extractif,patrimoine,12,human,True,56
+13,52,corps,extractif; strategique,corp,13,human,True,54
+11,47,mort,extractif,mort,11,human,True,47
+11,46,représentation,extractif,representation,11,human,True,46
+10,42,violence,extractif,violence,10,human,True,42
+10,41,photographie,extractif; strategique,photographie,10,human,True,41
+10,41,Inde,extractif; strategique,inde,10,human,True,41
+10,40,identité,extractif,identite,10,human,True,41
+8,37,danse,extractif,danse,8,human,True,38
+9,33,nostalgie,a_verifier; extractif,nostalgie,9,human,True,37
+8,32,famille,extractif,famille,8,human,True,36
+9,31,politique,extractif,politique,9,human,True,35
+9,31,transmission,extractif,transmission,9,human,True,33
+7,26,France,extractif,france,7,human,False,30
+7,29,animal,extractif,animal,7,human,True,30
+7,29,nationalisme,a_verifier; extractif,nationalisme,7,human,False,29
+7,28,diplomatie,a_verifier; extractif,diplomatie,7,human,True,29
+8,26,temporalité,a_verifier; extractif; reformulatif,temporalite,8,human,True,28
+7,27,travail,extractif,travail,7,human,False,28
+7,25,poésie,extractif,poesie,7,human,True,28
+6,27,tourisme,extractif,tourisme,6,human,True,28
+6,27,parenté,extractif,parente,6,human,True,28
+6,28,genre,a_verifier; extractif,genre,6,human,False,28
+5,27,islam,a_verifier; extractif,islam,5,human,False,28
+7,23,temps,extractif,temp,7,human,True,27
+5,25,culture,extractif,culture,5,human,True,27
+7,26,événement,extractif,evenement,7,human,False,26
+7,24,histoire,extractif,histoire,7,human,True,26
+7,26,catastrophe,a_verifier; extractif,catastrophe,7,human,False,26
+6,25,écriture,a_verifier; extractif,ecriture,6,human,True,26
+6,23,silence,extractif,silence,6,human,True,26
+6,25,mensonge,extractif,mensonge,6,human,False,25
+6,24,image,extractif,image,6,human,True,25
+6,24,chant,a_verifier; extractif,chant,6,human,True,25
+6,24,censure,a_verifier; extractif,censure,6,human,False,25
+6,22,attente,extractif,attente,6,human,True,25
+6,22,femmes,a_verifier; extractif,femme,6,human,True,24
+6,23,Amazonie,a_verifier; extractif,amazonie,6,human,True,24
+6,22,initiation,a_verifier; extractif; reformulatif,initiation,6,human,True,23
+5,23,évolution,a_verifier; extractif,evolution,5,human,False,23
+5,23,folklore,extractif,folklore,5,human,False,23
+5,22,deuil,extractif,deuil,5,human,False,23
+7,20,enfant,extractif,enfant,7,human,True,22
+5,21,écologie,a_verifier; extractif,ecologie,5,human,True,22
+5,22,sexualité,a_verifier; extractif,sexualite,5,human,False,22
+5,22,psychiatrie,extractif,psychiatrie,5,human,False,22
+5,21,morale,extractif,morale,5,human,False,21
+5,20,justice,extractif,justice,5,human,True,21
+6,18,apprentissage,extractif; reformulatif,apprentissage,6,human,True,20
+5,19,possession,a_verifier; extractif,possession,5,human,False,20
+5,18,migration,a_verifier; extractif,migration,5,human,False,20
+5,18,langage,extractif,langage,5,human,True,20
+5,20,Diable,extractif,diable,5,human,False,20
+5,20,anthropologie,a_verifier; extractif,anthropologie,5,human,False,20
+4,20,objets,extractif,objet,4,human,False,20
+5,19,ville,extractif,ville,5,human,False,19
+5,19,toucher,extractif,toucher,5,human,False,19
+5,19,Madagascar,a_verifier; extractif,madagascar,5,human,False,19
+5,19,croyance,a_verifier; extractif,croyance,5,human,False,19
+3,19,dette,extractif,dette,3,human,False,19
+5,18,esthétique,a_verifier; extractif,esthetique,5,human,False,18
+5,17,cognition,a_verifier; extractif,cognition,5,human,True,18
+4,18,victime,extractif,victime,4,human,False,18
+4,17,tradition,extractif,tradition,4,human,True,18
+4,18,matérialité,extractif,materialite,4,human,False,18
+4,18,esprit,extractif,esprit,4,human,False,18
+4,18,espace,extractif,espace,4,human,False,18
+4,17,couple,extractif,couple,4,human,True,18
+4,18,Apocalypse,extractif; reformulatif,apocalypse,4,human,False,18
+4,18,Andes,extractif,ande,4,human,False,18
+3,17,réciprocité,a_verifier; extractif,reciprocite,3,human,False,18
+5,17,États-Unis,a_verifier; extractif,etats-unis,5,human,False,17
+4,17,hiérarchie,extractif,hierarchie,4,human,False,17
+4,17,histoire de l’anthropologie,a_verifier; reformulatif,histoire l'anthropologie,4,human,False,17
+4,17,funérailles,a_verifier; extractif,funeraille,4,human,False,17
+4,16,entreprise,a_verifier; extractif; reformulatif,entreprise,4,human,False,17
+3,17,rite,extractif,rite,3,human,False,17
+3,17,appropriation,extractif,appropriation,3,human,False,17
+4,16,secret,extractif,secret,4,human,False,16
+4,16,pouvoir,extractif,pouvoir,4,human,False,16
+4,16,folie,extractif,folie,4,human,False,16
+4,15,argent,extractif,argent,4,human,False,16
+3,15,séparation,extractif,separation,3,human,False,16
+3,15,manuscrits,extractif,manuscrit,3,human,False,16
+3,16,hindouisme,a_verifier,hindouisme,3,human,False,16
+3,16,coopération,extractif,cooperation,3,human,False,16
+3,16,Afrique,a_verifier; extractif,afrique,3,human,False,16
+4,14,théorie de l’esprit,a_verifier; extractif,theorie l'esprit,4,human,False,15
+4,15,sorcellerie,extractif,sorcellerie,4,human,False,15
+4,14,ethnographie,a_verifier; extractif,ethnographie,4,human,False,15
+4,15,affects,a_verifier; extractif,affect,4,human,False,15
+3,15,police,extractif,police,3,human,False,15
+3,14,peur,extractif,peur,3,human,False,15
+3,15,personne,extractif,personne,3,human,False,15
+3,15,patrimoine ethnologique,extractif,patrimoine ethnologique,3,human,False,15
+3,14,métier,extractif,metier,3,human,False,15
+3,12,monument,extractif,monument,3,human,False,15
+3,15,martyr,extractif,martyr,3,human,False,15
+4,14,économie,extractif,economie,4,human,False,14
+4,14,culture enfantine,a_verifier; extractif,culture enfantine,4,human,False,14
+3,14,sang,extractif,sang,3,human,False,14
+3,14,Roumanie,extractif,roumanie,3,human,False,14
+3,14,paysage,a_verifier; extractif,paysage,3,human,False,14
+3,14,don,a_verifier; extractif,don,3,human,False,14
+2,14,livres,extractif,livre,2,human,False,14
+2,14,histoire des sciences,a_verifier; reformulatif,histoire science,2,human,False,14
+4,13,beauté,extractif,beaute,4,human,False,13
+4,12,architecture,a_verifier; extractif,architecture,4,human,False,13
+3,13,éthique,extractif,ethique,3,human,False,13
+3,13,éducation,a_verifier; extractif,education,3,human,False,13
+3,13,technologie,a_verifier; extractif,technologie,3,human,False,13
+3,13,techniques du corps,extractif,technique corp,3,human,False,13
+3,13,technique,extractif,technique,3,human,False,13
+3,12,queue,a_verifier; extractif,queue,3,human,False,13
+3,12,profession,a_verifier; extractif; reformulatif,profession,3,human,False,13
+3,13,philosophie,a_verifier; extractif,philosophie,3,human,False,13
+3,13,Moyen Âge,extractif,moyen age,3,human,False,13
+3,13,Japon,extractif,japon,3,human,False,13
+3,13,colonialisme,a_verifier; extractif,colonialisme,3,human,False,13
+3,13,christianisme,extractif,christianisme,3,human,False,13
+3,13,capitalisme,a_verifier; extractif,capitalisme,3,human,False,13
+3,13,bouddhisme,a_verifier; extractif,bouddhisme,3,human,False,13
+3,13,amour,extractif,amour,3,human,False,13
+3,13,agentivité,a_verifier; extractif,agentivite,3,human,False,13
+2,12,échanges,a_verifier; extractif,echange,2,human,False,13
+2,13,Europe,extractif,europe,2,human,False,13
+3,12,Vierge,extractif,vierge,3,human,False,12
+3,12,religion,extractif,religion,3,human,False,12
+3,12,Mexique,extractif,mexique,3,human,False,12
+3,11,mal,extractif,mal,3,human,False,12
+3,12,Liban,a_verifier; extractif,liban,3,human,False,12
+3,12,iconographie,a_verifier; extractif,iconographie,3,human,False,12
+3,11,guerre,extractif,guerre,3,human,False,12
+3,12,formation,extractif,formation,3,human,False,12
+3,12,expérience,extractif,experience,3,human,False,12
+3,12,expertise,a_verifier; extractif,expertise,3,human,False,12
+3,12,espace domestique,a_verifier; extractif; reformulatif,espace domestique,3,human,False,12
+3,10,crise,extractif,crise,3,human,False,12
+3,12,criminalité,a_verifier; extractif,criminalite,3,human,False,12
+3,11,cinéma,a_verifier; extractif,cinema,3,human,False,12
+3,12,autonomie,extractif,autonomie,3,human,False,12
+3,12,alimentation,a_verifier; extractif,alimentation,3,human,False,12
+2,12,animisme,a_verifier; extractif,animisme,2,human,False,12
+3,11,spiritisme,a_verifier; extractif,spiritisme,3,human,False,11
+3,11,socialisation,extractif,socialisation,3,human,False,11
+3,10,parole,extractif,parole,3,human,False,11
+3,11,inceste,a_verifier; extractif,inceste,3,human,False,11
+3,11,idéologie,a_verifier; extractif,ideologie,3,human,False,11
+3,11,don de sang,extractif; reformulatif,don sang,3,human,False,11
+3,10,complicités,extractif,complicite,3,human,False,11
+3,10,cadavre,extractif,cadavre,3,human,False,11
+3,11,art,extractif,art,3,human,False,11
+2,11,vengeance,extractif,vengeance,2,human,False,11
+2,11,Tsiganes,extractif,tsigane,2,human,False,11
+2,10,sensation,extractif; reformulatif,sensation,2,human,False,11
+2,11,plainte,a_verifier; extractif,plainte,2,human,False,11
+2,11,modernité,extractif; reformulatif,modernite,2,human,False,11
+2,10,mariage,extractif,mariage,2,human,False,11
+2,11,marchandise,extractif,marchandise,2,human,False,11
+2,11,littérature,extractif,litterature,2,human,False,11
+2,10,jouissance,extractif; reformulatif,jouissance,2,human,False,11
+2,11,cérémonie,extractif,ceremonie,2,human,False,11
+2,11,catastrophe naturelle,extractif,catastrophe naturelle,2,human,False,11
+3,10,Italie,a_verifier; extractif,italie,3,human,False,10
+2,10,Venezuela,extractif,venezuela,2,human,False,10
+2,10,souvenir,extractif,souvenir,2,human,False,10
+2,10,solidarité,extractif,solidarite,2,human,False,10
+2,10,situation sociale,extractif; reformulatif,situation sociale,2,human,False,10
+2,10,sacrifice,extractif,sacrifice,2,human,False,10
+2,10,psychopathologie,extractif,psychopathologie,2,human,False,10
+2,10,propagande,extractif; reformulatif,propagande,2,human,False,10
+2,10,patrimonialisation,a_verifier; extractif,patrimonialisation,2,human,False,10
+2,10,patrimoine immatériel,extractif,patrimoine immateriel,2,human,False,10
+2,10,ostentation,a_verifier,ostentation,2,human,False,10
+2,10,millénarisme,a_verifier; extractif,millenarisme,2,human,False,10
+2,10,militantisme,extractif,militantisme,2,human,False,10
+2,10,industrie,a_verifier; extractif,industrie,2,human,False,10
+2,10,indice,a_verifier; extractif,indice,2,human,False,10
+2,10,humanisme,a_verifier,humanisme,2,human,False,10
+2,10,fonctionnalisme,extractif,fonctionnalisme,2,human,False,10
+2,10,droit,extractif,droit,2,human,False,10
+2,10,cybersexe,extractif,cybersexe,2,human,False,10
+2,9,comité de direction,extractif,comite direction,2,human,False,10
+2,10,altérité,extractif,alterite,2,human,False,10
+1,10,époque victorienne,reformulatif,epoque victorienne,1,human,False,10
+1,10,xixe siècle,a_verifier,19 siecle,1,human,False,10
+1,10,origines du cinéma,reformulatif,origine cinema,1,human,False,10
+1,10,Millais,extractif,millais,1,human,False,10
+1,10,Lever,extractif,lever,1,human,False,10
+1,10,Jarry,extractif,jarry,1,human,False,10
+1,10,histoire économique,a_verifier,histoire economique,1,human,False,10
+1,10,commerce du savon,reformulatif,commerce savon,1,human,False,10
+1,10,bulles,extractif,bulle,1,human,False,10
+1,10,Boys,extractif,boy,1,human,False,10
+3,9,transmission culturelle,extractif,transmission culturelle,3,human,False,9
+3,9,liens,extractif,lien,3,human,False,9
+2,9,État,a_verifier; extractif,etat,2,human,False,9
+2,9,égalité,a_verifier; extractif,egalite,2,human,False,9
+2,9,voix,extractif,voix,2,human,False,9
+2,9,Vietnam,extractif,vietnam,2,human,False,9
+2,9,Unesco,a_verifier; extractif,unesco,2,human,False,9
+2,9,Serbie,a_verifier; extractif,serbie,2,human,False,9
+2,8,satanisme,a_verifier; extractif,satanisme,2,human,False,9
+2,9,rêve,extractif,reve,2,human,False,9
+2,9,Russie,extractif,russie,2,human,False,9
+2,9,robotique,extractif,robotique,2,human,False,9
+2,9,restitution,extractif,restitution,2,human,False,9
+2,9,psychologie,extractif,psychologie,2,human,False,9
+2,9,primates,extractif; reformulatif,primate,2,human,False,9
+2,9,pragmatique,a_verifier; extractif,pragmatique,2,human,False,9
+2,9,politisation,extractif,politisation,2,human,False,9
+2,9,odorat,a_verifier,odorat,2,human,False,9
+2,9,normes,extractif,norme,2,human,False,9
+2,9,médias,extractif,media,2,human,False,9
+2,9,mythologie,a_verifier; extractif,mythologie,2,human,False,9
+2,9,mimesis,extractif,mimesis,2,human,False,9
+2,9,menace,extractif,menace,2,human,False,9
+2,9,malheur,a_verifier; extractif,malheur,2,human,False,9
+2,9,Islande,extractif,islande,2,human,False,9
+2,9,icône,a_verifier; extractif,icone,2,human,False,9
+2,9,héroïsme,a_verifier,heroisme,2,human,False,9
+2,9,fiction,extractif,fiction,2,human,False,9
+2,9,fantômes,extractif,fantome,2,human,False,9
+2,9,dénonciation,extractif,denonciation,2,human,False,9
+2,9,dieux,extractif,dieux,2,human,False,9
+2,9,culture visuelle,a_verifier,culture visuelle,2,human,False,9
+2,9,Cuba,extractif,cuba,2,human,False,9
+2,9,conflit,extractif,conflit,2,human,False,9
+2,9,classification,extractif,classification,2,human,False,9
+2,9,classe,a_verifier; extractif,classe,2,human,False,9
+2,9,Cap-Vert,extractif,cap-vert,2,human,False,9
+2,9,avatar,extractif,avatar,2,human,False,9
+2,9,Amérique latine,a_verifier; extractif,amerique latine,2,human,False,9
+2,9,Alaska,extractif,alaska,2,human,False,9
+3,8,regard,extractif,regard,3,human,False,8
+3,8,Angleterre,extractif,angleterre,3,human,False,8
+2,8,Église catholique,a_verifier; reformulatif,eglise catholique,2,human,False,8
+2,8,écologisme,a_verifier; reformulatif,ecologisme,2,human,False,8
+2,8,virus,extractif,virus,2,human,False,8
+2,8,vie,extractif,vie,2,human,False,8
+2,8,USA,a_verifier; extractif,usa,2,human,False,8
+2,7,thérapie,a_verifier; extractif,therapie,2,human,False,8
+2,8,temple,extractif,temple,2,human,False,8
+2,8,synesthésie,extractif,synesthesie,2,human,False,8
+2,8,stratégie,extractif; reformulatif,strategie,2,human,False,8
+2,8,spectacle,extractif,spectacle,2,human,False,8
+2,4,Secours catholique,a_verifier; extractif,secour catholique,2,human,False,8
+2,8,script,extractif,script,2,human,False,8
+2,8,schizophrénie,extractif,schizophrenie,2,human,False,8
+2,8,scenario,a_verifier; extractif,scenario,2,human,False,8
+2,8,savoir-faire,extractif,savoir-faire,2,human,False,8
+2,8,révolution,extractif,revolution,2,human,False,8
+2,8,résistance,extractif,resistance,2,human,False,8
+2,8,réincarnation,extractif,reincarnation,2,human,False,8
+2,7,régionalisme,a_verifier; extractif,regionalisme,2,human,False,8
+2,8,rébellion,a_verifier; extractif,rebellion,2,human,False,8
+2,8,rupture d’intelligibilité,extractif; reformulatif,rupture d'intelligibilite,2,human,False,8
+2,8,rumeur,extractif,rumeur,2,human,False,8
+2,8,ruine,a_verifier; extractif,ruine,2,human,False,8
+2,8,risque,extractif,risque,2,human,False,8
+2,8,quartier,extractif,quartier,2,human,False,8
+2,8,Pyrénées,extractif,pyrenee,2,human,False,8
+2,8,psychanalyse,extractif,psychanalyse,2,human,False,8
+2,8,protestantisme,a_verifier,protestantisme,2,human,False,8
+2,8,Portugal,extractif,portugal,2,human,False,8
+2,8,pornographie,a_verifier; extractif,pornographie,2,human,False,8
+2,8,passé,extractif,passe,2,human,False,8
+2,8,partage,extractif,partage,2,human,False,8
+2,8,ouvrier,extractif,ouvrier,2,human,False,8
+2,8,olfaction,a_verifier; extractif,olfaction,2,human,False,8
+2,8,observation,a_verifier; extractif,observation,2,human,False,8
+2,8,New Age,extractif,new age,2,human,False,8
+2,7,nature,extractif,nature,2,human,False,8
+2,8,mystique,a_verifier; extractif,mystique,2,human,False,8
+2,8,musée du quai Branly,extractif,musee quai branly,2,human,False,8
+2,8,Mongolie,extractif,mongolie,2,human,False,8
+2,6,monde postsoviétique,reformulatif,monde postsovietique,2,human,False,8
+2,8,masculinité,a_verifier; reformulatif,masculinite,2,human,False,8
+2,8,Mali,extractif,mali,2,human,False,8
+2,8,maladie,extractif,maladie,2,human,False,8
+2,8,langue,extractif,langue,2,human,False,8
+2,8,interaction,extractif; reformulatif,interaction,2,human,False,8
+2,4,insertion sociale,a_verifier; extractif,insertion sociale,2,human,False,8
+2,8,hors-travail,extractif,hors-travail,2,human,False,8
+2,8,homosexualité,extractif,homosexualite,2,human,False,8
+2,8,hallucination,extractif,hallucination,2,human,False,8
+2,8,frontière homme/animal,a_verifier; reformulatif,frontiere homme animal,2,human,False,8
+2,8,fin du monde,a_verifier; extractif,fin monde,2,human,False,8
+2,8,ex-Yougoslavie,a_verifier; reformulatif,ex-yougoslavie,2,human,False,8
+2,8,démon,a_verifier; extractif,demon,2,human,False,8
+2,8,dégoût,extractif,degout,2,human,False,8
+2,8,dessin,a_verifier; extractif,dessin,2,human,False,8
+2,8,Côte d’Ivoire,extractif,cote d'ivoire,2,human,False,8
+2,8,chasse,extractif,chasse,2,human,False,8
+2,4,charité,a_verifier; extractif,charite,2,human,False,8
+2,4,bénévoles,a_verifier; extractif,benevole,2,human,False,8
+2,7,Bosnie-Herzégovine,extractif,bosnie-herzegovine,2,human,False,8
+2,8,banlieue,extractif,banlieue,2,human,False,8
+2,8,artification,a_verifier; extractif,artification,2,human,False,8
+1,8,prédation,extractif,predation,1,human,False,8
+1,8,parenté et alliance,a_verifier,parente alliance,1,human,False,8
+1,8,Mélanésie,extractif,melanesie,1,human,False,8
+1,8,manipulation,reformulatif,manipulation,1,human,False,8
+1,8,judaïsme,extractif,judaisme,1,human,False,8
+1,8,interdits matrimoniaux,extractif,interdit matrimonial,1,human,False,8
+1,8,inceste par la nourriture,extractif,inceste par nourriture,1,human,False,8
+1,8,France-Algérie,a_verifier,france-algerie,1,human,False,8
+1,8,culture matérielle,a_verifier,culture materielle,1,human,False,8
+1,8,conception de la personne,extractif,conception personne,1,human,False,8
+1,8,bouddhisme tibétain,a_verifier,bouddhisme tibetain,1,human,False,8
+2,7,évolution culturelle,a_verifier; extractif,evolution culturelle,2,human,False,7
+2,7,érotisme,a_verifier; extractif,erotisme,2,human,False,7
+2,7,représentations du travail,reformulatif,representation travail,2,human,False,7
+2,6,prison,extractif,prison,2,human,False,7
+2,7,plasticité,extractif,plasticite,2,human,False,7
+2,7,parfum,extractif,parfum,2,human,False,7
+2,7,Papouasie-Nouvelle-Guinée,extractif,papouasie-nouvelle guinee,2,human,False,7
+2,7,musée,extractif,musee,2,human,False,7
+2,7,légitimité,a_verifier,legitimite,2,human,False,7
+2,7,Jivaro,extractif,jivaro,2,human,False,7
+2,7,Inuit,extractif,inuit,2,human,False,7
+2,7,génocide,extractif,genocide,2,human,False,7
+2,7,Grèce,extractif,grece,2,human,False,7
+2,7,exorcisme,extractif; reformulatif,exorcisme,2,human,False,7
+2,7,Espagne,a_verifier; extractif,espagne,2,human,False,7
+2,7,environnement,a_verifier; extractif,environnement,2,human,False,7
+2,7,crime,a_verifier; extractif,crime,2,human,False,7
+2,7,comportements de résistance,extractif; reformulatif,comportement resistance,2,human,False,7
+2,7,complot,extractif,complot,2,human,False,7
+2,7,comparaison,extractif,comparaison,2,human,False,7
+2,7,colonisation,extractif,colonisation,2,human,False,7
+2,7,bandit social,extractif; reformulatif,bandit social,2,human,False,7
+2,7,authenticité,extractif,authenticite,2,human,False,7
+2,7,art africain,a_verifier; reformulatif,art africain,2,human,False,7
+1,7,Vosges du Nord,extractif,vosge nord,1,human,False,7
+1,7,sacré,extractif,sacre,1,human,False,7
+1,7,résidents secondaires,extractif,resident secondaire,1,human,False,7
+1,7,reconnaissance,extractif,reconnaissance,1,human,False,7
+1,7,protection de l’environnement,a_verifier,protection l'environnement,1,human,False,7
+1,7,perte,extractif,perte,1,human,False,7
+1,7,peinture manouche,reformulatif,peinture manouche,1,human,False,7
+1,7,paysage culturel,extractif,paysage culturel,1,human,False,7
+1,7,patrimoine culturel,extractif,patrimoine culturel,1,human,False,7
+1,7,noblesse,extractif,noblesse,1,human,False,7
+1,7,mythe ethnologique,extractif,mythe ethnologique,1,human,False,7
+1,7,musique manouche,extractif,musique manouche,1,human,False,7
+1,7,manouches,extractif,manouche,1,human,False,7
+1,7,loi Combes,extractif,loi combe,1,human,False,7
+1,7,Jean-François Millet,extractif,jean-francois millet,1,human,False,7
+1,7,hygiénisme,a_verifier,hygienisme,1,human,False,7
+1,7,friches,extractif,friche,1,human,False,7
+1,7,déprise agricole et industrielle,reformulatif,deprise agricole industrielle,1,human,False,7
+1,7,dogon,extractif,dogon,1,human,False,7
+1,7,cuisine manouche,extractif,cuisine manouche,1,human,False,7
+1,7,chose,extractif,chose,1,human,False,7
+1,7,cartes postales,extractif,carte postale,1,human,False,7
+1,7,angélus,extractif,angelus,1,human,False,7
+1,7,aménagement du territoire,reformulatif,amenagement territoire,1,human,False,7
+1,7,Algérie française,a_verifier,algerie francaise,1,human,False,7
+2,6,symbolisme,a_verifier; extractif,symbolisme,2,human,False,6
+2,6,pèlerinage,extractif,pelerinage,2,human,False,6
+2,6,odeurs,extractif,odeur,2,human,False,6
+2,6,intimité,a_verifier; extractif,intimite,2,human,False,6
+2,5,grippe aviaire,extractif,grippe aviaire,2,human,False,6
+2,6,Grande-Bretagne,a_verifier,grande-bretagne,2,human,False,6
+2,6,ethnomusicologie,a_verifier,ethnomusicologie,2,human,False,6
+2,6,danse contemporaine,extractif,danse contemporaine,2,human,False,6
+2,5,biosécurité,extractif,biosecurite,2,human,False,6
+1,6,éditeur,extractif,editeur,1,human,False,6
+1,6,Yézidis,extractif,yezidis,1,human,False,6
+1,6,voyage,extractif,voyage,1,human,False,6
+1,6,tuiles,extractif,tuile,1,human,False,6
+1,6,trouble mental,extractif,trouble mental,1,human,False,6
+1,6,théosophie,a_verifier,theosophie,1,human,False,6
+1,6,Sénégal,extractif,senegal,1,human,False,6
+1,6,statuettes,extractif,statuette,1,human,False,6
+1,6,souffrance,extractif,souffrance,1,human,False,6
+1,6,solidarité intergénérationnelle,extractif,solidarite intergenerationnelle,1,human,False,6
+1,6,sociologie économique,a_verifier,sociologie economique,1,human,False,6
+1,6,sacrifice de soi,extractif,sacrifice soi,1,human,False,6
+1,6,région/terroir,reformulatif,region terroir,1,human,False,6
+1,6,revenus,extractif,revenus,1,human,False,6
+1,6,recompositions,extractif,recomposition,1,human,False,6
+1,6,question sociale,extractif,question sociale,1,human,False,6
+1,6,pères,extractif,pere,1,human,False,6
+1,6,punition.,extractif,punition,1,human,False,6
+1,6,psychopathologie expérimentale,extractif,psychopathologie experimentale,1,human,False,6
+1,6,presse,extractif,presse,1,human,False,6
+1,6,pollution,extractif,pollution,1,human,False,6
+1,6,plaisir,extractif,plaisir,1,human,False,6
+1,6,piratage,a_verifier,piratage,1,human,False,6
+1,6,Paul Rozin,extractif,paul rozin,1,human,False,6
+1,6,Paris,extractif,paris,1,human,False,6
+1,6,normes sociales,a_verifier,norme sociale,1,human,False,6
+1,6,métissage culturel,a_verifier,metissage culturel,1,human,False,6
+1,6,motivations,extractif,motivation,1,human,False,6
+1,6,médium,extractif,medium,1,human,False,6
+1,6,masculin / féminin,a_verifier,masculin feminin,1,human,False,6
+1,6,Mary Douglas,extractif,mary dougla,1,human,False,6
+1,6,Maroc (urbain),a_verifier,maroc urbain,1,human,False,6
+1,6,leurres,extractif,leurre,1,human,False,6
+1,6,Harry F. Harlow,reformulatif,harry f harlow,1,human,False,6
+1,6,griots,extractif,griot,1,human,False,6
+1,6,grands-parents,extractif,grands-parent,1,human,False,6
+1,6,Gouro,extractif,gouro,1,human,False,6
+1,6,funéraire,extractif,funeraire,1,human,False,6
+1,6,finance,extractif,finance,1,human,False,6
+1,6,familiales,extractif,familiale,1,human,False,6
+1,6,exploitation,a_verifier,exploitation,1,human,False,6
+1,6,Ernesto De Martino,extractif,ernesto martino,1,human,False,6
+1,6,désexualisation,a_verifier,desexualisation,1,human,False,6
+1,6,dépression,extractif,depression,1,human,False,6
+1,6,dépenses,extractif,depense,1,human,False,6
+1,6,décor,a_verifier,decor,1,human,False,6
+1,6,demi-sœurs,a_verifier,demi- urs,1,human,False,6
+1,6,demi-frères,extractif,demi-frere,1,human,False,6
+1,6,D.H. Lawrence,a_verifier,h lawrence,1,human,False,6
+1,6,culture des sens intérieurs,extractif,culture sen interieur,1,human,False,6
+1,6,Coran,extractif,coran,1,human,False,6
+1,6,Contact Improvisation,extractif,contact improvisation,1,human,False,6
+1,6,confiance,extractif,confiance,1,human,False,6
+1,6,compte joint,extractif,compte joint,1,human,False,6
+1,6,communauté,extractif,communaute,1,human,False,6
+1,6,changement politique,a_verifier,changement politique,1,human,False,6
+1,6,Bourgogne,extractif,bourgogne,1,human,False,6
+1,6,Birmanie,extractif,birmanie,1,human,False,6
+1,6,belle-mère,extractif,belle-mere,1,human,False,6
+1,6,bactéries intestinales,a_verifier,bacterie intestinale,1,human,False,6
+1,6,anonymat,a_verifier,anonymat,1,human,False,6
+1,6,anomie,a_verifier,anomie,1,human,False,6
+1,6,ancêtres,extractif,ancetre,1,human,False,6
+1,6,anarchisme,a_verifier,anarchisme,1,human,False,6
+1,6,allergies aux cacahuètes,reformulatif,allergie aux cacahuete,1,human,False,6
+1,6,aide privée,extractif,aide privee,1,human,False,6
+1,6,aide internationale,a_verifier,aide internationale,1,human,False,6
+1,6,aide gouvernementale,a_verifier,aide gouvernementale,1,human,False,6
+2,4,intentionnalité,extractif,intentionnalite,2,human,False,5
+2,5,imitation,extractif,imitation,2,human,False,5
+1,5,évènement sexuel,extractif,evenement sexuel,1,human,False,5
+1,5,équité,extractif,equite,1,human,False,5
+1,5,énergie vitale,a_verifier,energie vitale,1,human,False,5
+1,5,égalité des sexes,a_verifier,egalite sexe,1,human,False,5
+1,5,écriture maya,extractif,ecriture maya,1,human,False,5
+1,5,écriture et prestige,reformulatif,ecriture prestige,1,human,False,5
+1,5,écriture et image,a_verifier,ecriture image,1,human,False,5
+1,5,Zomia,extractif,zomia,1,human,False,5
+1,5,Zanzibar,extractif,zanzibar,1,human,False,5
+1,5,voisinage,extractif,voisinage,1,human,False,5
+1,5,violences concentrationnaires,a_verifier,violence concentrationnaire,1,human,False,5
+1,5,violence dans la civilisation,a_verifier,violence dan civilisation,1,human,False,5
+1,5,veuves,extractif,veuve,1,human,False,5
+1,5,vagues de surf,extractif,vague surf,1,human,False,5
+1,5,témoin,extractif,temoin,1,human,False,5
+1,5,témoignages,extractif,temoignage,1,human,False,5
+1,5,télédildonique,extractif,teledildonique,1,human,False,5
+1,5,trucage,extractif,trucage,1,human,False,5
+1,5,tromperie,extractif,tromperie,1,human,False,5
+1,5,travail domestique,reformulatif,travail domestique,1,human,False,5
+1,5,transsexuel,extractif,transsexuel,1,human,False,5
+1,5,transgenre,reformulatif,transgenre,1,human,False,5
+1,5,trajectoire,extractif,trajectoire,1,human,False,5
+1,5,Toulouse,extractif,toulouse,1,human,False,5
+1,5,Tibet,extractif,tibet,1,human,False,5
+1,5,théories intuitives,extractif,theorie intuitive,1,human,False,5
+1,5,technique de mesure,reformulatif,technique mesure,1,human,False,5
+1,5,série sexuelle,extractif,serie sexuelle,1,human,False,5
+1,5,série raciale,extractif,serie raciale,1,human,False,5
+1,5,sélection de parentèle,extractif,selection parentele,1,human,False,5
+1,5,sélection de groupe,extractif,selection groupe,1,human,False,5
+1,5,symbolique religieuse,reformulatif,symbolique religieuse,1,human,False,5
+1,5,symbolique,extractif,symbolique,1,human,False,5
+1,5,symbole,a_verifier,symbole,1,human,False,5
+1,5,Suède,extractif,suede,1,human,False,5
+1,5,statistiques,extractif,statistique,1,human,False,5
+1,5,spirites,extractif,spirite,1,human,False,5
+1,5,sous-développement,extractif,sous-developpement,1,human,False,5
+1,5,son,a_verifier,son,1,human,False,5
+1,5,société de production,a_verifier,societe de production,1,human,False,5
+1,5,sociologie,extractif,sociologie,1,human,False,5
+1,5,socialisme,a_verifier,socialisme,1,human,False,5
+1,5,Sicile,extractif,sicile,1,human,False,5
+1,5,sexe,extractif,sexe,1,human,False,5
+1,5,semaine sainte,extractif,semaine sainte,1,human,False,5
+1,5,sculpture,extractif,sculpture,1,human,False,5
+1,5,sauvage,extractif,sauvage,1,human,False,5
+1,5,sanctions,extractif,sanction,1,human,False,5
+1,5,salsa,extractif,salsa,1,human,False,5
+1,5,révolte,extractif,revolte,1,human,False,5
+1,5,réseau,extractif,reseau,1,human,False,5
+1,5,récit légendaire des origines,extractif,recit legendaire origine,1,human,False,5
+1,5,récepteur d’odorant,extractif,recepteur d'odorant,1,human,False,5
+1,5,rythme,reformulatif,rythme,1,human,False,5
+1,5,rustique,extractif,rustique,1,human,False,5
+1,5,Royaume-Uni,a_verifier,royaume-uni,1,human,False,5
+1,5,ritualisation,a_verifier,ritualisation,1,human,False,5
+1,5,rhétorique du risque,extractif,rhetorique risque,1,human,False,5
+1,5,relations internationales,extractif,relation internationale,1,human,False,5
+1,5,relation observateur-observé,extractif,relation observateur-observe,1,human,False,5
+1,5,relation,extractif,relation,1,human,False,5
+1,5,reconnaissance sociale,extractif,reconnaissance sociale,1,human,False,5
+1,5,rapports intergénérationnels,reformulatif,rapport intergenerationnel,1,human,False,5
+1,5,radioactivité,extractif,radioactivite,1,human,False,5
+1,5,Pérou,extractif,perou,1,human,False,5
+1,5,pédagogie,extractif,pedagogie,1,human,False,5
+1,5,pudeur,extractif,pudeur,1,human,False,5
+1,5,psychophysique,extractif,psychophysique,1,human,False,5
+1,5,psychologie du développement,a_verifier,psychologie developpement,1,human,False,5
+1,5,préliminaires,extractif,preliminaire,1,human,False,5
+1,5,proprioception,extractif,proprioception,1,human,False,5
+1,5,prophétismes,extractif,prophetisme,1,human,False,5
+1,5,procédures d’appropriation,extractif,procedure d'appropriation,1,human,False,5
+1,5,privatisation,extractif,privatisation,1,human,False,5
+1,5,primitivisme,extractif,primitivisme,1,human,False,5
+1,5,pratiques de marquage.,a_verifier,pratique marquage,1,human,False,5
+1,5,poésie anthropologique,extractif,poesie anthropologique,1,human,False,5
+1,5,post-modernisme,extractif,post-modernisme,1,human,False,5
+1,5,Polynésie-Française,extractif,polynesie-francaise,1,human,False,5
+1,5,politique des corps,a_verifier,politique corp,1,human,False,5
+1,5,politique culturelle,reformulatif,politique culturelle,1,human,False,5
+1,5,poison,extractif,poison,1,human,False,5
+1,5,perception olfactive,extractif,perception olfactive,1,human,False,5
+1,5,pensée naturaliste,extractif,pensee naturaliste,1,human,False,5
+1,5,paysannerie,extractif,paysannerie,1,human,False,5
+1,5,patrimoine vivant,extractif,patrimoine vivant,1,human,False,5
+1,5,paternalisme,extractif,paternalisme,1,human,False,5
+1,5,parentés à plaisanterie,a_verifier,parente a plaisanterie,1,human,False,5
+1,5,parenté sociale,extractif,parente sociale,1,human,False,5
+1,5,parenté biologique,extractif,parente biologique,1,human,False,5
+1,5,parentalité,extractif,parentalite,1,human,False,5
+1,5,parade,extractif,parade,1,human,False,5
+1,5,ours,extractif,our,1,human,False,5
+1,5,orgasme,extractif,orgasme,1,human,False,5
+1,5,organisation matricielle,reformulatif,organisation matricielle,1,human,False,5
+1,5,occident,a_verifier,occident,1,human,False,5
+1,5,objet de musée,a_verifier,objet musee,1,human,False,5
+1,5,nostalgie pastorale,extractif,nostalgie pastorale,1,human,False,5
+1,5,Nord/Sud,reformulatif,nord sud,1,human,False,5
+1,5,nazisme,a_verifier,nazisme,1,human,False,5
+1,5,narration,extractif,narration,1,human,False,5
+1,5,naissance des écritures,a_verifier,naissance ecriture,1,human,False,5
+1,5,naissance,extractif,naissance,1,human,False,5
+1,5,métissages,a_verifier,metissage,1,human,False,5
+1,5,méthodologie,extractif,methodologie,1,human,False,5
+1,5,méfiance/confiance,a_verifier,mefiance confiance,1,human,False,5
+1,5,méfiance,extractif,mefiance,1,human,False,5
+1,5,musique de fond,extractif,musique fond,1,human,False,5
+1,5,multisensorialité,reformulatif,multisensorialite,1,human,False,5
+1,5,mouvements messianiques,a_verifier,mouvement messianiqu,1,human,False,5
+1,5,mouvements,extractif,mouvement,1,human,False,5
+1,5,morts utiles,extractif,mort utile,1,human,False,5
+1,5,moralité,extractif,moralite,1,human,False,5
+1,5,monopolisation,extractif,monopolisation,1,human,False,5
+1,5,modernisation,extractif,modernisation,1,human,False,5
+1,5,mode de vie,extractif,mode vie,1,human,False,5
+1,5,missionnaires,a_verifier,missionnaire,1,human,False,5
+1,5,ministère de la Culture,extractif,ministere culture,1,human,False,5
+1,5,Michel de Montaigne,extractif,michel montaigne,1,human,False,5
+1,5,merveilleux,extractif,merveilleux,1,human,False,5
+1,5,maoïsme,a_verifier,maoisme,1,human,False,5
+1,5,mafia,extractif,mafia,1,human,False,5
+1,5,logiques du pouvoir,extractif,logique pouvoir,1,human,False,5
+1,5,libidométrie,extractif,libidometrie,1,human,False,5
+1,5,langues universelles,extractif,langue universelle,1,human,False,5
+1,5,Kamtchatka,extractif,kamtchatka,1,human,False,5
+1,5,Kalimantan,extractif,kalimantan,1,human,False,5
+1,5,justice pénale internationale,a_verifier,justice penale internationale,1,human,False,5
+1,5,John Wilkins,extractif,john wilkin,1,human,False,5
+1,5,jeu de cache-cache,extractif,jeu cache-cache,1,human,False,5
+1,5,Java,extractif,java,1,human,False,5
+1,5,irrigation,a_verifier,irrigation,1,human,False,5
+1,5,invention de formes graphiques,a_verifier,invention de form graphiqu,1,human,False,5
+1,5,intérêts différenciées,reformulatif,interet differenciee,1,human,False,5
+1,5,Internet,a_verifier,internet,1,human,False,5
+1,5,inspiration,extractif,inspiration,1,human,False,5
+1,5,industrialisation,a_verifier,industrialisation,1,human,False,5
+1,5,Indonésie,a_verifier,indonesie,1,human,False,5
+1,5,indigénéité,reformulatif,indigeneite,1,human,False,5
+1,5,indianité,a_verifier,indianite,1,human,False,5
+1,5,imprudence,extractif,imprudence,1,human,False,5
+1,5,immersif,extractif,immersif,1,human,False,5
+1,5,immatérialité,extractif,immaterialite,1,human,False,5
+1,5,imagerie cérébrale fonctionnelle,reformulatif,imagerie cerebrale fonctionnelle,1,human,False,5
+1,5,illusion,extractif,illusion,1,human,False,5
+1,5,idéologies managériales,reformulatif,ideologie manageriale,1,human,False,5
+1,5,identité collective,a_verifier,identite collective,1,human,False,5
+1,5,identification.,a_verifier,identification,1,human,False,5
+1,5,homoparentalité,a_verifier,homoparentalite,1,human,False,5
+1,5,hiéroglyphes,a_verifier,hieroglyph,1,human,False,5
+1,5,histoire de l’ethnologie,a_verifier,histoire l'ethnologie,1,human,False,5
+1,5,hip-hop ball,extractif,hip-hop ball,1,human,False,5
+1,5,Herder,extractif,herder,1,human,False,5
+1,5,Haïti,extractif,haiti,1,human,False,5
+1,5,harcèlement sexuel,extractif,harcelement sexuel,1,human,False,5
+1,5,habitat,extractif,habitat,1,human,False,5
+1,5,gymnastique,reformulatif,gymnastique,1,human,False,5
+1,5,Gran Chaco,extractif,gran chaco,1,human,False,5
+1,5,gitans,extractif,gitan,1,human,False,5
+1,5,fête patronale,extractif,fete patronale,1,human,False,5
+1,5,Féroé,extractif,feroe,1,human,False,5
+1,5,féminin / masculin,a_verifier,feminin masculin,1,human,False,5
+1,5,Francis Bacon,extractif,francis bacon,1,human,False,5
+1,5,France contemporaine,a_verifier,france contemporaine,1,human,False,5
+1,5,flamenco,extractif,flamenco,1,human,False,5
+1,5,film,extractif,film,1,human,False,5
+1,5,filiation,extractif,filiation,1,human,False,5
+1,5,fierté,extractif,fierte,1,human,False,5
+1,5,faïence,extractif,faience,1,human,False,5
+1,5,fans,extractif,fan,1,human,False,5
+1,5,ethnologie de l’Europe,a_verifier,ethnologie l'europe,1,human,False,5
+1,5,ethno-poétique,a_verifier,ethno-poetique,1,human,False,5
+1,5,ethnicité,a_verifier,ethnicite,1,human,False,5
+1,5,essentialisme,a_verifier,essentialisme,1,human,False,5
+1,5,essais nucléaires,extractif,essais nucleaire,1,human,False,5
+1,5,espérance,a_verifier,esperance,1,human,False,5
+1,5,espace spirituel,extractif,espace spirituel,1,human,False,5
+1,5,eschatologie,reformulatif,eschatologie,1,human,False,5
+1,5,entreprise scientifique,extractif,entreprise scientifique,1,human,False,5
+1,5,encadrement social,a_verifier,encadrement social,1,human,False,5
+1,5,Elvis,extractif,elvis,1,human,False,5
+1,5,désir d’enfant,extractif,desir d'enfant,1,human,False,5
+1,5,démonstration,extractif,demonstration,1,human,False,5
+1,5,déférence,extractif,deference,1,human,False,5
+1,5,déchiffrement,extractif,dechiffrement,1,human,False,5
+1,5,différence,extractif,difference,1,human,False,5
+1,5,difficulté de la relation ethnographique,reformulatif,difficulte relation ethnographique,1,human,False,5
+1,5,dauphin,extractif,dauphin,1,human,False,5
+1,5,danse hip-hop,extractif,danse hip-hop,1,human,False,5
+1,5,danger/risque,a_verifier,danger risque,1,human,False,5
+1,5,danger,extractif,danger,1,human,False,5
+1,5,Dakar,extractif,dakar,1,human,False,5
+1,5,cyberesthésie,extractif,cyberesthesie,1,human,False,5
+1,5,culture et personnalité,extractif,culture personnalite,1,human,False,5
+1,5,Culte de la langue,extractif,culte langue,1,human,False,5
+1,5,culte,extractif,culte,1,human,False,5
+1,5,Crète,extractif,crete,1,human,False,5
+1,5,cruauté,extractif,cruaute,1,human,False,5
+1,5,cousins croisés,extractif,cousin croise,1,human,False,5
+1,5,couleurs,extractif,couleur,1,human,False,5
+1,5,costaleros (porteurs de chars de procession),reformulatif,costalero porteur char procession,1,human,False,5
+1,5,cosmopolitisme,extractif,cosmopolitisme,1,human,False,5
+1,5,coopération ouverte,extractif,cooperation ouverte,1,human,False,5
+1,5,coopération fermée,extractif,cooperation fermee,1,human,False,5
+1,5,contagion,extractif,contagion,1,human,False,5
+1,5,contact,extractif,contact,1,human,False,5
+1,5,congé parental,extractif,conge parental,1,human,False,5
+1,5,conditions d’enquête,reformulatif,condition d'enquete,1,human,False,5
+1,5,communisme,extractif,communisme,1,human,False,5
+1,5,communication,extractif,communication,1,human,False,5
+1,5,commerce,a_verifier,commerce,1,human,False,5
+1,5,citoyenneté,a_verifier,citoyennete,1,human,False,5
+1,5,Chiva,extractif,chiva,1,human,False,5
+1,5,chirurgie,extractif,chirurgie,1,human,False,5
+1,5,charges rituelles,extractif,charge rituelle,1,human,False,5
+1,5,chamanisme,extractif,chamanisme,1,human,False,5
+1,5,cerveau,extractif,cerveau,1,human,False,5
+1,5,caste,extractif,caste,1,human,False,5
+1,5,carrière post mortem,reformulatif,carriere post mortem,1,human,False,5
+1,5,Cain-ri,extractif,cain-ri,1,human,False,5
+1,5,cadres,extractif,cadre,1,human,False,5
+1,5,bureaucratie,a_verifier,bureaucratie,1,human,False,5
+1,5,Bolivie,extractif,bolivie,1,human,False,5
+1,5,biologie populaire,extractif,biologie populaire,1,human,False,5
+1,5,basket,extractif,basket,1,human,False,5
+1,5,baseball,extractif,baseball,1,human,False,5
+1,5,Bangladesh.,extractif,bangladesh,1,human,False,5
+1,5,Babel,extractif,babel,1,human,False,5
+1,5,Ayoreo,extractif,ayoreo,1,human,False,5
+1,5,attendre,extractif,attendre,1,human,False,5
+1,5,Athanasius Kircher,extractif,athanasius kircher,1,human,False,5
+1,5,assurance parentale,extractif,assurance parentale,1,human,False,5
+1,5,Asie du Sud-Est,a_verifier,asie du sud-est,1,human,False,5
+1,5,artisanat,a_verifier,artisanat,1,human,False,5
+1,5,artifices,extractif,artifice,1,human,False,5
+1,5,aristocratie,a_verifier,aristocratie,1,human,False,5
+1,5,apparitions de la Vierge,reformulatif,apparition vierge,1,human,False,5
+1,5,antimafia,extractif,antimafia,1,human,False,5
+1,5,anthropologie de l’alphabétisation,a_verifier,anthropologie de l'alphabetisation,1,human,False,5
+1,5,androgyne,a_verifier,androgyne,1,human,False,5
+1,5,Andalousie,extractif,andalousie,1,human,False,5
+1,5,Amérique du Sud,a_verifier,amerique sud,1,human,False,5
+1,5,amicales,extractif,amicale,1,human,False,5
+1,5,altruisme,extractif,altruisme,1,human,False,5
+1,5,alternative,extractif,alternative,1,human,False,5
+1,5,alliance,a_verifier,alliance,1,human,False,5
+1,5,Alfred Gell,extractif,alfred gell,1,human,False,5
+1,5,affaire,extractif,affaire,1,human,False,5
+1,5,activisme social,a_verifier,activisme social,1,human,False,5
+1,5,accumulation,a_verifier,accumulation,1,human,False,5
+1,4,événements paranormaux,a_verifier,evenement paranormaux,1,human,False,4
+1,4,évangélisme,a_verifier,evangelisme,1,human,False,4
+1,4,évangélisation,extractif,evangelisation,1,human,False,4
+1,4,évangéliques,extractif,evangelique,1,human,False,4
+1,4,éthique de la sacralité de la vie,extractif,ethique sacralite vie,1,human,False,4
+1,4,éthique de la qualité de la vie,extractif,ethique qualite vie,1,human,False,4
+1,4,état civil,extractif,etat civil,1,human,False,4
+1,4,étang de Thau,a_verifier,etang thau,1,human,False,4
+1,4,érudition,extractif,erudition,1,human,False,4
+1,4,Érasme,extractif,erasme,1,human,False,4
+1,4,équitation,a_verifier,equitation,1,human,False,4
+1,4,Équateur,a_verifier,equateur,1,human,False,4
+1,4,épreuve d’authenticité,extractif,epreuve d'authenticite,1,human,False,4
+1,4,épistémologie,a_verifier,epistemologie,1,human,False,4
+1,4,énonciation,a_verifier,enonciation,1,human,False,4
+1,4,élevage,a_verifier,elevage,1,human,False,4
+1,4,Égypte,extractif,egypte,1,human,False,4
+1,4,éducation de l’attention,extractif,education l'attention,1,human,False,4
+1,4,écrits du travail,reformulatif,ecrit travail,1,human,False,4
+1,4,écotourisme,a_verifier,ecotourisme,1,human,False,4
+1,4,économie morale,extractif,economie morale,1,human,False,4
+1,4,écologie surnaturelle,a_verifier,ecologie surnaturelle,1,human,False,4
+1,4,« vert »,extractif,vert,1,human,False,4
+1,4,zu’rân,extractif,zu'ran,1,human,False,4
+1,4,zoophilie,a_verifier,zoophilie,1,human,False,4
+1,4,zonage,extractif,zonage,1,human,False,4
+1,4,Yézidi,extractif,yezidi,1,human,False,4
+1,4,Yoruba,extractif,yoruba,1,human,False,4
+1,4,yogi,extractif,yogi,1,human,False,4
+1,4,yeux,extractif,yeux,1,human,False,4
+1,4,Yaowang,extractif,yaowang,1,human,False,4
+1,4,Wilhelm Reich,extractif,wilhelm reich,1,human,False,4
+1,4,wilderness,extractif,wildernes,1,human,False,4
+1,4,western.,extractif,western,1,human,False,4
+1,4,vérité,extractif,verite,1,human,False,4
+1,4,vol de zébus,extractif,vol zebus,1,human,False,4
+1,4,vision,a_verifier,vision,1,human,False,4
+1,4,violon,extractif,violon,1,human,False,4
+1,4,violence verbale,extractif,violence verbale,1,human,False,4
+1,4,viol,extractif,viol,1,human,False,4
+1,4,village,extractif,village,1,human,False,4
+1,4,vih/sida,reformulatif,vih sida,1,human,False,4
+1,4,vigilance,extractif,vigilance,1,human,False,4
+1,4,vieux-croyants,extractif,vieux-croyant,1,human,False,4
+1,4,vie simple,extractif,vie simple,1,human,False,4
+1,4,vie quotidienne,reformulatif,vie quotidienne,1,human,False,4
+1,4,vie antérieure,extractif,vie anterieure,1,human,False,4
+1,4,végétal,extractif,vegetal,1,human,False,4
+1,4,Vezo,extractif,vezo,1,human,False,4
+1,4,veuvage,extractif,veuvage,1,human,False,4
+1,4,vertu,extractif,vertu,1,human,False,4
+1,4,vendetta,extractif,vendetta,1,human,False,4
+1,4,valeurs individualistes,extractif,valeur individualiste,1,human,False,4
+1,4,valeurs collectivistes,reformulatif,valeur collectiviste,1,human,False,4
+1,4,utopie,extractif,utopie,1,human,False,4
+1,4,urbain,extractif,urbain,1,human,False,4
+1,4,universel,extractif,universel,1,human,False,4
+1,4,uniformisation,extractif,uniformisation,1,human,False,4
+1,4,Ukraine,extractif,ukraine,1,human,False,4
+1,4,témoin moral,a_verifier,temoin moral,1,human,False,4
+1,4,types de viralité,extractif,type viralite,1,human,False,4
+1,4,Turquie,a_verifier,turquie,1,human,False,4
+1,4,Turcs,extractif,turc,1,human,False,4
+1,4,turbines éoliennes,extractif,turbine eolienne,1,human,False,4
+1,4,troc,extractif,troc,1,human,False,4
+1,4,tribunal,extractif,tribunal,1,human,False,4
+1,4,travail administratif,extractif,travail administratif,1,human,False,4
+1,4,transsexualité,a_verifier,transsexualite,1,human,False,4
+1,4,transplantation d’organes,a_verifier,transplantation d'organe,1,human,False,4
+1,4,transmissions patrimoniales,a_verifier,transmission patrimoniale,1,human,False,4
+1,4,transmission religieuse,extractif,transmission religieuse,1,human,False,4
+1,4,transgression,extractif,transgression,1,human,False,4
+1,4,transformation,extractif,transformation,1,human,False,4
+1,4,transe,extractif,transe,1,human,False,4
+1,4,transduction,extractif,transduction,1,human,False,4
+1,4,transcription musicale,a_verifier,transcription musicale,1,human,False,4
+1,4,transcendance,a_verifier,transcendance,1,human,False,4
+1,4,traitement chirurgical,a_verifier,traitement chirurgical,1,human,False,4
+1,4,TPIY,extractif,tpiy,1,human,False,4
+1,4,touaregs,extractif,touareg,1,human,False,4
+1,4,torture,extractif,torture,1,human,False,4
+1,4,tonalité affective,extractif,tonalite affective,1,human,False,4
+1,4,toilettage social,extractif,toilettage social,1,human,False,4
+1,4,théâtre,extractif,theatre,1,human,False,4
+1,4,théorie médicale,a_verifier,theorie medicale,1,human,False,4
+1,4,théorie musicale,a_verifier,theorie musicale,1,human,False,4
+1,4,théologie politique,extractif,theologie politique,1,human,False,4
+1,4,théologie de la libération,extractif,theologie liberation,1,human,False,4
+1,4,Thaïlande,extractif,thailande,1,human,False,4
+1,4,textocentrisme,extractif,textocentrisme,1,human,False,4
+1,4,textes rituels,extractif,texte rituel,1,human,False,4
+1,4,territoire urbain,extractif,territoire urbain,1,human,False,4
+1,4,territoire,extractif,territoire,1,human,False,4
+1,4,temps de repos,extractif,temp repo,1,human,False,4
+1,4,Temporalité longue,a_verifier,temporalite longue,1,human,False,4
+1,4,technologies numérique,a_verifier,technologie numerique,1,human,False,4
+1,4,technologie de production,extractif,technologie production,1,human,False,4
+1,4,techniques de communication,reformulatif,technique communication,1,human,False,4
+1,4,taxidermie,extractif,taxidermie,1,human,False,4
+1,4,tango,extractif,tango,1,human,False,4
+1,4,tabous,extractif,tabous,1,human,False,4
+1,4,sémiologie,extractif,semiologie,1,human,False,4
+1,4,séducteur animal,a_verifier,seducteur animal,1,human,False,4
+1,4,systémisation,extractif,systemisation,1,human,False,4
+1,4,système autarcique,extractif,systeme autarcique,1,human,False,4
+1,4,Syrie,extractif,syrie,1,human,False,4
+1,4,symphonie des couleurs,extractif,symphonie couleur,1,human,False,4
+1,4,superstition,a_verifier,superstition,1,human,False,4
+1,4,sujet de droit,extractif,sujet droit,1,human,False,4
+1,4,sujet,extractif,sujet,1,human,False,4
+1,4,sud de l’Inde,extractif,sud l'inde,1,human,False,4
+1,4,Subhas Chandra Bose,extractif,subha chandra bose,1,human,False,4
+1,4,structures familiales,reformulatif,structure familiale,1,human,False,4
+1,4,structure dualiste,extractif,structure dualiste,1,human,False,4
+1,4,stratégies sociales,extractif,strategie sociale,1,human,False,4
+1,4,Strasbourg,extractif,strasbourg,1,human,False,4
+1,4,Steve Jobs,extractif,steve job,1,human,False,4
+1,4,spiritualité,a_verifier,spiritualite,1,human,False,4
+1,4,soutien,extractif,soutien,1,human,False,4
+1,4,sourcier,extractif,sourcier,1,human,False,4
+1,4,souillure,extractif,souillure,1,human,False,4
+1,4,soufisme,extractif,soufisme,1,human,False,4
+1,4,sorcière,extractif,sorciere,1,human,False,4
+1,4,solidarités familiales,a_verifier,solidarite familiale,1,human,False,4
+1,4,Soi,extractif,soi,1,human,False,4
+1,4,sociétés traditionnelles rurales,reformulatif,societe traditionnelle rurale,1,human,False,4
+1,4,société française,extractif,societe francaise,1,human,False,4
+1,4,social,extractif,social,1,human,False,4
+1,4,ski,extractif,ski,1,human,False,4
+1,4,sionisme,extractif,sionisme,1,human,False,4
+1,4,simulacre,a_verifier,simulacre,1,human,False,4
+1,4,signes,extractif,signe,1,human,False,4
+1,4,signalétique,extractif,signaletique,1,human,False,4
+1,4,Sibérie,extractif,siberie,1,human,False,4
+1,4,seuil sensoriel différentiel,a_verifier,seuil sensoriel differentiel,1,human,False,4
+1,4,serment collectif,extractif,serment collectif,1,human,False,4
+1,4,sentiments,extractif,sentiment,1,human,False,4
+1,4,sensorialité,extractif,sensorialite,1,human,False,4
+1,4,secteur public,extractif,secteur public,1,human,False,4
+1,4,sciences sociales,extractif,science sociale,1,human,False,4
+1,4,science-fiction,extractif,science-fiction,1,human,False,4
+1,4,science,extractif,science,1,human,False,4
+1,4,saṃsāra,extractif,samsara,1,human,False,4
+1,4,savoirs traditionnels,extractif,savoir traditionnel,1,human,False,4
+1,4,savoir,extractif,savoir,1,human,False,4
+1,4,saudade,extractif,saudade,1,human,False,4
+1,4,Sant’Egidio,extractif,sant'egidio,1,human,False,4
+1,4,santé mentale,a_verifier,sante mentale,1,human,False,4
+1,4,saints,extractif,saint,1,human,False,4
+1,4,sainteté,extractif,saintete,1,human,False,4
+1,4,saint Augustin,extractif,saint augustin,1,human,False,4
+1,4,rêve-présage,extractif,reve-presage,1,human,False,4
+1,4,révélation,extractif,revelation,1,human,False,4
+1,4,révolution de l’imprimerie,extractif,revolution l'imprimerie,1,human,False,4
+1,4,rétro,extractif,retro,1,human,False,4
+1,4,résurrection,extractif,resurrection,1,human,False,4
+1,4,résonance tactile,extractif,resonance tactile,1,human,False,4
+1,4,résonance motrice,reformulatif,resonance motrice,1,human,False,4
+1,4,réseau écologiste,extractif,reseau ecologiste,1,human,False,4
+1,4,République islamique d’Iran,a_verifier,republique islamique d'iran,1,human,False,4
+1,4,répertoire verbal,extractif,repertoire verbal,1,human,False,4
+1,4,régression,extractif,regression,1,human,False,4
+1,4,région parisienne,a_verifier,region parisienne,1,human,False,4
+1,4,régime de division,extractif,regime division,1,human,False,4
+1,4,réfugié,extractif,refugie,1,human,False,4
+1,4,récupération,extractif,recuperation,1,human,False,4
+1,4,récit de vie,extractif,recit vie,1,human,False,4
+1,4,réception,extractif,reception,1,human,False,4
+1,4,robot humanoïde,extractif,robot humanoide,1,human,False,4
+1,4,risque/sécurité,reformulatif,risque securite,1,human,False,4
+1,4,revenu minimum d’insertion (rmi),a_verifier,revenu minimum d'insertion rmi,1,human,False,4
+1,4,représentations du corps,extractif,representation corp,1,human,False,4
+1,4,remembrement,extractif,remembrement,1,human,False,4
+1,4,religieux,extractif,religieux,1,human,False,4
+1,4,relations intergénérationnelles,extractif,relation intergenerationnelle,1,human,False,4
+1,4,relations interconfessionnelles,a_verifier,relation interconfessionnelle,1,human,False,4
+1,4,relations homme-animal,a_verifier,relation homme-animal,1,human,False,4
+1,4,relations entre les vivants et les morts,extractif,relation entre vivant mort,1,human,False,4
+1,4,relations de pouvoir,extractif,relation pouvoir,1,human,False,4
+1,4,relations de genres,extractif,relation genre,1,human,False,4
+1,4,relation homme-machine,a_verifier,relation homme-machine,1,human,False,4
+1,4,recyclage neuronal,a_verifier,recyclage neuronal,1,human,False,4
+1,4,reconversion,a_verifier,reconversion,1,human,False,4
+1,4,rationalisme chrétien,extractif,rationalisme chretien,1,human,False,4
+1,4,rapports sociaux de sexe,reformulatif,rapport social sexe,1,human,False,4
+1,4,rapports entre les sexes,reformulatif,rapport entre sexe,1,human,False,4
+1,4,rapports entre famille et État,reformulatif,rapport entre famille etat,1,human,False,4
+1,4,rapport à l’espace,reformulatif,rapport a l'espace,1,human,False,4
+1,4,rap,extractif,rap,1,human,False,4
+1,4,raison,extractif,raison,1,human,False,4
+1,4,radiesthésie,extractif,radiesthesie,1,human,False,4
+1,4,questionnaire,extractif,questionnaire,1,human,False,4
+1,4,quakerisme,extractif,quakerisme,1,human,False,4
+1,4,qabadayât,extractif,qabadayat,1,human,False,4
+1,4,péninsule ibérique,extractif,peninsule iberique,1,human,False,4
+1,4,puanteur,extractif,puanteur,1,human,False,4
+1,4,psychothérapie institutionnelle,extractif,psychotherapie institutionnelle,1,human,False,4
+1,4,psychopompe,reformulatif,psychopompe,1,human,False,4
+1,4,psychiatrie numérique,reformulatif,psychiatrie numerique,1,human,False,4
+1,4,psychiatrie coloniale,a_verifier,psychiatrie coloniale,1,human,False,4
+1,4,présent,extractif,present,1,human,False,4
+1,4,présence,extractif,presence,1,human,False,4
+1,4,proximité,extractif,proximite,1,human,False,4
+1,4,protection de la nature,a_verifier,protection nature,1,human,False,4
+1,4,professionnalisation,extractif,professionnalisation,1,human,False,4
+1,4,production,extractif,production,1,human,False,4
+1,4,procès des attentats de janvier 2015,extractif,proce attentat janvier 2015,1,human,False,4
+1,4,processus vitaux,extractif,processus vital,1,human,False,4
+1,4,processus techniques,a_verifier,processus technique,1,human,False,4
+1,4,processus d’individuation,reformulatif,processus d'individuation,1,human,False,4
+1,4,processus de paix,a_verifier,processu de paix,1,human,False,4
+1,4,prise en charge de personnes dépendantes,reformulatif,prise en charge personne dependante,1,human,False,4
+1,4,prestige,extractif,prestige,1,human,False,4
+1,4,pratiques successorales,a_verifier,pratique successorale,1,human,False,4
+1,4,pratiques funéraires,a_verifier,pratique funeraire,1,human,False,4
+1,4,pratiques de loisirs,extractif,pratique loisir,1,human,False,4
+1,4,poésie chantée,extractif,poesie chantee,1,human,False,4
+1,4,pouvoir extraordinaire,reformulatif,pouvoir extraordinaire,1,human,False,4
+1,4,post-vérité.,a_verifier,post-verite,1,human,False,4
+1,4,post-humanisme,a_verifier,post-humanisme,1,human,False,4
+1,4,possession spirituelle,extractif,possession spirituelle,1,human,False,4
+1,4,portrait,extractif,portrait,1,human,False,4
+1,4,politiquement correct,a_verifier,politiquement correct,1,human,False,4
+1,4,politique d’aménagement du territoire,extractif,politique d'amenagement territoire,1,human,False,4
+1,4,pluralisme religieux,reformulatif,pluralisme religieux,1,human,False,4
+1,4,planification,extractif,planification,1,human,False,4
+1,4,Pina Bausch,extractif,pina bausch,1,human,False,4
+1,4,pilosité,extractif,pilosite,1,human,False,4
+1,4,Pieds-Noirs,extractif,pieds-noir,1,human,False,4
+1,4,phonographe,extractif,phonographe,1,human,False,4
+1,4,Philippe Paumelle,extractif,philippe paumelle,1,human,False,4
+1,4,peuple autochtone,reformulatif,peuple autochtone,1,human,False,4
+1,4,Peugeot-Sochaux,extractif,peugeot-sochal,1,human,False,4
+1,4,perversions,extractif,perversion,1,human,False,4
+1,4,perte culturelle,extractif,perte culturelle,1,human,False,4
+1,4,personnels pénitentiaires,extractif,personnel penitentiaire,1,human,False,4
+1,4,performance,extractif,performance,1,human,False,4
+1,4,pensée des Lumières,a_verifier,pensee des lumier,1,human,False,4
+1,4,pensée animale,extractif,pensee animale,1,human,False,4
+1,4,pensée,extractif,pensee,1,human,False,4
+1,4,peinture,extractif,peinture,1,human,False,4
+1,4,pavillon,extractif,pavillon,1,human,False,4
+1,4,patronage,a_verifier,patronage,1,human,False,4
+1,4,patrie,extractif,patrie,1,human,False,4
+1,4,passion,extractif,passion,1,human,False,4
+1,4,Paris XIIIe,a_verifier,paris xiiie,1,human,False,4
+1,4,parasite,extractif,parasite,1,human,False,4
+1,4,para-archéologie,extractif,para-archeologie,1,human,False,4
+1,4,palo monte,extractif,palo monte,1,human,False,4
+1,4,paix.,extractif,paix,1,human,False,4
+1,4,pacification,extractif,pacification,1,human,False,4
+1,4,otage,extractif,otage,1,human,False,4
+1,4,orthogonalité,extractif,orthogonalite,1,human,False,4
+1,4,Orhan Pamuk,extractif,orhan pamuk,1,human,False,4
+1,4,orgue,extractif,orgue,1,human,False,4
+1,4,organisation du travail,reformulatif,organisation travail,1,human,False,4
+1,4,oreiller,extractif,oreiller,1,human,False,4
+1,4,ordre public,extractif,ordre public,1,human,False,4
+1,4,optique,extractif,optique,1,human,False,4
+1,4,ontologie,extractif,ontologie,1,human,False,4
+1,4,Olivier Messiaen,extractif,olivier messiaen,1,human,False,4
+1,4,Occitanie,extractif,occitanie,1,human,False,4
+1,4,occidentalisation,a_verifier,occidentalisation,1,human,False,4
+1,4,obésité,extractif,obesite,1,human,False,4
+1,4,obstacle symbolique,a_verifier,obstacle symbolique,1,human,False,4
+1,4,objet-livre,a_verifier,objet-livre,1,human,False,4
+1,4,objet technique,reformulatif,objet technique,1,human,False,4
+1,4,objet ambassadeur,extractif,objet ambassadeur,1,human,False,4
+1,4,objectivité,reformulatif,objectivite,1,human,False,4
+1,4,N’tomo,extractif,n'tomo,1,human,False,4
+1,4,numérique,extractif,numerique,1,human,False,4
+1,4,nudité,extractif,nudite,1,human,False,4
+1,4,nucléaire,extractif,nucleaire,1,human,False,4
+1,4,Nouvelle-Guinée,extractif,nouvelle-guinee,1,human,False,4
+1,4,Nordeste du Brésil,reformulatif,nordeste bresil,1,human,False,4
+1,4,non-public,extractif,non-public,1,human,False,4
+1,4,non-Indien,extractif,non-indien,1,human,False,4
+1,4,non-humain,extractif,non-humain,1,human,False,4
+1,4,Nicole Sonolet,extractif,nicole sonolet,1,human,False,4
+1,4,ni ni.,extractif,ni ni,1,human,False,4
+1,4,neurosciences,extractif,neuroscience,1,human,False,4
+1,4,neuro-esthétique,a_verifier,neuro-esthetique,1,human,False,4
+1,4,navigation.,a_verifier,navigation,1,human,False,4
+1,4,navigation aérienne,extractif,navigation aerienne,1,human,False,4
+1,4,nature / culture,a_verifier,nature culture,1,human,False,4
+1,4,naturalisme,extractif,naturalisme,1,human,False,4
+1,4,nation,extractif,nation,1,human,False,4
+1,4,narration comme action politique,a_verifier,narration comme action politique,1,human,False,4
+1,4,narratifs du travail,extractif,narratif travail,1,human,False,4
+1,4,narcotrafic,extractif,narcotrafic,1,human,False,4
+1,4,Naples,extractif,naple,1,human,False,4
+1,4,méthode,extractif,methode,1,human,False,4
+1,4,médiation sociale,reformulatif,mediation sociale,1,human,False,4
+1,4,médiateurs,extractif,mediateur,1,human,False,4
+1,4,médecine légale,extractif,medecine legale,1,human,False,4
+1,4,médecine,a_verifier,medecine,1,human,False,4
+1,4,mutations culturelles,a_verifier,mutation culturelle,1,human,False,4
+1,4,mutation,extractif,mutation,1,human,False,4
+1,4,musulmans chinois,a_verifier,musulman chinoi,1,human,False,4
+1,4,Mussolini,extractif,mussolini,1,human,False,4
+1,4,musique électronique,reformulatif,musique electronique,1,human,False,4
+1,4,musique mécanique,extractif,musique mecanique,1,human,False,4
+1,4,musique d’ambiance,extractif,musique d'ambiance,1,human,False,4
+1,4,musicothérapie,a_verifier,musicotherapie,1,human,False,4
+1,4,multiculturalisme,extractif,multiculturalisme,1,human,False,4
+1,4,Mrs Smead.,reformulatif,mrs smead,1,human,False,4
+1,4,mouvements évangéliques,extractif,mouvement evangelique,1,human,False,4
+1,4,mouvements sociaux,a_verifier,mouvement social,1,human,False,4
+1,4,mouvements religieux.,extractif,mouvement religieux,1,human,False,4
+1,4,mouvement écologiste,extractif,mouvement ecologiste,1,human,False,4
+1,4,morts/vivants,reformulatif,mort vivant,1,human,False,4
+1,4,morts féconds,extractif,mort fecond,1,human,False,4
+1,4,mortalité,extractif,mortalite,1,human,False,4
+1,4,mondialisation,a_verifier,mondialisation,1,human,False,4
+1,4,mobilité,extractif,mobilite,1,human,False,4
+1,4,mise à jour,extractif,mise a jour,1,human,False,4
+1,4,mineur,extractif,mineur,1,human,False,4
+1,4,mines,extractif,mine,1,human,False,4
+1,4,millénarisme quotidien,extractif,millenarisme quotidien,1,human,False,4
+1,4,militaire,extractif,militaire,1,human,False,4
+1,4,milieu industriel,extractif,milieu industriel,1,human,False,4
+1,4,microcosme / macrocosme,a_verifier,microcosme macrocosme,1,human,False,4
+1,4,mesmérisme,a_verifier,mesmerisme,1,human,False,4
+1,4,mer de Chine,extractif,mer chine,1,human,False,4
+1,4,menstruation,extractif,menstruation,1,human,False,4
+1,4,mennonites,extractif,mennonite,1,human,False,4
+1,4,McDougall,extractif,mcdougall,1,human,False,4
+1,4,maîtrise,extractif,maitrise,1,human,False,4
+1,4,mauvais œil,reformulatif,mauvais il,1,human,False,4
+1,4,Mauss,extractif,maus,1,human,False,4
+1,4,mathématiques,a_verifier,mathematiqu,1,human,False,4
+1,4,masque initiation,a_verifier,masque initiation,1,human,False,4
+1,4,Mars,extractif,mar,1,human,False,4
+1,4,maroma,extractif,maroma,1,human,False,4
+1,4,Maroc,extractif,maroc,1,human,False,4
+1,4,manifestation,a_verifier,manifestation,1,human,False,4
+1,4,mandombe,extractif,mandombe,1,human,False,4
+1,4,mamelouk,extractif,mamelouk,1,human,False,4
+1,4,Malaisie,extractif,malaisie,1,human,False,4
+1,4,maisonnée,extractif,maisonnee,1,human,False,4
+1,4,magie amoureuse,a_verifier,magie amoureuse,1,human,False,4
+1,4,magie,extractif,magie,1,human,False,4
+1,4,Maghreb,extractif,maghreb,1,human,False,4
+1,4,machine,extractif,machine,1,human,False,4
+1,4,légitimité politique,a_verifier,legitimite politique,1,human,False,4
+1,4,luxe,extractif,luxe,1,human,False,4
+1,4,luttes de cadrage,extractif,lutte cadrage,1,human,False,4
+1,4,loi Scelba,a_verifier,loi scelba,1,human,False,4
+1,4,logiciel Omax,extractif,logiciel omax,1,human,False,4
+1,4,localisation,extractif,localisation,1,human,False,4
+1,4,Livres tibétains,extractif,livre tibetain,1,human,False,4
+1,4,livres saints,extractif,livre saint,1,human,False,4
+1,4,Lisbonne,extractif,lisbonne,1,human,False,4
+1,4,Ligue du Nord,extractif,ligue nord,1,human,False,4
+1,4,lignages,extractif,lignage,1,human,False,4
+1,4,lien homme- animal,reformulatif,lien homme animal,1,human,False,4
+1,4,lecture,extractif,lecture,1,human,False,4
+1,4,Lazare,extractif,lazare,1,human,False,4
+1,4,lamentation,extractif,lamentation,1,human,False,4
+1,4,kénotisme,extractif,kenotisme,1,human,False,4
+1,4,Klee,extractif,klee,1,human,False,4
+1,4,karma,extractif,karma,1,human,False,4
+1,4,Kardec,extractif,kardec,1,human,False,4
+1,4,Kanak,extractif,kanak,1,human,False,4
+1,4,jurer,extractif,jurer,1,human,False,4
+1,4,Jura,extractif,jura,1,human,False,4
+1,4,juifs d’Égypte,extractif,juif d'egypte,1,human,False,4
+1,4,judiciaire,extractif,judiciaire,1,human,False,4
+1,4,judaïsme ultra-orthodoxe,extractif,judaisme ultra-orthodoxe,1,human,False,4
+1,4,jouet sexuel,extractif,jouet sexuel,1,human,False,4
+1,4,Jivaro achuar,extractif,jivaro achuar,1,human,False,4
+1,4,jeune fille,extractif,jeune fille,1,human,False,4
+1,4,Jamaïque.,a_verifier,jamaique,1,human,False,4
+1,4,Istanbul,extractif,istanbul,1,human,False,4
+1,4,Israël,extractif,israel,1,human,False,4
+1,4,Islam numérique,a_verifier,islam numerique,1,human,False,4
+1,4,islam chiite,a_verifier,islam chiite,1,human,False,4
+1,4,Iran,extractif,iran,1,human,False,4
+1,4,inventions scripturaires,extractif,invention scripturaire,1,human,False,4
+1,4,intuition,extractif,intuition,1,human,False,4
+1,4,interdépendance,reformulatif,interdependance,1,human,False,4
+1,4,insémination artificielle,a_verifier,insemination artificielle,1,human,False,4
+1,4,institutions de recherche,a_verifier,institution recherche,1,human,False,4
+1,4,institution,extractif,institution,1,human,False,4
+1,4,inondation,a_verifier,inondation,1,human,False,4
+1,4,inné,extractif,inne,1,human,False,4
+1,4,information,a_verifier,information,1,human,False,4
+1,4,individualisation des peines,extractif,individualisation peine,1,human,False,4
+1,4,indisponibilité de l’état des personnes,reformulatif,indisponibilite l'etat personne,1,human,False,4
+1,4,indifférence,a_verifier,indifference,1,human,False,4
+1,4,Indien,extractif,indien,1,human,False,4
+1,4,inculturation.,a_verifier,inculturation,1,human,False,4
+1,4,inconscient,extractif,inconscient,1,human,False,4
+1,4,incirconcis,a_verifier,incirconcis,1,human,False,4
+1,4,impunité,a_verifier,impunite,1,human,False,4
+1,4,improvisation et ordinateur,reformulatif,improvisation ordinateur,1,human,False,4
+1,4,improvisation,a_verifier,improvisation,1,human,False,4
+1,4,impact des médias,a_verifier,impact media,1,human,False,4
+1,4,immigration vietnamienne,a_verifier,immigration vietnamienne,1,human,False,4
+1,4,immigration,a_verifier,immigration,1,human,False,4
+1,4,Imazighen,a_verifier,imazighen,1,human,False,4
+1,4,image de marque,a_verifier,image marque,1,human,False,4
+1,4,identité sexuelle,extractif,identite sexuelle,1,human,False,4
+1,4,identité professionnelle,extractif,identite professionnelle,1,human,False,4
+1,4,identité culturelle,extractif,identite culturelle,1,human,False,4
+1,4,Hélène Smith,extractif,helene smith,1,human,False,4
+1,4,hypnose,extractif,hypnose,1,human,False,4
+1,4,hymne national,reformulatif,hymne national,1,human,False,4
+1,4,Hyades,extractif,hyade,1,human,False,4
+1,4,Huysmans,extractif,huysman,1,human,False,4
+1,4,humeurs,extractif,humeur,1,human,False,4
+1,4,humain,extractif,humain,1,human,False,4
+1,4,hormonothérapie,extractif,hormonotherapie,1,human,False,4
+1,4,honte,extractif,honte,1,human,False,4
+1,4,honneur,extractif,honneur,1,human,False,4
+1,4,Hongrie,extractif,hongrie,1,human,False,4
+1,4,homicide,extractif,homicide,1,human,False,4
+1,4,histoire environnementale,a_verifier,histoire environnementale,1,human,False,4
+1,4,histoire des sciences et des techniques,reformulatif,histoire science technique,1,human,False,4
+1,4,histoire des représentations,a_verifier,histoire representation,1,human,False,4
+1,4,histoire de la sexualité,a_verifier,histoire sexualite,1,human,False,4
+1,4,Haïtiens,extractif,haitien,1,human,False,4
+1,4,haute technologie,extractif,haute technologie,1,human,False,4
+1,4,happerceptions,extractif,happerception,1,human,False,4
+1,4,haie,extractif,haie,1,human,False,4
+1,4,habitus diplomatique,a_verifier,habitus diplomatique,1,human,False,4
+1,4,géopolitique,extractif,geopolitique,1,human,False,4
+1,4,guérison,extractif,guerison,1,human,False,4
+1,4,guerre Iran-Irak,extractif,guerre iran-irak,1,human,False,4
+1,4,Guatemala,extractif,guatemala,1,human,False,4
+1,4,Guadeloupéens,extractif,guadeloupeen,1,human,False,4
+1,4,gréco-catholique,extractif,greco-catholique,1,human,False,4
+1,4,Grèce ancienne,a_verifier,grece ancienne,1,human,False,4
+1,4,groupe d’entraide mutuelle,extractif,groupe d'entraide mutuelle,1,human,False,4
+1,4,groupe de descendance,extractif,groupe descendance,1,human,False,4
+1,4,gris,extractif,gris,1,human,False,4
+1,4,grand lecteur,extractif,grand lecteur,1,human,False,4
+1,4,gouvernement local,a_verifier,gouvernement local,1,human,False,4
+1,4,gospel,extractif,gospel,1,human,False,4
+1,4,garçon,reformulatif,garcon,1,human,False,4
+1,4,Gabon,extractif,gabon,1,human,False,4
+1,4,fêtes,extractif,fete,1,human,False,4
+1,4,Frédéric Bruly Bouabré,extractif,frederic bruly bouabre,1,human,False,4
+1,4,frontière,extractif,frontiere,1,human,False,4
+1,4,formulaire.,extractif,formulaire,1,human,False,4
+1,4,formes de pouvoir,reformulatif,forme pouvoir,1,human,False,4
+1,4,forme de vie,extractif,forme vie,1,human,False,4
+1,4,fin de vie,extractif,fin vie,1,human,False,4
+1,4,figuration,extractif,figuration,1,human,False,4
+1,4,femmes kanakes,extractif,femme kanake,1,human,False,4
+1,4,femmes au travail,reformulatif,femme au travail,1,human,False,4
+1,4,famine-génocide,extractif,famine-genocide,1,human,False,4
+1,4,faim,extractif,faim,1,human,False,4
+1,4,faillibilité des sens,extractif,faillibilite sen,1,human,False,4
+1,4,expérimentation,extractif,experimentation,1,human,False,4
+1,4,expression des sentiments,reformulatif,expression sentiment,1,human,False,4
+1,4,expositions internationales,extractif,exposition internationale,1,human,False,4
+1,4,exposition photographique en extérieur,extractif,exposition photographique en exterieur,1,human,False,4
+1,4,expiation,extractif,expiation,1,human,False,4
+1,4,exil,a_verifier,exil,1,human,False,4
+1,4,Europe francophone,a_verifier,europe francophone,1,human,False,4
+1,4,ethnographie de la parole,a_verifier,ethnographie parole,1,human,False,4
+1,4,ethnographie de la parenté,a_verifier,ethnographie parente,1,human,False,4
+1,4,essais cliniques,reformulatif,essais clinique,1,human,False,4
+1,4,esprit de famille,extractif,esprit famille,1,human,False,4
+1,4,espaces du travail,reformulatif,espace travail,1,human,False,4
+1,4,espace et société,a_verifier,espace societe,1,human,False,4
+1,4,esclavage,extractif,esclavage,1,human,False,4
+1,4,environnements sonores,extractif,environnement sonore,1,human,False,4
+1,4,envie,a_verifier,envie,1,human,False,4
+1,4,entrepreneuriat,a_verifier,entrepreneuriat,1,human,False,4
+1,4,enluminures,extractif,enluminure,1,human,False,4
+1,4,engagement politique,reformulatif,engagement politique,1,human,False,4
+1,4,engagement,extractif,engagement,1,human,False,4
+1,4,emploi jeune,extractif,emploi jeune,1,human,False,4
+1,4,Empire inca,a_verifier,empire inca,1,human,False,4
+1,4,empathisation,extractif,empathisation,1,human,False,4
+1,4,empathie,a_verifier,empathie,1,human,False,4
+1,4,Emmanuel Kant,a_verifier,emmanuel kant,1,human,False,4
+1,4,embrasement,a_verifier,embrasement,1,human,False,4
+1,4,Elias,extractif,elia,1,human,False,4
+1,4,El Chapo,extractif,el chapo,1,human,False,4
+1,4,effondrement,extractif,effondrement,1,human,False,4
+1,4,efficacité,extractif,efficacite,1,human,False,4
+1,4,dévotion,extractif,devotion,1,human,False,4
+1,4,développement personnel,extractif,developpement personnel,1,human,False,4
+1,4,dépendance émotionnelle,a_verifier,dependance emotionnelle,1,human,False,4
+1,4,dépendance,extractif,dependance,1,human,False,4
+1,4,départ,extractif,depart,1,human,False,4
+1,4,dénaturalisation,extractif,denaturalisation,1,human,False,4
+1,4,démocratie,a_verifier,democratie,1,human,False,4
+1,4,définition de la mort,extractif,definition mort,1,human,False,4
+1,4,défaut,extractif,defaut,1,human,False,4
+1,4,découverte,extractif,decouverte,1,human,False,4
+1,4,déchets,extractif,dechet,1,human,False,4
+1,4,déchet nucléaire,reformulatif,dechet nucleaire,1,human,False,4
+1,4,durian,extractif,durian,1,human,False,4
+1,4,droits des animaux,reformulatif,droit animal,1,human,False,4
+1,4,do-it-yourself biology,extractif,do-it yourself biology,1,human,False,4
+1,4,distribution sociale du savoir,a_verifier,distribution sociale savoir,1,human,False,4
+1,4,distinction morale/convention,reformulatif,distinction morale convention,1,human,False,4
+1,4,dispositifs et mesures,reformulatif,dispositif mesure,1,human,False,4
+1,4,discrimination tactile,extractif,discrimination tactile,1,human,False,4
+1,4,discours ritualisé,a_verifier,discour ritualise,1,human,False,4
+1,4,diplomatie scientifique,extractif,diplomatie scientifique,1,human,False,4
+1,4,diplomatie ordinaire,a_verifier,diplomatie ordinaire,1,human,False,4
+1,4,diplomate,extractif,diplomate,1,human,False,4
+1,4,Dieu,a_verifier,dieu,1,human,False,4
+1,4,diaspora,extractif,diaspora,1,human,False,4
+1,4,demandeurs d’asile,extractif,demandeur d'asile,1,human,False,4
+1,4,danse postmoderne,a_verifier,danse postmoderne,1,human,False,4
+1,4,côte Nord-Ouest,extractif,cote nord-ouest,1,human,False,4
+1,4,cyberculture,extractif,cyberculture,1,human,False,4
+1,4,curiosité,extractif,curiosite,1,human,False,4
+1,4,culture savante,extractif,culture savante,1,human,False,4
+1,4,culture auto- mobile,a_verifier,culture auto mobile,1,human,False,4
+1,4,cultes miniers,extractif,culte minier,1,human,False,4
+1,4,culte des saints,extractif,culte saint,1,human,False,4
+1,4,culte de la persistance,extractif,culte persistance,1,human,False,4
+1,4,cuisine,extractif,cuisine,1,human,False,4
+1,4,créativité,a_verifier,creativite,1,human,False,4
+1,4,croyances et pratiques,reformulatif,croyance pratique,1,human,False,4
+1,4,critique,extractif,critique,1,human,False,4
+1,4,Cris de la Baie James,extractif,cris baie jame,1,human,False,4
+1,4,crime organisé,extractif,crime organise,1,human,False,4
+1,4,crime international,a_verifier,crime international,1,human,False,4
+1,4,coutume,extractif,coutume,1,human,False,4
+1,4,coupé-décalé,extractif,coupe-decale,1,human,False,4
+1,4,corruption,extractif,corruption,1,human,False,4
+1,4,COP,extractif,cop,1,human,False,4
+1,4,conversion religieuse,extractif,conversion religieuse,1,human,False,4
+1,4,contrôle,extractif,controle,1,human,False,4
+1,4,contrefaçon,extractif,contrefacon,1,human,False,4
+1,4,contradictions,extractif,contradiction,1,human,False,4
+1,4,contemporanÉité,extractif,contemporaneite,1,human,False,4
+1,4,consultations,extractif,consultation,1,human,False,4
+1,4,consultation psychiatrique,reformulatif,consultation psychiatrique,1,human,False,4
+1,4,consommation,extractif,consommation,1,human,False,4
+1,4,conscience réflexive,extractif,conscience reflexive,1,human,False,4
+1,4,conscience du corps,extractif,conscience corp,1,human,False,4
+1,4,conscience,extractif,conscience,1,human,False,4
+1,4,consanguinité,extractif,consanguinite,1,human,False,4
+1,4,conquête,extractif,conquete,1,human,False,4
+1,4,confinement,extractif,confinement,1,human,False,4
+1,4,conchyliculture,a_verifier,conchyliculture,1,human,False,4
+1,4,comportementalisme,extractif,comportementalisme,1,human,False,4
+1,4,compas de Weber,extractif,compa weber,1,human,False,4
+1,4,Compagnie Lubat,extractif,compagnie lubat,1,human,False,4
+1,4,communication des corps,reformulatif,communication corp,1,human,False,4
+1,4,communauté morale,extractif,communaute morale,1,human,False,4
+1,4,communauté locale,extractif,communaute locale,1,human,False,4
+1,4,combat spirituel,extractif,combat spirituel,1,human,False,4
+1,4,combat,extractif,combat,1,human,False,4
+1,4,colorisation,extractif,colorisation,1,human,False,4
+1,4,colonisation russe,extractif,colonisation russe,1,human,False,4
+1,4,colonie agricole,extractif,colonie agricole,1,human,False,4
+1,4,colombophilie,a_verifier,colombophilie,1,human,False,4
+1,4,Colombie,a_verifier,colombie,1,human,False,4
+1,4,collapsologie,extractif,collapsologie,1,human,False,4
+1,4,cloches,extractif,cloche,1,human,False,4
+1,4,clinique,extractif,clinique,1,human,False,4
+1,4,climat,extractif,climat,1,human,False,4
+1,4,Classic cars,extractif,classic car,1,human,False,4
+1,4,cirquisation,extractif,cirquisation,1,human,False,4
+1,4,circulation de l’argent,extractif,circulation l'argent,1,human,False,4
+1,4,christianisme évangélique,a_verifier,christianisme evangelique,1,human,False,4
+1,4,christianisme orthodoxe,reformulatif,christianisme orthodoxe,1,human,False,4
+1,4,Chinafrique,a_verifier,chinafrique,1,human,False,4
+1,4,chimpanzé,reformulatif,chimpanze,1,human,False,4
+1,4,chaîne de montage,reformulatif,chaine montage,1,human,False,4
+1,4,chatbot,extractif,chatbot,1,human,False,4
+1,4,changement de sexe,extractif,changement sexe,1,human,False,4
+1,4,changement de nom,extractif,changement nom,1,human,False,4
+1,4,changement,extractif,changement,1,human,False,4
+1,4,champ vibratoire,extractif,champ vibratoire,1,human,False,4
+1,4,cerveau masculin,extractif,cerveau masculin,1,human,False,4
+1,4,cerveau féminin,extractif,cerveau feminin,1,human,False,4
+1,4,centres d’accueil (cada),reformulatif,centre d'accueil cada,1,human,False,4
+1,4,catégorie d’âge,a_verifier,categorie d'age,1,human,False,4
+1,4,catholicisme,extractif,catholicisme,1,human,False,4
+1,4,cataclysme,reformulatif,cataclysme,1,human,False,4
+1,4,capitalisme des données,reformulatif,capitalisme donnee,1,human,False,4
+1,4,candomblé,extractif,candomble,1,human,False,4
+1,4,caciquisme,extractif,caciquisme,1,human,False,4
+1,4,Bénin,extractif,benin,1,human,False,4
+1,4,Brésil,extractif,bresil,1,human,False,4
+1,4,broutage,extractif,broutage,1,human,False,4
+1,4,Bretagne,extractif,bretagne,1,human,False,4
+1,4,Borno.,extractif,borno,1,human,False,4
+1,4,bonnes manières,extractif,bonne maniere,1,human,False,4
+1,4,bocage,extractif,bocage,1,human,False,4
+1,4,bobard,extractif,bobard,1,human,False,4
+1,4,bioterrorisme,extractif,bioterrorisme,1,human,False,4
+1,4,biosocialités,a_verifier,biosocialite,1,human,False,4
+1,4,biophilie,extractif,biophilie,1,human,False,4
+1,4,biomédecine,extractif,biomedecine,1,human,False,4
+1,4,biomarqueurs,extractif,biomarqueur,1,human,False,4
+1,4,biologie de garage,extractif,biologie garage,1,human,False,4
+1,4,biodesign,extractif,biodesign,1,human,False,4
+1,4,Biodanza,extractif,biodanza,1,human,False,4
+1,4,bioart,extractif,bioart,1,human,False,4
+1,4,Bible,extractif,bible,1,human,False,4
+1,4,bestialité,a_verifier,bestialite,1,human,False,4
+1,4,Berbères,a_verifier,berbere,1,human,False,4
+1,4,Benjamin Constant,extractif,benjamin constant,1,human,False,4
+1,4,banditisme,extractif,banditisme,1,human,False,4
+1,4,Balzac,extractif,balzac,1,human,False,4
+1,4,Baloutchistan,extractif,baloutchistan,1,human,False,4
+1,4,automate,extractif,automate,1,human,False,4
+1,4,autocensure,a_verifier,autocensure,1,human,False,4
+1,4,autisme,extractif,autisme,1,human,False,4
+1,4,authentique,extractif,authentique,1,human,False,4
+1,4,authenticité religieuse,extractif,authenticite religieuse,1,human,False,4
+1,4,auteur,a_verifier,auteur,1,human,False,4
+1,4,Australie,extractif,australie,1,human,False,4
+1,4,attachement,extractif,attachement,1,human,False,4
+1,4,associations de malades,a_verifier,association malade,1,human,False,4
+1,4,assertions identitaires,a_verifier,assertion identitaire,1,human,False,4
+1,4,asile,extractif,asile,1,human,False,4
+1,4,ascétisme,extractif,ascetisme,1,human,False,4
+1,4,ArtScroll,extractif,artscroll,1,human,False,4
+1,4,art contemporain,extractif,art contemporain,1,human,False,4
+1,4,art africain contemporain.,a_verifier,art africain contemporain,1,human,False,4
+1,4,armes sonores,extractif,arme sonore,1,human,False,4
+1,4,Argentine,extractif,argentine,1,human,False,4
+1,4,archéologie (Mississippi),a_verifier,archeologie mississippi,1,human,False,4
+1,4,archéologie,extractif,archeologie,1,human,False,4
+1,4,archives,extractif,archive,1,human,False,4
+1,4,architecture moderne,reformulatif,architecture moderne,1,human,False,4
+1,4,architecture du soin,reformulatif,architecture soin,1,human,False,4
+1,4,apparition,extractif,apparition,1,human,False,4
+1,4,antirétroviraux,extractif,antiretroviral,1,human,False,4
+1,4,Antilles,a_verifier,antille,1,human,False,4
+1,4,anthropomorphisme,a_verifier,anthropomorphisme,1,human,False,4
+1,4,anthropomorphisation,a_verifier,anthropomorphisation,1,human,False,4
+1,4,anthropologie visuelle,a_verifier,anthropologie visuelle,1,human,False,4
+1,4,anthropologie de l’Europe,reformulatif,anthropologie l'europe,1,human,False,4
+1,4,anthropologie de la vie,a_verifier,anthropologie vie,1,human,False,4
+1,4,anthropologie de la nature,a_verifier,anthropologie nature,1,human,False,4
+1,4,anthropologie cognitive,a_verifier,anthropologie cognitive,1,human,False,4
+1,4,anthropocentrisme,a_verifier,anthropocentrisme,1,human,False,4
+1,4,animation multimédia,extractif,animation multimedia,1,human,False,4
+1,4,Animalisme,reformulatif,animalisme,1,human,False,4
+1,4,Angola,extractif,angola,1,human,False,4
+1,4,Amérique du Nord,extractif,amerique nord,1,human,False,4
+1,4,aménagement urbain,a_verifier,amenagement urbain,1,human,False,4
+1,4,aménagement externalisé,extractif,amenagement externalise,1,human,False,4
+1,4,amphibologie,extractif,amphibologie,1,human,False,4
+1,4,amitié,reformulatif,amitie,1,human,False,4
+1,4,Amhara,extractif,amhara,1,human,False,4
+1,4,ambiance,reformulatif,ambiance,1,human,False,4
+1,4,altiplano-andin,a_verifier,altiplano-andin,1,human,False,4
+1,4,alphabétisation,a_verifier,alphabetisation,1,human,False,4
+1,4,Alexandre Scriabine,extractif,alexandre scriabine,1,human,False,4
+1,4,agroécologie,extractif,agroecologie,1,human,False,4
+1,4,agriculture,extractif,agriculture,1,human,False,4
+1,4,agentivité matérielle,reformulatif,agentivite materielle,1,human,False,4
+1,4,affinités,a_verifier,affinite,1,human,False,4
+1,4,Adivasi,extractif,adivasi,1,human,False,4
+1,4,abus de mémoire,extractif,abus memoire,1,human,False,4
+1,4,Abidjan,a_verifier,abidjan,1,human,False,4
+1,4,5 Rythmes,extractif,5 rythme,1,human,False,4
+1,3,évangélisme écologique,reformulatif,evangelisme ecologique,1,human,False,3
+1,3,évangélisme américain,reformulatif,evangelisme americain,1,human,False,3
+1,3,étudiants,extractif,etudiant,1,human,False,3
+1,3,éthique pragmatique,a_verifier,ethique pragmatique,1,human,False,3
+1,3,Éthiopie,extractif,ethiopie,1,human,False,3
+1,3,épuration ethnique,a_verifier,epuration ethnique,1,human,False,3
+1,3,électriciens,extractif,electricien,1,human,False,3
+1,3,économie pastorale,a_verifier,economie pastorale,1,human,False,3
+1,3,économie cérémonielle,extractif,economie ceremonielle,1,human,False,3
+1,3,âge de pierre,extractif,age pierre,1,human,False,3
+1,3,XXe siècle,a_verifier,20 siecle,1,human,False,3
+1,3,visite présidentielle,extractif,visite presidentielle,1,human,False,3
+1,3,visionnaires,extractif,visionnaire,1,human,False,3
+1,3,virus informatique,a_verifier,virus informatique,1,human,False,3
+1,3,vie claustrale,reformulatif,vie claustrale,1,human,False,3
+1,3,vie civique,extractif,vie civique,1,human,False,3
+1,3,usages de la musique,extractif,usage musique,1,human,False,3
+1,3,université,extractif,universite,1,human,False,3
+1,3,Tziganes,extractif,tzigane,1,human,False,3
+1,3,transfusion sanguine,extractif,transfusion sanguine,1,human,False,3
+1,3,trajectoires résidentielles,a_verifier,trajectoire residentielle,1,human,False,3
+1,3,tradition orale,extractif,tradition orale,1,human,False,3
+1,3,technique vocale,extractif,technique vocale,1,human,False,3
+1,3,talisman,extractif,talisman,1,human,False,3
+1,3,Tadjikistan,extractif,tadjikistan,1,human,False,3
+1,3,sémantique,extractif,semantique,1,human,False,3
+1,3,sélection naturelle,extractif,selection naturelle,1,human,False,3
+1,3,sélection culturelle,reformulatif,selection culturelle,1,human,False,3
+1,3,Sámi,extractif,sami,1,human,False,3
+1,3,Sulka,extractif,sulka,1,human,False,3
+1,3,statistique mathématique,extractif,statistique mathematique,1,human,False,3
+1,3,sous-culture narco-religieuse.,a_verifier,sous-culture narco-religieuse,1,human,False,3
+1,3,sirène,extractif,sirene,1,human,False,3
+1,3,sida,extractif,sida,1,human,False,3
+1,3,shopping,extractif,shopping,1,human,False,3
+1,3,Seconde Guerre mondiale,extractif,seconde guerre mondiale,1,human,False,3
+1,3,sciences cognitives,extractif,science cognitive,1,human,False,3
+1,3,savoirs ludiques,extractif,savoir ludique,1,human,False,3
+1,3,santé,a_verifier,sante,1,human,False,3
+1,3,sans-papier,a_verifier,sans-papier,1,human,False,3
+1,3,sacré-cœur,reformulatif,sacre-c ur,1,human,False,3
+1,3,récit et série,reformulatif,recit serie,1,human,False,3
+1,3,récit,extractif,recit,1,human,False,3
+1,3,routine,reformulatif,routine,1,human,False,3
+1,3,Rome,extractif,rome,1,human,False,3
+1,3,richesse,extractif,richesse,1,human,False,3
+1,3,restauration,extractif,restauration,1,human,False,3
+1,3,responsabilité,extractif,responsabilite,1,human,False,3
+1,3,relations sociales,extractif,relation sociale,1,human,False,3
+1,3,recomposition familiale,extractif,recomposition familiale,1,human,False,3
+1,3,radiographie,extractif,radiographie,1,human,False,3
+1,3,race,extractif,race,1,human,False,3
+1,3,Pérou Ancien,extractif,perou ancien,1,human,False,3
+1,3,Pygmalion,extractif,pygmalion,1,human,False,3
+1,3,purgatoire,extractif,purgatoire,1,human,False,3
+1,3,présent et ligne de partage,reformulatif,present ligne partage,1,human,False,3
+1,3,preuve,extractif,preuve,1,human,False,3
+1,3,pouvoir politique,reformulatif,pouvoir politique,1,human,False,3
+1,3,phrénologie,extractif,phrenologie,1,human,False,3
+1,3,Phineas Barnum,extractif,phinea barnum,1,human,False,3
+1,3,peuples indigènes,a_verifier,peupl indigen,1,human,False,3
+1,3,perception,extractif,perception,1,human,False,3
+1,3,paysage en ruine,a_verifier,paysage en ruine,1,human,False,3
+1,3,Pays-Bas,extractif,pays-ba,1,human,False,3
+1,3,paradis,extractif,paradis,1,human,False,3
+1,3,Pakistan,extractif,pakistan,1,human,False,3
+1,3,oubli,extractif,oubli,1,human,False,3
+1,3,orthodoxie,a_verifier,orthodoxie,1,human,False,3
+1,3,observation empirique,a_verifier,observation empirique,1,human,False,3
+1,3,Nouvelle-Orléans,a_verifier,nouvelle-orlean,1,human,False,3
+1,3,Nouvelle Droite,extractif,nouvelle droite,1,human,False,3
+1,3,nordicisme,extractif,nordicisme,1,human,False,3
+1,3,nombres,extractif,nombre,1,human,False,3
+1,3,nature humaine,extractif,nature humaine,1,human,False,3
+1,3,nature animale,a_verifier,nature animale,1,human,False,3
+1,3,médias et sciences sociales,reformulatif,media science sociale,1,human,False,3
+1,3,mythe,extractif,mythe,1,human,False,3
+1,3,morphologie,extractif,morphologie,1,human,False,3
+1,3,Molyneux,extractif,molyneux,1,human,False,3
+1,3,Miss Monde,extractif,mis monde,1,human,False,3
+1,3,miracle,extractif,miracle,1,human,False,3
+1,3,mine de charbon,a_verifier,mine de charbon,1,human,False,3
+1,3,militants catholiques,extractif,militant catholique,1,human,False,3
+1,3,militantisme écologique,a_verifier,militantisme ecologique,1,human,False,3
+1,3,milices « maï-maï » République démocratique du Congo,reformulatif,milice mai-mai republique democratique congo,1,human,False,3
+1,3,masques,extractif,masque,1,human,False,3
+1,3,manuscrits arabes,extractif,manuscrit arabe,1,human,False,3
+1,3,manifestation écologique,a_verifier,manifestation ecologique,1,human,False,3
+1,3,maladie mentale sévère,a_verifier,maladie mentale severe,1,human,False,3
+1,3,maintien de l’ordre,extractif,maintien l'ordre,1,human,False,3
+1,3,Londres,extractif,londre,1,human,False,3
+1,3,littérature xxe siècle,a_verifier,litterature xxe siecle,1,human,False,3
+1,3,laïcité,extractif,laicite,1,human,False,3
+1,3,jugement esthétique,extractif,jugement esthetique,1,human,False,3
+1,3,Jeanne d’Arc,extractif,jeanne d'arc,1,human,False,3
+1,3,inégalités,extractif,inegalite,1,human,False,3
+1,3,intention,extractif,intention,1,human,False,3
+1,3,information publique,extractif,information publique,1,human,False,3
+1,3,influenza aviaire,extractif,influenza aviaire,1,human,False,3
+1,3,industrie du sang,reformulatif,industrie sang,1,human,False,3
+1,3,industrie de luxe,a_verifier,industrie luxe,1,human,False,3
+1,3,Indochine coloniale,reformulatif,indochine coloniale,1,human,False,3
+1,3,Indo-Européens,extractif,indo-europeen,1,human,False,3
+1,3,indemnisation financières,a_verifier,indemnisation financiere,1,human,False,3
+1,3,incarnation,extractif,incarnation,1,human,False,3
+1,3,immigrés,extractif,immigre,1,human,False,3
+1,3,imaginaire,extractif,imaginaire,1,human,False,3
+1,3,héros,extractif,hero,1,human,False,3
+1,3,héritage culturel,a_verifier,heritage culturel,1,human,False,3
+1,3,héritabilité,extractif,heritabilite,1,human,False,3
+1,3,Hong Kong,extractif,hong kong,1,human,False,3
+1,3,hacker,extractif,hacker,1,human,False,3
+1,3,guerre d’Irak,a_verifier,guerre d'irak,1,human,False,3
+1,3,groupe social,extractif,groupe social,1,human,False,3
+1,3,Grande Guerre,extractif,grande guerre,1,human,False,3
+1,3,glocalisation,extractif,glocalisation,1,human,False,3
+1,3,Ghana,extractif,ghana,1,human,False,3
+1,3,Germain Katanga,extractif,germain katanga,1,human,False,3
+1,3,gang,extractif,gang,1,human,False,3
+1,3,frontières sanitaires,a_verifier,frontiere sanitaire,1,human,False,3
+1,3,formes symboliques,a_verifier,forme symbolique,1,human,False,3
+1,3,foie,extractif,foie,1,human,False,3
+1,3,fleurs,extractif,fleur,1,human,False,3
+1,3,fiscalité,extractif,fiscalite,1,human,False,3
+1,3,familles recomposées,extractif,famille recomposee,1,human,False,3
+1,3,écoféminisme,extractif,ecofeminisme,1,human,False,3
+1,3,extrême droite,reformulatif,extreme droite,1,human,False,3
+1,3,expérience esthétique,extractif,experience esthetique,1,human,False,3
+1,3,exposition,extractif,exposition,1,human,False,3
+1,3,exploits,extractif,exploit,1,human,False,3
+1,3,examens,extractif,examen,1,human,False,3
+1,3,ethnologie appliquée,a_verifier,ethnologie appliquee,1,human,False,3
+1,3,ethnofiction,a_verifier,ethnofiction,1,human,False,3
+1,3,enquête,extractif,enquete,1,human,False,3
+1,3,enfer,extractif,enfer,1,human,False,3
+1,3,enchantement,extractif,enchantement,1,human,False,3
+1,3,déviance,extractif,deviance,1,human,False,3
+1,3,développement conceptuel,extractif,developpement conceptuel,1,human,False,3
+1,3,désincarnation,extractif,desincarnation,1,human,False,3
+1,3,déambulations,a_verifier,deambulation,1,human,False,3
+1,3,droite religieuse,extractif,droite religieuse,1,human,False,3
+1,3,Dombes,extractif,dombe,1,human,False,3
+1,3,culture numérique,a_verifier,culture numerique,1,human,False,3
+1,3,culture Mochica,extractif,culture mochica,1,human,False,3
+1,3,culture du riz,extractif,culture riz,1,human,False,3
+1,3,créations,extractif,creation,1,human,False,3
+1,3,crise locale,reformulatif,crise locale,1,human,False,3
+1,3,cours de récréation,extractif,cour recreation,1,human,False,3
+1,3,Cour pénale internationale,extractif,cour penale internationale,1,human,False,3
+1,3,convenances,a_verifier,convenance,1,human,False,3
+1,3,controverse,extractif,controverse,1,human,False,3
+1,3,conte traditionnel,a_verifier,conte traditionnel,1,human,False,3
+1,3,construction,a_verifier,construction,1,human,False,3
+1,3,conflits armés,extractif,conflit arme,1,human,False,3
+1,3,collections,extractif,collection,1,human,False,3
+1,3,cognition animale,extractif,cognition animale,1,human,False,3
+1,3,clichés,extractif,cliche,1,human,False,3
+1,3,Christophe Colomb,extractif,christophe colomb,1,human,False,3
+1,3,Chine,extractif,chine,1,human,False,3
+1,3,chef,extractif,chef,1,human,False,3
+1,3,chant magique,a_verifier,chant magique,1,human,False,3
+1,3,catégorie,extractif,categorie,1,human,False,3
+1,3,catalogage,extractif,catalogage,1,human,False,3
+1,3,Cartouche,extractif,cartouche,1,human,False,3
+1,3,carmélite,reformulatif,carmelite,1,human,False,3
+1,3,canonisation image,a_verifier,canonisation image,1,human,False,3
+1,3,cannibalisme,extractif,cannibalisme,1,human,False,3
+1,3,bricolage,extractif,bricolage,1,human,False,3
+1,3,biologie intuitive,a_verifier,biologie intuitive,1,human,False,3
+1,3,bijoux,extractif,bijoux,1,human,False,3
+1,3,Bibliotheca Alexandrina,extractif,bibliotheca alexandrina,1,human,False,3
+1,3,Berlin,extractif,berlin,1,human,False,3
+1,3,Basque,extractif,basque,1,human,False,3
+1,3,barrières d’espèces,extractif,barriere d'espece,1,human,False,3
+1,3,bandit,extractif,bandit,1,human,False,3
+1,3,aveugle,extractif,aveugle,1,human,False,3
+1,3,autorité,extractif,autorite,1,human,False,3
+1,3,attention conjointe,a_verifier,attention conjointe,1,human,False,3
+1,3,Astana,extractif,astana,1,human,False,3
+1,3,association,extractif,association,1,human,False,3
+1,3,assimilation,extractif,assimilation,1,human,False,3
+1,3,arts graphiques,reformulatif,art graphique,1,human,False,3
+1,3,art lyrique,reformulatif,art lyrique,1,human,False,3
+1,3,art aborigène australien,reformulatif,art aborigene australien,1,human,False,3
+1,3,Apocalypse de Jean,a_verifier,apocalypse jean,1,human,False,3
+1,3,antihéros,a_verifier,antihero,1,human,False,3
+1,3,anticipation,a_verifier,anticipation,1,human,False,3
+1,3,anthropologie morale,a_verifier,anthropologie morale,1,human,False,3
+1,3,anthropologie juridique,a_verifier,anthropologie juridique,1,human,False,3
+1,3,anthropologie de l’enfance,extractif,anthropologie l'enfance,1,human,False,3
+1,3,anthropologie de la mort,a_verifier,anthropologie mort,1,human,False,3
+1,3,amitié rituelle,extractif,amitie rituelle,1,human,False,3
+1,3,amitié et affinité,a_verifier,amitie affinite,1,human,False,3
+1,3,Allemagne,a_verifier,allemagne,1,human,False,3
+1,3,algamatophilie,a_verifier,algamatophilie,1,human,False,3
+1,3,acquisition du langage,extractif,acquisition langage,1,human,False,3
+1,3,acquisition de savoirs culturels,a_verifier,acquisition savoir culturel,1,human,False,3
+1,3,abattage forcé,a_verifier,abattage force,1,human,False,3
+1,2,vêtement,extractif,vetement,1,human,False,2
+1,2,usages du passe,a_verifier,usage passe,1,human,False,2
+1,2,univers numérique,a_verifier,univer numerique,1,human,False,2
+1,2,systèmes moraux,extractif,systeme moral,1,human,False,2
+1,2,symbole sexuel,extractif,symbole sexuel,1,human,False,2
+1,2,sourds,extractif,sourd,1,human,False,2
+1,2,sociétés savantes,extractif,societe savante,1,human,False,2
+1,2,représentations en perspective,extractif,representation en perspective,1,human,False,2
+1,2,préhistoire,extractif,prehistoire,1,human,False,2
+1,2,processus d’imitation,extractif,processus d'imitation,1,human,False,2
+1,2,pouvoir évocateur,extractif,pouvoir evocateur,1,human,False,2
+1,2,politesse,extractif,politesse,1,human,False,2
+1,2,paléontologie,extractif,paleontologie,1,human,False,2
+1,2,notations chiffrées,a_verifier,notation chiffre,1,human,False,2
+1,2,nombres,a_verifier,nombr,1,human,False,2
+1,2,médiation,extractif,mediation,1,human,False,2
+1,2,morale sexuelle,extractif,morale sexuelle,1,human,False,2
+1,2,mode,extractif,mode,1,human,False,2
+1,2,lésion cérébrale traumatique,reformulatif,lesion cerebrale traumatique,1,human,False,2
+1,2,langues gestuelles,extractif,langue gestuelle,1,human,False,2
+1,2,jugements moraux,extractif,jugement moral,1,human,False,2
+1,2,jeu,extractif,jeu,1,human,False,2
+1,2,jardins,extractif,jardin,1,human,False,2
+1,2,histoire locale,extractif,histoire locale,1,human,False,2
+1,2,guerres de Religion,extractif,guerre religion,1,human,False,2
+1,2,goût,extractif,gout,1,human,False,2
+1,2,féminité,extractif,feminite,1,human,False,2
+1,2,football,extractif,football,1,human,False,2
+1,2,financements,extractif,financement,1,human,False,2
+1,2,faux,extractif,faux,1,human,False,2
+1,2,ethnographie expérimentale,a_verifier,ethnographie experimentale,1,human,False,2
+1,2,développement humain,extractif,developpement humain,1,human,False,2
+1,2,développement cognitif,extractif,developpement cognitif,1,human,False,2
+1,2,divorce,extractif,divorce,1,human,False,2
+1,2,danse classique,extractif,danse classique,1,human,False,2
+1,2,crimes contre l’humanité,extractif,crime contre l'humanite,1,human,False,2
+1,2,costume,extractif,costume,1,human,False,2
+1,2,contemporain,reformulatif,contemporain,1,human,False,2
+1,2,conquête de l’air,extractif,conquete l'air,1,human,False,2
+1,2,concepts religieux,extractif,concept religieux,1,human,False,2
+1,2,compétence cognitive,extractif,competence cognitive,1,human,False,2
+1,2,bateson,extractif,bateson,1,human,False,2
+1,2,aérostation,extractif,aerostation,1,human,False,2
+1,2,ascensions,extractif,ascension,1,human,False,2
+1,2,arlésienne,extractif,arlesienne,1,human,False,2
+1,2,arithmétique,a_verifier,arithmetique,1,human,False,2
+1,2,architecture rurale,reformulatif,architecture rurale,1,human,False,2
+1,2,anthropologie de l’esprit,a_verifier,anthropologie l'esprit,1,human,False,2
+1,2,amateur,a_verifier,amateur,1,human,False,2
+1,1,pratiques,extractif,pratique,1,human,False,1
+1,1,forêt,extractif,foret,1,human,False,1
+1,1,distance sociale,extractif,distance sociale,1,human,False,1

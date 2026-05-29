@@ -41,6 +41,9 @@ openedition-mongo-import = "openedition_scraper.mongo_import:main"
 openedition-streamlit = "openedition_scraper.streamlit_app:main"
 openedition-nlp-run = "openedition_scraper.nlp.main:main"
 openedition-llm-run = "openedition_scraper.llm.main:main"
+openedition-bahia-diagnostic = "openedition_scraper.bahia.main:main"
+openedition-bahia-cooccurrence = "openedition_scraper.bahia.cooccurrence:main"
+openedition-bahia-kmeans-graph = "openedition_scraper.bahia.kmeans_distance_graph:main"
 
 [tool.setuptools.packages.find]
 include = ["openedition_scraper*"]

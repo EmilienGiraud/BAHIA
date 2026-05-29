@@ -1,0 +1,7 @@
+cluster,rows,generic_rate,lexical_score,structural_score_title,structural_score_subtitle,structural_score_abstract,structural_score_introduction,structural_score_conclusion,structural_score_fulltext,tfidf_similarity_score,text_distance,log_global_frequency,is_generic_candidate,a_verifier,extractif,reformulatif,strategique,interpretation
+0,50,1.0,0.932,0.092,0.112,0.319,0.153,0.139,0.419,0.206,0.363,2.222,1.0,0.06,0.92,0.02,0.0,humain générique ou très fréquent
+1,903,0.0,0.882,0.014,0.015,0.157,0.049,0.05,0.397,0.139,0.554,1.082,0.0,0.165,0.707,0.122,0.007,humain surtout présent dans le texte intégral
+2,304,0.0,0.991,0.003,0.833,0.633,0.219,0.285,0.432,0.397,0.131,1.136,0.0,0.0,0.977,0.023,0.0,humain fortement ancré dans le résumé
+3,308,0.0,0.078,0.007,0.006,0.036,0.009,0.015,0.029,0.101,0.872,0.982,0.0,0.922,0.0,0.062,0.016,humain éloigné du texte à relire
+4,215,0.0,0.985,0.893,0.025,0.689,0.253,0.401,0.436,0.438,0.058,1.241,0.0,0.0,0.963,0.037,0.0,humain fortement ancré dans le titre
+5,605,0.0,0.997,0.008,0.011,0.721,0.169,0.365,0.432,0.181,0.166,1.166,0.0,0.0,0.992,0.008,0.0,humain fortement ancré dans le résumé

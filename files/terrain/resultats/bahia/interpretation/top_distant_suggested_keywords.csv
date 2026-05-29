@@ -1,0 +1,51 @@
+article_id,title,year,source_category,keyword,keyword_type,text_distance,tfidf_similarity_score,embedding_similarity_score,lexical_score,structural_score_title,structural_score_abstract,structural_score_fulltext
+2893,La sapience et la sagacité,1986,specialized,CPSA,a_verifier,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+3636,Allez l'O.M. ! Forza Juve !,1987,specialized,OM,a_verifier,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+5182,Le rêve entre au-delà et ici-bas,1996,general,Mythologie,strategique,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+5182,Le rêve entre au-delà et ici-bas,1996,specialized,Liminalité,a_verifier,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+5182,Le rêve entre au-delà et ici-bas,1996,specialized,Symbolisme,strategique,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+5182,Le rêve entre au-delà et ici-bas,1996,specialized,Conscience,a_verifier,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+22990,Varieties of experience in navigating disaster:,2022,general,Société,theorique,0.9964,0.0036,0.0,0.0,0.0,0.0,0.0
+16425,"Paths of healing, voices of sorcerers",2017,general,Rituel,strategique,0.9955,0.0045,0.0,0.0,0.0,0.0,0.0
+17289,Between writing and art,2018,specialized,géométrie,a_verifier,0.9954,0.0046,0.0,0.0,0.0,0.0,0.0
+3096,Les émotions. Une sélection bibliographique américaine,1994,specialized,Papouasie-Nouvelle-Guinée,a_verifier,0.9953,0.0047,0.0,0.0,0.0,0.0,0.0
+13545,Parler au nom de nos Soi(s),2009,specialized,DSM-III,a_verifier,0.9953,0.0047,0.0,0.0,0.0,0.0,0.0
+2909,Les Chinois de Paris : minorité culturelle ou constellation ethnique ?,1986,general,Urbanisme,a_verifier,0.9942,0.0058,0.0,0.0,0.0,0.0,0.0
+2911,Religion et urbanisme : A propos de la communauté grecque de Pont-de-Chéruy,1986,specialized,Diaspora,a_verifier,0.9942,0.0058,0.0,0.0,0.0,0.0,0.0
+21790,Darwinners du futur,2021,general,Société,theorique,0.9942,0.0058,0.0,0.0,0.0,0.0,0.0
+3052,Catastrophes naturelles et réponses culturelles,1992,general,Géographie,a_verifier,0.9941,0.0059,0.0,0.0,0.0,0.0,0.0
+18955,"Fascism, uncensored",2019,general,Droit,strategique,0.9941,0.0059,0.0,0.0,0.0,0.0,0.0
+16638,La nuit de frayeur d’un homme courageux,2018,general,Mythologie,strategique,0.9934,0.0066,0.0,0.0,0.0,0.0,0.0
+18146,Undermining life,2019,general,Société,theorique,0.9934,0.0066,0.0,0.0,0.0,0.0,0.0
+2863,Mémoire : l'avenir du présent,1985,specialized,Urbanisme,a_verifier,0.993,0.007,0.0,0.0,0.0,0.0,0.0
+16426,“Those unheard are sweeter”,2017,specialized,XIXe siècle,strategique,0.993,0.007,0.0,0.0,0.0,0.0,0.0
+3125,Sous la protection de Neptune,1995,general,Cérémonie,strategique,0.9928,0.0072,0.0,0.0,0.0,0.0,0.0
+3096,Les émotions. Une sélection bibliographique américaine,1994,specialized,Javanais,a_verifier,0.9926,0.0074,0.0,0.0,0.0,0.0,0.0
+3072,De l'ingratitude des jeunes,1993,specialized,FNRS,a_verifier,0.9924,0.0076,0.0,0.0,0.0,0.0,0.0
+10943,"La Vierge, les chrétiens, les musulmans et la nation",2008,specialized,Islam,a_verifier,0.9924,0.0076,0.0,0.0,0.0,0.0,0.0
+2853,"Le cricket, le nationalisme et le cambrioleur",1995,general,Société,theorique,0.9921,0.0079,0.0,0.0,0.0,0.0,0.0
+18803,Classez ce film que les enfants ne sauraient voir,2019,general,Médias,strategique,0.9921,0.0079,0.0,0.0,0.0,0.0,0.0
+6261,La confusion des sensations : expliquer le hard core*,2007,general,Médias,strategique,0.992,0.008,0.0,0.0,0.0,0.0,0.0
+16728,The vitality of labour and its ghosts,2018,general,Travail,strategique,0.9917,0.0083,0.0,0.0,0.0,0.0,0.0
+21945,La feuille qui calcule le réel,2021,general,Société,theorique,0.9917,0.0083,0.0,0.0,0.0,0.0,0.0
+16648,Revenants affamés,2018,general,Asie,a_verifier,0.9916,0.0084,0.0,0.0,0.0,0.0,0.0
+20293,Representing China on the ground,2020,general,Travail,strategique,0.9916,0.0084,0.0,0.0,0.0,0.0,0.0
+3149,Les couturières de la nuit,1996,general,Artisanat,strategique,0.9915,0.0085,0.0,0.0,0.0,0.0,0.0
+14094,Des Savoyards à Paris : les cols rouges de l’Hôtel Drouot,2010,general,Urbanisme,a_verifier,0.9915,0.0085,0.0,0.0,0.0,0.0,0.0
+14381,Construire l’avenir,2011,general,Urbanisme,a_verifier,0.9915,0.0085,0.0,0.0,0.0,0.0,0.0
+2905,A quelle mode vais-je planter mes choux ?,1986,specialized,Tipi,a_verifier,0.9913,0.0087,0.0,0.0,0.0,0.0,0.0
+16630,The wicked and the damned,2018,specialized,Démonologie,a_verifier,0.991,0.009,0.0,0.0,0.0,0.0,0.0
+2856,"L'Indien, le détective et l'ethnologue",1995,general,Philosophie,theorique,0.9907,0.0093,0.0,0.0,0.0,0.0,0.0
+16425,"Paths of healing, voices of sorcerers",2017,general,Société,theorique,0.9906,0.0094,0.0,0.0,0.0,0.0,0.0
+16661,Concrete’s memory,2018,specialized,Fantômes,a_verifier,0.9903,0.0097,0.0,0.0,0.0,0.0,0.0
+3304,La science du mauvais œil (malocchio) *,1998,general,Société,theorique,0.9902,0.0098,0.0,0.0,0.0,0.0,0.0
+14916,Quand le livre devient relique,2012,specialized,Himalaya,a_verifier,0.9901,0.0099,0.0,0.0,0.0,0.0,0.0
+16614,The invisible neighbours,2018,specialized,Guerre,strategique,0.9901,0.0099,0.0,0.0,0.0,0.0,0.0
+18955,"Fascism, uncensored",2019,general,Société,theorique,0.9901,0.0099,0.0,0.0,0.0,0.0,0.0
+17103,The art of not being legible,2018,general,Société,theorique,0.9899,0.0101,0.0,0.0,0.0,0.0,0.0
+17103,The art of not being legible,2018,general,Pouvoir,strategique,0.9896,0.0104,0.0,0.0,0.0,0.0,0.0
+1027,Les clichés de la Grande Guerre,2000,general,Société,theorique,0.9895,0.0105,0.0,0.0,0.0,0.0,0.0
+17506,The writing of numbers,2018,specialized,Sémiotique,a_verifier,0.9895,0.0105,0.0,0.0,0.0,0.0,0.0
+16327,Cœurs brûlants,2017,general,Culte,strategique,0.9894,0.0106,0.0,0.0,0.0,0.0,0.0
+2995,La volaille de Bresse : un « objet parfait * »,1991,specialized,Marketing,a_verifier,0.9892,0.0108,0.0,0.0,0.0,0.0,0.0
+18881,The voice of propaganda,2019,general,Politique,theorique,0.9891,0.0109,0.0,0.0,0.0,0.0,0.0

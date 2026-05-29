@@ -1,0 +1,1605 @@
+Id,Label,article_count,degree,keyword_types,normalized_keyword,row_count,source_categories,weighted_degree
+kw_9d44a4e1f0c9603d,rituel,16,62,extractif; strategique,rituel,16,human,68
+kw_c4762a49f726c645,mémoire,15,56,extractif,memoire,15,human,65
+kw_d3177e8151832607,musique,14,56,extractif; strategique,musique,14,human,58
+kw_a1faba8ba889571d,émotion,13,54,extractif; strategique,emotion,13,human,56
+kw_74d8f88996a5b7f7,patrimoine,12,50,extractif,patrimoine,12,human,56
+kw_ee0bfd2552fbd840,corps,13,52,extractif; strategique,corp,13,human,54
+kw_99a9465f1a791887,mort,11,47,extractif,mort,11,human,47
+kw_6cf68316b17fdb32,représentation,11,46,extractif,representation,11,human,46
+kw_c8ceaa59d3031a31,violence,10,42,extractif,violence,10,human,42
+kw_fd019097f1781d7b,photographie,10,41,extractif; strategique,photographie,10,human,41
+kw_3e8f8c54b2ef38a2,Inde,10,41,extractif; strategique,inde,10,human,41
+kw_fabd906573206acf,identité,10,40,extractif,identite,10,human,41
+kw_3785ba87d2d4df12,danse,8,37,extractif,danse,8,human,38
+kw_0493b5a203735a80,nostalgie,9,33,a_verifier; extractif,nostalgie,9,human,37
+kw_6478d3b7c8791981,famille,8,32,extractif,famille,8,human,36
+kw_7f18f8f88e98247a,politique,9,31,extractif,politique,9,human,35
+kw_34899a33e3d7e33e,transmission,9,31,extractif,transmission,9,human,33
+kw_23e591e8c36dda98,France,7,26,extractif,france,7,human,30
+kw_3199ea056253916c,animal,7,29,extractif,animal,7,human,30
+kw_a430d5453138933b,nationalisme,7,29,a_verifier; extractif,nationalisme,7,human,29
+kw_d78f5b14542128c1,diplomatie,7,28,a_verifier; extractif,diplomatie,7,human,29
+kw_439664e9581fc1f6,temporalité,8,26,a_verifier; extractif; reformulatif,temporalite,8,human,28
+kw_8c577c0b70a6c65b,travail,7,27,extractif,travail,7,human,28
+kw_824feaf5343738a5,poésie,7,25,extractif,poesie,7,human,28
+kw_6daf4da6a1b8bdbd,tourisme,6,27,extractif,tourisme,6,human,28
+kw_a496c14f907be442,parenté,6,27,extractif,parente,6,human,28
+kw_19a5c065230f2001,genre,6,28,a_verifier; extractif,genre,6,human,28
+kw_0f315d32ad05a714,islam,5,27,a_verifier; extractif,islam,5,human,28
+kw_d969831eb8a99cff,temps,7,23,extractif,temp,7,human,27
+kw_8f2e7cd784967d6a,culture,5,25,extractif,culture,5,human,27
+kw_4ab1ec479732fc54,événement,7,26,extractif,evenement,7,human,26
+kw_a6c3985ce05ad394,histoire,7,24,extractif,histoire,7,human,26
+kw_4beca6486c7caea0,catastrophe,7,26,a_verifier; extractif,catastrophe,7,human,26
+kw_9e01aab107113168,écriture,6,25,a_verifier; extractif,ecriture,6,human,26
+kw_ca456ebf8e01e11c,silence,6,23,extractif,silence,6,human,26
+kw_9aa394152ca6d91b,mensonge,6,25,extractif,mensonge,6,human,25
+kw_0e76292794888d4f,image,6,24,extractif,image,6,human,25
+kw_89638b4c63fd3c0a,chant,6,24,a_verifier; extractif,chant,6,human,25
+kw_3c9cf9f4ae19c1d8,censure,6,24,a_verifier; extractif,censure,6,human,25
+kw_45d255099a390ca1,attente,6,22,extractif,attente,6,human,25
+kw_a0884f17576524d4,femmes,6,22,a_verifier; extractif,femme,6,human,24
+kw_eb8db660a072b34a,Amazonie,6,23,a_verifier; extractif,amazonie,6,human,24
+kw_3d19df7b83c9890f,initiation,6,22,a_verifier; extractif; reformulatif,initiation,6,human,23
+kw_a21019ab28480bf4,évolution,5,23,a_verifier; extractif,evolution,5,human,23
+kw_8f6de928473ee478,folklore,5,23,extractif,folklore,5,human,23
+kw_1e77974414a5e7ac,deuil,5,22,extractif,deuil,5,human,23
+kw_ae31f93bc10bce58,enfant,7,20,extractif,enfant,7,human,22
+kw_5e88daaaf2539f97,écologie,5,21,a_verifier; extractif,ecologie,5,human,22
+kw_6ddefdf17c3b9b61,sexualité,5,22,a_verifier; extractif,sexualite,5,human,22
+kw_4ad243058e3f385e,psychiatrie,5,22,extractif,psychiatrie,5,human,22
+kw_734a9d041eae3826,morale,5,21,extractif,morale,5,human,21
+kw_050d859cf653c3bf,justice,5,20,extractif,justice,5,human,21
+kw_498acbffad33ffc4,apprentissage,6,18,extractif; reformulatif,apprentissage,6,human,20
+kw_914fb82ef86c6b18,possession,5,19,a_verifier; extractif,possession,5,human,20
+kw_c5590b164e570f69,migration,5,18,a_verifier; extractif,migration,5,human,20
+kw_a31f36524a0b0d56,langage,5,18,extractif,langage,5,human,20
+kw_df24a541d15ae7ee,Diable,5,20,extractif,diable,5,human,20
+kw_89bfa8d6c0b67616,anthropologie,5,20,a_verifier; extractif,anthropologie,5,human,20
+kw_4da9e233a5a73374,objets,4,20,extractif,objet,4,human,20
+kw_fc5c457b1c4bf8ff,ville,5,19,extractif,ville,5,human,19
+kw_bcf5c4a500962e4f,toucher,5,19,extractif,toucher,5,human,19
+kw_709d9795c258d87d,Madagascar,5,19,a_verifier; extractif,madagascar,5,human,19
+kw_6a203b64f90e4cb3,croyance,5,19,a_verifier; extractif,croyance,5,human,19
+kw_918b7a5edb2e357e,dette,3,19,extractif,dette,3,human,19
+kw_3a63365112397a8c,esthétique,5,18,a_verifier; extractif,esthetique,5,human,18
+kw_e2d60412038d6476,cognition,5,17,a_verifier; extractif,cognition,5,human,18
+kw_04b20ceae39899ea,victime,4,18,extractif,victime,4,human,18
+kw_56d99310d2462709,tradition,4,17,extractif,tradition,4,human,18
+kw_4e43f5159385cf0f,matérialité,4,18,extractif,materialite,4,human,18
+kw_1fd1085f580bd0a9,esprit,4,18,extractif,esprit,4,human,18
+kw_a3f3a0e7cff1fd98,espace,4,18,extractif,espace,4,human,18
+kw_33fc2d930ae98120,couple,4,17,extractif,couple,4,human,18
+kw_b71e3f7fda09bc43,Apocalypse,4,18,extractif; reformulatif,apocalypse,4,human,18
+kw_67fd23791acc7b6e,Andes,4,18,extractif,ande,4,human,18
+kw_e7d51b9f3ff3fd81,réciprocité,3,17,a_verifier; extractif,reciprocite,3,human,18
+kw_9ae9e80c1aed5dd6,États-Unis,5,17,a_verifier; extractif,etats-unis,5,human,17
+kw_87fc346e22999727,hiérarchie,4,17,extractif,hierarchie,4,human,17
+kw_935f1cef4a3646ad,histoire de l’anthropologie,4,17,a_verifier; reformulatif,histoire l'anthropologie,4,human,17
+kw_1d92a8aec49a2570,funérailles,4,17,a_verifier; extractif,funeraille,4,human,17
+kw_f0f4a5e74afc446d,entreprise,4,16,a_verifier; extractif; reformulatif,entreprise,4,human,17
+kw_85a389288cb54010,rite,3,17,extractif,rite,3,human,17
+kw_f21ad3dff8cb7e81,appropriation,3,17,extractif,appropriation,3,human,17
+kw_e5e9fa1ba31ecd1a,secret,4,16,extractif,secret,4,human,16
+kw_3db01bf62ab6f987,pouvoir,4,16,extractif,pouvoir,4,human,16
+kw_e25e22fd973cee7e,folie,4,16,extractif,folie,4,human,16
+kw_5d999367c4b219b2,argent,4,15,extractif,argent,4,human,16
+kw_f7c13f20cac709c9,séparation,3,15,extractif,separation,3,human,16
+kw_d609b974b1b94083,manuscrits,3,15,extractif,manuscrit,3,human,16
+kw_1d1249e3907781be,hindouisme,3,16,a_verifier,hindouisme,3,human,16
+kw_ca00e43f742d768c,coopération,3,16,extractif,cooperation,3,human,16
+kw_ab5b2e2f7a884ea3,Afrique,3,16,a_verifier; extractif,afrique,3,human,16
+kw_3d9fddf72eb405c0,théorie de l’esprit,4,14,a_verifier; extractif,theorie l'esprit,4,human,15
+kw_a87eb6732cf761f9,sorcellerie,4,15,extractif,sorcellerie,4,human,15
+kw_cc3c474afeb758d8,ethnographie,4,14,a_verifier; extractif,ethnographie,4,human,15
+kw_5c1b9018b1a33ad9,affects,4,15,a_verifier; extractif,affect,4,human,15
+kw_ee848a3b5b3fb004,police,3,15,extractif,police,3,human,15
+kw_c620b45c2f1ccca3,peur,3,14,extractif,peur,3,human,15
+kw_d3101676be409f27,personne,3,15,extractif,personne,3,human,15
+kw_3840ee7e871224f0,patrimoine ethnologique,3,15,extractif,patrimoine ethnologique,3,human,15
+kw_d3a43c609ae91e4e,métier,3,14,extractif,metier,3,human,15
+kw_e10fc4ad71ddec5b,monument,3,12,extractif,monument,3,human,15
+kw_af69f8274a518401,martyr,3,15,extractif,martyr,3,human,15
+kw_892c73be2d74aa0c,économie,4,14,extractif,economie,4,human,14
+kw_b52da60f3f3916e1,culture enfantine,4,14,a_verifier; extractif,culture enfantine,4,human,14
+kw_ccc3a07b09bba04d,sang,3,14,extractif,sang,3,human,14
+kw_a5f9dd035532b4cf,Roumanie,3,14,extractif,roumanie,3,human,14
+kw_8bee32b31f55f1fe,paysage,3,14,a_verifier; extractif,paysage,3,human,14
+kw_1f1e67e5fdb25d2e,don,3,14,a_verifier; extractif,don,3,human,14
+kw_c9904cff579a83a6,livres,2,14,extractif,livre,2,human,14
+kw_d9a68965b99deff9,histoire des sciences,2,14,a_verifier; reformulatif,histoire science,2,human,14
+kw_80d482e7e4b79cbd,beauté,4,13,extractif,beaute,4,human,13
+kw_f380cbcd9a79a4ea,architecture,4,12,a_verifier; extractif,architecture,4,human,13
+kw_c7c7fb80aa1c680f,éthique,3,13,extractif,ethique,3,human,13
+kw_24e7451df05ed5cd,éducation,3,13,a_verifier; extractif,education,3,human,13
+kw_ee6bfd9edd66701f,technologie,3,13,a_verifier; extractif,technologie,3,human,13
+kw_19d9dbc9b919985b,techniques du corps,3,13,extractif,technique corp,3,human,13
+kw_b41c6aff6d5da9bb,technique,3,13,extractif,technique,3,human,13
+kw_1038345ecc525ca3,queue,3,12,a_verifier; extractif,queue,3,human,13
+kw_6ae2df692f642fba,profession,3,12,a_verifier; extractif; reformulatif,profession,3,human,13
+kw_d9c92bf01d269a99,philosophie,3,13,a_verifier; extractif,philosophie,3,human,13
+kw_3a0810b87acb7405,Moyen Âge,3,13,extractif,moyen age,3,human,13
+kw_4d50fcf7a25d0c8f,Japon,3,13,extractif,japon,3,human,13
+kw_e7665acc6ffc88fe,colonialisme,3,13,a_verifier; extractif,colonialisme,3,human,13
+kw_0352b95f61ad0c8e,christianisme,3,13,extractif,christianisme,3,human,13
+kw_d6f2615e0d61100f,capitalisme,3,13,a_verifier; extractif,capitalisme,3,human,13
+kw_eaf0d943e4bdffa6,bouddhisme,3,13,a_verifier; extractif,bouddhisme,3,human,13
+kw_46d3c0e64e2ef0dd,amour,3,13,extractif,amour,3,human,13
+kw_96722af4eb0637eb,agentivité,3,13,a_verifier; extractif,agentivite,3,human,13
+kw_a4512761a56f0f91,échanges,2,12,a_verifier; extractif,echange,2,human,13
+kw_534e992dd7be5dc7,Europe,2,13,extractif,europe,2,human,13
+kw_2dd2da860eab9d76,Vierge,3,12,extractif,vierge,3,human,12
+kw_c2368a3344c2da8a,religion,3,12,extractif,religion,3,human,12
+kw_32c852f895c38fc7,Mexique,3,12,extractif,mexique,3,human,12
+kw_1185b728e990c591,mal,3,11,extractif,mal,3,human,12
+kw_537f9966f27527e5,Liban,3,12,a_verifier; extractif,liban,3,human,12
+kw_0629622143f256e6,iconographie,3,12,a_verifier; extractif,iconographie,3,human,12
+kw_4f78a9dc15af5d9c,guerre,3,11,extractif,guerre,3,human,12
+kw_776c6153e0702840,formation,3,12,extractif,formation,3,human,12
+kw_f96da029a6daa432,expérience,3,12,extractif,experience,3,human,12
+kw_b389d89ce852030f,expertise,3,12,a_verifier; extractif,expertise,3,human,12
+kw_0d303fe6a3fb9b26,espace domestique,3,12,a_verifier; extractif; reformulatif,espace domestique,3,human,12
+kw_1cce993788197fb1,crise,3,10,extractif,crise,3,human,12
+kw_38893932cf0db8e5,criminalité,3,12,a_verifier; extractif,criminalite,3,human,12
+kw_ef4d54d14e10f1ea,cinéma,3,11,a_verifier; extractif,cinema,3,human,12
+kw_8d5e6c2528aa99d2,autonomie,3,12,extractif,autonomie,3,human,12
+kw_f86bcec2824d7781,alimentation,3,12,a_verifier; extractif,alimentation,3,human,12
+kw_2da0f2d792c04112,animisme,2,12,a_verifier; extractif,animisme,2,human,12
+kw_9414294812c1f996,spiritisme,3,11,a_verifier; extractif,spiritisme,3,human,11
+kw_1d627ece041275d6,socialisation,3,11,extractif,socialisation,3,human,11
+kw_d28b882c7ed2084e,parole,3,10,extractif,parole,3,human,11
+kw_686dcfa142c746a5,inceste,3,11,a_verifier; extractif,inceste,3,human,11
+kw_0edfb6b0e0afc8a7,idéologie,3,11,a_verifier; extractif,ideologie,3,human,11
+kw_78de1e1e8b817ca1,don de sang,3,11,extractif; reformulatif,don sang,3,human,11
+kw_d3594a94a3bfc469,complicités,3,10,extractif,complicite,3,human,11
+kw_aa0a88589a73c4f7,cadavre,3,10,extractif,cadavre,3,human,11
+kw_4f468a6824d620bf,art,3,11,extractif,art,3,human,11
+kw_7e87ef124a4e96cc,vengeance,2,11,extractif,vengeance,2,human,11
+kw_fc491f4c843cd503,Tsiganes,2,11,extractif,tsigane,2,human,11
+kw_d2ce90c292d65c12,sensation,2,10,extractif; reformulatif,sensation,2,human,11
+kw_45bd5712d162508b,plainte,2,11,a_verifier; extractif,plainte,2,human,11
+kw_f0ab1c851a9f5432,modernité,2,11,extractif; reformulatif,modernite,2,human,11
+kw_3acb0cb0ab6b49cf,mariage,2,10,extractif,mariage,2,human,11
+kw_52419b3b9a7376ea,marchandise,2,11,extractif,marchandise,2,human,11
+kw_f0d7b8589889e3f5,littérature,2,11,extractif,litterature,2,human,11
+kw_91c36232e5346179,jouissance,2,10,extractif; reformulatif,jouissance,2,human,11
+kw_4e49ad4bd9de5626,cérémonie,2,11,extractif,ceremonie,2,human,11
+kw_49843eedd9fa1796,catastrophe naturelle,2,11,extractif,catastrophe naturelle,2,human,11
+kw_25961ddb6476d969,Italie,3,10,a_verifier; extractif,italie,3,human,10
+kw_a465f978d14c37b6,Venezuela,2,10,extractif,venezuela,2,human,10
+kw_e59e3db3939e726c,souvenir,2,10,extractif,souvenir,2,human,10
+kw_fcdde6a6ee19aec7,solidarité,2,10,extractif,solidarite,2,human,10
+kw_6dc7db4a362f6228,situation sociale,2,10,extractif; reformulatif,situation sociale,2,human,10
+kw_b3106c7b1a3bcbc6,sacrifice,2,10,extractif,sacrifice,2,human,10
+kw_ba6e400281383804,psychopathologie,2,10,extractif,psychopathologie,2,human,10
+kw_fa68ad6fb0a8ef3d,propagande,2,10,extractif; reformulatif,propagande,2,human,10
+kw_5096562b0aa83a89,patrimonialisation,2,10,a_verifier; extractif,patrimonialisation,2,human,10
+kw_3b884b50f8d3345d,patrimoine immatériel,2,10,extractif,patrimoine immateriel,2,human,10
+kw_12bfb1263fa7bb29,ostentation,2,10,a_verifier,ostentation,2,human,10
+kw_78ba62d06393cb91,millénarisme,2,10,a_verifier; extractif,millenarisme,2,human,10
+kw_a0aedc393223bd19,militantisme,2,10,extractif,militantisme,2,human,10
+kw_c8a0463808e99937,industrie,2,10,a_verifier; extractif,industrie,2,human,10
+kw_3a3c03d404c3ba64,indice,2,10,a_verifier; extractif,indice,2,human,10
+kw_6af5f1ffd79f2c50,humanisme,2,10,a_verifier,humanisme,2,human,10
+kw_b5aab0f538ba7bbc,fonctionnalisme,2,10,extractif,fonctionnalisme,2,human,10
+kw_2d05d18d9a672c9d,droit,2,10,extractif,droit,2,human,10
+kw_6d384233b6f90f1a,cybersexe,2,10,extractif,cybersexe,2,human,10
+kw_d8ade3f7b1244347,comité de direction,2,9,extractif,comite direction,2,human,10
+kw_99e9f82d4e451083,altérité,2,10,extractif,alterite,2,human,10
+kw_044358ad952610ad,époque victorienne,1,10,reformulatif,epoque victorienne,1,human,10
+kw_ad42d0370359f5d5,xixe siècle,1,10,a_verifier,19 siecle,1,human,10
+kw_096990fd2e736ea4,origines du cinéma,1,10,reformulatif,origine cinema,1,human,10
+kw_eae8f53c308b956e,Millais,1,10,extractif,millais,1,human,10
+kw_e546786d1e35e42d,Lever,1,10,extractif,lever,1,human,10
+kw_d5f9c799fe87103d,Jarry,1,10,extractif,jarry,1,human,10
+kw_860d401ebf0357e0,histoire économique,1,10,a_verifier,histoire economique,1,human,10
+kw_79a9aa98cdadf5fe,commerce du savon,1,10,reformulatif,commerce savon,1,human,10
+kw_c72ab90ae1b16f37,bulles,1,10,extractif,bulle,1,human,10
+kw_ceac9b04aced67dc,Boys,1,10,extractif,boy,1,human,10
+kw_ca848666f36a57de,transmission culturelle,3,9,extractif,transmission culturelle,3,human,9
+kw_80bf0c8d3c58e67d,liens,3,9,extractif,lien,3,human,9
+kw_84dfd676417c7c76,État,2,9,a_verifier; extractif,etat,2,human,9
+kw_63014c7cc14d1c18,égalité,2,9,a_verifier; extractif,egalite,2,human,9
+kw_e918e6f334323674,voix,2,9,extractif,voix,2,human,9
+kw_ec285935b46229d4,Vietnam,2,9,extractif,vietnam,2,human,9
+kw_7a84fe693e04c1e3,Unesco,2,9,a_verifier; extractif,unesco,2,human,9
+kw_7e928325cce3b36e,Serbie,2,9,a_verifier; extractif,serbie,2,human,9
+kw_6a160e8539f2a5c0,satanisme,2,8,a_verifier; extractif,satanisme,2,human,9
+kw_c3eb90a38b36a641,rêve,2,9,extractif,reve,2,human,9
+kw_51df0b362224a686,Russie,2,9,extractif,russie,2,human,9
+kw_5038ee6dbeb992d8,robotique,2,9,extractif,robotique,2,human,9
+kw_08652ecc4dfcf93a,restitution,2,9,extractif,restitution,2,human,9
+kw_7e09c75c564799e9,psychologie,2,9,extractif,psychologie,2,human,9
+kw_0d85f51b4160f247,primates,2,9,extractif; reformulatif,primate,2,human,9
+kw_42b0c53082607cf3,pragmatique,2,9,a_verifier; extractif,pragmatique,2,human,9
+kw_e26e9dddb3f0de68,politisation,2,9,extractif,politisation,2,human,9
+kw_807119ec2da9172b,odorat,2,9,a_verifier,odorat,2,human,9
+kw_b777cbd7a86fdb28,normes,2,9,extractif,norme,2,human,9
+kw_bb362a46a483f3f8,médias,2,9,extractif,media,2,human,9
+kw_94235f6e0d2aabd6,mythologie,2,9,a_verifier; extractif,mythologie,2,human,9
+kw_e9c6aa6cdfac9eb7,mimesis,2,9,extractif,mimesis,2,human,9
+kw_139bec3d8b160cf0,menace,2,9,extractif,menace,2,human,9
+kw_6b052c00845e5764,malheur,2,9,a_verifier; extractif,malheur,2,human,9
+kw_ba90b104fa9f5088,Islande,2,9,extractif,islande,2,human,9
+kw_3c7e07e2ac118e17,icône,2,9,a_verifier; extractif,icone,2,human,9
+kw_46404640da86d118,héroïsme,2,9,a_verifier,heroisme,2,human,9
+kw_9e8eb67d31f07fc0,fiction,2,9,extractif,fiction,2,human,9
+kw_221814797c56409f,fantômes,2,9,extractif,fantome,2,human,9
+kw_bd8c7537e7866842,dénonciation,2,9,extractif,denonciation,2,human,9
+kw_2b487ece5ed0b53c,dieux,2,9,extractif,dieux,2,human,9
+kw_110ea4be1287f6d4,culture visuelle,2,9,a_verifier,culture visuelle,2,human,9
+kw_c4e7ac099dfd65af,Cuba,2,9,extractif,cuba,2,human,9
+kw_9f476df39cf7a3ec,conflit,2,9,extractif,conflit,2,human,9
+kw_94172256b1681154,classification,2,9,extractif,classification,2,human,9
+kw_7e7b33d679caaf09,classe,2,9,a_verifier; extractif,classe,2,human,9
+kw_c71301ef89d1162e,Cap-Vert,2,9,extractif,cap-vert,2,human,9
+kw_9c3bb49ffea11442,avatar,2,9,extractif,avatar,2,human,9
+kw_a99f218a2d03a74c,Amérique latine,2,9,a_verifier; extractif,amerique latine,2,human,9
+kw_d6f8cdd522e4013e,Alaska,2,9,extractif,alaska,2,human,9
+kw_b45834556ffc3b54,regard,3,8,extractif,regard,3,human,8
+kw_c1b20e569de60643,Angleterre,3,8,extractif,angleterre,3,human,8
+kw_cb911b6a66230a69,Église catholique,2,8,a_verifier; reformulatif,eglise catholique,2,human,8
+kw_53b21f0583e1c500,écologisme,2,8,a_verifier; reformulatif,ecologisme,2,human,8
+kw_68bb75d24bdb38da,virus,2,8,extractif,virus,2,human,8
+kw_6028ed41acebcc55,vie,2,8,extractif,vie,2,human,8
+kw_3cd0f6484b7e10a3,USA,2,8,a_verifier; extractif,usa,2,human,8
+kw_253c1c9fa8a6544c,thérapie,2,7,a_verifier; extractif,therapie,2,human,8
+kw_1f24cea80c3e0691,temple,2,8,extractif,temple,2,human,8
+kw_05e28ac3744be0f0,synesthésie,2,8,extractif,synesthesie,2,human,8
+kw_8d3e6a9e82d11c12,stratégie,2,8,extractif; reformulatif,strategie,2,human,8
+kw_8088292a133331d4,spectacle,2,8,extractif,spectacle,2,human,8
+kw_d490a77f94b2c90c,Secours catholique,2,4,a_verifier; extractif,secour catholique,2,human,8
+kw_cb5346a081dcf654,script,2,8,extractif,script,2,human,8
+kw_0f09679b0b571a1b,schizophrénie,2,8,extractif,schizophrenie,2,human,8
+kw_64284150ee290b9a,scenario,2,8,a_verifier; extractif,scenario,2,human,8
+kw_ad87af2a54a9e408,savoir-faire,2,8,extractif,savoir-faire,2,human,8
+kw_75d625211c6682d4,révolution,2,8,extractif,revolution,2,human,8
+kw_181efea957d9c802,résistance,2,8,extractif,resistance,2,human,8
+kw_52c281dfd1301b71,réincarnation,2,8,extractif,reincarnation,2,human,8
+kw_43489628959b9d70,régionalisme,2,7,a_verifier; extractif,regionalisme,2,human,8
+kw_6917033bf06842ac,rébellion,2,8,a_verifier; extractif,rebellion,2,human,8
+kw_605629727f89fb7f,rupture d’intelligibilité,2,8,extractif; reformulatif,rupture d'intelligibilite,2,human,8
+kw_a4ee78f143850c49,rumeur,2,8,extractif,rumeur,2,human,8
+kw_5dc5fd8dd82024c3,ruine,2,8,a_verifier; extractif,ruine,2,human,8
+kw_a37aeef6a07a238c,risque,2,8,extractif,risque,2,human,8
+kw_440b27d61421fe76,quartier,2,8,extractif,quartier,2,human,8
+kw_8cd378460904b364,Pyrénées,2,8,extractif,pyrenee,2,human,8
+kw_8082b8684af49572,psychanalyse,2,8,extractif,psychanalyse,2,human,8
+kw_6d3d5627f489a7e8,protestantisme,2,8,a_verifier,protestantisme,2,human,8
+kw_ae60c4fe057df281,Portugal,2,8,extractif,portugal,2,human,8
+kw_03ad0a19cb25b1e8,pornographie,2,8,a_verifier; extractif,pornographie,2,human,8
+kw_d83177daa22aeba3,passé,2,8,extractif,passe,2,human,8
+kw_748ec4c8b28ba85c,partage,2,8,extractif,partage,2,human,8
+kw_6e57b5b64604a5c9,ouvrier,2,8,extractif,ouvrier,2,human,8
+kw_14aa9707978dbfc7,olfaction,2,8,a_verifier; extractif,olfaction,2,human,8
+kw_7c02c7e8a01ba46d,observation,2,8,a_verifier; extractif,observation,2,human,8
+kw_8c4ad4c44f22a248,New Age,2,8,extractif,new age,2,human,8
+kw_a5197f10266ae7d8,nature,2,7,extractif,nature,2,human,8
+kw_92bf8d0c6468908a,mystique,2,8,a_verifier; extractif,mystique,2,human,8
+kw_33d149c934f1798f,musée du quai Branly,2,8,extractif,musee quai branly,2,human,8
+kw_b7d6be7049c8ee06,Mongolie,2,8,extractif,mongolie,2,human,8
+kw_638c120103718d1a,monde postsoviétique,2,6,reformulatif,monde postsovietique,2,human,8
+kw_6bf87883b9622225,masculinité,2,8,a_verifier; reformulatif,masculinite,2,human,8
+kw_9426e2eba89cc33f,Mali,2,8,extractif,mali,2,human,8
+kw_3bf44e17b659966a,maladie,2,8,extractif,maladie,2,human,8
+kw_59797c0e68c3d058,langue,2,8,extractif,langue,2,human,8
+kw_fd60a1db5fcf256f,interaction,2,8,extractif; reformulatif,interaction,2,human,8
+kw_d64a9dc4bf40ebe6,insertion sociale,2,4,a_verifier; extractif,insertion sociale,2,human,8
+kw_31aeb06151098f3e,hors-travail,2,8,extractif,hors-travail,2,human,8
+kw_60217edf60a0a8c8,homosexualité,2,8,extractif,homosexualite,2,human,8
+kw_2519c7581a7eb95d,hallucination,2,8,extractif,hallucination,2,human,8
+kw_0c9aa8c324b9b51d,frontière homme/animal,2,8,a_verifier; reformulatif,frontiere homme animal,2,human,8
+kw_c43ef0147e12b3fa,fin du monde,2,8,a_verifier; extractif,fin monde,2,human,8
+kw_64bdfccd4acdc599,ex-Yougoslavie,2,8,a_verifier; reformulatif,ex-yougoslavie,2,human,8
+kw_79637a0f6efe0648,démon,2,8,a_verifier; extractif,demon,2,human,8
+kw_06d938a5eeb1cadf,dégoût,2,8,extractif,degout,2,human,8
+kw_1e7dbf7a26a25fdb,dessin,2,8,a_verifier; extractif,dessin,2,human,8
+kw_338f570865b13b62,Côte d’Ivoire,2,8,extractif,cote d'ivoire,2,human,8
+kw_1f3e5f1ac373cd3a,chasse,2,8,extractif,chasse,2,human,8
+kw_366decdeff7b0721,charité,2,4,a_verifier; extractif,charite,2,human,8
+kw_b4cb06f9b6d6fa64,bénévoles,2,4,a_verifier; extractif,benevole,2,human,8
+kw_29323375c3ef3b22,Bosnie-Herzégovine,2,7,extractif,bosnie-herzegovine,2,human,8
+kw_bc07d49674724ac9,banlieue,2,8,extractif,banlieue,2,human,8
+kw_65fb50c61cb010c2,artification,2,8,a_verifier; extractif,artification,2,human,8
+kw_fc040ecaa29fff68,prédation,1,8,extractif,predation,1,human,8
+kw_caf950e31c3cb542,parenté et alliance,1,8,a_verifier,parente alliance,1,human,8
+kw_1f658b1f0d82bcc4,Mélanésie,1,8,extractif,melanesie,1,human,8
+kw_010015ec37ca7892,manipulation,1,8,reformulatif,manipulation,1,human,8
+kw_bc8615ce0fcc31cb,judaïsme,1,8,extractif,judaisme,1,human,8
+kw_819a7f12a77ec3f1,interdits matrimoniaux,1,8,extractif,interdit matrimonial,1,human,8
+kw_68e0a85bf6daf463,inceste par la nourriture,1,8,extractif,inceste par nourriture,1,human,8
+kw_14d680ba9490293e,France-Algérie,1,8,a_verifier,france-algerie,1,human,8
+kw_e21ec21ef70d44cc,culture matérielle,1,8,a_verifier,culture materielle,1,human,8
+kw_73cf87d7fe566914,conception de la personne,1,8,extractif,conception personne,1,human,8
+kw_ea37476cf5f32bb6,bouddhisme tibétain,1,8,a_verifier,bouddhisme tibetain,1,human,8
+kw_ab8977fafc22c4a3,évolution culturelle,2,7,a_verifier; extractif,evolution culturelle,2,human,7
+kw_9f74718a53d49eca,érotisme,2,7,a_verifier; extractif,erotisme,2,human,7
+kw_71726fba51bc5e81,représentations du travail,2,7,reformulatif,representation travail,2,human,7
+kw_6fab4b2b74f96e06,prison,2,6,extractif,prison,2,human,7
+kw_43420a9ee249b90b,plasticité,2,7,extractif,plasticite,2,human,7
+kw_61ea76a7837aaee9,parfum,2,7,extractif,parfum,2,human,7
+kw_c787b57079f26030,Papouasie-Nouvelle-Guinée,2,7,extractif,papouasie-nouvelle guinee,2,human,7
+kw_37366bfb6f4f6d98,musée,2,7,extractif,musee,2,human,7
+kw_c5dcd18001ec9d88,légitimité,2,7,a_verifier,legitimite,2,human,7
+kw_916b2a7c76b52499,Jivaro,2,7,extractif,jivaro,2,human,7
+kw_fc94cfdb4eadb84c,Inuit,2,7,extractif,inuit,2,human,7
+kw_478b3cf5bfa423f2,génocide,2,7,extractif,genocide,2,human,7
+kw_eaebaf20cc688d4f,Grèce,2,7,extractif,grece,2,human,7
+kw_093383b2d7009b83,exorcisme,2,7,extractif; reformulatif,exorcisme,2,human,7
+kw_625ad10b0f9cb77c,Espagne,2,7,a_verifier; extractif,espagne,2,human,7
+kw_97559609fededff1,environnement,2,7,a_verifier; extractif,environnement,2,human,7
+kw_cdde326f00b45b81,crime,2,7,a_verifier; extractif,crime,2,human,7
+kw_11a707eafd5a7bd5,comportements de résistance,2,7,extractif; reformulatif,comportement resistance,2,human,7
+kw_35c99023fc37235b,complot,2,7,extractif,complot,2,human,7
+kw_74ced900ea06cb38,comparaison,2,7,extractif,comparaison,2,human,7
+kw_639ae82ec84bf400,colonisation,2,7,extractif,colonisation,2,human,7
+kw_c3243e7832787542,bandit social,2,7,extractif; reformulatif,bandit social,2,human,7
+kw_6b67f63725e516ec,authenticité,2,7,extractif,authenticite,2,human,7
+kw_2d3db8a17fb4c627,art africain,2,7,a_verifier; reformulatif,art africain,2,human,7
+kw_438878764166c280,Vosges du Nord,1,7,extractif,vosge nord,1,human,7
+kw_4d4cd8d79ac5d495,sacré,1,7,extractif,sacre,1,human,7
+kw_e72ef5c2257e82d2,résidents secondaires,1,7,extractif,resident secondaire,1,human,7
+kw_a5cc6d3a4b5c9be6,reconnaissance,1,7,extractif,reconnaissance,1,human,7
+kw_a80fb1f7facb40fb,protection de l’environnement,1,7,a_verifier,protection l'environnement,1,human,7
+kw_33656f5cc07af9bd,perte,1,7,extractif,perte,1,human,7
+kw_5b300cd5fb2e6498,peinture manouche,1,7,reformulatif,peinture manouche,1,human,7
+kw_8e4b358bfa461e43,paysage culturel,1,7,extractif,paysage culturel,1,human,7
+kw_e9a96e1954d00184,patrimoine culturel,1,7,extractif,patrimoine culturel,1,human,7
+kw_f6ea4d2b56838317,noblesse,1,7,extractif,noblesse,1,human,7
+kw_0ba0d1af7ce2446a,mythe ethnologique,1,7,extractif,mythe ethnologique,1,human,7
+kw_e7590dfc2ba91d54,musique manouche,1,7,extractif,musique manouche,1,human,7
+kw_d2e393bc47d47271,manouches,1,7,extractif,manouche,1,human,7
+kw_7ffd148e833692cb,loi Combes,1,7,extractif,loi combe,1,human,7
+kw_c9430ded07863fe3,Jean-François Millet,1,7,extractif,jean-francois millet,1,human,7
+kw_d67884f35add6107,hygiénisme,1,7,a_verifier,hygienisme,1,human,7
+kw_973b50098b1f89f6,friches,1,7,extractif,friche,1,human,7
+kw_1a0d32bba6cf885f,déprise agricole et industrielle,1,7,reformulatif,deprise agricole industrielle,1,human,7
+kw_c3dd8983fa23319b,dogon,1,7,extractif,dogon,1,human,7
+kw_aa6582b952e3d7dc,cuisine manouche,1,7,extractif,cuisine manouche,1,human,7
+kw_c0766bf3503275dd,chose,1,7,extractif,chose,1,human,7
+kw_38db62f29c5ed5eb,cartes postales,1,7,extractif,carte postale,1,human,7
+kw_3235e55ae5accc76,angélus,1,7,extractif,angelus,1,human,7
+kw_45ffa6bef93ffdbb,aménagement du territoire,1,7,reformulatif,amenagement territoire,1,human,7
+kw_dba421a7442a5f8d,Algérie française,1,7,a_verifier,algerie francaise,1,human,7
+kw_87078c547620aeab,symbolisme,2,6,a_verifier; extractif,symbolisme,2,human,6
+kw_aa89c3ba279f9944,pèlerinage,2,6,extractif,pelerinage,2,human,6
+kw_37c13e82f5734ca5,odeurs,2,6,extractif,odeur,2,human,6
+kw_05847e2749d7a63d,intimité,2,6,a_verifier; extractif,intimite,2,human,6
+kw_7dbdbad7238f2fc3,grippe aviaire,2,5,extractif,grippe aviaire,2,human,6
+kw_423e55027e6bda40,Grande-Bretagne,2,6,a_verifier,grande-bretagne,2,human,6
+kw_48cee2d746a38902,ethnomusicologie,2,6,a_verifier,ethnomusicologie,2,human,6
+kw_f63c968577a6c7cf,danse contemporaine,2,6,extractif,danse contemporaine,2,human,6
+kw_9d4797f9b6294322,biosécurité,2,5,extractif,biosecurite,2,human,6
+kw_de80c6dfca7dccfc,éditeur,1,6,extractif,editeur,1,human,6
+kw_45b27c82d12df167,Yézidis,1,6,extractif,yezidis,1,human,6
+kw_af9346263084f8db,voyage,1,6,extractif,voyage,1,human,6
+kw_677926f7f97baaf1,tuiles,1,6,extractif,tuile,1,human,6
+kw_d77f150ff4b765a3,trouble mental,1,6,extractif,trouble mental,1,human,6
+kw_e270aa816dadc4c1,théosophie,1,6,a_verifier,theosophie,1,human,6
+kw_33b040e1a0c02744,Sénégal,1,6,extractif,senegal,1,human,6
+kw_41fcfa516d2720c7,statuettes,1,6,extractif,statuette,1,human,6
+kw_8e5b9405077e5035,souffrance,1,6,extractif,souffrance,1,human,6
+kw_aea4c386f204808e,solidarité intergénérationnelle,1,6,extractif,solidarite intergenerationnelle,1,human,6
+kw_a161b4f4d8608393,sociologie économique,1,6,a_verifier,sociologie economique,1,human,6
+kw_3888acdee9307549,sacrifice de soi,1,6,extractif,sacrifice soi,1,human,6
+kw_4629cad385ba7b01,région/terroir,1,6,reformulatif,region terroir,1,human,6
+kw_e9a34280c8a16269,revenus,1,6,extractif,revenus,1,human,6
+kw_9950c45d18039a37,recompositions,1,6,extractif,recomposition,1,human,6
+kw_0f5f9b5b3e039c17,question sociale,1,6,extractif,question sociale,1,human,6
+kw_ab2d16caa7c88ede,pères,1,6,extractif,pere,1,human,6
+kw_30b5a53c77df94e6,punition.,1,6,extractif,punition,1,human,6
+kw_daec73ac54c52a89,psychopathologie expérimentale,1,6,extractif,psychopathologie experimentale,1,human,6
+kw_4ae7668c5ca90028,presse,1,6,extractif,presse,1,human,6
+kw_233471efd5752016,pollution,1,6,extractif,pollution,1,human,6
+kw_ba8c0c4f6fe68a52,plaisir,1,6,extractif,plaisir,1,human,6
+kw_8be4c3ce80ce6f83,piratage,1,6,a_verifier,piratage,1,human,6
+kw_bb5883a2f4cf069d,Paul Rozin,1,6,extractif,paul rozin,1,human,6
+kw_3c4bd4d0d0d1e076,Paris,1,6,extractif,paris,1,human,6
+kw_b4f1eb5e0e59d6c1,normes sociales,1,6,a_verifier,norme sociale,1,human,6
+kw_debf198c95ccc304,métissage culturel,1,6,a_verifier,metissage culturel,1,human,6
+kw_5f191134dde6f71f,motivations,1,6,extractif,motivation,1,human,6
+kw_20af418657698863,médium,1,6,extractif,medium,1,human,6
+kw_ad1a24333512079a,masculin / féminin,1,6,a_verifier,masculin feminin,1,human,6
+kw_c44d5deb5274471a,Mary Douglas,1,6,extractif,mary dougla,1,human,6
+kw_38773f71c88017e8,Maroc (urbain),1,6,a_verifier,maroc urbain,1,human,6
+kw_5ea397348134beae,leurres,1,6,extractif,leurre,1,human,6
+kw_9e655752f6a18c3d,Harry F. Harlow,1,6,reformulatif,harry f harlow,1,human,6
+kw_28897adce3c3a87c,griots,1,6,extractif,griot,1,human,6
+kw_e13293ad77ac1d07,grands-parents,1,6,extractif,grands-parent,1,human,6
+kw_3117d201a1da2334,Gouro,1,6,extractif,gouro,1,human,6
+kw_195d4e02c321f529,funéraire,1,6,extractif,funeraire,1,human,6
+kw_a1cf62af599e2c24,finance,1,6,extractif,finance,1,human,6
+kw_e41c78bc9a2c8b6b,familiales,1,6,extractif,familiale,1,human,6
+kw_0714e345b9be53a8,exploitation,1,6,a_verifier,exploitation,1,human,6
+kw_9c0be8efcf882b3c,Ernesto De Martino,1,6,extractif,ernesto martino,1,human,6
+kw_4fa585dc98574c19,désexualisation,1,6,a_verifier,desexualisation,1,human,6
+kw_e25d80de16b29fc9,dépression,1,6,extractif,depression,1,human,6
+kw_ca9d2ed081504905,dépenses,1,6,extractif,depense,1,human,6
+kw_b45aeb16557f275c,décor,1,6,a_verifier,decor,1,human,6
+kw_524356799954a1f3,demi-sœurs,1,6,a_verifier,demi- urs,1,human,6
+kw_0cdc5d285a8a2d7b,demi-frères,1,6,extractif,demi-frere,1,human,6
+kw_c568c4dfcc5e4cad,D.H. Lawrence,1,6,a_verifier,h lawrence,1,human,6
+kw_cde50d3043812732,culture des sens intérieurs,1,6,extractif,culture sen interieur,1,human,6
+kw_85757d482170e357,Coran,1,6,extractif,coran,1,human,6
+kw_5899a004e7b6fc78,Contact Improvisation,1,6,extractif,contact improvisation,1,human,6
+kw_f0f337af07864fb4,confiance,1,6,extractif,confiance,1,human,6
+kw_8b177710e3ff2b90,compte joint,1,6,extractif,compte joint,1,human,6
+kw_1e10c9b7b598733f,communauté,1,6,extractif,communaute,1,human,6
+kw_5bb84291e6c5d2c5,changement politique,1,6,a_verifier,changement politique,1,human,6
+kw_c774cae9a381b79b,Bourgogne,1,6,extractif,bourgogne,1,human,6
+kw_744e71661a0b0406,Birmanie,1,6,extractif,birmanie,1,human,6
+kw_dda395233153bf5b,belle-mère,1,6,extractif,belle-mere,1,human,6
+kw_f0ca2e0bac1195c5,bactéries intestinales,1,6,a_verifier,bacterie intestinale,1,human,6
+kw_f5c3c7d069a2bdb8,anonymat,1,6,a_verifier,anonymat,1,human,6
+kw_b01ab4843a7ff73c,anomie,1,6,a_verifier,anomie,1,human,6
+kw_c52164604b276361,ancêtres,1,6,extractif,ancetre,1,human,6
+kw_c1d99238ecc7b240,anarchisme,1,6,a_verifier,anarchisme,1,human,6
+kw_66d1a5640804d874,allergies aux cacahuètes,1,6,reformulatif,allergie aux cacahuete,1,human,6
+kw_dffbf037c23715ba,aide privée,1,6,extractif,aide privee,1,human,6
+kw_e3f70444e8e25e80,aide internationale,1,6,a_verifier,aide internationale,1,human,6
+kw_7b67fee9023ec5e7,aide gouvernementale,1,6,a_verifier,aide gouvernementale,1,human,6
+kw_a87fe0687f070684,intentionnalité,2,4,extractif,intentionnalite,2,human,5
+kw_9417a9f46bf3a30d,imitation,2,5,extractif,imitation,2,human,5
+kw_5cd5450f35058e54,évènement sexuel,1,5,extractif,evenement sexuel,1,human,5
+kw_c92acb9115f77860,équité,1,5,extractif,equite,1,human,5
+kw_05a421aab6e899e2,énergie vitale,1,5,a_verifier,energie vitale,1,human,5
+kw_0ebb15a5dd942f07,égalité des sexes,1,5,a_verifier,egalite sexe,1,human,5
+kw_79c2a51f0d0cec06,écriture maya,1,5,extractif,ecriture maya,1,human,5
+kw_a6d45ceeb4d51e4c,écriture et prestige,1,5,reformulatif,ecriture prestige,1,human,5
+kw_72b158140b5429d0,écriture et image,1,5,a_verifier,ecriture image,1,human,5
+kw_bc13ee3937cff64a,Zomia,1,5,extractif,zomia,1,human,5
+kw_d5307863a6d1bcb2,Zanzibar,1,5,extractif,zanzibar,1,human,5
+kw_959faf998303b7e7,voisinage,1,5,extractif,voisinage,1,human,5
+kw_ffb83d402a4a601d,violences concentrationnaires,1,5,a_verifier,violence concentrationnaire,1,human,5
+kw_00de2e0e9b98a1d2,violence dans la civilisation,1,5,a_verifier,violence dan civilisation,1,human,5
+kw_58e99d1a9c229666,veuves,1,5,extractif,veuve,1,human,5
+kw_1ee9008ee7b23fa1,vagues de surf,1,5,extractif,vague surf,1,human,5
+kw_4f0bfa30c6738898,témoin,1,5,extractif,temoin,1,human,5
+kw_2f67d1f977497c56,témoignages,1,5,extractif,temoignage,1,human,5
+kw_93af66eae4ab3d20,télédildonique,1,5,extractif,teledildonique,1,human,5
+kw_28ad947dbb54c49d,trucage,1,5,extractif,trucage,1,human,5
+kw_71579f54806ce64f,tromperie,1,5,extractif,tromperie,1,human,5
+kw_a310c39f94bd766b,travail domestique,1,5,reformulatif,travail domestique,1,human,5
+kw_68d3f47f2aa087d3,transsexuel,1,5,extractif,transsexuel,1,human,5
+kw_b4bba14970c7c67b,transgenre,1,5,reformulatif,transgenre,1,human,5
+kw_efb69a595077bb6c,trajectoire,1,5,extractif,trajectoire,1,human,5
+kw_452c3c4bde397948,Toulouse,1,5,extractif,toulouse,1,human,5
+kw_c7e5be83996fbf29,Tibet,1,5,extractif,tibet,1,human,5
+kw_9c34322214f35555,théories intuitives,1,5,extractif,theorie intuitive,1,human,5
+kw_9dca50860b827ca7,technique de mesure,1,5,reformulatif,technique mesure,1,human,5
+kw_502d5625d420fe86,série sexuelle,1,5,extractif,serie sexuelle,1,human,5
+kw_5a312d5e6b862d31,série raciale,1,5,extractif,serie raciale,1,human,5
+kw_b20345c6406a3a19,sélection de parentèle,1,5,extractif,selection parentele,1,human,5
+kw_29faf89950010045,sélection de groupe,1,5,extractif,selection groupe,1,human,5
+kw_98d862dae038ee05,symbolique religieuse,1,5,reformulatif,symbolique religieuse,1,human,5
+kw_4eede51f9455cf32,symbolique,1,5,extractif,symbolique,1,human,5
+kw_35b56f8e6ed3a3fa,symbole,1,5,a_verifier,symbole,1,human,5
+kw_cd3ffe13086530a5,Suède,1,5,extractif,suede,1,human,5
+kw_6825e2d55b9abafb,statistiques,1,5,extractif,statistique,1,human,5
+kw_581a3e7d154365dc,spirites,1,5,extractif,spirite,1,human,5
+kw_94770c9f4a80bc3d,sous-développement,1,5,extractif,sous-developpement,1,human,5
+kw_f0cbc0ee7d5556a0,son,1,5,a_verifier,son,1,human,5
+kw_fbdfdc81a4d8186d,société de production,1,5,a_verifier,societe de production,1,human,5
+kw_ff65a88cb398d919,sociologie,1,5,extractif,sociologie,1,human,5
+kw_c7071d9ba6aae289,socialisme,1,5,a_verifier,socialisme,1,human,5
+kw_9f9e00ac224ba8d2,Sicile,1,5,extractif,sicile,1,human,5
+kw_8e772edf7e0a0fb6,sexe,1,5,extractif,sexe,1,human,5
+kw_46bfa236637ad99d,semaine sainte,1,5,extractif,semaine sainte,1,human,5
+kw_49ba7ec67f6f0261,sculpture,1,5,extractif,sculpture,1,human,5
+kw_190629f67a2a4edf,sauvage,1,5,extractif,sauvage,1,human,5
+kw_0a11c48619319b36,sanctions,1,5,extractif,sanction,1,human,5
+kw_2880c73550e9890b,salsa,1,5,extractif,salsa,1,human,5
+kw_7b9d28441c4cc128,révolte,1,5,extractif,revolte,1,human,5
+kw_ce220e42848b75dd,réseau,1,5,extractif,reseau,1,human,5
+kw_1709b556a6df611d,récit légendaire des origines,1,5,extractif,recit legendaire origine,1,human,5
+kw_692fa33e97cf44aa,récepteur d’odorant,1,5,extractif,recepteur d'odorant,1,human,5
+kw_f3e6eea66cb029c5,rythme,1,5,reformulatif,rythme,1,human,5
+kw_fb2efe6ca4b06f08,rustique,1,5,extractif,rustique,1,human,5
+kw_d719f048d7f8c216,Royaume-Uni,1,5,a_verifier,royaume-uni,1,human,5
+kw_832d8d198c2dbcd7,ritualisation,1,5,a_verifier,ritualisation,1,human,5
+kw_ada5706c830d014a,rhétorique du risque,1,5,extractif,rhetorique risque,1,human,5
+kw_44282b5ded25b015,relations internationales,1,5,extractif,relation internationale,1,human,5
+kw_89e67f34d727a95b,relation observateur-observé,1,5,extractif,relation observateur-observe,1,human,5
+kw_2d5badbd08164337,relation,1,5,extractif,relation,1,human,5
+kw_3473e0e95a8f67dc,reconnaissance sociale,1,5,extractif,reconnaissance sociale,1,human,5
+kw_042214a41ee5488a,rapports intergénérationnels,1,5,reformulatif,rapport intergenerationnel,1,human,5
+kw_6e8ebb6737f69ae3,radioactivité,1,5,extractif,radioactivite,1,human,5
+kw_343cbf76d85b2ef9,Pérou,1,5,extractif,perou,1,human,5
+kw_769a4a64e8a7d6d1,pédagogie,1,5,extractif,pedagogie,1,human,5
+kw_c65adf297ef15587,pudeur,1,5,extractif,pudeur,1,human,5
+kw_ddadce2318131ebc,psychophysique,1,5,extractif,psychophysique,1,human,5
+kw_f95119073012610d,psychologie du développement,1,5,a_verifier,psychologie developpement,1,human,5
+kw_c4308e22042be997,préliminaires,1,5,extractif,preliminaire,1,human,5
+kw_ca3c8ef8df8c119a,proprioception,1,5,extractif,proprioception,1,human,5
+kw_8dd70aac491dc1b0,prophétismes,1,5,extractif,prophetisme,1,human,5
+kw_06d818ee5ebc5ae1,procédures d’appropriation,1,5,extractif,procedure d'appropriation,1,human,5
+kw_14d6983a7e6305e0,privatisation,1,5,extractif,privatisation,1,human,5
+kw_dd0484e43ac24407,primitivisme,1,5,extractif,primitivisme,1,human,5
+kw_861e06e7bf0bfa17,pratiques de marquage.,1,5,a_verifier,pratique marquage,1,human,5
+kw_4a9a689c4fe19b29,poésie anthropologique,1,5,extractif,poesie anthropologique,1,human,5
+kw_ccb1ddce445fe228,post-modernisme,1,5,extractif,post-modernisme,1,human,5
+kw_253bfeec4ad71f16,Polynésie-Française,1,5,extractif,polynesie-francaise,1,human,5
+kw_fa6ca8563472bbd8,politique des corps,1,5,a_verifier,politique corp,1,human,5
+kw_a3d6e14e520c9206,politique culturelle,1,5,reformulatif,politique culturelle,1,human,5
+kw_e6aa09fd40ce4f9d,poison,1,5,extractif,poison,1,human,5
+kw_13d575630c93fe3a,perception olfactive,1,5,extractif,perception olfactive,1,human,5
+kw_b7db16f4b7cc5d7b,pensée naturaliste,1,5,extractif,pensee naturaliste,1,human,5
+kw_036a009524aed765,paysannerie,1,5,extractif,paysannerie,1,human,5
+kw_6c185467b7a1321f,patrimoine vivant,1,5,extractif,patrimoine vivant,1,human,5
+kw_ec57fc142d4f6b9d,paternalisme,1,5,extractif,paternalisme,1,human,5
+kw_704b3b29f3325f8c,parentés à plaisanterie,1,5,a_verifier,parente a plaisanterie,1,human,5
+kw_2325a28eedc76d73,parenté sociale,1,5,extractif,parente sociale,1,human,5
+kw_50fc2301e2890cfa,parenté biologique,1,5,extractif,parente biologique,1,human,5
+kw_bf62c092f095d5f5,parentalité,1,5,extractif,parentalite,1,human,5
+kw_28e532d56b18548c,parade,1,5,extractif,parade,1,human,5
+kw_2cd7484bc1b15fcc,ours,1,5,extractif,our,1,human,5
+kw_07cb90c9d97ce78b,orgasme,1,5,extractif,orgasme,1,human,5
+kw_41f139fd70c91482,organisation matricielle,1,5,reformulatif,organisation matricielle,1,human,5
+kw_6652134f71d1d0a7,occident,1,5,a_verifier,occident,1,human,5
+kw_2473d7b3ee4004b0,objet de musée,1,5,a_verifier,objet musee,1,human,5
+kw_5e41b9e706adba2f,nostalgie pastorale,1,5,extractif,nostalgie pastorale,1,human,5
+kw_77abb656abfd159a,Nord/Sud,1,5,reformulatif,nord sud,1,human,5
+kw_1386fe40ec576cb2,nazisme,1,5,a_verifier,nazisme,1,human,5
+kw_35498a85061fd2c8,narration,1,5,extractif,narration,1,human,5
+kw_59c44e9964e0149d,naissance des écritures,1,5,a_verifier,naissance ecriture,1,human,5
+kw_7f37c5a229790e3e,naissance,1,5,extractif,naissance,1,human,5
+kw_1dca0d85dd54e541,métissages,1,5,a_verifier,metissage,1,human,5
+kw_e1ef8fea4ab8c8d7,méthodologie,1,5,extractif,methodologie,1,human,5
+kw_2e941b34f25d4257,méfiance/confiance,1,5,a_verifier,mefiance confiance,1,human,5
+kw_5f9ebdfe93ae31d9,méfiance,1,5,extractif,mefiance,1,human,5
+kw_7b8f6a604dae5a48,musique de fond,1,5,extractif,musique fond,1,human,5
+kw_8185a5930a0f2186,multisensorialité,1,5,reformulatif,multisensorialite,1,human,5
+kw_1855060cf95a9eb1,mouvements messianiques,1,5,a_verifier,mouvement messianiqu,1,human,5
+kw_21f2db0be9b2a1dc,mouvements,1,5,extractif,mouvement,1,human,5
+kw_4a7f455eafdf1f8c,morts utiles,1,5,extractif,mort utile,1,human,5
+kw_22a1d612013dae61,moralité,1,5,extractif,moralite,1,human,5
+kw_4d8b21f9bfeb17b9,monopolisation,1,5,extractif,monopolisation,1,human,5
+kw_ae6cb5e07dec5426,modernisation,1,5,extractif,modernisation,1,human,5
+kw_33d8f27dfc586c3d,mode de vie,1,5,extractif,mode vie,1,human,5
+kw_b1b3ce2c61e02dee,missionnaires,1,5,a_verifier,missionnaire,1,human,5
+kw_b233856541d60567,ministère de la Culture,1,5,extractif,ministere culture,1,human,5
+kw_1ea4d982d25927bb,Michel de Montaigne,1,5,extractif,michel montaigne,1,human,5
+kw_447eb2bae1c8cbf9,merveilleux,1,5,extractif,merveilleux,1,human,5
+kw_cd197b1ab8bb20fa,maoïsme,1,5,a_verifier,maoisme,1,human,5
+kw_c34ff286f6976224,mafia,1,5,extractif,mafia,1,human,5
+kw_48f443a21aa33f27,logiques du pouvoir,1,5,extractif,logique pouvoir,1,human,5
+kw_ad52540cf1ef0a5b,libidométrie,1,5,extractif,libidometrie,1,human,5
+kw_a787fd1b50550265,langues universelles,1,5,extractif,langue universelle,1,human,5
+kw_10fe4c826d273afb,Kamtchatka,1,5,extractif,kamtchatka,1,human,5
+kw_4c6f49d430092510,Kalimantan,1,5,extractif,kalimantan,1,human,5
+kw_1e7bacd010d8a58e,justice pénale internationale,1,5,a_verifier,justice penale internationale,1,human,5
+kw_5db6f8593874159d,John Wilkins,1,5,extractif,john wilkin,1,human,5
+kw_3ca896d9e83a4760,jeu de cache-cache,1,5,extractif,jeu cache-cache,1,human,5
+kw_23524be9dba14bc2,Java,1,5,extractif,java,1,human,5
+kw_08bdf6e15aa42d3a,irrigation,1,5,a_verifier,irrigation,1,human,5
+kw_2f4ceb8397c33261,invention de formes graphiques,1,5,a_verifier,invention de form graphiqu,1,human,5
+kw_5b02013ac3081d8a,intérêts différenciées,1,5,reformulatif,interet differenciee,1,human,5
+kw_4d0fb475b2422280,Internet,1,5,a_verifier,internet,1,human,5
+kw_0abd414c18a29b96,inspiration,1,5,extractif,inspiration,1,human,5
+kw_ee83ec92ce39af77,industrialisation,1,5,a_verifier,industrialisation,1,human,5
+kw_41f9e9d0bb3d14f9,Indonésie,1,5,a_verifier,indonesie,1,human,5
+kw_30b3e835c06abddf,indigénéité,1,5,reformulatif,indigeneite,1,human,5
+kw_58d604bcb717720d,indianité,1,5,a_verifier,indianite,1,human,5
+kw_838f28473668681b,imprudence,1,5,extractif,imprudence,1,human,5
+kw_aad1f7408d3ed340,immersif,1,5,extractif,immersif,1,human,5
+kw_dfe886881d577189,immatérialité,1,5,extractif,immaterialite,1,human,5
+kw_dcf0a5c36510434b,imagerie cérébrale fonctionnelle,1,5,reformulatif,imagerie cerebrale fonctionnelle,1,human,5
+kw_469983f93a1c999d,illusion,1,5,extractif,illusion,1,human,5
+kw_8174dbaf69f85039,idéologies managériales,1,5,reformulatif,ideologie manageriale,1,human,5
+kw_16e5168b2a55d2d2,identité collective,1,5,a_verifier,identite collective,1,human,5
+kw_2b4a5042819e288b,identification.,1,5,a_verifier,identification,1,human,5
+kw_b7f6bce0ef10a534,homoparentalité,1,5,a_verifier,homoparentalite,1,human,5
+kw_c2ca940c3510d4d3,hiéroglyphes,1,5,a_verifier,hieroglyph,1,human,5
+kw_ef9c74428b0553a0,histoire de l’ethnologie,1,5,a_verifier,histoire l'ethnologie,1,human,5
+kw_4f8696a82750481a,hip-hop ball,1,5,extractif,hip-hop ball,1,human,5
+kw_544a2624e501a992,Herder,1,5,extractif,herder,1,human,5
+kw_8809c12f038f4db3,Haïti,1,5,extractif,haiti,1,human,5
+kw_3057ad1efde26c95,harcèlement sexuel,1,5,extractif,harcelement sexuel,1,human,5
+kw_1da0e9a6c6b0d50d,habitat,1,5,extractif,habitat,1,human,5
+kw_cd7070e110b6cc93,gymnastique,1,5,reformulatif,gymnastique,1,human,5
+kw_c93aedbb7176af92,Gran Chaco,1,5,extractif,gran chaco,1,human,5
+kw_c353e93c4991999f,gitans,1,5,extractif,gitan,1,human,5
+kw_99615eda8e157adb,fête patronale,1,5,extractif,fete patronale,1,human,5
+kw_ad63e7248748f0d4,Féroé,1,5,extractif,feroe,1,human,5
+kw_ebf5797d3abcb1bc,féminin / masculin,1,5,a_verifier,feminin masculin,1,human,5
+kw_321d340c46ca79ea,Francis Bacon,1,5,extractif,francis bacon,1,human,5
+kw_0d575b8e7c3b87bd,France contemporaine,1,5,a_verifier,france contemporaine,1,human,5
+kw_80ed2e44225e8901,flamenco,1,5,extractif,flamenco,1,human,5
+kw_ad363a93848bc486,film,1,5,extractif,film,1,human,5
+kw_b9714d82e0e03956,filiation,1,5,extractif,filiation,1,human,5
+kw_5165931a8902d651,fierté,1,5,extractif,fierte,1,human,5
+kw_27f5660773f68807,faïence,1,5,extractif,faience,1,human,5
+kw_2899441143e28aee,fans,1,5,extractif,fan,1,human,5
+kw_f3739fa3f0404bf9,ethnologie de l’Europe,1,5,a_verifier,ethnologie l'europe,1,human,5
+kw_8f7e0acfc031a2a6,ethno-poétique,1,5,a_verifier,ethno-poetique,1,human,5
+kw_ce590b2822c6d90f,ethnicité,1,5,a_verifier,ethnicite,1,human,5
+kw_d156304786f068f8,essentialisme,1,5,a_verifier,essentialisme,1,human,5
+kw_92715a31b21bfda6,essais nucléaires,1,5,extractif,essais nucleaire,1,human,5
+kw_8f6336f36688829e,espérance,1,5,a_verifier,esperance,1,human,5
+kw_21ad1d8576c00e84,espace spirituel,1,5,extractif,espace spirituel,1,human,5
+kw_a61e61e1c8426f21,eschatologie,1,5,reformulatif,eschatologie,1,human,5
+kw_fa58b0f036515825,entreprise scientifique,1,5,extractif,entreprise scientifique,1,human,5
+kw_6af02c88399194a5,encadrement social,1,5,a_verifier,encadrement social,1,human,5
+kw_7cc08c1182fe564c,Elvis,1,5,extractif,elvis,1,human,5
+kw_be65db484d0f838b,désir d’enfant,1,5,extractif,desir d'enfant,1,human,5
+kw_80145307573101bb,démonstration,1,5,extractif,demonstration,1,human,5
+kw_ba6d1338c64596a8,déférence,1,5,extractif,deference,1,human,5
+kw_45e747a1ab95e520,déchiffrement,1,5,extractif,dechiffrement,1,human,5
+kw_48d53c6e22192bba,différence,1,5,extractif,difference,1,human,5
+kw_0658bfdfc9069500,difficulté de la relation ethnographique,1,5,reformulatif,difficulte relation ethnographique,1,human,5
+kw_6b9c6707bcb060bf,dauphin,1,5,extractif,dauphin,1,human,5
+kw_32f4ad07d6acaac3,danse hip-hop,1,5,extractif,danse hip-hop,1,human,5
+kw_1edc3b85b29a495c,danger/risque,1,5,a_verifier,danger risque,1,human,5
+kw_222b3e11200d82d6,danger,1,5,extractif,danger,1,human,5
+kw_d5ce437818dbc687,Dakar,1,5,extractif,dakar,1,human,5
+kw_1ad8fec4540603a8,cyberesthésie,1,5,extractif,cyberesthesie,1,human,5
+kw_740d577aee181f89,culture et personnalité,1,5,extractif,culture personnalite,1,human,5
+kw_340f58322553f903,Culte de la langue,1,5,extractif,culte langue,1,human,5
+kw_7d83947a0f718888,culte,1,5,extractif,culte,1,human,5
+kw_02028f859df7edfd,Crète,1,5,extractif,crete,1,human,5
+kw_cb5c56030387ad10,cruauté,1,5,extractif,cruaute,1,human,5
+kw_cfc1392760fa15ee,cousins croisés,1,5,extractif,cousin croise,1,human,5
+kw_cd2a0b77c0ffdbc7,couleurs,1,5,extractif,couleur,1,human,5
+kw_89ad86a32ffffe6f,costaleros (porteurs de chars de procession),1,5,reformulatif,costalero porteur char procession,1,human,5
+kw_89d0347432deb7a7,cosmopolitisme,1,5,extractif,cosmopolitisme,1,human,5
+kw_f8e032baf0c9853d,coopération ouverte,1,5,extractif,cooperation ouverte,1,human,5
+kw_3f0d080b2eb86bb0,coopération fermée,1,5,extractif,cooperation fermee,1,human,5
+kw_a8b0a86040c760d2,contagion,1,5,extractif,contagion,1,human,5
+kw_1a73af9e7ae00182,contact,1,5,extractif,contact,1,human,5
+kw_f80e948fab568b7c,congé parental,1,5,extractif,conge parental,1,human,5
+kw_f0e0032ead902f3e,conditions d’enquête,1,5,reformulatif,condition d'enquete,1,human,5
+kw_df93a9fc87175141,communisme,1,5,extractif,communisme,1,human,5
+kw_60c58ad2ef34d96f,communication,1,5,extractif,communication,1,human,5
+kw_1b207ba383923a33,commerce,1,5,a_verifier,commerce,1,human,5
+kw_e116e286843b251e,citoyenneté,1,5,a_verifier,citoyennete,1,human,5
+kw_e2246dd8aa45d19a,Chiva,1,5,extractif,chiva,1,human,5
+kw_cfb139b5d4bbfdef,chirurgie,1,5,extractif,chirurgie,1,human,5
+kw_e32ce77b8a5d426c,charges rituelles,1,5,extractif,charge rituelle,1,human,5
+kw_6cce953ef12b9831,chamanisme,1,5,extractif,chamanisme,1,human,5
+kw_7cf16a96277a72bd,cerveau,1,5,extractif,cerveau,1,human,5
+kw_be66b791843bf591,caste,1,5,extractif,caste,1,human,5
+kw_58d85586c8a4007d,carrière post mortem,1,5,reformulatif,carriere post mortem,1,human,5
+kw_3580b90f5aaa921c,Cain-ri,1,5,extractif,cain-ri,1,human,5
+kw_9d14f78e6207d807,cadres,1,5,extractif,cadre,1,human,5
+kw_d6829879c5e8fa6d,bureaucratie,1,5,a_verifier,bureaucratie,1,human,5
+kw_71c2de34df2fc9a9,Bolivie,1,5,extractif,bolivie,1,human,5
+kw_71559684ad3d611d,biologie populaire,1,5,extractif,biologie populaire,1,human,5
+kw_c9be014f81aeb389,basket,1,5,extractif,basket,1,human,5
+kw_a2c901c8c6dea989,baseball,1,5,extractif,baseball,1,human,5
+kw_daeece5a96fc06a9,Bangladesh.,1,5,extractif,bangladesh,1,human,5
+kw_cad160f3d4cd7c33,Babel,1,5,extractif,babel,1,human,5
+kw_565e819ca24e3997,Ayoreo,1,5,extractif,ayoreo,1,human,5
+kw_8dc27547a250f58c,attendre,1,5,extractif,attendre,1,human,5
+kw_8c394b4542153051,Athanasius Kircher,1,5,extractif,athanasius kircher,1,human,5
+kw_4460b659ddb6183c,assurance parentale,1,5,extractif,assurance parentale,1,human,5
+kw_1d66fcac254c09eb,Asie du Sud-Est,1,5,a_verifier,asie du sud-est,1,human,5
+kw_9baa8e599f01196d,artisanat,1,5,a_verifier,artisanat,1,human,5
+kw_df97942da70111b5,artifices,1,5,extractif,artifice,1,human,5
+kw_1323accb7c45a1e3,aristocratie,1,5,a_verifier,aristocratie,1,human,5
+kw_454b8123b2036510,apparitions de la Vierge,1,5,reformulatif,apparition vierge,1,human,5
+kw_68d90b8cbd4c0183,antimafia,1,5,extractif,antimafia,1,human,5
+kw_d8a54e6023d184a7,anthropologie de l’alphabétisation,1,5,a_verifier,anthropologie de l'alphabetisation,1,human,5
+kw_2478bb9572e6c022,androgyne,1,5,a_verifier,androgyne,1,human,5
+kw_8f0a14d178883c7e,Andalousie,1,5,extractif,andalousie,1,human,5
+kw_ebea432bcedada40,Amérique du Sud,1,5,a_verifier,amerique sud,1,human,5
+kw_26c89f0bba2c2675,amicales,1,5,extractif,amicale,1,human,5
+kw_ab9ff7928b5e71e6,altruisme,1,5,extractif,altruisme,1,human,5
+kw_816d63e63c53fbbc,alternative,1,5,extractif,alternative,1,human,5
+kw_b73730cf341cc8e0,alliance,1,5,a_verifier,alliance,1,human,5
+kw_e3129afee88c6305,Alfred Gell,1,5,extractif,alfred gell,1,human,5
+kw_82ace14d499b5c08,affaire,1,5,extractif,affaire,1,human,5
+kw_c064a903f1ff639e,activisme social,1,5,a_verifier,activisme social,1,human,5
+kw_49d1ce879609aeee,accumulation,1,5,a_verifier,accumulation,1,human,5
+kw_12bd00248fd71d21,événements paranormaux,1,4,a_verifier,evenement paranormaux,1,human,4
+kw_11c050ff7e62bf42,évangélisme,1,4,a_verifier,evangelisme,1,human,4
+kw_690edff8fc956727,évangélisation,1,4,extractif,evangelisation,1,human,4
+kw_2d94f035b09c85cf,évangéliques,1,4,extractif,evangelique,1,human,4
+kw_2d38182d06f54826,éthique de la sacralité de la vie,1,4,extractif,ethique sacralite vie,1,human,4
+kw_09a560a90f5875f4,éthique de la qualité de la vie,1,4,extractif,ethique qualite vie,1,human,4
+kw_c71b52f3353fe1d2,état civil,1,4,extractif,etat civil,1,human,4
+kw_3fd10a2019f59f1b,étang de Thau,1,4,a_verifier,etang thau,1,human,4
+kw_5403d882923be4ea,érudition,1,4,extractif,erudition,1,human,4
+kw_507606652b495578,Érasme,1,4,extractif,erasme,1,human,4
+kw_816c54a68301d03e,équitation,1,4,a_verifier,equitation,1,human,4
+kw_43dbfcdc839c8f99,Équateur,1,4,a_verifier,equateur,1,human,4
+kw_69975ccebc9c4aba,épreuve d’authenticité,1,4,extractif,epreuve d'authenticite,1,human,4
+kw_9b677e6cc270e37d,épistémologie,1,4,a_verifier,epistemologie,1,human,4
+kw_87d2836af9f77b7d,énonciation,1,4,a_verifier,enonciation,1,human,4
+kw_f0201b55c7909e5e,élevage,1,4,a_verifier,elevage,1,human,4
+kw_b627c45084082d45,Égypte,1,4,extractif,egypte,1,human,4
+kw_03b193459d161aec,éducation de l’attention,1,4,extractif,education l'attention,1,human,4
+kw_9c3c304898f0f19e,écrits du travail,1,4,reformulatif,ecrit travail,1,human,4
+kw_1758177efd1c4184,écotourisme,1,4,a_verifier,ecotourisme,1,human,4
+kw_2d467b7d267c7247,économie morale,1,4,extractif,economie morale,1,human,4
+kw_5bcc87a4c3bb6201,écologie surnaturelle,1,4,a_verifier,ecologie surnaturelle,1,human,4
+kw_a0d6b8b8b6ff2392,« vert »,1,4,extractif,vert,1,human,4
+kw_a6c230e8db5c1dad,zu’rân,1,4,extractif,zu'ran,1,human,4
+kw_1bc194e993fff35d,zoophilie,1,4,a_verifier,zoophilie,1,human,4
+kw_bc74b7b1a3646150,zonage,1,4,extractif,zonage,1,human,4
+kw_b4086715daf3d483,Yézidi,1,4,extractif,yezidi,1,human,4
+kw_3f9fb34d55ece711,Yoruba,1,4,extractif,yoruba,1,human,4
+kw_de821a3f3382cfca,yogi,1,4,extractif,yogi,1,human,4
+kw_0dab726e576d34c0,yeux,1,4,extractif,yeux,1,human,4
+kw_9d3271d0ae88f702,Yaowang,1,4,extractif,yaowang,1,human,4
+kw_b85edb764dfc5759,Wilhelm Reich,1,4,extractif,wilhelm reich,1,human,4
+kw_cce4845daf6870ea,wilderness,1,4,extractif,wildernes,1,human,4
+kw_b681487927bbb2be,western.,1,4,extractif,western,1,human,4
+kw_8c933430ce950a1f,vérité,1,4,extractif,verite,1,human,4
+kw_533f9d2a1de89ecc,vol de zébus,1,4,extractif,vol zebus,1,human,4
+kw_625f139d6ccd7576,vision,1,4,a_verifier,vision,1,human,4
+kw_5329a5e339a64d29,violon,1,4,extractif,violon,1,human,4
+kw_9704ba7e62968e6a,violence verbale,1,4,extractif,violence verbale,1,human,4
+kw_ea65636d4d75ea9f,viol,1,4,extractif,viol,1,human,4
+kw_3bdc3ec682bfbb47,village,1,4,extractif,village,1,human,4
+kw_71ee7b15b07ab470,vih/sida,1,4,reformulatif,vih sida,1,human,4
+kw_3bfa417ffcdb50d1,vigilance,1,4,extractif,vigilance,1,human,4
+kw_a6409158d961704f,vieux-croyants,1,4,extractif,vieux-croyant,1,human,4
+kw_f440d92a8a3d4d36,vie simple,1,4,extractif,vie simple,1,human,4
+kw_f8cbe439e57290e1,vie quotidienne,1,4,reformulatif,vie quotidienne,1,human,4
+kw_11fba8f368f152d4,vie antérieure,1,4,extractif,vie anterieure,1,human,4
+kw_a8d400b4c6315a43,végétal,1,4,extractif,vegetal,1,human,4
+kw_24719ed92dd6278c,Vezo,1,4,extractif,vezo,1,human,4
+kw_4721b490336bc94d,veuvage,1,4,extractif,veuvage,1,human,4
+kw_012fa1e65d12a66a,vertu,1,4,extractif,vertu,1,human,4
+kw_e9ab012d82b43079,vendetta,1,4,extractif,vendetta,1,human,4
+kw_709ba5532fea8a4d,valeurs individualistes,1,4,extractif,valeur individualiste,1,human,4
+kw_1df0b35df791fc09,valeurs collectivistes,1,4,reformulatif,valeur collectiviste,1,human,4
+kw_1c6c344106101fe1,utopie,1,4,extractif,utopie,1,human,4
+kw_27e36a0dd2f1d6c5,urbain,1,4,extractif,urbain,1,human,4
+kw_ab832da8261d1647,universel,1,4,extractif,universel,1,human,4
+kw_35f33adffe9c6f52,uniformisation,1,4,extractif,uniformisation,1,human,4
+kw_0c4fb5956d000913,Ukraine,1,4,extractif,ukraine,1,human,4
+kw_60e562e9f1d1b27f,témoin moral,1,4,a_verifier,temoin moral,1,human,4
+kw_4797de83029f6718,types de viralité,1,4,extractif,type viralite,1,human,4
+kw_d907069ec8033917,Turquie,1,4,a_verifier,turquie,1,human,4
+kw_4e87f6b737a8384f,Turcs,1,4,extractif,turc,1,human,4
+kw_6035fe06b4ef0562,turbines éoliennes,1,4,extractif,turbine eolienne,1,human,4
+kw_7283fd53922cad69,troc,1,4,extractif,troc,1,human,4
+kw_774221031074f47a,tribunal,1,4,extractif,tribunal,1,human,4
+kw_0ceee53720ac4d43,travail administratif,1,4,extractif,travail administratif,1,human,4
+kw_45e639ae8c974445,transsexualité,1,4,a_verifier,transsexualite,1,human,4
+kw_5eda37228b61ff72,transplantation d’organes,1,4,a_verifier,transplantation d'organe,1,human,4
+kw_9fd282b04ffb9145,transmissions patrimoniales,1,4,a_verifier,transmission patrimoniale,1,human,4
+kw_ef557009e53c8ad1,transmission religieuse,1,4,extractif,transmission religieuse,1,human,4
+kw_acd64c1e65b35692,transgression,1,4,extractif,transgression,1,human,4
+kw_1b3ad029ca2fb8fa,transformation,1,4,extractif,transformation,1,human,4
+kw_b26902d202760421,transe,1,4,extractif,transe,1,human,4
+kw_b210aa63cd52b6c0,transduction,1,4,extractif,transduction,1,human,4
+kw_d850ea30a24678a5,transcription musicale,1,4,a_verifier,transcription musicale,1,human,4
+kw_6da9e40268dc26e3,transcendance,1,4,a_verifier,transcendance,1,human,4
+kw_8b9a5889aaa5fdb4,traitement chirurgical,1,4,a_verifier,traitement chirurgical,1,human,4
+kw_d59e5cd8dffe196f,TPIY,1,4,extractif,tpiy,1,human,4
+kw_bf737b872fbc61c1,touaregs,1,4,extractif,touareg,1,human,4
+kw_0734b72af45c0a18,torture,1,4,extractif,torture,1,human,4
+kw_f7834eb8f0829721,tonalité affective,1,4,extractif,tonalite affective,1,human,4
+kw_d2440f7a8328d26e,toilettage social,1,4,extractif,toilettage social,1,human,4
+kw_dcbed3613785b82a,théâtre,1,4,extractif,theatre,1,human,4
+kw_ab8c39b1c8b2fc08,théorie médicale,1,4,a_verifier,theorie medicale,1,human,4
+kw_0d1622a61333d3d8,théorie musicale,1,4,a_verifier,theorie musicale,1,human,4
+kw_3a56583bb60b4167,théologie politique,1,4,extractif,theologie politique,1,human,4
+kw_3d68bdc161d3475d,théologie de la libération,1,4,extractif,theologie liberation,1,human,4
+kw_2357516112b81cc4,Thaïlande,1,4,extractif,thailande,1,human,4
+kw_b81b95e6f5b0e2c5,textocentrisme,1,4,extractif,textocentrisme,1,human,4
+kw_7ec27e741587427b,textes rituels,1,4,extractif,texte rituel,1,human,4
+kw_e80e715eee3423c7,territoire urbain,1,4,extractif,territoire urbain,1,human,4
+kw_c1d1ef7fc0217f42,territoire,1,4,extractif,territoire,1,human,4
+kw_439a488462aa13dc,temps de repos,1,4,extractif,temp repo,1,human,4
+kw_f1d22df99dc70dcc,Temporalité longue,1,4,a_verifier,temporalite longue,1,human,4
+kw_f5f1c178428df220,technologies numérique,1,4,a_verifier,technologie numerique,1,human,4
+kw_defe56204493c972,technologie de production,1,4,extractif,technologie production,1,human,4
+kw_baca73a746148379,techniques de communication,1,4,reformulatif,technique communication,1,human,4
+kw_60a35a8ce47eb7b5,taxidermie,1,4,extractif,taxidermie,1,human,4
+kw_de852dff300755ae,tango,1,4,extractif,tango,1,human,4
+kw_3254d32a6efe347a,tabous,1,4,extractif,tabous,1,human,4
+kw_54bfa17a81e51f53,sémiologie,1,4,extractif,semiologie,1,human,4
+kw_dac9077c4b2e2908,séducteur animal,1,4,a_verifier,seducteur animal,1,human,4
+kw_e8c4b457f4a9b02b,systémisation,1,4,extractif,systemisation,1,human,4
+kw_6cd9de8c284308fb,système autarcique,1,4,extractif,systeme autarcique,1,human,4
+kw_b151ac8c068651a1,Syrie,1,4,extractif,syrie,1,human,4
+kw_708ade9246e70f1e,symphonie des couleurs,1,4,extractif,symphonie couleur,1,human,4
+kw_90d85761db133c4f,superstition,1,4,a_verifier,superstition,1,human,4
+kw_5e310fdab6c2f5eb,sujet de droit,1,4,extractif,sujet droit,1,human,4
+kw_09457d440b4dc701,sujet,1,4,extractif,sujet,1,human,4
+kw_4088c7db220e82b8,sud de l’Inde,1,4,extractif,sud l'inde,1,human,4
+kw_78071dc89573763b,Subhas Chandra Bose,1,4,extractif,subha chandra bose,1,human,4
+kw_8aaaa95c7a8b3a4c,structures familiales,1,4,reformulatif,structure familiale,1,human,4
+kw_e58c535c6748b9a3,structure dualiste,1,4,extractif,structure dualiste,1,human,4
+kw_ececf6db999c87a3,stratégies sociales,1,4,extractif,strategie sociale,1,human,4
+kw_6fc84c0ea3351b1e,Strasbourg,1,4,extractif,strasbourg,1,human,4
+kw_ff6db40902f21960,Steve Jobs,1,4,extractif,steve job,1,human,4
+kw_299d6ad21a512c6a,spiritualité,1,4,a_verifier,spiritualite,1,human,4
+kw_c9268754e300d19a,soutien,1,4,extractif,soutien,1,human,4
+kw_d3b002da8556dc57,sourcier,1,4,extractif,sourcier,1,human,4
+kw_30ade23b1ec5a776,souillure,1,4,extractif,souillure,1,human,4
+kw_ac4ef77c2d475739,soufisme,1,4,extractif,soufisme,1,human,4
+kw_0e031aadd1221cb2,sorcière,1,4,extractif,sorciere,1,human,4
+kw_abe1b3a2a171fbce,solidarités familiales,1,4,a_verifier,solidarite familiale,1,human,4
+kw_e729dab7cac0fc72,Soi,1,4,extractif,soi,1,human,4
+kw_91996d3ed0da2c7b,sociétés traditionnelles rurales,1,4,reformulatif,societe traditionnelle rurale,1,human,4
+kw_09acfa92685e2de2,société française,1,4,extractif,societe francaise,1,human,4
+kw_0dbe529c4dfad996,social,1,4,extractif,social,1,human,4
+kw_03c970b1aded3b0d,ski,1,4,extractif,ski,1,human,4
+kw_b90949e9aae34fad,sionisme,1,4,extractif,sionisme,1,human,4
+kw_d5926c108a2b4b55,simulacre,1,4,a_verifier,simulacre,1,human,4
+kw_c0ec97e5e16392de,signes,1,4,extractif,signe,1,human,4
+kw_6315bcb86a9fb075,signalétique,1,4,extractif,signaletique,1,human,4
+kw_305b7e5dcf19bc2a,Sibérie,1,4,extractif,siberie,1,human,4
+kw_e2603a5ac960f939,seuil sensoriel différentiel,1,4,a_verifier,seuil sensoriel differentiel,1,human,4
+kw_dbe4dfbca42e419e,serment collectif,1,4,extractif,serment collectif,1,human,4
+kw_504a5e68d30881f2,sentiments,1,4,extractif,sentiment,1,human,4
+kw_45edb5b8f37129a1,sensorialité,1,4,extractif,sensorialite,1,human,4
+kw_2831c00628993b64,secteur public,1,4,extractif,secteur public,1,human,4
+kw_d078c089d3b6be36,sciences sociales,1,4,extractif,science sociale,1,human,4
+kw_420d26a34e19f588,science-fiction,1,4,extractif,science-fiction,1,human,4
+kw_b92336a2fb8af631,science,1,4,extractif,science,1,human,4
+kw_2207fbebda334645,saṃsāra,1,4,extractif,samsara,1,human,4
+kw_aec0099d8ee0a77e,savoirs traditionnels,1,4,extractif,savoir traditionnel,1,human,4
+kw_35c2aca5db66bd87,savoir,1,4,extractif,savoir,1,human,4
+kw_5f5592cad7c35ba5,saudade,1,4,extractif,saudade,1,human,4
+kw_263812d8ba184473,Sant’Egidio,1,4,extractif,sant'egidio,1,human,4
+kw_668cc94376e8149b,santé mentale,1,4,a_verifier,sante mentale,1,human,4
+kw_b924344cf5b8d525,saints,1,4,extractif,saint,1,human,4
+kw_95d974a6fd4f9898,sainteté,1,4,extractif,saintete,1,human,4
+kw_f905d6bad3e6de5a,saint Augustin,1,4,extractif,saint augustin,1,human,4
+kw_2960c4047d881ffc,rêve-présage,1,4,extractif,reve-presage,1,human,4
+kw_f6c564eb716dfc9b,révélation,1,4,extractif,revelation,1,human,4
+kw_f3d9f3a301d38ee1,révolution de l’imprimerie,1,4,extractif,revolution l'imprimerie,1,human,4
+kw_4c742a2314755302,rétro,1,4,extractif,retro,1,human,4
+kw_c6c446e05f0d7393,résurrection,1,4,extractif,resurrection,1,human,4
+kw_f4f023e3fc4fe9f3,résonance tactile,1,4,extractif,resonance tactile,1,human,4
+kw_63fa597586e75dc6,résonance motrice,1,4,reformulatif,resonance motrice,1,human,4
+kw_26c6e3557f71a459,réseau écologiste,1,4,extractif,reseau ecologiste,1,human,4
+kw_c1dab347320483a3,République islamique d’Iran,1,4,a_verifier,republique islamique d'iran,1,human,4
+kw_d99ebb50bbd7934a,répertoire verbal,1,4,extractif,repertoire verbal,1,human,4
+kw_ea585073ff8843ad,régression,1,4,extractif,regression,1,human,4
+kw_9c0d17c61d8bfd71,région parisienne,1,4,a_verifier,region parisienne,1,human,4
+kw_339914b3ce72aa02,régime de division,1,4,extractif,regime division,1,human,4
+kw_32f95b51447ba982,réfugié,1,4,extractif,refugie,1,human,4
+kw_93844979c97027ca,récupération,1,4,extractif,recuperation,1,human,4
+kw_1fb09239565b717c,récit de vie,1,4,extractif,recit vie,1,human,4
+kw_44057e3fd5f18ebc,réception,1,4,extractif,reception,1,human,4
+kw_1f6167cd2dfd3d11,robot humanoïde,1,4,extractif,robot humanoide,1,human,4
+kw_5725f198301b7886,risque/sécurité,1,4,reformulatif,risque securite,1,human,4
+kw_01f7f99abd535da1,revenu minimum d’insertion (rmi),1,4,a_verifier,revenu minimum d'insertion rmi,1,human,4
+kw_b919406ef654817d,représentations du corps,1,4,extractif,representation corp,1,human,4
+kw_203d2989d152b693,remembrement,1,4,extractif,remembrement,1,human,4
+kw_30c59508782e3fe2,religieux,1,4,extractif,religieux,1,human,4
+kw_270692aaf601c01f,relations intergénérationnelles,1,4,extractif,relation intergenerationnelle,1,human,4
+kw_327617032e2a62ca,relations interconfessionnelles,1,4,a_verifier,relation interconfessionnelle,1,human,4
+kw_fb13e04377f6c473,relations homme-animal,1,4,a_verifier,relation homme-animal,1,human,4
+kw_91186be58597ebbd,relations entre les vivants et les morts,1,4,extractif,relation entre vivant mort,1,human,4
+kw_6eae6a279e9dc741,relations de pouvoir,1,4,extractif,relation pouvoir,1,human,4
+kw_467f08ce7bb18802,relations de genres,1,4,extractif,relation genre,1,human,4
+kw_6d621c0f3a87125b,relation homme-machine,1,4,a_verifier,relation homme-machine,1,human,4
+kw_d591111bd0106753,recyclage neuronal,1,4,a_verifier,recyclage neuronal,1,human,4
+kw_25b947976b439e7a,reconversion,1,4,a_verifier,reconversion,1,human,4
+kw_cfba660de7b9785b,rationalisme chrétien,1,4,extractif,rationalisme chretien,1,human,4
+kw_0a52b6c47b7f0595,rapports sociaux de sexe,1,4,reformulatif,rapport social sexe,1,human,4
+kw_4e101e7adf9dced0,rapports entre les sexes,1,4,reformulatif,rapport entre sexe,1,human,4
+kw_e0e2f425b1dd975b,rapports entre famille et État,1,4,reformulatif,rapport entre famille etat,1,human,4
+kw_d57923b551d146c9,rapport à l’espace,1,4,reformulatif,rapport a l'espace,1,human,4
+kw_51c4ccfd6b81ed9d,rap,1,4,extractif,rap,1,human,4
+kw_24d8e030ea625667,raison,1,4,extractif,raison,1,human,4
+kw_a4859ea0e6b33ea7,radiesthésie,1,4,extractif,radiesthesie,1,human,4
+kw_647720d6cc52087d,questionnaire,1,4,extractif,questionnaire,1,human,4
+kw_cb6ead2ec5a89f83,quakerisme,1,4,extractif,quakerisme,1,human,4
+kw_47438dd464ae8a34,qabadayât,1,4,extractif,qabadayat,1,human,4
+kw_f76bb4e0fb3b9c05,péninsule ibérique,1,4,extractif,peninsule iberique,1,human,4
+kw_9b1465f735928c36,puanteur,1,4,extractif,puanteur,1,human,4
+kw_4e28e72eeba443b9,psychothérapie institutionnelle,1,4,extractif,psychotherapie institutionnelle,1,human,4
+kw_fb9aa3df1a3bbb11,psychopompe,1,4,reformulatif,psychopompe,1,human,4
+kw_325e29a331067e9e,psychiatrie numérique,1,4,reformulatif,psychiatrie numerique,1,human,4
+kw_2362b95d2018c83e,psychiatrie coloniale,1,4,a_verifier,psychiatrie coloniale,1,human,4
+kw_50644481c7cd620b,présent,1,4,extractif,present,1,human,4
+kw_f65997ec64701fb6,présence,1,4,extractif,presence,1,human,4
+kw_d5e15bb3d52a73c3,proximité,1,4,extractif,proximite,1,human,4
+kw_5f97c6db5db142fd,protection de la nature,1,4,a_verifier,protection nature,1,human,4
+kw_76bfaac1456a4b83,professionnalisation,1,4,extractif,professionnalisation,1,human,4
+kw_90a8834de7632686,production,1,4,extractif,production,1,human,4
+kw_750e55d73beeb710,procès des attentats de janvier 2015,1,4,extractif,proce attentat janvier 2015,1,human,4
+kw_7c5268a968c57ad9,processus vitaux,1,4,extractif,processus vital,1,human,4
+kw_102cd8ddbb0d8fdc,processus techniques,1,4,a_verifier,processus technique,1,human,4
+kw_4e66c1bba114983d,processus d’individuation,1,4,reformulatif,processus d'individuation,1,human,4
+kw_eb6233ced19cf742,processus de paix,1,4,a_verifier,processu de paix,1,human,4
+kw_090cc4a2a606af67,prise en charge de personnes dépendantes,1,4,reformulatif,prise en charge personne dependante,1,human,4
+kw_a38f067f6f0b91b3,prestige,1,4,extractif,prestige,1,human,4
+kw_0fa8c6f4f439e57e,pratiques successorales,1,4,a_verifier,pratique successorale,1,human,4
+kw_05a64dbc0268f847,pratiques funéraires,1,4,a_verifier,pratique funeraire,1,human,4
+kw_56d7ea1cca9b4e17,pratiques de loisirs,1,4,extractif,pratique loisir,1,human,4
+kw_19a738313d5d90e5,poésie chantée,1,4,extractif,poesie chantee,1,human,4
+kw_2b3b693572e357fc,pouvoir extraordinaire,1,4,reformulatif,pouvoir extraordinaire,1,human,4
+kw_ff3df0e05705e83a,post-vérité.,1,4,a_verifier,post-verite,1,human,4
+kw_cdbb033009f1b132,post-humanisme,1,4,a_verifier,post-humanisme,1,human,4
+kw_377689336a282447,possession spirituelle,1,4,extractif,possession spirituelle,1,human,4
+kw_25c6048873163793,portrait,1,4,extractif,portrait,1,human,4
+kw_293b1c2f0716afd8,politiquement correct,1,4,a_verifier,politiquement correct,1,human,4
+kw_c13210a618f38668,politique d’aménagement du territoire,1,4,extractif,politique d'amenagement territoire,1,human,4
+kw_7b80a0dc53a492d9,pluralisme religieux,1,4,reformulatif,pluralisme religieux,1,human,4
+kw_dbd5e59c0e199c3d,planification,1,4,extractif,planification,1,human,4
+kw_ec4a6104287a526d,Pina Bausch,1,4,extractif,pina bausch,1,human,4
+kw_dbe57a3ffa933409,pilosité,1,4,extractif,pilosite,1,human,4
+kw_ee2b287ddeba139a,Pieds-Noirs,1,4,extractif,pieds-noir,1,human,4
+kw_e70b8359339279e0,phonographe,1,4,extractif,phonographe,1,human,4
+kw_e62d626b8c92207d,Philippe Paumelle,1,4,extractif,philippe paumelle,1,human,4
+kw_d801ffe0433701ae,peuple autochtone,1,4,reformulatif,peuple autochtone,1,human,4
+kw_315eb86a57d24e7a,Peugeot-Sochaux,1,4,extractif,peugeot-sochal,1,human,4
+kw_149eab4b8e99c93d,perversions,1,4,extractif,perversion,1,human,4
+kw_fa15dd24e658106e,perte culturelle,1,4,extractif,perte culturelle,1,human,4
+kw_de6c1838caa8ac38,personnels pénitentiaires,1,4,extractif,personnel penitentiaire,1,human,4
+kw_476ee0f6af1d78aa,performance,1,4,extractif,performance,1,human,4
+kw_315319bef3643b8a,pensée des Lumières,1,4,a_verifier,pensee des lumier,1,human,4
+kw_cddbcf4988f5881f,pensée animale,1,4,extractif,pensee animale,1,human,4
+kw_c2632c42e4a69084,pensée,1,4,extractif,pensee,1,human,4
+kw_039f1e29fcf7a47c,peinture,1,4,extractif,peinture,1,human,4
+kw_8d1bf010ee3473d5,pavillon,1,4,extractif,pavillon,1,human,4
+kw_4379794c64dd104b,patronage,1,4,a_verifier,patronage,1,human,4
+kw_f0de46c6b206eb3b,patrie,1,4,extractif,patrie,1,human,4
+kw_eabc12ab2e0eb30b,passion,1,4,extractif,passion,1,human,4
+kw_9077d01513f5b86d,Paris XIIIe,1,4,a_verifier,paris xiiie,1,human,4
+kw_59a460743286ff50,parasite,1,4,extractif,parasite,1,human,4
+kw_f8f9c1ea131bed98,para-archéologie,1,4,extractif,para-archeologie,1,human,4
+kw_e793b73b11d77ae4,palo monte,1,4,extractif,palo monte,1,human,4
+kw_2956c290fd9dd050,paix.,1,4,extractif,paix,1,human,4
+kw_94a4be938ceb664c,pacification,1,4,extractif,pacification,1,human,4
+kw_fe6352a3ffa6a002,otage,1,4,extractif,otage,1,human,4
+kw_c00cf737eecfc170,orthogonalité,1,4,extractif,orthogonalite,1,human,4
+kw_ecb1d20f228dbd15,Orhan Pamuk,1,4,extractif,orhan pamuk,1,human,4
+kw_8670181eb3b358d8,orgue,1,4,extractif,orgue,1,human,4
+kw_164a9ccaac1b87c7,organisation du travail,1,4,reformulatif,organisation travail,1,human,4
+kw_309c3539a9e8f5a0,oreiller,1,4,extractif,oreiller,1,human,4
+kw_96fccb28e0bfedd2,ordre public,1,4,extractif,ordre public,1,human,4
+kw_2ff61046aae4fcd3,optique,1,4,extractif,optique,1,human,4
+kw_d5da5f7c5f7e06bd,ontologie,1,4,extractif,ontologie,1,human,4
+kw_4e5b08c343ca67e9,Olivier Messiaen,1,4,extractif,olivier messiaen,1,human,4
+kw_6e19f35d62a051f2,Occitanie,1,4,extractif,occitanie,1,human,4
+kw_6b73b6814fb0eac1,occidentalisation,1,4,a_verifier,occidentalisation,1,human,4
+kw_4eb2a3569f0e6522,obésité,1,4,extractif,obesite,1,human,4
+kw_3e8bd40e8a0ff7c1,obstacle symbolique,1,4,a_verifier,obstacle symbolique,1,human,4
+kw_4a2303b5e0d68442,objet-livre,1,4,a_verifier,objet-livre,1,human,4
+kw_0ed6e50ef35282da,objet technique,1,4,reformulatif,objet technique,1,human,4
+kw_419c1056b556cd24,objet ambassadeur,1,4,extractif,objet ambassadeur,1,human,4
+kw_ad02b615a1cb5960,objectivité,1,4,reformulatif,objectivite,1,human,4
+kw_5c58949db3182055,N’tomo,1,4,extractif,n'tomo,1,human,4
+kw_84bbf5df192060bb,numérique,1,4,extractif,numerique,1,human,4
+kw_aa0d3a5867109d12,nudité,1,4,extractif,nudite,1,human,4
+kw_0e131705a4325f8d,nucléaire,1,4,extractif,nucleaire,1,human,4
+kw_b12357bca87576fc,Nouvelle-Guinée,1,4,extractif,nouvelle-guinee,1,human,4
+kw_1847066c30a4ac0b,Nordeste du Brésil,1,4,reformulatif,nordeste bresil,1,human,4
+kw_5a96c3ac0c4a719f,non-public,1,4,extractif,non-public,1,human,4
+kw_df3d554d0770fb80,non-Indien,1,4,extractif,non-indien,1,human,4
+kw_f28addbc5450c3ff,non-humain,1,4,extractif,non-humain,1,human,4
+kw_8695727522aaf758,Nicole Sonolet,1,4,extractif,nicole sonolet,1,human,4
+kw_b7b004fe33fe690a,ni ni.,1,4,extractif,ni ni,1,human,4
+kw_c88f4a28fa5d9669,neurosciences,1,4,extractif,neuroscience,1,human,4
+kw_52f5a17eb48bc3ce,neuro-esthétique,1,4,a_verifier,neuro-esthetique,1,human,4
+kw_ad8317924b75d19f,navigation.,1,4,a_verifier,navigation,1,human,4
+kw_a4b074512d2a4276,navigation aérienne,1,4,extractif,navigation aerienne,1,human,4
+kw_2b3e08c018f89854,nature / culture,1,4,a_verifier,nature culture,1,human,4
+kw_5a8309aa7b44dde8,naturalisme,1,4,extractif,naturalisme,1,human,4
+kw_f6908a01e19f8e04,nation,1,4,extractif,nation,1,human,4
+kw_ce0b506671d199ac,narration comme action politique,1,4,a_verifier,narration comme action politique,1,human,4
+kw_fccb9d7b32665f4c,narratifs du travail,1,4,extractif,narratif travail,1,human,4
+kw_79be91be4dd8a983,narcotrafic,1,4,extractif,narcotrafic,1,human,4
+kw_734d6833fa6b0849,Naples,1,4,extractif,naple,1,human,4
+kw_078eeb1c4bbbf849,méthode,1,4,extractif,methode,1,human,4
+kw_2a090ae95049753d,médiation sociale,1,4,reformulatif,mediation sociale,1,human,4
+kw_e370dbe31ef007bd,médiateurs,1,4,extractif,mediateur,1,human,4
+kw_7460cc186074761e,médecine légale,1,4,extractif,medecine legale,1,human,4
+kw_7c6ea1fb3cd67180,médecine,1,4,a_verifier,medecine,1,human,4
+kw_9b81b4b935e19167,mutations culturelles,1,4,a_verifier,mutation culturelle,1,human,4
+kw_22de9788dbad3f02,mutation,1,4,extractif,mutation,1,human,4
+kw_a46cf333a576b69f,musulmans chinois,1,4,a_verifier,musulman chinoi,1,human,4
+kw_2c6bed47f87ff93b,Mussolini,1,4,extractif,mussolini,1,human,4
+kw_7823ce53525509d6,musique électronique,1,4,reformulatif,musique electronique,1,human,4
+kw_a36d7782c698d224,musique mécanique,1,4,extractif,musique mecanique,1,human,4
+kw_336474b4cfcb72dd,musique d’ambiance,1,4,extractif,musique d'ambiance,1,human,4
+kw_53d482aa115ae636,musicothérapie,1,4,a_verifier,musicotherapie,1,human,4
+kw_674280f9956673d7,multiculturalisme,1,4,extractif,multiculturalisme,1,human,4
+kw_9637000f2aae5041,Mrs Smead.,1,4,reformulatif,mrs smead,1,human,4
+kw_eeaeff3d0f3e88f5,mouvements évangéliques,1,4,extractif,mouvement evangelique,1,human,4
+kw_23ca4a2abaab476a,mouvements sociaux,1,4,a_verifier,mouvement social,1,human,4
+kw_b4dc575159c36419,mouvements religieux.,1,4,extractif,mouvement religieux,1,human,4
+kw_c05dad99cf6abb6c,mouvement écologiste,1,4,extractif,mouvement ecologiste,1,human,4
+kw_1c6f30898f0051a1,morts/vivants,1,4,reformulatif,mort vivant,1,human,4
+kw_fa4e9b4579ab13d5,morts féconds,1,4,extractif,mort fecond,1,human,4
+kw_8a1f5d43d83b4357,mortalité,1,4,extractif,mortalite,1,human,4
+kw_233623c7aabdd25f,mondialisation,1,4,a_verifier,mondialisation,1,human,4
+kw_a744d14324fbbdaa,mobilité,1,4,extractif,mobilite,1,human,4
+kw_1001e7ab170f7a82,mise à jour,1,4,extractif,mise a jour,1,human,4
+kw_beaadf32cff22ab3,mineur,1,4,extractif,mineur,1,human,4
+kw_8034c43d15bb7ef4,mines,1,4,extractif,mine,1,human,4
+kw_5572e15c45510a11,millénarisme quotidien,1,4,extractif,millenarisme quotidien,1,human,4
+kw_a6c330737a236c4c,militaire,1,4,extractif,militaire,1,human,4
+kw_d3594f3f1b497fc0,milieu industriel,1,4,extractif,milieu industriel,1,human,4
+kw_25b0c23e17d5bfff,microcosme / macrocosme,1,4,a_verifier,microcosme macrocosme,1,human,4
+kw_ebed10bb15b88ce8,mesmérisme,1,4,a_verifier,mesmerisme,1,human,4
+kw_cd66dc61959bb488,mer de Chine,1,4,extractif,mer chine,1,human,4
+kw_8f079a15404b5ca0,menstruation,1,4,extractif,menstruation,1,human,4
+kw_0e081f391841217e,mennonites,1,4,extractif,mennonite,1,human,4
+kw_b73dd8182459a28b,McDougall,1,4,extractif,mcdougall,1,human,4
+kw_8908c877da3fdd3b,maîtrise,1,4,extractif,maitrise,1,human,4
+kw_795853f7f7951036,mauvais œil,1,4,reformulatif,mauvais il,1,human,4
+kw_ee9c012f203cbf56,Mauss,1,4,extractif,maus,1,human,4
+kw_9306e1feabbfe568,mathématiques,1,4,a_verifier,mathematiqu,1,human,4
+kw_53d3e64f689c888a,masque initiation,1,4,a_verifier,masque initiation,1,human,4
+kw_1418c40237ee713b,Mars,1,4,extractif,mar,1,human,4
+kw_b590911305b74414,maroma,1,4,extractif,maroma,1,human,4
+kw_e11ae43cde5b363a,Maroc,1,4,extractif,maroc,1,human,4
+kw_016952d7a8173194,manifestation,1,4,a_verifier,manifestation,1,human,4
+kw_4b01bccb93770ac6,mandombe,1,4,extractif,mandombe,1,human,4
+kw_2b2ea7710965c6c1,mamelouk,1,4,extractif,mamelouk,1,human,4
+kw_a2d64ec311ae622f,Malaisie,1,4,extractif,malaisie,1,human,4
+kw_1de141622be8340b,maisonnée,1,4,extractif,maisonnee,1,human,4
+kw_00eba633be544a38,magie amoureuse,1,4,a_verifier,magie amoureuse,1,human,4
+kw_af3d1ff1dc999ba0,magie,1,4,extractif,magie,1,human,4
+kw_1fa5facce145755c,Maghreb,1,4,extractif,maghreb,1,human,4
+kw_7817c52b25607be6,machine,1,4,extractif,machine,1,human,4
+kw_88216cecb966c686,légitimité politique,1,4,a_verifier,legitimite politique,1,human,4
+kw_07754aa82bc9ec38,luxe,1,4,extractif,luxe,1,human,4
+kw_fa687c34edbe2072,luttes de cadrage,1,4,extractif,lutte cadrage,1,human,4
+kw_42ddd03af98012fa,loi Scelba,1,4,a_verifier,loi scelba,1,human,4
+kw_3ac316fd61cffffd,logiciel Omax,1,4,extractif,logiciel omax,1,human,4
+kw_07de61824453f743,localisation,1,4,extractif,localisation,1,human,4
+kw_fc24617c057e7720,Livres tibétains,1,4,extractif,livre tibetain,1,human,4
+kw_c697a52530f9cba0,livres saints,1,4,extractif,livre saint,1,human,4
+kw_f68ab5fbf5ef8978,Lisbonne,1,4,extractif,lisbonne,1,human,4
+kw_503dbed23f6a3137,Ligue du Nord,1,4,extractif,ligue nord,1,human,4
+kw_00781c1793537b9b,lignages,1,4,extractif,lignage,1,human,4
+kw_2f1f4df98154c5d3,lien homme- animal,1,4,reformulatif,lien homme animal,1,human,4
+kw_af09e2fcaf458992,lecture,1,4,extractif,lecture,1,human,4
+kw_e1cdc404a3e42da7,Lazare,1,4,extractif,lazare,1,human,4
+kw_9ea1fa05a6d5d9b4,lamentation,1,4,extractif,lamentation,1,human,4
+kw_3a3b355aa2c2a18e,kénotisme,1,4,extractif,kenotisme,1,human,4
+kw_e47124b77b686039,Klee,1,4,extractif,klee,1,human,4
+kw_512423cb3a4857a3,karma,1,4,extractif,karma,1,human,4
+kw_9d14067395fdb613,Kardec,1,4,extractif,kardec,1,human,4
+kw_7aa3002de312446b,Kanak,1,4,extractif,kanak,1,human,4
+kw_5b3e9e62a26e94bb,jurer,1,4,extractif,jurer,1,human,4
+kw_eff0728f7620c210,Jura,1,4,extractif,jura,1,human,4
+kw_615749471350ac5f,juifs d’Égypte,1,4,extractif,juif d'egypte,1,human,4
+kw_fc438eceffb31959,judiciaire,1,4,extractif,judiciaire,1,human,4
+kw_3b4ea66ddba2f736,judaïsme ultra-orthodoxe,1,4,extractif,judaisme ultra-orthodoxe,1,human,4
+kw_3e2810d4adabf6ad,jouet sexuel,1,4,extractif,jouet sexuel,1,human,4
+kw_c22f86e563e301e7,Jivaro achuar,1,4,extractif,jivaro achuar,1,human,4
+kw_74b1209e74988ecd,jeune fille,1,4,extractif,jeune fille,1,human,4
+kw_6675fa938283b937,Jamaïque.,1,4,a_verifier,jamaique,1,human,4
+kw_00997c4d49a9a33f,Istanbul,1,4,extractif,istanbul,1,human,4
+kw_8f4f9f2dcbaf9bd8,Israël,1,4,extractif,israel,1,human,4
+kw_47d313bf94e13654,Islam numérique,1,4,a_verifier,islam numerique,1,human,4
+kw_1240d37476078343,islam chiite,1,4,a_verifier,islam chiite,1,human,4
+kw_73ae71ea055c4559,Iran,1,4,extractif,iran,1,human,4
+kw_9d011a6d3d12e7e1,inventions scripturaires,1,4,extractif,invention scripturaire,1,human,4
+kw_e3f2e003ca1b4569,intuition,1,4,extractif,intuition,1,human,4
+kw_c93df1ad994eb467,interdépendance,1,4,reformulatif,interdependance,1,human,4
+kw_cd74ea5ab56b9220,insémination artificielle,1,4,a_verifier,insemination artificielle,1,human,4
+kw_1bc15530c198939b,institutions de recherche,1,4,a_verifier,institution recherche,1,human,4
+kw_1adc83a3838bce4a,institution,1,4,extractif,institution,1,human,4
+kw_8502b8447fa67369,inondation,1,4,a_verifier,inondation,1,human,4
+kw_399bb448a25c51ce,inné,1,4,extractif,inne,1,human,4
+kw_83dd9d6af43f8cbe,information,1,4,a_verifier,information,1,human,4
+kw_0c47c8802345af21,individualisation des peines,1,4,extractif,individualisation peine,1,human,4
+kw_88f8862f432d6ece,indisponibilité de l’état des personnes,1,4,reformulatif,indisponibilite l'etat personne,1,human,4
+kw_16a2c503a048e57d,indifférence,1,4,a_verifier,indifference,1,human,4
+kw_cb8877bc9c14d6e0,Indien,1,4,extractif,indien,1,human,4
+kw_799aaaac2d79b1c2,inculturation.,1,4,a_verifier,inculturation,1,human,4
+kw_4485cabc6a9a14ce,inconscient,1,4,extractif,inconscient,1,human,4
+kw_63090b5fcec8d98a,incirconcis,1,4,a_verifier,incirconcis,1,human,4
+kw_9a19154c59fc7247,impunité,1,4,a_verifier,impunite,1,human,4
+kw_465fa72233aa1ed7,improvisation et ordinateur,1,4,reformulatif,improvisation ordinateur,1,human,4
+kw_a5fdfc66043e6838,improvisation,1,4,a_verifier,improvisation,1,human,4
+kw_367710785810bf44,impact des médias,1,4,a_verifier,impact media,1,human,4
+kw_cfe80ebb6ce1b593,immigration vietnamienne,1,4,a_verifier,immigration vietnamienne,1,human,4
+kw_2f4776837ad84c03,immigration,1,4,a_verifier,immigration,1,human,4
+kw_c3ee2b72544d02b4,Imazighen,1,4,a_verifier,imazighen,1,human,4
+kw_71363b113299bf41,image de marque,1,4,a_verifier,image marque,1,human,4
+kw_8624b9e0737069f4,identité sexuelle,1,4,extractif,identite sexuelle,1,human,4
+kw_f2b0885a010ae82f,identité professionnelle,1,4,extractif,identite professionnelle,1,human,4
+kw_a6790c1b43b67b40,identité culturelle,1,4,extractif,identite culturelle,1,human,4
+kw_454007be01626b7a,Hélène Smith,1,4,extractif,helene smith,1,human,4
+kw_f3b4c8acbd29257f,hypnose,1,4,extractif,hypnose,1,human,4
+kw_41e3a771ba5ba368,hymne national,1,4,reformulatif,hymne national,1,human,4
+kw_075af3e67c9c355e,Hyades,1,4,extractif,hyade,1,human,4
+kw_a1261ef8daa5ef94,Huysmans,1,4,extractif,huysman,1,human,4
+kw_bd9089faaf34f6ce,humeurs,1,4,extractif,humeur,1,human,4
+kw_59fd99733ecc3d4a,humain,1,4,extractif,humain,1,human,4
+kw_2eaf2fe2a46a8b7b,hormonothérapie,1,4,extractif,hormonotherapie,1,human,4
+kw_89357e4ba233bbda,honte,1,4,extractif,honte,1,human,4
+kw_3940872de6ca9fe4,honneur,1,4,extractif,honneur,1,human,4
+kw_0a060c973111d0ac,Hongrie,1,4,extractif,hongrie,1,human,4
+kw_9f9bdfe45a7826a6,homicide,1,4,extractif,homicide,1,human,4
+kw_9c097b4aee72ef13,histoire environnementale,1,4,a_verifier,histoire environnementale,1,human,4
+kw_be1d24f3cf200803,histoire des sciences et des techniques,1,4,reformulatif,histoire science technique,1,human,4
+kw_66e395f68dac9e74,histoire des représentations,1,4,a_verifier,histoire representation,1,human,4
+kw_91dd8d299596ab1c,histoire de la sexualité,1,4,a_verifier,histoire sexualite,1,human,4
+kw_aba25f6469060a04,Haïtiens,1,4,extractif,haitien,1,human,4
+kw_61b21970e3a3967e,haute technologie,1,4,extractif,haute technologie,1,human,4
+kw_28c2e1e879dc2632,happerceptions,1,4,extractif,happerception,1,human,4
+kw_b3db62be55725deb,haie,1,4,extractif,haie,1,human,4
+kw_b9a2a927e4ff9f4b,habitus diplomatique,1,4,a_verifier,habitus diplomatique,1,human,4
+kw_2f278f81f91daeb6,géopolitique,1,4,extractif,geopolitique,1,human,4
+kw_4258a4d4bb410037,guérison,1,4,extractif,guerison,1,human,4
+kw_218f02dde69bdb5a,guerre Iran-Irak,1,4,extractif,guerre iran-irak,1,human,4
+kw_ac49eda8d7f3f944,Guatemala,1,4,extractif,guatemala,1,human,4
+kw_163f83342f2ffea1,Guadeloupéens,1,4,extractif,guadeloupeen,1,human,4
+kw_93306c4aa4a59bf1,gréco-catholique,1,4,extractif,greco-catholique,1,human,4
+kw_ed74e0545f49960d,Grèce ancienne,1,4,a_verifier,grece ancienne,1,human,4
+kw_c74a8d0d73f3fee6,groupe d’entraide mutuelle,1,4,extractif,groupe d'entraide mutuelle,1,human,4
+kw_d333d4a277011dd4,groupe de descendance,1,4,extractif,groupe descendance,1,human,4
+kw_28c94237bca0c740,gris,1,4,extractif,gris,1,human,4
+kw_6fbb93edecdb6dff,grand lecteur,1,4,extractif,grand lecteur,1,human,4
+kw_db19c624e1993c6d,gouvernement local,1,4,a_verifier,gouvernement local,1,human,4
+kw_cf75b6e07e7c5165,gospel,1,4,extractif,gospel,1,human,4
+kw_fa1d37ae58c18fd5,garçon,1,4,reformulatif,garcon,1,human,4
+kw_f9d07d08a60e26f7,Gabon,1,4,extractif,gabon,1,human,4
+kw_b796f69e869a197e,fêtes,1,4,extractif,fete,1,human,4
+kw_a658d20efa00897b,Frédéric Bruly Bouabré,1,4,extractif,frederic bruly bouabre,1,human,4
+kw_e7cd09785d25ec00,frontière,1,4,extractif,frontiere,1,human,4
+kw_f35097b048561a10,formulaire.,1,4,extractif,formulaire,1,human,4
+kw_34cf656d84f3b828,formes de pouvoir,1,4,reformulatif,forme pouvoir,1,human,4
+kw_d7f8c1ea2b1e9864,forme de vie,1,4,extractif,forme vie,1,human,4
+kw_004e000c43d99c9d,fin de vie,1,4,extractif,fin vie,1,human,4
+kw_f434ce295625ac23,figuration,1,4,extractif,figuration,1,human,4
+kw_b0ba8f72f8dc7e3d,femmes kanakes,1,4,extractif,femme kanake,1,human,4
+kw_baff306b30ca411f,femmes au travail,1,4,reformulatif,femme au travail,1,human,4
+kw_3e0b6d814fb2373e,famine-génocide,1,4,extractif,famine-genocide,1,human,4
+kw_ad5a0d717ced05d0,faim,1,4,extractif,faim,1,human,4
+kw_5a13c47c13022c1d,faillibilité des sens,1,4,extractif,faillibilite sen,1,human,4
+kw_04bad6aedb3626fe,expérimentation,1,4,extractif,experimentation,1,human,4
+kw_f92ab734b00c32bc,expression des sentiments,1,4,reformulatif,expression sentiment,1,human,4
+kw_c82ced7c0b2b51fb,expositions internationales,1,4,extractif,exposition internationale,1,human,4
+kw_131f0b1aab6001f2,exposition photographique en extérieur,1,4,extractif,exposition photographique en exterieur,1,human,4
+kw_ec8025c483cd3b37,expiation,1,4,extractif,expiation,1,human,4
+kw_c2097e1458c83216,exil,1,4,a_verifier,exil,1,human,4
+kw_a6302baa27c20c55,Europe francophone,1,4,a_verifier,europe francophone,1,human,4
+kw_6872a11bd2a46819,ethnographie de la parole,1,4,a_verifier,ethnographie parole,1,human,4
+kw_e9bd3071f714aef3,ethnographie de la parenté,1,4,a_verifier,ethnographie parente,1,human,4
+kw_498545ec13e881d5,essais cliniques,1,4,reformulatif,essais clinique,1,human,4
+kw_95596195134e61a3,esprit de famille,1,4,extractif,esprit famille,1,human,4
+kw_fdadea323ebeab2d,espaces du travail,1,4,reformulatif,espace travail,1,human,4
+kw_8ab9c6ac09e4fcd9,espace et société,1,4,a_verifier,espace societe,1,human,4
+kw_3c45a81df613e18c,esclavage,1,4,extractif,esclavage,1,human,4
+kw_a8a991eb85b70771,environnements sonores,1,4,extractif,environnement sonore,1,human,4
+kw_9297835eff1b4e52,envie,1,4,a_verifier,envie,1,human,4
+kw_9bf0b8b2b20ce743,entrepreneuriat,1,4,a_verifier,entrepreneuriat,1,human,4
+kw_83aa52546ded1674,enluminures,1,4,extractif,enluminure,1,human,4
+kw_ab7c524f37e58292,engagement politique,1,4,reformulatif,engagement politique,1,human,4
+kw_d8db051bbe1b3d6a,engagement,1,4,extractif,engagement,1,human,4
+kw_1b2e18170b4a74cf,emploi jeune,1,4,extractif,emploi jeune,1,human,4
+kw_d7650a053a49902e,Empire inca,1,4,a_verifier,empire inca,1,human,4
+kw_5fb59e87281475cd,empathisation,1,4,extractif,empathisation,1,human,4
+kw_2e994caf300d8f8c,empathie,1,4,a_verifier,empathie,1,human,4
+kw_ee3eb5541847eca8,Emmanuel Kant,1,4,a_verifier,emmanuel kant,1,human,4
+kw_134f105400f6aec0,embrasement,1,4,a_verifier,embrasement,1,human,4
+kw_b53faa1db42e54fc,Elias,1,4,extractif,elia,1,human,4
+kw_a8a5ef56f9603b20,El Chapo,1,4,extractif,el chapo,1,human,4
+kw_6db21ba4f61db6d9,effondrement,1,4,extractif,effondrement,1,human,4
+kw_71916f48984b7c6d,efficacité,1,4,extractif,efficacite,1,human,4
+kw_efc66939192e254c,dévotion,1,4,extractif,devotion,1,human,4
+kw_199965801ff00820,développement personnel,1,4,extractif,developpement personnel,1,human,4
+kw_9947389bf14f1615,dépendance émotionnelle,1,4,a_verifier,dependance emotionnelle,1,human,4
+kw_4c71767e8fb1acc3,dépendance,1,4,extractif,dependance,1,human,4
+kw_147bc781dc8ad75d,départ,1,4,extractif,depart,1,human,4
+kw_5ee00abbd4b04259,dénaturalisation,1,4,extractif,denaturalisation,1,human,4
+kw_b87bcab8349472f8,démocratie,1,4,a_verifier,democratie,1,human,4
+kw_88ded0ca3b781c21,définition de la mort,1,4,extractif,definition mort,1,human,4
+kw_441ece4a42da2d54,défaut,1,4,extractif,defaut,1,human,4
+kw_5e4909c59f7883c2,découverte,1,4,extractif,decouverte,1,human,4
+kw_9955b15181b591f2,déchets,1,4,extractif,dechet,1,human,4
+kw_e9da4abd5adc1550,déchet nucléaire,1,4,reformulatif,dechet nucleaire,1,human,4
+kw_15e4c3dbcda66b98,durian,1,4,extractif,durian,1,human,4
+kw_6c5cc6073c12497b,droits des animaux,1,4,reformulatif,droit animal,1,human,4
+kw_38ac5e3eef5c6c0b,do-it-yourself biology,1,4,extractif,do-it yourself biology,1,human,4
+kw_04422d29dc1d82e3,distribution sociale du savoir,1,4,a_verifier,distribution sociale savoir,1,human,4
+kw_2bbaf17905c58080,distinction morale/convention,1,4,reformulatif,distinction morale convention,1,human,4
+kw_a120abbdc9906e00,dispositifs et mesures,1,4,reformulatif,dispositif mesure,1,human,4
+kw_7929a65e133faa6b,discrimination tactile,1,4,extractif,discrimination tactile,1,human,4
+kw_ec26cbee87196148,discours ritualisé,1,4,a_verifier,discour ritualise,1,human,4
+kw_bc2eb00d547ff8b4,diplomatie scientifique,1,4,extractif,diplomatie scientifique,1,human,4
+kw_a31189f676458c9b,diplomatie ordinaire,1,4,a_verifier,diplomatie ordinaire,1,human,4
+kw_4ab1efd0075474f5,diplomate,1,4,extractif,diplomate,1,human,4
+kw_99c9bef14824f6a9,Dieu,1,4,a_verifier,dieu,1,human,4
+kw_047a5440cad6772e,diaspora,1,4,extractif,diaspora,1,human,4
+kw_d65159fb7255d63c,demandeurs d’asile,1,4,extractif,demandeur d'asile,1,human,4
+kw_0e2ddef5684ff4f6,danse postmoderne,1,4,a_verifier,danse postmoderne,1,human,4
+kw_51b15cd78674138a,côte Nord-Ouest,1,4,extractif,cote nord-ouest,1,human,4
+kw_b208ffec22d8009c,cyberculture,1,4,extractif,cyberculture,1,human,4
+kw_8e8e1a69e76841af,curiosité,1,4,extractif,curiosite,1,human,4
+kw_349f04918ca5aa27,culture savante,1,4,extractif,culture savante,1,human,4
+kw_e9b6662f40625c17,culture auto- mobile,1,4,a_verifier,culture auto mobile,1,human,4
+kw_9028374183148664,cultes miniers,1,4,extractif,culte minier,1,human,4
+kw_44cecdc0df1a98af,culte des saints,1,4,extractif,culte saint,1,human,4
+kw_143323b47330b4ee,culte de la persistance,1,4,extractif,culte persistance,1,human,4
+kw_a791b41bda44c560,cuisine,1,4,extractif,cuisine,1,human,4
+kw_e3cdd688daea6760,créativité,1,4,a_verifier,creativite,1,human,4
+kw_9cf35122d10693a8,croyances et pratiques,1,4,reformulatif,croyance pratique,1,human,4
+kw_e08906a1e0fdf6fc,critique,1,4,extractif,critique,1,human,4
+kw_f246849c6db2566c,Cris de la Baie James,1,4,extractif,cris baie jame,1,human,4
+kw_70be153984d6c69b,crime organisé,1,4,extractif,crime organise,1,human,4
+kw_a313de997f62dc4d,crime international,1,4,a_verifier,crime international,1,human,4
+kw_61fe3553752a734d,coutume,1,4,extractif,coutume,1,human,4
+kw_5514f4db01641095,coupé-décalé,1,4,extractif,coupe-decale,1,human,4
+kw_c4587d77b4b3e70a,corruption,1,4,extractif,corruption,1,human,4
+kw_3bb4096cd3e13792,COP,1,4,extractif,cop,1,human,4
+kw_68fd9b0a97e145b0,conversion religieuse,1,4,extractif,conversion religieuse,1,human,4
+kw_2ffa4200de5cfb51,contrôle,1,4,extractif,controle,1,human,4
+kw_8fc64dcf850ac0e7,contrefaçon,1,4,extractif,contrefacon,1,human,4
+kw_7c0f68a84be94ad9,contradictions,1,4,extractif,contradiction,1,human,4
+kw_cb9c7c4ef1d09302,contemporanÉité,1,4,extractif,contemporaneite,1,human,4
+kw_286392632d8e3a03,consultations,1,4,extractif,consultation,1,human,4
+kw_be7a7848efac1769,consultation psychiatrique,1,4,reformulatif,consultation psychiatrique,1,human,4
+kw_552ef6c6eecd5ce7,consommation,1,4,extractif,consommation,1,human,4
+kw_79a8a16411b7c826,conscience réflexive,1,4,extractif,conscience reflexive,1,human,4
+kw_c7fcf6a90a71c1bd,conscience du corps,1,4,extractif,conscience corp,1,human,4
+kw_91ef791ae40a7bfc,conscience,1,4,extractif,conscience,1,human,4
+kw_36365e2319ba85dd,consanguinité,1,4,extractif,consanguinite,1,human,4
+kw_69f23987f6c0b3a4,conquête,1,4,extractif,conquete,1,human,4
+kw_17447311389242b2,confinement,1,4,extractif,confinement,1,human,4
+kw_ac3b6850bf5491c9,conchyliculture,1,4,a_verifier,conchyliculture,1,human,4
+kw_f49a7251fc512cd5,comportementalisme,1,4,extractif,comportementalisme,1,human,4
+kw_3a0f8e1ebae29438,compas de Weber,1,4,extractif,compa weber,1,human,4
+kw_a5ce06dfe2343788,Compagnie Lubat,1,4,extractif,compagnie lubat,1,human,4
+kw_850547a130296c84,communication des corps,1,4,reformulatif,communication corp,1,human,4
+kw_27fa5c6c0060ebcd,communauté morale,1,4,extractif,communaute morale,1,human,4
+kw_4e1b6909933bb864,communauté locale,1,4,extractif,communaute locale,1,human,4
+kw_8515055b7b2a787e,combat spirituel,1,4,extractif,combat spirituel,1,human,4
+kw_9f8809a143846d59,combat,1,4,extractif,combat,1,human,4
+kw_ebbf72ce5b8767eb,colorisation,1,4,extractif,colorisation,1,human,4
+kw_2ca686d71355328c,colonisation russe,1,4,extractif,colonisation russe,1,human,4
+kw_c5e73e5d17cbd104,colonie agricole,1,4,extractif,colonie agricole,1,human,4
+kw_61ef1d70361b24cf,colombophilie,1,4,a_verifier,colombophilie,1,human,4
+kw_6b477edddead465b,Colombie,1,4,a_verifier,colombie,1,human,4
+kw_1d087eb587ebe2df,collapsologie,1,4,extractif,collapsologie,1,human,4
+kw_e8984fe3617b685f,cloches,1,4,extractif,cloche,1,human,4
+kw_d6f02c47383c4935,clinique,1,4,extractif,clinique,1,human,4
+kw_8a9e24448abf822c,climat,1,4,extractif,climat,1,human,4
+kw_6d89ed2654e73f1c,Classic cars,1,4,extractif,classic car,1,human,4
+kw_79aaa4ad0c04fc87,cirquisation,1,4,extractif,cirquisation,1,human,4
+kw_5255a13843c175ef,circulation de l’argent,1,4,extractif,circulation l'argent,1,human,4
+kw_28eb3d1487d786de,christianisme évangélique,1,4,a_verifier,christianisme evangelique,1,human,4
+kw_bce3326aee05b603,christianisme orthodoxe,1,4,reformulatif,christianisme orthodoxe,1,human,4
+kw_9cf9581ac7ab0c38,Chinafrique,1,4,a_verifier,chinafrique,1,human,4
+kw_a41c2f9786e73326,chimpanzé,1,4,reformulatif,chimpanze,1,human,4
+kw_2380b2daee694c46,chaîne de montage,1,4,reformulatif,chaine montage,1,human,4
+kw_47399e4f9e9abb17,chatbot,1,4,extractif,chatbot,1,human,4
+kw_12be15ea347c95f9,changement de sexe,1,4,extractif,changement sexe,1,human,4
+kw_a8d00ccb3fcd51a5,changement de nom,1,4,extractif,changement nom,1,human,4
+kw_15ea68ad84f0d51a,changement,1,4,extractif,changement,1,human,4
+kw_107b8eed30c99aa3,champ vibratoire,1,4,extractif,champ vibratoire,1,human,4
+kw_8df3752c52d8726f,cerveau masculin,1,4,extractif,cerveau masculin,1,human,4
+kw_9ef4500be369553e,cerveau féminin,1,4,extractif,cerveau feminin,1,human,4
+kw_c016045858e2f731,centres d’accueil (cada),1,4,reformulatif,centre d'accueil cada,1,human,4
+kw_8a6af1051d40e552,catégorie d’âge,1,4,a_verifier,categorie d'age,1,human,4
+kw_6124ae3d7a19e02f,catholicisme,1,4,extractif,catholicisme,1,human,4
+kw_c67b5a19bd4c7896,cataclysme,1,4,reformulatif,cataclysme,1,human,4
+kw_1de06d3df0875514,capitalisme des données,1,4,reformulatif,capitalisme donnee,1,human,4
+kw_7c08e53a3fcf2fbe,candomblé,1,4,extractif,candomble,1,human,4
+kw_7781dc2f072702f0,caciquisme,1,4,extractif,caciquisme,1,human,4
+kw_c77c0b9fc2664127,Bénin,1,4,extractif,benin,1,human,4
+kw_b032f2e5db02a0a7,Brésil,1,4,extractif,bresil,1,human,4
+kw_5070ebd90054f1e8,broutage,1,4,extractif,broutage,1,human,4
+kw_690df1ed95e295c1,Bretagne,1,4,extractif,bretagne,1,human,4
+kw_1692d07ad1a3fbfa,Borno.,1,4,extractif,borno,1,human,4
+kw_d077d5f7e8cd07af,bonnes manières,1,4,extractif,bonne maniere,1,human,4
+kw_d2ae94c7a26d96ba,bocage,1,4,extractif,bocage,1,human,4
+kw_daa915ea88767071,bobard,1,4,extractif,bobard,1,human,4
+kw_08d5b683e3f62a26,bioterrorisme,1,4,extractif,bioterrorisme,1,human,4
+kw_d661633c02aa547b,biosocialités,1,4,a_verifier,biosocialite,1,human,4
+kw_469ca649adedf91f,biophilie,1,4,extractif,biophilie,1,human,4
+kw_2ff41441de7a2671,biomédecine,1,4,extractif,biomedecine,1,human,4
+kw_2a4d35b6f51cbced,biomarqueurs,1,4,extractif,biomarqueur,1,human,4
+kw_bd18d51e1d1296b7,biologie de garage,1,4,extractif,biologie garage,1,human,4
+kw_4c28b6398ca3e1ce,biodesign,1,4,extractif,biodesign,1,human,4
+kw_2e79c10fef8f2565,Biodanza,1,4,extractif,biodanza,1,human,4
+kw_b6de3990d1d45b11,bioart,1,4,extractif,bioart,1,human,4
+kw_383d407b8cacf822,Bible,1,4,extractif,bible,1,human,4
+kw_19a35a43993fa1e4,bestialité,1,4,a_verifier,bestialite,1,human,4
+kw_ab110213aef76a3c,Berbères,1,4,a_verifier,berbere,1,human,4
+kw_90377955bfb40756,Benjamin Constant,1,4,extractif,benjamin constant,1,human,4
+kw_682d07c94507f84e,banditisme,1,4,extractif,banditisme,1,human,4
+kw_8c7efc293210cc75,Balzac,1,4,extractif,balzac,1,human,4
+kw_3f19ea9e316b0ef3,Baloutchistan,1,4,extractif,baloutchistan,1,human,4
+kw_da0966aa5d3c7a77,automate,1,4,extractif,automate,1,human,4
+kw_69c7e239e8de0a66,autocensure,1,4,a_verifier,autocensure,1,human,4
+kw_d0303e45b56d69c6,autisme,1,4,extractif,autisme,1,human,4
+kw_57cf546d7cba7358,authentique,1,4,extractif,authentique,1,human,4
+kw_2f58fc0f121e8712,authenticité religieuse,1,4,extractif,authenticite religieuse,1,human,4
+kw_b41264db05a05ac2,auteur,1,4,a_verifier,auteur,1,human,4
+kw_f4f99a9b70ab56b8,Australie,1,4,extractif,australie,1,human,4
+kw_8aeea21e9d5a1320,attachement,1,4,extractif,attachement,1,human,4
+kw_5685a573a3bc584a,associations de malades,1,4,a_verifier,association malade,1,human,4
+kw_df17431febf5571e,assertions identitaires,1,4,a_verifier,assertion identitaire,1,human,4
+kw_1409daccd4d220d1,asile,1,4,extractif,asile,1,human,4
+kw_c52627d86809c67e,ascétisme,1,4,extractif,ascetisme,1,human,4
+kw_cda4ae52c965816d,ArtScroll,1,4,extractif,artscroll,1,human,4
+kw_eaa0594768976f2f,art contemporain,1,4,extractif,art contemporain,1,human,4
+kw_811d05b3b0538407,art africain contemporain.,1,4,a_verifier,art africain contemporain,1,human,4
+kw_02a123abe572f7d5,armes sonores,1,4,extractif,arme sonore,1,human,4
+kw_e25722c24b530203,Argentine,1,4,extractif,argentine,1,human,4
+kw_f0b76196fe3fd834,archéologie (Mississippi),1,4,a_verifier,archeologie mississippi,1,human,4
+kw_b8183b3c65697561,archéologie,1,4,extractif,archeologie,1,human,4
+kw_ebfb55f4432b5921,archives,1,4,extractif,archive,1,human,4
+kw_e7a39ff2c8635f4c,architecture moderne,1,4,reformulatif,architecture moderne,1,human,4
+kw_7b6c4eaa5af07f83,architecture du soin,1,4,reformulatif,architecture soin,1,human,4
+kw_9db4ba0d6df0db8d,apparition,1,4,extractif,apparition,1,human,4
+kw_1d546cc1d445f80a,antirétroviraux,1,4,extractif,antiretroviral,1,human,4
+kw_a956e1be22e60c1b,Antilles,1,4,a_verifier,antille,1,human,4
+kw_8493025970a13441,anthropomorphisme,1,4,a_verifier,anthropomorphisme,1,human,4
+kw_1e4da936c0c99a61,anthropomorphisation,1,4,a_verifier,anthropomorphisation,1,human,4
+kw_79d0405a34489967,anthropologie visuelle,1,4,a_verifier,anthropologie visuelle,1,human,4
+kw_b9e5e7e5b47e7685,anthropologie de l’Europe,1,4,reformulatif,anthropologie l'europe,1,human,4
+kw_e51661ddfe146e99,anthropologie de la vie,1,4,a_verifier,anthropologie vie,1,human,4
+kw_a499b993cf1f9093,anthropologie de la nature,1,4,a_verifier,anthropologie nature,1,human,4
+kw_825f67e77eeec91f,anthropologie cognitive,1,4,a_verifier,anthropologie cognitive,1,human,4
+kw_dd6399cd88db8a0f,anthropocentrisme,1,4,a_verifier,anthropocentrisme,1,human,4
+kw_2516f602616bebb5,animation multimédia,1,4,extractif,animation multimedia,1,human,4
+kw_1c2b943d3e61bdeb,Animalisme,1,4,reformulatif,animalisme,1,human,4
+kw_b2d0c08c63d15ab5,Angola,1,4,extractif,angola,1,human,4
+kw_449dae975318e87d,Amérique du Nord,1,4,extractif,amerique nord,1,human,4
+kw_a7b671c8f02dadae,aménagement urbain,1,4,a_verifier,amenagement urbain,1,human,4
+kw_d684aa971dcd0c51,aménagement externalisé,1,4,extractif,amenagement externalise,1,human,4
+kw_53cd54b81bf1296c,amphibologie,1,4,extractif,amphibologie,1,human,4
+kw_b6b4c21cc28fc05d,amitié,1,4,reformulatif,amitie,1,human,4
+kw_e5b0ea728adf6c06,Amhara,1,4,extractif,amhara,1,human,4
+kw_a261889d148a2cd4,ambiance,1,4,reformulatif,ambiance,1,human,4
+kw_3d9f2cac816f157f,altiplano-andin,1,4,a_verifier,altiplano-andin,1,human,4
+kw_aad54de5f04903ca,alphabétisation,1,4,a_verifier,alphabetisation,1,human,4
+kw_1c526b38f7f3c9da,Alexandre Scriabine,1,4,extractif,alexandre scriabine,1,human,4
+kw_49225eaf14732937,agroécologie,1,4,extractif,agroecologie,1,human,4
+kw_96c842e9da8fd2e3,agriculture,1,4,extractif,agriculture,1,human,4
+kw_40c113d0dfcda131,agentivité matérielle,1,4,reformulatif,agentivite materielle,1,human,4
+kw_9b2d1cb322f03595,affinités,1,4,a_verifier,affinite,1,human,4
+kw_341018b21347dd16,Adivasi,1,4,extractif,adivasi,1,human,4
+kw_e0661e3a32483b7e,abus de mémoire,1,4,extractif,abus memoire,1,human,4
+kw_1455d61f5782e742,Abidjan,1,4,a_verifier,abidjan,1,human,4
+kw_aa767ce6518aa5c8,5 Rythmes,1,4,extractif,5 rythme,1,human,4
+kw_6e2971792d57c8a7,évangélisme écologique,1,3,reformulatif,evangelisme ecologique,1,human,3
+kw_56950300910191d1,évangélisme américain,1,3,reformulatif,evangelisme americain,1,human,3
+kw_0bbf31d9da625147,étudiants,1,3,extractif,etudiant,1,human,3
+kw_c048beb0178befdf,éthique pragmatique,1,3,a_verifier,ethique pragmatique,1,human,3
+kw_a7d3c2ac66491927,Éthiopie,1,3,extractif,ethiopie,1,human,3
+kw_57e12d68c870b5f9,épuration ethnique,1,3,a_verifier,epuration ethnique,1,human,3
+kw_33780d2ba5047183,électriciens,1,3,extractif,electricien,1,human,3
+kw_147508e7c4de0b68,économie pastorale,1,3,a_verifier,economie pastorale,1,human,3
+kw_85bcee4baeffcbb6,économie cérémonielle,1,3,extractif,economie ceremonielle,1,human,3
+kw_ba7943755275efbd,âge de pierre,1,3,extractif,age pierre,1,human,3
+kw_f560032d859cfd57,XXe siècle,1,3,a_verifier,20 siecle,1,human,3
+kw_5dfe44beb96ebf4e,visite présidentielle,1,3,extractif,visite presidentielle,1,human,3
+kw_eaf60ca6d2cd331a,visionnaires,1,3,extractif,visionnaire,1,human,3
+kw_2165238979a7fe8a,virus informatique,1,3,a_verifier,virus informatique,1,human,3
+kw_e956f8af270a53be,vie claustrale,1,3,reformulatif,vie claustrale,1,human,3
+kw_895cc69a436473f2,vie civique,1,3,extractif,vie civique,1,human,3
+kw_9d952561702900e8,usages de la musique,1,3,extractif,usage musique,1,human,3
+kw_98b42d159d51815c,université,1,3,extractif,universite,1,human,3
+kw_5e3482faa80bdf73,Tziganes,1,3,extractif,tzigane,1,human,3
+kw_19c924a8c35ae534,transfusion sanguine,1,3,extractif,transfusion sanguine,1,human,3
+kw_c3f638cdc19d2b8a,trajectoires résidentielles,1,3,a_verifier,trajectoire residentielle,1,human,3
+kw_2ae78e528f19e265,tradition orale,1,3,extractif,tradition orale,1,human,3
+kw_e59e895776eeb0c9,technique vocale,1,3,extractif,technique vocale,1,human,3
+kw_06329915628e02f2,talisman,1,3,extractif,talisman,1,human,3
+kw_527f5c07eb052966,Tadjikistan,1,3,extractif,tadjikistan,1,human,3
+kw_a369274f3eadda6c,sémantique,1,3,extractif,semantique,1,human,3
+kw_9eaa81c21b4f8368,sélection naturelle,1,3,extractif,selection naturelle,1,human,3
+kw_2f9403fb630cae87,sélection culturelle,1,3,reformulatif,selection culturelle,1,human,3
+kw_6ba92875148bf292,Sámi,1,3,extractif,sami,1,human,3
+kw_aa7c58e0cb185318,Sulka,1,3,extractif,sulka,1,human,3
+kw_68df294b6f781281,statistique mathématique,1,3,extractif,statistique mathematique,1,human,3
+kw_895fb735fd4aa55a,sous-culture narco-religieuse.,1,3,a_verifier,sous-culture narco-religieuse,1,human,3
+kw_368dbaecfed07691,sirène,1,3,extractif,sirene,1,human,3
+kw_7925630bd1c45090,sida,1,3,extractif,sida,1,human,3
+kw_c651445273f6c41e,shopping,1,3,extractif,shopping,1,human,3
+kw_cffd2d8255b5f453,Seconde Guerre mondiale,1,3,extractif,seconde guerre mondiale,1,human,3
+kw_52d0ade26a9de83f,sciences cognitives,1,3,extractif,science cognitive,1,human,3
+kw_d79ec917b5bee650,savoirs ludiques,1,3,extractif,savoir ludique,1,human,3
+kw_eec8776f41a36308,santé,1,3,a_verifier,sante,1,human,3
+kw_f040eda26829fb7c,sans-papier,1,3,a_verifier,sans-papier,1,human,3
+kw_9ddac81ec81e772a,sacré-cœur,1,3,reformulatif,sacre-c ur,1,human,3
+kw_8fded11d397e01f3,récit et série,1,3,reformulatif,recit serie,1,human,3
+kw_416f5fd83a443110,récit,1,3,extractif,recit,1,human,3
+kw_012da8a947ea870d,routine,1,3,reformulatif,routine,1,human,3
+kw_249f3bef9c6ea608,Rome,1,3,extractif,rome,1,human,3
+kw_1520c394073894e3,richesse,1,3,extractif,richesse,1,human,3
+kw_5f343cdbd81d7159,restauration,1,3,extractif,restauration,1,human,3
+kw_95609d7b2d67165f,responsabilité,1,3,extractif,responsabilite,1,human,3
+kw_4dec84028b99db23,relations sociales,1,3,extractif,relation sociale,1,human,3
+kw_9a7bd996654d8717,recomposition familiale,1,3,extractif,recomposition familiale,1,human,3
+kw_2a00038b4d62a57f,radiographie,1,3,extractif,radiographie,1,human,3
+kw_de4bedce64a13c43,race,1,3,extractif,race,1,human,3
+kw_daffafc443e56fb3,Pérou Ancien,1,3,extractif,perou ancien,1,human,3
+kw_c54f9bafd617af27,Pygmalion,1,3,extractif,pygmalion,1,human,3
+kw_5f912dede63b2378,purgatoire,1,3,extractif,purgatoire,1,human,3
+kw_dd52ab52b8ce5039,présent et ligne de partage,1,3,reformulatif,present ligne partage,1,human,3
+kw_2f3c8410b1b243a0,preuve,1,3,extractif,preuve,1,human,3
+kw_97de8c82cc8a2dd2,pouvoir politique,1,3,reformulatif,pouvoir politique,1,human,3
+kw_f1f81b1c3166ce69,phrénologie,1,3,extractif,phrenologie,1,human,3
+kw_2ba52e5a6e12f91a,Phineas Barnum,1,3,extractif,phinea barnum,1,human,3
+kw_6d40935b58e1e39f,peuples indigènes,1,3,a_verifier,peupl indigen,1,human,3
+kw_a001cafb5791b833,perception,1,3,extractif,perception,1,human,3
+kw_792717a9730334e3,paysage en ruine,1,3,a_verifier,paysage en ruine,1,human,3
+kw_52bd71e5dfda5f35,Pays-Bas,1,3,extractif,pays-ba,1,human,3
+kw_e412589e75e15b17,paradis,1,3,extractif,paradis,1,human,3
+kw_088e4a2e6f0c2004,Pakistan,1,3,extractif,pakistan,1,human,3
+kw_bba1c7209f4fa81a,oubli,1,3,extractif,oubli,1,human,3
+kw_2660678817fe0ae4,orthodoxie,1,3,a_verifier,orthodoxie,1,human,3
+kw_731b25abf81ad174,observation empirique,1,3,a_verifier,observation empirique,1,human,3
+kw_5fa01c5e41c5b166,Nouvelle-Orléans,1,3,a_verifier,nouvelle-orlean,1,human,3
+kw_9c8b5be706d05fa0,Nouvelle Droite,1,3,extractif,nouvelle droite,1,human,3
+kw_317392c05044b2a7,nordicisme,1,3,extractif,nordicisme,1,human,3
+kw_4832ec78c988b19c,nombres,1,3,extractif,nombre,1,human,3
+kw_f6f8e15fcf6bd61a,nature humaine,1,3,extractif,nature humaine,1,human,3
+kw_687522370756ba3e,nature animale,1,3,a_verifier,nature animale,1,human,3
+kw_0c622dcb0b1b82dc,médias et sciences sociales,1,3,reformulatif,media science sociale,1,human,3
+kw_1b97691ba91d8c44,mythe,1,3,extractif,mythe,1,human,3
+kw_2da989471bfe8e5c,morphologie,1,3,extractif,morphologie,1,human,3
+kw_cde36bc7c5851735,Molyneux,1,3,extractif,molyneux,1,human,3
+kw_d2b609feb37754a9,Miss Monde,1,3,extractif,mis monde,1,human,3
+kw_bf5b45543c921833,miracle,1,3,extractif,miracle,1,human,3
+kw_7030458901c5aba8,mine de charbon,1,3,a_verifier,mine de charbon,1,human,3
+kw_4265e73e4bd126fb,militants catholiques,1,3,extractif,militant catholique,1,human,3
+kw_2dc0c9f04aa01812,militantisme écologique,1,3,a_verifier,militantisme ecologique,1,human,3
+kw_e198043fe13a2809,milices « maï-maï » République démocratique du Congo,1,3,reformulatif,milice mai-mai republique democratique congo,1,human,3
+kw_352e44224c2ecd50,masques,1,3,extractif,masque,1,human,3
+kw_09d086e028fe7536,manuscrits arabes,1,3,extractif,manuscrit arabe,1,human,3
+kw_02b461e3b5504e0f,manifestation écologique,1,3,a_verifier,manifestation ecologique,1,human,3
+kw_eb0a77cdc6b68bda,maladie mentale sévère,1,3,a_verifier,maladie mentale severe,1,human,3
+kw_50724473dc0aea20,maintien de l’ordre,1,3,extractif,maintien l'ordre,1,human,3
+kw_950c23d2ef191545,Londres,1,3,extractif,londre,1,human,3
+kw_53253b8cea558818,littérature xxe siècle,1,3,a_verifier,litterature xxe siecle,1,human,3
+kw_8c0dcc47414c6526,laïcité,1,3,extractif,laicite,1,human,3
+kw_77e8daf59ce1e8f5,jugement esthétique,1,3,extractif,jugement esthetique,1,human,3
+kw_3fe06a87fe277e9d,Jeanne d’Arc,1,3,extractif,jeanne d'arc,1,human,3
+kw_0e65c66d103aa0e7,inégalités,1,3,extractif,inegalite,1,human,3
+kw_41b2a346afcb0386,intention,1,3,extractif,intention,1,human,3
+kw_371aa785509a90d1,information publique,1,3,extractif,information publique,1,human,3
+kw_16e4df5e42588d21,influenza aviaire,1,3,extractif,influenza aviaire,1,human,3
+kw_a4d2d18acccca361,industrie du sang,1,3,reformulatif,industrie sang,1,human,3
+kw_068a71ee938d9143,industrie de luxe,1,3,a_verifier,industrie luxe,1,human,3
+kw_08969f3057744184,Indochine coloniale,1,3,reformulatif,indochine coloniale,1,human,3
+kw_4f85d069669bfd0d,Indo-Européens,1,3,extractif,indo-europeen,1,human,3
+kw_714913eb0c69f7bb,indemnisation financières,1,3,a_verifier,indemnisation financiere,1,human,3
+kw_cb3874f390dbc4cc,incarnation,1,3,extractif,incarnation,1,human,3
+kw_b877f1be81bf0864,immigrés,1,3,extractif,immigre,1,human,3
+kw_a42f9500adbd7e71,imaginaire,1,3,extractif,imaginaire,1,human,3
+kw_0911aed621a145fb,héros,1,3,extractif,hero,1,human,3
+kw_9b441209c0507e2c,héritage culturel,1,3,a_verifier,heritage culturel,1,human,3
+kw_492af33324c00a3f,héritabilité,1,3,extractif,heritabilite,1,human,3
+kw_9d3b0cfe991ce775,Hong Kong,1,3,extractif,hong kong,1,human,3
+kw_4dcc4173d80a2817,hacker,1,3,extractif,hacker,1,human,3
+kw_cce080f0693824ea,guerre d’Irak,1,3,a_verifier,guerre d'irak,1,human,3
+kw_8cd8ab8aaba44c67,groupe social,1,3,extractif,groupe social,1,human,3
+kw_5b3b5131c5eb0b81,Grande Guerre,1,3,extractif,grande guerre,1,human,3
+kw_c5df749c00a9488f,glocalisation,1,3,extractif,glocalisation,1,human,3
+kw_22ddc01d4cd8c9e7,Ghana,1,3,extractif,ghana,1,human,3
+kw_a573ac3b069df81b,Germain Katanga,1,3,extractif,germain katanga,1,human,3
+kw_6465ec4841d9fcbc,gang,1,3,extractif,gang,1,human,3
+kw_4bbc1ca2386750fc,frontières sanitaires,1,3,a_verifier,frontiere sanitaire,1,human,3
+kw_47c394c7a7be7f9f,formes symboliques,1,3,a_verifier,forme symbolique,1,human,3
+kw_836294c6f53c7e08,foie,1,3,extractif,foie,1,human,3
+kw_71891a7c7c2e9642,fleurs,1,3,extractif,fleur,1,human,3
+kw_0731c22faa3c09c3,fiscalité,1,3,extractif,fiscalite,1,human,3
+kw_a2ab6ed80e71e526,familles recomposées,1,3,extractif,famille recomposee,1,human,3
+kw_114e7dbd7281eca0,écoféminisme,1,3,extractif,ecofeminisme,1,human,3
+kw_dee839d151ebe67d,extrême droite,1,3,reformulatif,extreme droite,1,human,3
+kw_3f29f3d690458076,expérience esthétique,1,3,extractif,experience esthetique,1,human,3
+kw_760fde0c7d8d9607,exposition,1,3,extractif,exposition,1,human,3
+kw_256abbae4f91defe,exploits,1,3,extractif,exploit,1,human,3
+kw_ae0de9e32bf65dbd,examens,1,3,extractif,examen,1,human,3
+kw_5bd6ca698eab89bf,ethnologie appliquée,1,3,a_verifier,ethnologie appliquee,1,human,3
+kw_34eaf2f5b58242b7,ethnofiction,1,3,a_verifier,ethnofiction,1,human,3
+kw_803660e04f250122,enquête,1,3,extractif,enquete,1,human,3
+kw_1806dc7973c53a75,enfer,1,3,extractif,enfer,1,human,3
+kw_951ac2d867c3bbd1,enchantement,1,3,extractif,enchantement,1,human,3
+kw_114a6dd0682cb984,déviance,1,3,extractif,deviance,1,human,3
+kw_3efd8f08967000ee,développement conceptuel,1,3,extractif,developpement conceptuel,1,human,3
+kw_2f2122b6ec07e96d,désincarnation,1,3,extractif,desincarnation,1,human,3
+kw_c8624f1f655e8a70,déambulations,1,3,a_verifier,deambulation,1,human,3
+kw_51ffb795b6142fcb,droite religieuse,1,3,extractif,droite religieuse,1,human,3
+kw_2a3ebcc36f2b1a03,Dombes,1,3,extractif,dombe,1,human,3
+kw_91783eba6ad56c62,culture numérique,1,3,a_verifier,culture numerique,1,human,3
+kw_e90f77f325e6ce15,culture Mochica,1,3,extractif,culture mochica,1,human,3
+kw_1f55fb0cf8b0c9b2,culture du riz,1,3,extractif,culture riz,1,human,3
+kw_5afe575efbf57459,créations,1,3,extractif,creation,1,human,3
+kw_c8dcf97f0277bd58,crise locale,1,3,reformulatif,crise locale,1,human,3
+kw_b80dbe54dd5af8f3,cours de récréation,1,3,extractif,cour recreation,1,human,3
+kw_6f1506f5f381cfc0,Cour pénale internationale,1,3,extractif,cour penale internationale,1,human,3
+kw_1b3c1fe2cc99e8ad,convenances,1,3,a_verifier,convenance,1,human,3
+kw_d5c8462f3e63a0bb,controverse,1,3,extractif,controverse,1,human,3
+kw_e741d8f1dae1525c,conte traditionnel,1,3,a_verifier,conte traditionnel,1,human,3
+kw_535ae678fd33caa2,construction,1,3,a_verifier,construction,1,human,3
+kw_1251fcd61c0f01e9,conflits armés,1,3,extractif,conflit arme,1,human,3
+kw_2037de437c80264c,collections,1,3,extractif,collection,1,human,3
+kw_ce6f35f9c03689fd,cognition animale,1,3,extractif,cognition animale,1,human,3
+kw_d52d6175670cea88,clichés,1,3,extractif,cliche,1,human,3
+kw_19e94102513a4338,Christophe Colomb,1,3,extractif,christophe colomb,1,human,3
+kw_779291423c281a45,Chine,1,3,extractif,chine,1,human,3
+kw_d5f2e5c77054c44c,chef,1,3,extractif,chef,1,human,3
+kw_16a07753240686a0,chant magique,1,3,a_verifier,chant magique,1,human,3
+kw_a2e907ab6b4a70d6,catégorie,1,3,extractif,categorie,1,human,3
+kw_e73ca1dc4ba06c18,catalogage,1,3,extractif,catalogage,1,human,3
+kw_daae7f02b1efa009,Cartouche,1,3,extractif,cartouche,1,human,3
+kw_8a62d7f72c22f9b5,carmélite,1,3,reformulatif,carmelite,1,human,3
+kw_6379bb8e6c0b6ced,canonisation image,1,3,a_verifier,canonisation image,1,human,3
+kw_ca8839ae723806f0,cannibalisme,1,3,extractif,cannibalisme,1,human,3
+kw_f0fee80a6778a188,bricolage,1,3,extractif,bricolage,1,human,3
+kw_6ab6dc668139a2a9,biologie intuitive,1,3,a_verifier,biologie intuitive,1,human,3
+kw_e6365a3f537948b4,bijoux,1,3,extractif,bijoux,1,human,3
+kw_f9ff9649e7c14f77,Bibliotheca Alexandrina,1,3,extractif,bibliotheca alexandrina,1,human,3
+kw_c9f5ccc17700f2d0,Berlin,1,3,extractif,berlin,1,human,3
+kw_a1825eea5cf672ae,Basque,1,3,extractif,basque,1,human,3
+kw_7c76967fa8db3c8d,barrières d’espèces,1,3,extractif,barriere d'espece,1,human,3
+kw_0a66e107bb05fd28,bandit,1,3,extractif,bandit,1,human,3
+kw_fd2288591cced669,aveugle,1,3,extractif,aveugle,1,human,3
+kw_8444c173e58518e0,autorité,1,3,extractif,autorite,1,human,3
+kw_a5ba68f9b2954d64,attention conjointe,1,3,a_verifier,attention conjointe,1,human,3
+kw_46d80169866b612d,Astana,1,3,extractif,astana,1,human,3
+kw_8cbb5718fe64b577,association,1,3,extractif,association,1,human,3
+kw_93c574c8cf1c10f5,assimilation,1,3,extractif,assimilation,1,human,3
+kw_b0bae8cac9d199b2,arts graphiques,1,3,reformulatif,art graphique,1,human,3
+kw_092072fe8dd6df57,art lyrique,1,3,reformulatif,art lyrique,1,human,3
+kw_88b111819dad5003,art aborigène australien,1,3,reformulatif,art aborigene australien,1,human,3
+kw_90557b862ff93754,Apocalypse de Jean,1,3,a_verifier,apocalypse jean,1,human,3
+kw_85ae14c2a0836b70,antihéros,1,3,a_verifier,antihero,1,human,3
+kw_047d3cbfc939eb05,anticipation,1,3,a_verifier,anticipation,1,human,3
+kw_a8650ff4de91b614,anthropologie morale,1,3,a_verifier,anthropologie morale,1,human,3
+kw_d0235fb0658e305d,anthropologie juridique,1,3,a_verifier,anthropologie juridique,1,human,3
+kw_1170c5d187ce6b53,anthropologie de l’enfance,1,3,extractif,anthropologie l'enfance,1,human,3
+kw_a3ff681dbe6868bd,anthropologie de la mort,1,3,a_verifier,anthropologie mort,1,human,3
+kw_49e2707343edb23e,amitié rituelle,1,3,extractif,amitie rituelle,1,human,3
+kw_ab156bc42a5bcb3f,amitié et affinité,1,3,a_verifier,amitie affinite,1,human,3
+kw_bdd17710a4e2d5f5,Allemagne,1,3,a_verifier,allemagne,1,human,3
+kw_beeff663128d432e,algamatophilie,1,3,a_verifier,algamatophilie,1,human,3
+kw_dc9f973f1f6ac8e4,acquisition du langage,1,3,extractif,acquisition langage,1,human,3
+kw_5fe76e402a0000dc,acquisition de savoirs culturels,1,3,a_verifier,acquisition savoir culturel,1,human,3
+kw_acbe7afd8ac74ea0,abattage forcé,1,3,a_verifier,abattage force,1,human,3
+kw_c94f429422c81303,vêtement,1,2,extractif,vetement,1,human,2
+kw_e51e121a9cb4164e,usages du passe,1,2,a_verifier,usage passe,1,human,2
+kw_c3146330941eb6d4,univers numérique,1,2,a_verifier,univer numerique,1,human,2
+kw_098ce6e30aed3a73,systèmes moraux,1,2,extractif,systeme moral,1,human,2
+kw_1b81a2e95bd75ddf,symbole sexuel,1,2,extractif,symbole sexuel,1,human,2
+kw_1f6d9572f729cad2,sourds,1,2,extractif,sourd,1,human,2
+kw_fbe17d788fc9abae,sociétés savantes,1,2,extractif,societe savante,1,human,2
+kw_3d45007cbe3882c6,représentations en perspective,1,2,extractif,representation en perspective,1,human,2
+kw_94cd2d060c9f9bac,préhistoire,1,2,extractif,prehistoire,1,human,2
+kw_a3c17a52c6d380aa,processus d’imitation,1,2,extractif,processus d'imitation,1,human,2
+kw_7e05ac397010d2df,pouvoir évocateur,1,2,extractif,pouvoir evocateur,1,human,2
+kw_4d3bb64c1e06252d,politesse,1,2,extractif,politesse,1,human,2
+kw_63e16b2d4f4c7bef,paléontologie,1,2,extractif,paleontologie,1,human,2
+kw_c0cb577284ab8047,notations chiffrées,1,2,a_verifier,notation chiffre,1,human,2
+kw_5103a0469e7febce,nombres,1,2,a_verifier,nombr,1,human,2
+kw_51b876503f140d52,médiation,1,2,extractif,mediation,1,human,2
+kw_f51e40d3ffce8467,morale sexuelle,1,2,extractif,morale sexuelle,1,human,2
+kw_e78fe7049341b361,mode,1,2,extractif,mode,1,human,2
+kw_41c6540ff5efcf9f,lésion cérébrale traumatique,1,2,reformulatif,lesion cerebrale traumatique,1,human,2
+kw_fc741a4e1f15ce5a,langues gestuelles,1,2,extractif,langue gestuelle,1,human,2
+kw_ec22e27c00b870b8,jugements moraux,1,2,extractif,jugement moral,1,human,2
+kw_74af53818de983c9,jeu,1,2,extractif,jeu,1,human,2
+kw_c006359ca3b1450b,jardins,1,2,extractif,jardin,1,human,2
+kw_0628cc86a2defa2d,histoire locale,1,2,extractif,histoire locale,1,human,2
+kw_9318cedaa533a2f5,guerres de Religion,1,2,extractif,guerre religion,1,human,2
+kw_6fbc979e850654ac,goût,1,2,extractif,gout,1,human,2
+kw_10ff0f0f87e517a0,féminité,1,2,extractif,feminite,1,human,2
+kw_2d27b62c597ec858,football,1,2,extractif,football,1,human,2
+kw_e37a6a71780b2459,financements,1,2,extractif,financement,1,human,2
+kw_23b2dcb1e21e99a2,faux,1,2,extractif,faux,1,human,2
+kw_9ee5ecb6122153d7,ethnographie expérimentale,1,2,a_verifier,ethnographie experimentale,1,human,2
+kw_dc9d9afacd276b0d,développement humain,1,2,extractif,developpement humain,1,human,2
+kw_7b2aba5cde5c69c6,développement cognitif,1,2,extractif,developpement cognitif,1,human,2
+kw_7c5c57a4dcae26f7,divorce,1,2,extractif,divorce,1,human,2
+kw_f37810b5e6e92028,danse classique,1,2,extractif,danse classique,1,human,2
+kw_f7a98e34f92ad11f,crimes contre l’humanité,1,2,extractif,crime contre l'humanite,1,human,2
+kw_d55c6418c75946a3,costume,1,2,extractif,costume,1,human,2
+kw_43f8e937dc64fe9f,contemporain,1,2,reformulatif,contemporain,1,human,2
+kw_280ff605aeb98d6f,conquête de l’air,1,2,extractif,conquete l'air,1,human,2
+kw_712ce11445fa3c40,concepts religieux,1,2,extractif,concept religieux,1,human,2
+kw_f3987b22081ed1d7,compétence cognitive,1,2,extractif,competence cognitive,1,human,2
+kw_b053b9370144dab0,bateson,1,2,extractif,bateson,1,human,2
+kw_59c24d2ab605ca2d,aérostation,1,2,extractif,aerostation,1,human,2
+kw_8781fb6c7ce89858,ascensions,1,2,extractif,ascension,1,human,2
+kw_70b5512e7c6dfd88,arlésienne,1,2,extractif,arlesienne,1,human,2
+kw_9e07d134872e917d,arithmétique,1,2,a_verifier,arithmetique,1,human,2
+kw_3fee9ae434bc4534,architecture rurale,1,2,reformulatif,architecture rurale,1,human,2
+kw_756e2826e89009ec,anthropologie de l’esprit,1,2,a_verifier,anthropologie l'esprit,1,human,2
+kw_83b84449be835014,amateur,1,2,a_verifier,amateur,1,human,2
+kw_51d8e5ed17a615f2,pratiques,1,1,extractif,pratique,1,human,1
+kw_53623e35885b2eca,forêt,1,1,extractif,foret,1,human,1
+kw_5fbd353406271569,distance sociale,1,1,extractif,distance sociale,1,human,1

@@ -3,7 +3,7 @@ from __future__ import annotations
 from textwrap import dedent
 
 
-PROMPT_VERSION = "documentary_keywords_v5_general_specialized"
+PROMPT_VERSION = "documentary_keywords_v6_general_specialized_explained"
 
 
 def truncate_text(text: str, *, max_chars: int) -> str:
@@ -33,16 +33,26 @@ def build_keyword_prompt(
         Retourne uniquement ce JSON, sans phrase avant ou apres:
         {{
           "general_keywords": ["mot-cle general 1", "mot-cle general 2", "mot-cle general 3", "mot-cle general 4", "mot-cle general 5"],
-          "specialized_keywords": ["mot-cle specialise 1", "mot-cle specialise 2", "mot-cle specialise 3", "mot-cle specialise 4", "mot-cle specialise 5"]
+          "specialized_keywords": ["mot-cle specialise 1", "mot-cle specialise 2", "mot-cle specialise 3", "mot-cle specialise 4", "mot-cle specialise 5"],
+          "selection_explanation": {{
+            "general_keywords": "Explique en une phrase pourquoi ces categories generales indexent l'article.",
+            "specialized_keywords": "Explique en une phrase pourquoi ces termes specialises sont centraux dans l'article.",
+            "selection_method": "Explique en une phrase comment les mots-cles ont ete choisis."
+          }}
         }}
 
         CONTRAINTES:
         - exactement {keyword_count} mots-cles dans "general_keywords"
         - exactement {keyword_count} mots-cles dans "specialized_keywords"
         - exactement {total_keyword_count} mots-cles au total
+        - inclure le bloc "selection_explanation"
+        - dans "selection_explanation", expliquer les choix sans resumer l'article
+        - dans "selection_explanation.general_keywords", justifier les categories larges choisies
+        - dans "selection_explanation.specialized_keywords", justifier les objets, lieux, groupes, pratiques, periodes ou notions precises choisies
+        - dans "selection_explanation.selection_method", indiquer les criteres utilises: centralite dans l'article, presence dans les zones importantes, utilite documentaire, distinction general/specialise
         - mots-cles courts, documentaires, nominaux, sans phrase complete
         - pas de resume
-        - pas d'explication
+        - pas d'explication hors du JSON
         - pas de numerotation
         - pas de Markdown
         - les mots-cles generaux doivent nommer des categories larges utiles pour classer l'article

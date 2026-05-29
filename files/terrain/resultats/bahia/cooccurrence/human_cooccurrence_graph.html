@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Human keywords Co-occurrence Network</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; background: #f6f4ee; }
+    main { max-width: 1480px; margin: 0 auto; padding: 24px; }
+    .panel { background: white; border: 1px solid #ddd8cb; border-radius: 8px; padding: 18px; margin-bottom: 18px; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; }
+    .metric { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px; }
+    .metric strong { display: block; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 7px 8px; }
+    th { background: #f3f4f6; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>Human keywords Co-occurrence Network</h1>
+    <p>Two keywords are linked when they occur in the same article. The visual network is filtered for readability; the CSV files keep the reusable data.</p>
+    <div class="metrics">
+      <div class="metric"><span>Articles</span><strong>478</strong></div>
+      <div class="metric"><span>Nodes</span><strong>1604</strong></div>
+      <div class="metric"><span>All edges</span><strong>4940</strong></div>
+      <div class="metric"><span>Filtered edges</span><strong>67</strong></div>
+      <div class="metric"><span>Visual nodes</span><strong>42</strong></div>
+      <div class="metric"><span>Min edge</span><strong>2</strong></div>
+    </div>
+  </section>
+  <section class="panel"><svg xmlns="http://www.w3.org/2000/svg" width="1400" height="930" viewBox="0 0 1400 930" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke-linecap:round}.node{stroke:#ffffff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1400" height="930" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Human keywords Co-occurrence Network</text>
+<text x="48" y="76" class="subtitle">Two keywords are connected when they appear in the same article. Node size = article frequency; edge width = co-occurrence count.</text>
+<line class="edge" x1="440.8" y1="840.0" x2="364.6" y2="840.0" stroke="#6f849b" stroke-width="6.40" opacity="0.66"><title>mémoire + patrimoine: 4 articles</title></line>
+<line class="edge" x1="1310.0" y1="90.0" x2="1310.0" y2="90.0" stroke="#6f849b" stroke-width="5.27" opacity="0.60"><title>apprentissage + enfant: 3 articles</title></line>
+<line class="edge" x1="138.0" y1="90.0" x2="90.0" y2="90.0" stroke="#6f849b" stroke-width="5.27" opacity="0.60"><title>attente + temps: 3 articles</title></line>
+<line class="edge" x1="596.9" y1="840.0" x2="440.8" y2="840.0" stroke="#6f849b" stroke-width="5.27" opacity="0.60"><title>histoire + mémoire: 3 articles</title></line>
+<line class="edge" x1="278.5" y1="840.0" x2="148.9" y2="840.0" stroke="#6f849b" stroke-width="5.27" opacity="0.60"><title>nostalgie + temporalité: 3 articles</title></line>
+<line class="edge" x1="90.0" y1="332.6" x2="90.0" y2="406.1" stroke="#6f849b" stroke-width="5.27" opacity="0.60"><title>poésie + politique: 3 articles</title></line>
+<line class="edge" x1="1310.0" y1="143.7" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>Amazonie + rituel: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="771.6" x2="1310.0" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>animal + langage: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="199.5" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>chant + rituel: 2 articles</title></line>
+<line class="edge" x1="958.5" y1="90.0" x2="859.1" y2="90.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>cognition + écriture: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="650.4" x2="1310.0" y2="536.6" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>corps + émotion: 2 articles</title></line>
+<line class="edge" x1="90.0" y1="840.0" x2="90.0" y2="741.6" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>couple + famille: 2 articles</title></line>
+<line class="edge" x1="506.6" y1="840.0" x2="440.8" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>culture + mémoire: 2 articles</title></line>
+<line class="edge" x1="506.6" y1="840.0" x2="364.6" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>culture + patrimoine: 2 articles</title></line>
+<line class="edge" x1="1166.0" y1="90.0" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>danse + rituel: 2 articles</title></line>
+<line class="edge" x1="1239.1" y1="90.0" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>diplomatie + rituel: 2 articles</title></line>
+<line class="edge" x1="90.0" y1="251.6" x2="90.0" y2="406.1" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>écologie + politique: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="536.6" x2="1310.0" y2="369.6" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>émotion + musique: 2 articles</title></line>
+<line class="edge" x1="90.0" y1="741.6" x2="90.0" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>famille + parenté: 2 articles</title></line>
+<line class="edge" x1="90.0" y1="90.0" x2="90.0" y2="90.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>femmes + temps: 2 articles</title></line>
+<line class="edge" x1="90.0" y1="524.9" x2="90.0" y2="406.1" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>identité + politique: 2 articles</title></line>
+<line class="edge" x1="220.1" y1="90.0" x2="310.7" y2="90.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>image + silence: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="425.0" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>initiation + rituel: 2 articles</title></line>
+<line class="edge" x1="408.3" y1="90.0" x2="310.7" y2="90.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>justice + silence: 2 articles</title></line>
+<line class="edge" x1="440.8" y1="840.0" x2="278.5" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>mémoire + nostalgie: 2 articles</title></line>
+<line class="edge" x1="1310.0" y1="369.6" x2="1310.0" y2="250.5" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>musique + rituel: 2 articles</title></line>
+<line class="edge" x1="278.5" y1="840.0" x2="218.5" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>nostalgie + transmission: 2 articles</title></line>
+<line class="edge" x1="364.6" y1="840.0" x2="218.5" y2="840.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>patrimoine + transmission: 2 articles</title></line>
+<line class="edge" x1="578.2" y1="90.0" x2="677.2" y2="90.0" stroke="#6f849b" stroke-width="4.05" opacity="0.53"><title>tourisme + tradition: 2 articles</title></line>
+<circle class="node" cx="677.2" cy="90.0" r="16.0" fill="#2f5d8c" opacity="0.88"><title>tradition: 4 articles, weighted degree 18</title></circle>
+<circle class="node" cx="90.0" cy="840.0" r="16.0" fill="#2f5d8c" opacity="0.88"><title>couple: 4 articles, weighted degree 18</title></circle>
+<circle class="node" cx="506.6" cy="840.0" r="17.2" fill="#2f5d8c" opacity="0.88"><title>culture: 5 articles, weighted degree 27</title></circle>
+<text class="label" x="527.8" y="844.0" text-anchor="start">culture</text>
+<circle class="node" cx="90.0" cy="251.6" r="17.2" fill="#2f5d8c" opacity="0.88"><title>écologie: 5 articles, weighted degree 22</title></circle>
+<text class="label" x="111.2" y="255.6" text-anchor="start">écologie</text>
+<circle class="node" cx="408.3" cy="90.0" r="17.2" fill="#2f5d8c" opacity="0.88"><title>justice: 5 articles, weighted degree 21</title></circle>
+<text class="label" x="429.6" y="94.0" text-anchor="start">justice</text>
+<circle class="node" cx="1310.0" cy="840.0" r="17.2" fill="#2f5d8c" opacity="0.88"><title>langage: 5 articles, weighted degree 20</title></circle>
+<circle class="node" cx="958.5" cy="90.0" r="17.2" fill="#2f5d8c" opacity="0.88"><title>cognition: 5 articles, weighted degree 18</title></circle>
+<circle class="node" cx="578.2" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>tourisme: 6 articles, weighted degree 28</title></circle>
+<text class="label" x="600.6" y="94.0" text-anchor="start">tourisme</text>
+<circle class="node" cx="90.0" cy="840.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>parenté: 6 articles, weighted degree 28</title></circle>
+<text class="label" x="112.4" y="844.0" text-anchor="start">parenté</text>
+<circle class="node" cx="859.1" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>écriture: 6 articles, weighted degree 26</title></circle>
+<text class="label" x="881.5" y="94.0" text-anchor="start">écriture</text>
+<circle class="node" cx="310.7" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>silence: 6 articles, weighted degree 26</title></circle>
+<text class="label" x="333.0" y="94.0" text-anchor="start">silence</text>
+<circle class="node" cx="220.1" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>image: 6 articles, weighted degree 25</title></circle>
+<text class="label" x="242.5" y="94.0" text-anchor="start">image</text>
+<circle class="node" cx="1310.0" cy="199.5" r="18.4" fill="#2f5d8c" opacity="0.88"><title>chant: 6 articles, weighted degree 25</title></circle>
+<text class="label" x="1287.6" y="203.5" text-anchor="end">chant</text>
+<circle class="node" cx="138.0" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>attente: 6 articles, weighted degree 25</title></circle>
+<text class="label" x="160.3" y="94.0" text-anchor="start">attente</text>
+<circle class="node" cx="90.0" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>femmes: 6 articles, weighted degree 24</title></circle>
+<text class="label" x="112.4" y="94.0" text-anchor="start">femmes</text>
+<circle class="node" cx="1310.0" cy="143.7" r="18.4" fill="#2f5d8c" opacity="0.88"><title>Amazonie: 6 articles, weighted degree 24</title></circle>
+<text class="label" x="1287.6" y="147.7" text-anchor="end">Amazonie</text>
+<circle class="node" cx="1310.0" cy="425.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>initiation: 6 articles, weighted degree 23</title></circle>
+<text class="label" x="1287.6" y="429.0" text-anchor="end">initiation</text>
+<circle class="node" cx="1310.0" cy="90.0" r="18.4" fill="#2f5d8c" opacity="0.88"><title>apprentissage: 6 articles, weighted degree 20</title></circle>
+<text class="label" x="1287.6" y="94.0" text-anchor="end">apprentissage</text>
+<circle class="node" cx="1310.0" cy="771.6" r="19.4" fill="#2f5d8c" opacity="0.88"><title>animal: 7 articles, weighted degree 30</title></circle>
+<text class="label" x="1286.6" y="775.6" text-anchor="end">animal</text>
+<circle class="node" cx="1239.1" cy="90.0" r="19.4" fill="#2f5d8c" opacity="0.88"><title>diplomatie: 7 articles, weighted degree 29</title></circle>
+<text class="label" x="1215.7" y="94.0" text-anchor="end">diplomatie</text>
+<circle class="node" cx="90.0" cy="332.6" r="19.4" fill="#2f5d8c" opacity="0.88"><title>poésie: 7 articles, weighted degree 28</title></circle>
+<text class="label" x="113.4" y="336.6" text-anchor="start">poésie</text>
+<circle class="node" cx="90.0" cy="90.0" r="19.4" fill="#2f5d8c" opacity="0.88"><title>temps: 7 articles, weighted degree 27</title></circle>
+<text class="label" x="113.4" y="94.0" text-anchor="start">temps</text>
+<circle class="node" cx="596.9" cy="840.0" r="19.4" fill="#2f5d8c" opacity="0.88"><title>histoire: 7 articles, weighted degree 26</title></circle>
+<text class="label" x="620.3" y="844.0" text-anchor="start">histoire</text>
+<circle class="node" cx="1310.0" cy="90.0" r="19.4" fill="#2f5d8c" opacity="0.88"><title>enfant: 7 articles, weighted degree 22</title></circle>
+<text class="label" x="1286.6" y="94.0" text-anchor="end">enfant</text>
+<circle class="node" cx="1166.0" cy="90.0" r="20.3" fill="#2f5d8c" opacity="0.88"><title>danse: 8 articles, weighted degree 38</title></circle>
+<text class="label" x="1141.6" y="94.0" text-anchor="end">danse</text>
+<circle class="node" cx="90.0" cy="741.6" r="20.3" fill="#2f5d8c" opacity="0.88"><title>famille: 8 articles, weighted degree 36</title></circle>
+<text class="label" x="114.3" y="745.6" text-anchor="start">famille</text>
+<circle class="node" cx="148.9" cy="840.0" r="20.3" fill="#2f5d8c" opacity="0.88"><title>temporalité: 8 articles, weighted degree 28</title></circle>
+<text class="label" x="173.3" y="844.0" text-anchor="start">temporalité</text>
+<circle class="node" cx="278.5" cy="840.0" r="21.2" fill="#2f5d8c" opacity="0.88"><title>nostalgie: 9 articles, weighted degree 37</title></circle>
+<text class="label" x="303.7" y="844.0" text-anchor="start">nostalgie</text>
+<circle class="node" cx="90.0" cy="406.1" r="21.2" fill="#2f5d8c" opacity="0.88"><title>politique: 9 articles, weighted degree 35</title></circle>
+<text class="label" x="115.2" y="410.1" text-anchor="start">politique</text>
+<circle class="node" cx="218.5" cy="840.0" r="21.2" fill="#2f5d8c" opacity="0.88"><title>transmission: 9 articles, weighted degree 33</title></circle>
+<text class="label" x="243.7" y="844.0" text-anchor="start">transmission</text>
+<circle class="node" cx="982.2" cy="840.0" r="22.1" fill="#2f5d8c" opacity="0.88"><title>violence: 10 articles, weighted degree 42</title></circle>
+<text class="label" x="1008.3" y="844.0" text-anchor="start">violence</text>
+<circle class="node" cx="1115.3" cy="840.0" r="22.1" fill="#2f5d8c" opacity="0.88"><title>photographie: 10 articles, weighted degree 41</title></circle>
+<text class="label" x="1089.2" y="844.0" text-anchor="end">photographie</text>
+<circle class="node" cx="830.8" cy="840.0" r="22.1" fill="#2f5d8c" opacity="0.88"><title>Inde: 10 articles, weighted degree 41</title></circle>
+<text class="label" x="856.9" y="844.0" text-anchor="start">Inde</text>
+<circle class="node" cx="90.0" cy="524.9" r="22.1" fill="#2f5d8c" opacity="0.88"><title>identité: 10 articles, weighted degree 41</title></circle>
+<text class="label" x="116.1" y="528.9" text-anchor="start">identité</text>
+<circle class="node" cx="1224.6" cy="840.0" r="22.9" fill="#2f5d8c" opacity="0.88"><title>mort: 11 articles, weighted degree 47</title></circle>
+<text class="label" x="1197.7" y="844.0" text-anchor="end">mort</text>
+<circle class="node" cx="1310.0" cy="840.0" r="22.9" fill="#2f5d8c" opacity="0.88"><title>représentation: 11 articles, weighted degree 46</title></circle>
+<text class="label" x="1283.1" y="844.0" text-anchor="end">représentation</text>
+<circle class="node" cx="364.6" cy="840.0" r="23.7" fill="#2f5d8c" opacity="0.88"><title>patrimoine: 12 articles, weighted degree 56</title></circle>
+<text class="label" x="392.3" y="844.0" text-anchor="start">patrimoine</text>
+<circle class="node" cx="1310.0" cy="536.6" r="24.4" fill="#2f5d8c" opacity="0.88"><title>émotion: 13 articles, weighted degree 56</title></circle>
+<text class="label" x="1281.6" y="540.6" text-anchor="end">émotion</text>
+<circle class="node" cx="1310.0" cy="650.4" r="24.4" fill="#2f5d8c" opacity="0.88"><title>corps: 13 articles, weighted degree 54</title></circle>
+<text class="label" x="1281.6" y="654.4" text-anchor="end">corps</text>
+<circle class="node" cx="1310.0" cy="369.6" r="25.1" fill="#2f5d8c" opacity="0.88"><title>musique: 14 articles, weighted degree 58</title></circle>
+<text class="label" x="1280.9" y="373.6" text-anchor="end">musique</text>
+<circle class="node" cx="440.8" cy="840.0" r="25.8" fill="#2f5d8c" opacity="0.88"><title>mémoire: 15 articles, weighted degree 65</title></circle>
+<text class="label" x="470.7" y="844.0" text-anchor="start">mémoire</text>
+<circle class="node" cx="1310.0" cy="250.5" r="26.5" fill="#2f5d8c" opacity="0.88"><title>rituel: 16 articles, weighted degree 68</title></circle>
+<text class="label" x="1279.5" y="254.5" text-anchor="end">rituel</text>
+<text x="48" y="896" class="small">Generated from BAHIA diagnostic keyword rows.</text>
+</svg></section>
+  <section class="grid">
+    <div class="panel"><h2>Top nodes</h2><table><thead><tr><th>keyword</th><th>article_count</th><th>weighted_degree</th><th>degree</th></tr></thead><tbody><tr><td>rituel</td><td>16</td><td>68</td><td>62</td></tr><tr><td>mémoire</td><td>15</td><td>65</td><td>56</td></tr><tr><td>musique</td><td>14</td><td>58</td><td>56</td></tr><tr><td>émotion</td><td>13</td><td>56</td><td>54</td></tr><tr><td>patrimoine</td><td>12</td><td>56</td><td>50</td></tr><tr><td>corps</td><td>13</td><td>54</td><td>52</td></tr><tr><td>mort</td><td>11</td><td>47</td><td>47</td></tr><tr><td>représentation</td><td>11</td><td>46</td><td>46</td></tr><tr><td>violence</td><td>10</td><td>42</td><td>42</td></tr><tr><td>photographie</td><td>10</td><td>41</td><td>41</td></tr><tr><td>Inde</td><td>10</td><td>41</td><td>41</td></tr><tr><td>identité</td><td>10</td><td>41</td><td>40</td></tr></tbody></table></div>
+    <div class="panel"><h2>Top edges</h2><table><thead><tr><th>source_keyword</th><th>target_keyword</th><th>weight</th></tr></thead><tbody><tr><td>mémoire</td><td>patrimoine</td><td>4</td></tr><tr><td>apprentissage</td><td>enfant</td><td>3</td></tr><tr><td>attente</td><td>temps</td><td>3</td></tr><tr><td>histoire</td><td>mémoire</td><td>3</td></tr><tr><td>mémoire</td><td>monument</td><td>3</td></tr><tr><td>nostalgie</td><td>temporalité</td><td>3</td></tr><tr><td>poésie</td><td>politique</td><td>3</td></tr><tr><td>Amazonie</td><td>rituel</td><td>2</td></tr><tr><td>animal</td><td>langage</td><td>2</td></tr><tr><td>architecture</td><td>nature</td><td>2</td></tr><tr><td>argent</td><td>famille</td><td>2</td></tr><tr><td>attente</td><td>queue</td><td>2</td></tr></tbody></table></div>
+  </section>
+</main>
+</body>
+</html>

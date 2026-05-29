@@ -1,0 +1,862 @@
+{
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/terrain_bahia_diagnostic_keywords.csv",
+  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence",
+  "files": {
+    "human": {
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/human_cooccurrence_graph.html"
+    },
+    "gemma": {
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/terrain/resultats/bahia/cooccurrence/gemma_cooccurrence_graph.html"
+    }
+  },
+  "summaries": {
+    "human": {
+      "source": "Human keywords",
+      "article_count": 478,
+      "node_count": 1604,
+      "edge_count": 4940,
+      "filtered_edge_count": 67,
+      "gephi_edge_count": 4940,
+      "visual_node_count": 42,
+      "visual_edge_count": 29,
+      "min_edge_weight": 2,
+      "max_nodes": 80,
+      "top_nodes": [
+        {
+          "normalized_keyword": "rituel",
+          "keyword": "rituel",
+          "article_count": 16,
+          "row_count": 16,
+          "degree": 62,
+          "weighted_degree": 68,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "memoire",
+          "keyword": "mémoire",
+          "article_count": 15,
+          "row_count": 15,
+          "degree": 56,
+          "weighted_degree": 65,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "musique",
+          "keyword": "musique",
+          "article_count": 14,
+          "row_count": 14,
+          "degree": 56,
+          "weighted_degree": 58,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "emotion",
+          "keyword": "émotion",
+          "article_count": 13,
+          "row_count": 13,
+          "degree": 54,
+          "weighted_degree": 56,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "patrimoine",
+          "keyword": "patrimoine",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 50,
+          "weighted_degree": 56,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "corp",
+          "keyword": "corps",
+          "article_count": 13,
+          "row_count": 13,
+          "degree": 52,
+          "weighted_degree": 54,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "mort",
+          "keyword": "mort",
+          "article_count": 11,
+          "row_count": 11,
+          "degree": 47,
+          "weighted_degree": 47,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "representation",
+          "keyword": "représentation",
+          "article_count": 11,
+          "row_count": 11,
+          "degree": 46,
+          "weighted_degree": 46,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "violence",
+          "keyword": "violence",
+          "article_count": 10,
+          "row_count": 10,
+          "degree": 42,
+          "weighted_degree": 42,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "photographie",
+          "keyword": "photographie",
+          "article_count": 10,
+          "row_count": 10,
+          "degree": 41,
+          "weighted_degree": 41,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "inde",
+          "keyword": "Inde",
+          "article_count": 10,
+          "row_count": 10,
+          "degree": 41,
+          "weighted_degree": 41,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "identite",
+          "keyword": "identité",
+          "article_count": 10,
+          "row_count": 10,
+          "degree": 40,
+          "weighted_degree": 41,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "danse",
+          "keyword": "danse",
+          "article_count": 8,
+          "row_count": 8,
+          "degree": 37,
+          "weighted_degree": 38,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "nostalgie",
+          "keyword": "nostalgie",
+          "article_count": 9,
+          "row_count": 9,
+          "degree": 33,
+          "weighted_degree": 37,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "famille",
+          "keyword": "famille",
+          "article_count": 8,
+          "row_count": 8,
+          "degree": 32,
+          "weighted_degree": 36,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "politique",
+          "keyword": "politique",
+          "article_count": 9,
+          "row_count": 9,
+          "degree": 31,
+          "weighted_degree": 35,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "transmission",
+          "keyword": "transmission",
+          "article_count": 9,
+          "row_count": 9,
+          "degree": 31,
+          "weighted_degree": 33,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "france",
+          "keyword": "France",
+          "article_count": 7,
+          "row_count": 7,
+          "degree": 26,
+          "weighted_degree": 30,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "animal",
+          "keyword": "animal",
+          "article_count": 7,
+          "row_count": 7,
+          "degree": 29,
+          "weighted_degree": 30,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "nationalisme",
+          "keyword": "nationalisme",
+          "article_count": 7,
+          "row_count": 7,
+          "degree": 29,
+          "weighted_degree": 29,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": false
+        }
+      ],
+      "top_edges": [
+        {
+          "source_normalized": "memoire",
+          "target_normalized": "patrimoine",
+          "source_keyword": "mémoire",
+          "target_keyword": "patrimoine",
+          "weight": 4,
+          "source_article_count": 15,
+          "target_article_count": 12
+        },
+        {
+          "source_normalized": "apprentissage",
+          "target_normalized": "enfant",
+          "source_keyword": "apprentissage",
+          "target_keyword": "enfant",
+          "weight": 3,
+          "source_article_count": 6,
+          "target_article_count": 7
+        },
+        {
+          "source_normalized": "attente",
+          "target_normalized": "temp",
+          "source_keyword": "attente",
+          "target_keyword": "temps",
+          "weight": 3,
+          "source_article_count": 6,
+          "target_article_count": 7
+        },
+        {
+          "source_normalized": "histoire",
+          "target_normalized": "memoire",
+          "source_keyword": "histoire",
+          "target_keyword": "mémoire",
+          "weight": 3,
+          "source_article_count": 7,
+          "target_article_count": 15
+        },
+        {
+          "source_normalized": "memoire",
+          "target_normalized": "monument",
+          "source_keyword": "mémoire",
+          "target_keyword": "monument",
+          "weight": 3,
+          "source_article_count": 15,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "nostalgie",
+          "target_normalized": "temporalite",
+          "source_keyword": "nostalgie",
+          "target_keyword": "temporalité",
+          "weight": 3,
+          "source_article_count": 9,
+          "target_article_count": 8
+        },
+        {
+          "source_normalized": "poesie",
+          "target_normalized": "politique",
+          "source_keyword": "poésie",
+          "target_keyword": "politique",
+          "weight": 3,
+          "source_article_count": 7,
+          "target_article_count": 9
+        },
+        {
+          "source_normalized": "amazonie",
+          "target_normalized": "rituel",
+          "source_keyword": "Amazonie",
+          "target_keyword": "rituel",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 16
+        },
+        {
+          "source_normalized": "animal",
+          "target_normalized": "langage",
+          "source_keyword": "animal",
+          "target_keyword": "langage",
+          "weight": 2,
+          "source_article_count": 7,
+          "target_article_count": 5
+        },
+        {
+          "source_normalized": "architecture",
+          "target_normalized": "nature",
+          "source_keyword": "architecture",
+          "target_keyword": "nature",
+          "weight": 2,
+          "source_article_count": 4,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "argent",
+          "target_normalized": "famille",
+          "source_keyword": "argent",
+          "target_keyword": "famille",
+          "weight": 2,
+          "source_article_count": 4,
+          "target_article_count": 8
+        },
+        {
+          "source_normalized": "attente",
+          "target_normalized": "queue",
+          "source_keyword": "attente",
+          "target_keyword": "queue",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "benevole",
+          "target_normalized": "charite",
+          "source_keyword": "bénévoles",
+          "target_keyword": "charité",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "benevole",
+          "target_normalized": "france",
+          "source_keyword": "bénévoles",
+          "target_keyword": "France",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 7
+        },
+        {
+          "source_normalized": "benevole",
+          "target_normalized": "insertion sociale",
+          "source_keyword": "bénévoles",
+          "target_keyword": "insertion sociale",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "benevole",
+          "target_normalized": "secour catholique",
+          "source_keyword": "bénévoles",
+          "target_keyword": "Secours catholique",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "biosecurite",
+          "target_normalized": "grippe aviaire",
+          "source_keyword": "biosécurité",
+          "target_keyword": "grippe aviaire",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "bosnie-herzegovine",
+          "target_normalized": "guerre",
+          "source_keyword": "Bosnie-Herzégovine",
+          "target_keyword": "guerre",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "cadavre",
+          "target_normalized": "deuil",
+          "source_keyword": "cadavre",
+          "target_keyword": "deuil",
+          "weight": 2,
+          "source_article_count": 3,
+          "target_article_count": 5
+        },
+        {
+          "source_normalized": "censure",
+          "target_normalized": "cinema",
+          "source_keyword": "censure",
+          "target_keyword": "cinéma",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 3
+        }
+      ]
+    },
+    "gemma": {
+      "source": "Gemma keywords",
+      "article_count": 891,
+      "node_count": 3778,
+      "edge_count": 33652,
+      "filtered_edge_count": 150,
+      "gephi_edge_count": 33652,
+      "visual_node_count": 58,
+      "visual_edge_count": 139,
+      "min_edge_weight": 8,
+      "max_nodes": 80,
+      "top_nodes": [
+        {
+          "normalized_keyword": "societe",
+          "keyword": "Société",
+          "article_count": 348,
+          "row_count": 348,
+          "degree": 1623,
+          "weighted_degree": 3132,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "culture",
+          "keyword": "Culture",
+          "article_count": 346,
+          "row_count": 346,
+          "degree": 1548,
+          "weighted_degree": 3114,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "sociologie",
+          "keyword": "Sociologie",
+          "article_count": 159,
+          "row_count": 159,
+          "degree": 841,
+          "weighted_degree": 1431,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "anthropologie",
+          "keyword": "Anthropologie",
+          "article_count": 146,
+          "row_count": 146,
+          "degree": 743,
+          "weighted_degree": 1314,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "religion",
+          "keyword": "Religion",
+          "article_count": 117,
+          "row_count": 117,
+          "degree": 623,
+          "weighted_degree": 1054,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "histoire",
+          "keyword": "Histoire",
+          "article_count": 102,
+          "row_count": 102,
+          "degree": 558,
+          "weighted_degree": 918,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "identite",
+          "keyword": "Identité",
+          "article_count": 99,
+          "row_count": 99,
+          "degree": 540,
+          "weighted_degree": 891,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "patrimoine",
+          "keyword": "Patrimoine",
+          "article_count": 90,
+          "row_count": 90,
+          "degree": 472,
+          "weighted_degree": 810,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "politique",
+          "keyword": "Politique",
+          "article_count": 73,
+          "row_count": 73,
+          "degree": 410,
+          "weighted_degree": 657,
+          "source_categories": "general",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "ethnologie",
+          "keyword": "Ethnologie",
+          "article_count": 66,
+          "row_count": 66,
+          "degree": 334,
+          "weighted_degree": 594,
+          "source_categories": "general; specialized",
+          "keyword_types": "a_verifier; extractif; reformulatif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "representation",
+          "keyword": "Représentation",
+          "article_count": 54,
+          "row_count": 54,
+          "degree": 333,
+          "weighted_degree": 486,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "travail",
+          "keyword": "Travail",
+          "article_count": 52,
+          "row_count": 52,
+          "degree": 311,
+          "weighted_degree": 468,
+          "source_categories": "general",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "rituel",
+          "keyword": "Rituel",
+          "article_count": 52,
+          "row_count": 52,
+          "degree": 306,
+          "weighted_degree": 468,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "economie",
+          "keyword": "Économie",
+          "article_count": 41,
+          "row_count": 41,
+          "degree": 255,
+          "weighted_degree": 369,
+          "source_categories": "general",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "technologie",
+          "keyword": "Technologie",
+          "article_count": 40,
+          "row_count": 40,
+          "degree": 265,
+          "weighted_degree": 360,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "relation sociale",
+          "keyword": "Relations sociales",
+          "article_count": 39,
+          "row_count": 39,
+          "degree": 260,
+          "weighted_degree": 351,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "memoire",
+          "keyword": "Mémoire",
+          "article_count": 36,
+          "row_count": 36,
+          "degree": 227,
+          "weighted_degree": 324,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "corp",
+          "keyword": "Corps",
+          "article_count": 35,
+          "row_count": 35,
+          "degree": 224,
+          "weighted_degree": 315,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "croyance",
+          "keyword": "Croyance",
+          "article_count": 33,
+          "row_count": 33,
+          "degree": 202,
+          "weighted_degree": 297,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "industrie",
+          "keyword": "Industrie",
+          "article_count": 32,
+          "row_count": 32,
+          "degree": 188,
+          "weighted_degree": 288,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique; theorique",
+          "visualized": true
+        }
+      ],
+      "top_edges": [
+        {
+          "source_normalized": "culture",
+          "target_normalized": "societe",
+          "source_keyword": "Culture",
+          "target_keyword": "Société",
+          "weight": 170,
+          "source_article_count": 346,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "anthropologie",
+          "target_normalized": "culture",
+          "source_keyword": "Anthropologie",
+          "target_keyword": "Culture",
+          "weight": 87,
+          "source_article_count": 146,
+          "target_article_count": 346
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "sociologie",
+          "source_keyword": "Culture",
+          "target_keyword": "Sociologie",
+          "weight": 74,
+          "source_article_count": 346,
+          "target_article_count": 159
+        },
+        {
+          "source_normalized": "religion",
+          "target_normalized": "societe",
+          "source_keyword": "Religion",
+          "target_keyword": "Société",
+          "weight": 60,
+          "source_article_count": 117,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "anthropologie",
+          "target_normalized": "societe",
+          "source_keyword": "Anthropologie",
+          "target_keyword": "Société",
+          "weight": 56,
+          "source_article_count": 146,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "anthropologie",
+          "target_normalized": "sociologie",
+          "source_keyword": "Anthropologie",
+          "target_keyword": "Sociologie",
+          "weight": 54,
+          "source_article_count": 146,
+          "target_article_count": 159
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "identite",
+          "source_keyword": "Culture",
+          "target_keyword": "Identité",
+          "weight": 53,
+          "source_article_count": 346,
+          "target_article_count": 99
+        },
+        {
+          "source_normalized": "politique",
+          "target_normalized": "societe",
+          "source_keyword": "Politique",
+          "target_keyword": "Société",
+          "weight": 51,
+          "source_article_count": 73,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "identite",
+          "target_normalized": "societe",
+          "source_keyword": "Identité",
+          "target_keyword": "Société",
+          "weight": 49,
+          "source_article_count": 99,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "histoire",
+          "target_normalized": "societe",
+          "source_keyword": "Histoire",
+          "target_keyword": "Société",
+          "weight": 48,
+          "source_article_count": 102,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "patrimoine",
+          "source_keyword": "Culture",
+          "target_keyword": "Patrimoine",
+          "weight": 46,
+          "source_article_count": 346,
+          "target_article_count": 90
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "religion",
+          "source_keyword": "Culture",
+          "target_keyword": "Religion",
+          "weight": 46,
+          "source_article_count": 346,
+          "target_article_count": 117
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "histoire",
+          "source_keyword": "Culture",
+          "target_keyword": "Histoire",
+          "weight": 45,
+          "source_article_count": 346,
+          "target_article_count": 102
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "ethnologie",
+          "source_keyword": "Culture",
+          "target_keyword": "Ethnologie",
+          "weight": 41,
+          "source_article_count": 346,
+          "target_article_count": 66
+        },
+        {
+          "source_normalized": "patrimoine",
+          "target_normalized": "societe",
+          "source_keyword": "Patrimoine",
+          "target_keyword": "Société",
+          "weight": 35,
+          "source_article_count": 90,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "ethnologie",
+          "target_normalized": "patrimoine",
+          "source_keyword": "Ethnologie",
+          "target_keyword": "Patrimoine",
+          "weight": 31,
+          "source_article_count": 66,
+          "target_article_count": 90
+        },
+        {
+          "source_normalized": "ethnologie",
+          "target_normalized": "societe",
+          "source_keyword": "Ethnologie",
+          "target_keyword": "Société",
+          "weight": 29,
+          "source_article_count": 66,
+          "target_article_count": 348
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "rituel",
+          "source_keyword": "Culture",
+          "target_keyword": "Rituel",
+          "weight": 28,
+          "source_article_count": 346,
+          "target_article_count": 52
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "politique",
+          "source_keyword": "Culture",
+          "target_keyword": "Politique",
+          "weight": 27,
+          "source_article_count": 346,
+          "target_article_count": 73
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "representation",
+          "source_keyword": "Culture",
+          "target_keyword": "Représentation",
+          "weight": 27,
+          "source_article_count": 346,
+          "target_article_count": 54
+        }
+      ]
+    }
+  }
+}

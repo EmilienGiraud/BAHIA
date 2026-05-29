@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="560" viewBox="0 0 1050 560">
+<rect width="100%" height="100%" fill="#fff"/>
+<style>text{font-family:Arial,Helvetica,sans-serif}.title{font-size:24px;font-weight:700}.small{font-size:13px;fill:#444}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.value{font-size:13px;font-weight:700}</style>
+<text x="70" y="36" class="title">Taille des clusters</text>
+<text x="70" y="58" class="small">Nombre de lignes mot-clé Gemma dans chaque groupe.</text>
+<line x1="90" y1="440.0" x2="1010" y2="440.0" class="grid"/>
+<text x="78" y="444.0" text-anchor="end" class="small">0</text>
+<line x1="90" y1="366.0" x2="1010" y2="366.0" class="grid"/>
+<text x="78" y="370.0" text-anchor="end" class="small">524</text>
+<line x1="90" y1="292.0" x2="1010" y2="292.0" class="grid"/>
+<text x="78" y="296.0" text-anchor="end" class="small">1049</text>
+<line x1="90" y1="218.0" x2="1010" y2="218.0" class="grid"/>
+<text x="78" y="222.0" text-anchor="end" class="small">1573</text>
+<line x1="90" y1="144.0" x2="1010" y2="144.0" class="grid"/>
+<text x="78" y="148.0" text-anchor="end" class="small">2098</text>
+<line x1="90" y1="70.0" x2="1010" y2="70.0" class="grid"/>
+<text x="78" y="74.0" text-anchor="end" class="small">2622</text>
+<line x1="90" y1="440" x2="1010" y2="440" class="axis"/>
+<line x1="90" y1="70" x2="90" y2="440" class="axis"/>
+<rect x="108.4" y="357.9" width="78.2" height="82.1" fill="#2E86AB"/>
+<text x="147.5" y="349.9" text-anchor="middle" class="value">582</text>
+<text x="147.5" y="464" text-anchor="middle" class="small">C0</text>
+<text x="147.5" y="482" text-anchor="middle" class="small">fortement ancrés titre</text>
+<rect x="223.4" y="221.0" width="78.2" height="219.0" fill="#D62828"/>
+<text x="262.5" y="213.0" text-anchor="middle" class="value">1552</text>
+<text x="262.5" y="464" text-anchor="middle" class="small">C1</text>
+<text x="262.5" y="482" text-anchor="middle" class="small">à vérifier: éloignés d</text>
+<rect x="338.4" y="70.0" width="78.2" height="370.0" fill="#8D99AE"/>
+<text x="377.5" y="62.0" text-anchor="middle" class="value">2622</text>
+<text x="377.5" y="464" text-anchor="middle" class="small">C2</text>
+<text x="377.5" y="482" text-anchor="middle" class="small">profil mixte à examine</text>
+<rect x="453.4" y="324.0" width="78.2" height="116.0" fill="#2A9D8F"/>
+<text x="492.5" y="316.0" text-anchor="middle" class="value">822</text>
+<text x="492.5" y="464" text-anchor="middle" class="small">C3</text>
+<text x="492.5" y="482" text-anchor="middle" class="small">fortement ancrés titre</text>
+<rect x="568.4" y="306.5" width="78.2" height="133.5" fill="#F4A261"/>
+<text x="607.5" y="298.5" text-anchor="middle" class="value">946</text>
+<text x="607.5" y="464" text-anchor="middle" class="small">C4</text>
+<text x="607.5" y="482" text-anchor="middle" class="small">ancrés surtout dans le</text>
+<rect x="683.4" y="339.1" width="78.2" height="100.9" fill="#7B2CBF"/>
+<text x="722.5" y="331.1" text-anchor="middle" class="value">715</text>
+<text x="722.5" y="464" text-anchor="middle" class="small">C5</text>
+<text x="722.5" y="482" text-anchor="middle" class="small">profil mixte à examine</text>
+<rect x="798.4" y="351.4" width="78.2" height="88.6" fill="#1B998B"/>
+<text x="837.5" y="343.4" text-anchor="middle" class="value">628</text>
+<text x="837.5" y="464" text-anchor="middle" class="small">C6</text>
+<text x="837.5" y="482" text-anchor="middle" class="small">fortement ancrés titre</text>
+<rect x="913.4" y="292.7" width="78.2" height="147.3" fill="#E9C46A"/>
+<text x="952.5" y="284.7" text-anchor="middle" class="value">1044</text>
+<text x="952.5" y="464" text-anchor="middle" class="small">C7</text>
+<text x="952.5" y="482" text-anchor="middle" class="small">catégories générales f</text>
+</svg>

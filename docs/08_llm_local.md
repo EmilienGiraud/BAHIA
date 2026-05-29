@@ -189,7 +189,7 @@ Le prompt demande au modele :
 - de choisir des mots-cles documentaires
 - de repondre uniquement en JSON
 - de ne pas resumer
-- de ne pas expliquer
+- d'expliquer ses choix uniquement dans un bloc JSON dedie
 - d'eviter les mots trop vagues
 - de privilegier les notions d'indexation, populations, lieux, periodes et objets sociaux ou culturels
 - de preferer une categorie documentaire a une simple paraphrase du texte
@@ -198,11 +198,18 @@ Le format attendu est :
 
 ```json
 {
-  "keywords": ["mot-cle 1", "mot-cle 2", "mot-cle 3", "mot-cle 4", "mot-cle 5"]
+  "general_keywords": ["mot-cle general 1", "mot-cle general 2", "mot-cle general 3", "mot-cle general 4", "mot-cle general 5"],
+  "specialized_keywords": ["mot-cle specialise 1", "mot-cle specialise 2", "mot-cle specialise 3", "mot-cle specialise 4", "mot-cle specialise 5"],
+  "selection_explanation": {
+    "general_keywords": "Pourquoi ces categories generales indexent l'article.",
+    "specialized_keywords": "Pourquoi ces termes specialises sont centraux dans l'article.",
+    "selection_method": "Comment les mots-cles ont ete choisis."
+  }
 }
 ```
 
-Le prompt reste volontairement court.
+Le bloc `selection_explanation` sert a comprendre comment le modele choisit ses mots-cles.  
+Il ne doit pas devenir un resume de l'article.
 
 Le vocabulaire controle complet n'est pas injecte dans le contexte, pour eviter :
 
@@ -356,7 +363,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --top-n 5 \
   --limit 10 \
   --temperature 0 \
-  --num-predict 128 \
+  --num-predict 256 \
   --controlled-vocabulary \
   --controlled-vocab-fuzzy-threshold 90 \
   --fuzzy-threshold 85 \
@@ -389,7 +396,7 @@ UV_CACHE_DIR=/tmp/uv-cache uv run python -m openedition_scraper.llm.main \
   --top-n 5 \
   --limit 10 \
   --temperature 0 \
-  --num-predict 128 \
+  --num-predict 256 \
   --controlled-vocabulary \
   --controlled-vocab-fuzzy-threshold 90 \
   --fuzzy-threshold 85 \

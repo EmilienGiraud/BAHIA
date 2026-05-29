@@ -1,0 +1,59 @@
+{
+  "input_rows": 2385,
+  "features": [
+    "lexical_score",
+    "structural_score_title",
+    "structural_score_subtitle",
+    "structural_score_abstract",
+    "structural_score_introduction",
+    "structural_score_conclusion",
+    "structural_score_fulltext",
+    "tfidf_similarity_score",
+    "text_distance",
+    "log_global_frequency",
+    "is_generic_candidate"
+  ],
+  "tested_k": [
+    {
+      "k": 3,
+      "inertia": 16694.77,
+      "silhouette": 0.2505
+    },
+    {
+      "k": 4,
+      "inertia": 14285.16,
+      "silhouette": 0.2703
+    },
+    {
+      "k": 5,
+      "inertia": 11956.85,
+      "silhouette": 0.3173
+    },
+    {
+      "k": 6,
+      "inertia": 10122.24,
+      "silhouette": 0.3044
+    },
+    {
+      "k": 7,
+      "inertia": 9134.49,
+      "silhouette": 0.3108
+    },
+    {
+      "k": 8,
+      "inertia": 8426.97,
+      "silhouette": 0.3031
+    }
+  ],
+  "selected_k": 5,
+  "pca_explained_variance_ratio": [
+    0.3515,
+    0.1265
+  ],
+  "files": {
+    "model_selection": "files/terrain/resultats/bahia/clustering_human/human_model_selection.csv",
+    "best_profiles": "files/terrain/resultats/bahia/clustering_human/human_cluster_profiles_k5.csv",
+    "best_examples": "files/terrain/resultats/bahia/clustering_human/human_cluster_examples_k5.csv",
+    "best_clusters": "files/terrain/resultats/bahia/clustering_human/human_keyword_clusters_k5.csv"
+  }
+}

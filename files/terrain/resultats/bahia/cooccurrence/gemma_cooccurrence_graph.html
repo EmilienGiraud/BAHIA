@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gemma keywords Co-occurrence Network</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #1f2937; background: #f6f4ee; }
+    main { max-width: 1480px; margin: 0 auto; padding: 24px; }
+    .panel { background: white; border: 1px solid #ddd8cb; border-radius: 8px; padding: 18px; margin-bottom: 18px; }
+    .metrics { display: grid; grid-template-columns: repeat(6, minmax(120px, 1fr)); gap: 12px; }
+    .metric { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 6px; padding: 10px; }
+    .metric strong { display: block; font-size: 22px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { border-bottom: 1px solid #e5e7eb; text-align: left; padding: 7px 8px; }
+    th { background: #f3f4f6; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="panel">
+    <h1>Gemma keywords Co-occurrence Network</h1>
+    <p>Two keywords are linked when they occur in the same article. The visual network is filtered for readability; the CSV files keep the reusable data.</p>
+    <div class="metrics">
+      <div class="metric"><span>Articles</span><strong>891</strong></div>
+      <div class="metric"><span>Nodes</span><strong>3778</strong></div>
+      <div class="metric"><span>All edges</span><strong>33652</strong></div>
+      <div class="metric"><span>Filtered edges</span><strong>150</strong></div>
+      <div class="metric"><span>Visual nodes</span><strong>58</strong></div>
+      <div class="metric"><span>Min edge</span><strong>8</strong></div>
+    </div>
+  </section>
+  <section class="panel"><svg xmlns="http://www.w3.org/2000/svg" width="1400" height="930" viewBox="0 0 1400 930" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke-linecap:round}.node{stroke:#ffffff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1400" height="930" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Gemma keywords Co-occurrence Network</text>
+<text x="48" y="76" class="subtitle">Two keywords are connected when they appear in the same article. Node size = article frequency; edge width = co-occurrence count.</text>
+<line class="edge" x1="841.9" y1="509.4" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="6.40" opacity="0.66"><title>Culture + Société: 170 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="4.11" opacity="0.53"><title>Anthropologie + Culture: 87 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="3.71" opacity="0.50"><title>Culture + Sociologie: 74 articles</title></line>
+<line class="edge" x1="930.8" y1="594.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="3.26" opacity="0.47"><title>Religion + Société: 60 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="3.12" opacity="0.46"><title>Anthropologie + Société: 56 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="3.05" opacity="0.46"><title>Anthropologie + Sociologie: 54 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="766.1" y2="466.4" stroke="#7a8f8b" stroke-width="3.02" opacity="0.46"><title>Culture + Identité: 53 articles</title></line>
+<line class="edge" x1="807.0" y1="352.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="2.95" opacity="0.45"><title>Politique + Société: 51 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="2.88" opacity="0.45"><title>Identité + Société: 49 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="2.85" opacity="0.44"><title>Histoire + Société: 48 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="2.78" opacity="0.44"><title>Culture + Patrimoine: 46 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="2.78" opacity="0.44"><title>Culture + Religion: 46 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="702.4" y2="482.9" stroke="#7a8f8b" stroke-width="2.74" opacity="0.44"><title>Culture + Histoire: 45 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="632.7" y2="537.1" stroke="#7a8f8b" stroke-width="2.60" opacity="0.43"><title>Culture + Ethnologie: 41 articles</title></line>
+<line class="edge" x1="534.7" y1="479.7" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="2.37" opacity="0.41"><title>Patrimoine + Société: 35 articles</title></line>
+<line class="edge" x1="632.7" y1="537.1" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="2.22" opacity="0.40"><title>Ethnologie + Patrimoine: 31 articles</title></line>
+<line class="edge" x1="632.7" y1="537.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="2.14" opacity="0.39"><title>Ethnologie + Société: 29 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="805.3" y2="620.9" stroke="#7a8f8b" stroke-width="2.10" opacity="0.39"><title>Culture + Rituel: 28 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="807.0" y2="352.1" stroke="#7a8f8b" stroke-width="2.06" opacity="0.38"><title>Culture + Politique: 27 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="862.9" y2="648.6" stroke="#7a8f8b" stroke-width="2.06" opacity="0.38"><title>Culture + Représentation: 27 articles</title></line>
+<line class="edge" x1="805.3" y1="620.9" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.98" opacity="0.38"><title>Rituel + Société: 25 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="702.4" y2="482.9" stroke="#7a8f8b" stroke-width="1.89" opacity="0.37"><title>Anthropologie + Histoire: 23 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="632.7" y2="537.1" stroke="#7a8f8b" stroke-width="1.85" opacity="0.37"><title>Anthropologie + Ethnologie: 22 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.85" opacity="0.37"><title>Histoire + Sociologie: 22 articles</title></line>
+<line class="edge" x1="1011.6" y1="430.9" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.77" opacity="0.36"><title>Économie + Société: 20 articles</title></line>
+<line class="edge" x1="632.7" y1="537.1" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.77" opacity="0.36"><title>Ethnologie + Sociologie: 20 articles</title></line>
+<line class="edge" x1="1027.4" y1="620.7" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.72" opacity="0.35"><title>Culte + Religion: 19 articles</title></line>
+<line class="edge" x1="672.2" y1="327.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.72" opacity="0.35"><title>Mémoire + Société: 19 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.68" opacity="0.35"><title>Identité + Religion: 18 articles</title></line>
+<line class="edge" x1="649.7" y1="398.8" x2="875.1" y2="284.5" stroke="#7a8f8b" stroke-width="1.68" opacity="0.35"><title>Société + Travail: 18 articles</title></line>
+<line class="edge" x1="658.7" y1="628.8" x2="394.9" y2="840.0" stroke="#7a8f8b" stroke-width="1.68" opacity="0.35"><title>Sociologie + Urbanisme: 18 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="707.2" y2="728.8" stroke="#7a8f8b" stroke-width="1.63" opacity="0.35"><title>Culture + Ethnographie: 17 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="688.8" y2="807.1" stroke="#7a8f8b" stroke-width="1.63" opacity="0.35"><title>Culture + Musique: 17 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.63" opacity="0.35"><title>Histoire + Religion: 17 articles</title></line>
+<line class="edge" x1="807.0" y1="352.1" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.63" opacity="0.35"><title>Politique + Religion: 17 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="805.3" y2="620.9" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Anthropologie + Rituel: 16 articles</title></line>
+<line class="edge" x1="941.0" y1="192.1" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Cognition + Culture: 16 articles</title></line>
+<line class="edge" x1="724.7" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Conflit + Société: 16 articles</title></line>
+<line class="edge" x1="805.9" y1="711.5" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Croyance + Religion: 16 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="807.0" y2="352.1" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Identité + Politique: 16 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Identité + Sociologie: 16 articles</title></line>
+<line class="edge" x1="625.4" y1="180.7" x2="875.1" y2="284.5" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Industrie + Travail: 16 articles</title></line>
+<line class="edge" x1="658.7" y1="628.8" x2="875.1" y2="284.5" stroke="#7a8f8b" stroke-width="1.59" opacity="0.34"><title>Sociologie + Travail: 16 articles</title></line>
+<line class="edge" x1="805.9" y1="711.5" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.54" opacity="0.34"><title>Croyance + Société: 15 articles</title></line>
+<line class="edge" x1="232.7" y1="521.9" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.54" opacity="0.34"><title>Genre + Société: 15 articles</title></line>
+<line class="edge" x1="649.7" y1="398.8" x2="738.1" y2="191.4" stroke="#7a8f8b" stroke-width="1.54" opacity="0.34"><title>Société + Technologie: 15 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="567.2" y2="605.1" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Culture + Recherche: 14 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="616.3" y2="723.1" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Culture + Relations sociales: 14 articles</title></line>
+<line class="edge" x1="632.7" y1="537.1" x2="567.2" y2="605.1" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Ethnologie + Recherche: 14 articles</title></line>
+<line class="edge" x1="504.5" y1="710.5" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Famille + Société: 14 articles</title></line>
+<line class="edge" x1="1244.3" y1="90.0" x2="875.1" y2="284.5" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Ouvriers + Travail: 14 articles</title></line>
+<line class="edge" x1="616.3" y1="723.1" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Relations sociales + Sociologie: 14 articles</title></line>
+<line class="edge" x1="862.9" y1="648.6" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.49" opacity="0.33"><title>Représentation + Société: 14 articles</title></line>
+<line class="edge" x1="813.6" y1="127.6" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Corps + Société: 13 articles</title></line>
+<line class="edge" x1="805.9" y1="711.5" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Croyance + Culture: 13 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="672.2" y2="327.0" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Culture + Mémoire: 13 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="537.9" y2="313.1" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Culture + Muséologie: 13 articles</title></line>
+<line class="edge" x1="707.2" y1="728.8" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Ethnographie + Société: 13 articles</title></line>
+<line class="edge" x1="537.9" y1="313.1" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Muséologie + Patrimoine: 13 articles</title></line>
+<line class="edge" x1="930.8" y1="594.1" x2="805.3" y2="620.9" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Religion + Rituel: 13 articles</title></line>
+<line class="edge" x1="862.9" y1="648.6" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.44" opacity="0.33"><title>Représentation + Sociologie: 13 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="567.2" y2="605.1" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Anthropologie + Recherche: 12 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="862.9" y2="648.6" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Anthropologie + Représentation: 12 articles</title></line>
+<line class="edge" x1="1310.0" y1="763.6" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Christianisme + Religion: 12 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="995.9" y2="243.4" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Culture + Pratiques: 12 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="738.1" y2="191.4" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Culture + Technologie: 12 articles</title></line>
+<line class="edge" x1="507.1" y1="407.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>France + Société: 12 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="807.0" y2="352.1" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Histoire + Politique: 12 articles</title></line>
+<line class="edge" x1="320.7" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Justice + Société: 12 articles</title></line>
+<line class="edge" x1="888.7" y1="135.3" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Mort + Société: 12 articles</title></line>
+<line class="edge" x1="534.7" y1="479.7" x2="567.2" y2="605.1" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Patrimoine + Recherche: 12 articles</title></line>
+<line class="edge" x1="534.7" y1="479.7" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Patrimoine + Sociologie: 12 articles</title></line>
+<line class="edge" x1="387.6" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.39" opacity="0.32"><title>Pouvoir + Société: 12 articles</title></line>
+<line class="edge" x1="860.6" y1="840.0" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Communication + Culture: 11 articles</title></line>
+<line class="edge" x1="482.1" y1="599.7" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Consommation + Culture: 11 articles</title></line>
+<line class="edge" x1="1027.4" y1="620.7" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Culte + Société: 11 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="875.1" y2="284.5" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Culture + Travail: 11 articles</title></line>
+<line class="edge" x1="539.6" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Droit + Société: 11 articles</title></line>
+<line class="edge" x1="995.9" y1="243.4" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Pratiques + Société: 11 articles</title></line>
+<line class="edge" x1="567.2" y1="605.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Recherche + Société: 11 articles</title></line>
+<line class="edge" x1="567.2" y1="605.1" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Recherche + Sociologie: 11 articles</title></line>
+<line class="edge" x1="616.3" y1="723.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Relations sociales + Société: 11 articles</title></line>
+<line class="edge" x1="930.8" y1="594.1" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.34" opacity="0.32"><title>Religion + Sociologie: 11 articles</title></line>
+<line class="edge" x1="306.1" y1="418.0" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Agriculture + Patrimoine: 10 articles</title></line>
+<line class="edge" x1="306.1" y1="418.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Agriculture + Société: 10 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="707.2" y2="728.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Anthropologie + Ethnographie: 10 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="766.1" y2="466.4" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Anthropologie + Identité: 10 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="616.3" y2="723.1" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Anthropologie + Relations sociales: 10 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Anthropologie + Religion: 10 articles</title></line>
+<line class="edge" x1="724.7" y1="90.0" x2="807.0" y2="352.1" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Conflit + Politique: 10 articles</title></line>
+<line class="edge" x1="482.1" y1="599.7" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Consommation + Société: 10 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1011.6" y2="430.9" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Culture + Économie: 10 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="888.7" y2="135.3" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Culture + Mort: 10 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="950.3" y2="840.0" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Culture + Rites: 10 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="672.2" y2="327.0" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Histoire + Mémoire: 10 articles</title></line>
+<line class="edge" x1="702.4" y1="482.9" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Histoire + Patrimoine: 10 articles</title></line>
+<line class="edge" x1="625.4" y1="180.7" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Industrie + Société: 10 articles</title></line>
+<line class="edge" x1="688.8" y1="807.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Musique + Société: 10 articles</title></line>
+<line class="edge" x1="935.6" y1="371.4" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Nationalisme + Société: 10 articles</title></line>
+<line class="edge" x1="649.7" y1="398.8" x2="260.3" y2="211.0" stroke="#7a8f8b" stroke-width="1.29" opacity="0.31"><title>Société + Territoire: 10 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="950.3" y2="840.0" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Anthropologie + Rites: 9 articles</title></line>
+<line class="edge" x1="482.1" y1="599.7" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Consommation + Sociologie: 9 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1096.6" y2="840.0" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Culture + Folklore: 9 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1265.9" y2="312.6" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Culture + Langue: 9 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1294.1" y2="426.6" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Culture + Littérature: 9 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="935.6" y2="371.4" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Culture + Nationalisme: 9 articles</title></line>
+<line class="edge" x1="632.7" y1="537.1" x2="766.1" y2="466.4" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Ethnologie + Identité: 9 articles</title></line>
+<line class="edge" x1="504.5" y1="710.5" x2="318.0" y2="840.0" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Famille + Parenté: 9 articles</title></line>
+<line class="edge" x1="504.5" y1="710.5" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Famille + Sociologie: 9 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="672.2" y2="327.0" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Identité + Mémoire: 9 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="935.6" y2="371.4" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Identité + Nationalisme: 9 articles</title></line>
+<line class="edge" x1="1310.0" y1="840.0" x2="930.8" y2="594.1" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Moyen Âge + Religion: 9 articles</title></line>
+<line class="edge" x1="537.9" y1="313.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Muséologie + Société: 9 articles</title></line>
+<line class="edge" x1="318.0" y1="840.0" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Parenté + Sociologie: 9 articles</title></line>
+<line class="edge" x1="534.7" y1="479.7" x2="102.4" y2="648.7" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Patrimoine + Savoir-faire: 9 articles</title></line>
+<line class="edge" x1="805.3" y1="620.9" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.24" opacity="0.31"><title>Rituel + Sociologie: 9 articles</title></line>
+<line class="edge" x1="180.7" y1="272.2" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Alimentation + Société: 8 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="805.9" y2="711.5" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Anthropologie + Croyance: 8 articles</title></line>
+<line class="edge" x1="736.7" y1="608.9" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Anthropologie + Patrimoine: 8 articles</title></line>
+<line class="edge" x1="941.0" y1="192.1" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Cognition + Société: 8 articles</title></line>
+<line class="edge" x1="1175.3" y1="840.0" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Comportement + Culture: 8 articles</title></line>
+<line class="edge" x1="813.6" y1="127.6" x2="841.9" y2="509.4" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Corps + Culture: 8 articles</title></line>
+<line class="edge" x1="805.9" y1="711.5" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Croyance + Sociologie: 8 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1264.6" y2="632.3" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Culture + Danse: 8 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1046.5" y2="319.0" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Culture + Europe: 8 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="504.5" y2="710.5" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Culture + Famille: 8 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="507.1" y2="407.0" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Culture + France: 8 articles</title></line>
+<line class="edge" x1="841.9" y1="509.4" x2="1310.0" y2="532.4" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Culture + Symbolisme: 8 articles</title></line>
+<line class="edge" x1="707.2" y1="728.8" x2="658.7" y2="628.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Ethnographie + Sociologie: 8 articles</title></line>
+<line class="edge" x1="1046.5" y1="319.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Europe + Société: 8 articles</title></line>
+<line class="edge" x1="507.1" y1="407.0" x2="702.4" y2="482.9" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>France + Histoire: 8 articles</title></line>
+<line class="edge" x1="507.1" y1="407.0" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>France + Patrimoine: 8 articles</title></line>
+<line class="edge" x1="766.1" y1="466.4" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Identité + Patrimoine: 8 articles</title></line>
+<line class="edge" x1="625.4" y1="180.7" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Industrie + Patrimoine: 8 articles</title></line>
+<line class="edge" x1="625.4" y1="180.7" x2="738.1" y2="191.4" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Industrie + Technologie: 8 articles</title></line>
+<line class="edge" x1="672.2" y1="327.0" x2="534.7" y2="479.7" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Mémoire + Patrimoine: 8 articles</title></line>
+<line class="edge" x1="238.8" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Migration + Société: 8 articles</title></line>
+<line class="edge" x1="168.2" y1="390.3" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Psychologie + Société: 8 articles</title></line>
+<line class="edge" x1="454.7" y1="90.0" x2="649.7" y2="398.8" stroke="#7a8f8b" stroke-width="1.19" opacity="0.30"><title>Sexualité + Société: 8 articles</title></line>
+<circle class="node" cx="1310.0" cy="840.0" r="9.6" fill="#2a9d8f" opacity="0.88"><title>Moyen Âge: 13 articles, weighted degree 117</title></circle>
+<circle class="node" cx="1096.6" cy="840.0" r="9.6" fill="#2a9d8f" opacity="0.88"><title>Folklore: 13 articles, weighted degree 117</title></circle>
+<circle class="node" cx="1310.0" cy="532.4" r="9.7" fill="#2a9d8f" opacity="0.88"><title>Symbolisme: 14 articles, weighted degree 126</title></circle>
+<circle class="node" cx="1046.5" cy="319.0" r="9.7" fill="#2a9d8f" opacity="0.88"><title>Europe: 14 articles, weighted degree 126</title></circle>
+<circle class="node" cx="1264.6" cy="632.3" r="9.7" fill="#2a9d8f" opacity="0.88"><title>Danse: 14 articles, weighted degree 126</title></circle>
+<circle class="node" cx="950.3" cy="840.0" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Rites: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="1244.3" cy="90.0" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Ouvriers: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="935.6" cy="371.4" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Nationalisme: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="539.6" cy="90.0" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Droit: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="1175.3" cy="840.0" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Comportement: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="1310.0" cy="763.6" r="9.9" fill="#2a9d8f" opacity="0.88"><title>Christianisme: 15 articles, weighted degree 135</title></circle>
+<circle class="node" cx="1294.1" cy="426.6" r="10.0" fill="#2a9d8f" opacity="0.88"><title>Littérature: 16 articles, weighted degree 144</title></circle>
+<circle class="node" cx="1265.9" cy="312.6" r="10.0" fill="#2a9d8f" opacity="0.88"><title>Langue: 16 articles, weighted degree 144</title></circle>
+<circle class="node" cx="320.7" cy="90.0" r="10.1" fill="#2a9d8f" opacity="0.88"><title>Justice: 17 articles, weighted degree 153</title></circle>
+<circle class="node" cx="260.3" cy="211.0" r="10.3" fill="#2a9d8f" opacity="0.88"><title>Territoire: 18 articles, weighted degree 162</title></circle>
+<circle class="node" cx="454.7" cy="90.0" r="10.3" fill="#2a9d8f" opacity="0.88"><title>Sexualité: 18 articles, weighted degree 162</title></circle>
+<circle class="node" cx="102.4" cy="648.7" r="10.4" fill="#2a9d8f" opacity="0.88"><title>Savoir-faire: 19 articles, weighted degree 171</title></circle>
+<circle class="node" cx="238.8" cy="90.0" r="10.4" fill="#2a9d8f" opacity="0.88"><title>Migration: 19 articles, weighted degree 171</title></circle>
+<circle class="node" cx="168.2" cy="390.3" r="10.5" fill="#2a9d8f" opacity="0.88"><title>Psychologie: 20 articles, weighted degree 180</title></circle>
+<text class="label" x="182.7" y="394.3" text-anchor="start">Psychologie</text>
+<circle class="node" cx="995.9" cy="243.4" r="10.5" fill="#2a9d8f" opacity="0.88"><title>Pratiques: 20 articles, weighted degree 180</title></circle>
+<text class="label" x="1010.5" y="247.4" text-anchor="start">Pratiques</text>
+<circle class="node" cx="387.6" cy="90.0" r="10.5" fill="#2a9d8f" opacity="0.88"><title>Pouvoir: 20 articles, weighted degree 180</title></circle>
+<text class="label" x="402.1" y="94.0" text-anchor="start">Pouvoir</text>
+<circle class="node" cx="318.0" cy="840.0" r="10.5" fill="#2a9d8f" opacity="0.88"><title>Parenté: 20 articles, weighted degree 180</title></circle>
+<circle class="node" cx="537.9" cy="313.1" r="10.5" fill="#2a9d8f" opacity="0.88"><title>Muséologie: 20 articles, weighted degree 180</title></circle>
+<circle class="node" cx="180.7" cy="272.2" r="10.7" fill="#2a9d8f" opacity="0.88"><title>Alimentation: 21 articles, weighted degree 189</title></circle>
+<text class="label" x="195.4" y="276.2" text-anchor="start">Alimentation</text>
+<circle class="node" cx="724.7" cy="90.0" r="10.9" fill="#2a9d8f" opacity="0.88"><title>Conflit: 23 articles, weighted degree 207</title></circle>
+<text class="label" x="739.6" y="94.0" text-anchor="start">Conflit</text>
+<circle class="node" cx="888.7" cy="135.3" r="11.0" fill="#2a9d8f" opacity="0.88"><title>Mort: 24 articles, weighted degree 216</title></circle>
+<text class="label" x="903.8" y="139.3" text-anchor="start">Mort</text>
+<circle class="node" cx="482.1" cy="599.7" r="11.0" fill="#2a9d8f" opacity="0.88"><title>Consommation: 24 articles, weighted degree 216</title></circle>
+<text class="label" x="497.2" y="603.7" text-anchor="start">Consommation</text>
+<circle class="node" cx="306.1" cy="418.0" r="11.1" fill="#2a9d8f" opacity="0.88"><title>Agriculture: 25 articles, weighted degree 225</title></circle>
+<text class="label" x="321.2" y="422.0" text-anchor="start">Agriculture</text>
+<circle class="node" cx="232.7" cy="521.9" r="11.3" fill="#2a9d8f" opacity="0.88"><title>Genre: 27 articles, weighted degree 243</title></circle>
+<text class="label" x="248.1" y="525.9" text-anchor="start">Genre</text>
+<circle class="node" cx="1027.4" cy="620.7" r="11.3" fill="#2a9d8f" opacity="0.88"><title>Culte: 27 articles, weighted degree 243</title></circle>
+<text class="label" x="1012.1" y="624.7" text-anchor="end">Culte</text>
+<circle class="node" cx="860.6" cy="840.0" r="11.3" fill="#2a9d8f" opacity="0.88"><title>Communication: 27 articles, weighted degree 243</title></circle>
+<text class="label" x="875.9" y="844.0" text-anchor="start">Communication</text>
+<circle class="node" cx="941.0" cy="192.1" r="11.3" fill="#2a9d8f" opacity="0.88"><title>Cognition: 27 articles, weighted degree 243</title></circle>
+<text class="label" x="956.3" y="196.1" text-anchor="start">Cognition</text>
+<circle class="node" cx="567.2" cy="605.1" r="11.6" fill="#2a9d8f" opacity="0.88"><title>Recherche: 29 articles, weighted degree 261</title></circle>
+<text class="label" x="582.8" y="609.1" text-anchor="start">Recherche</text>
+<circle class="node" cx="688.8" cy="807.1" r="11.6" fill="#2a9d8f" opacity="0.88"><title>Musique: 29 articles, weighted degree 261</title></circle>
+<text class="label" x="704.4" y="811.1" text-anchor="start">Musique</text>
+<circle class="node" cx="394.9" cy="840.0" r="11.7" fill="#2a9d8f" opacity="0.88"><title>Urbanisme: 30 articles, weighted degree 270</title></circle>
+<text class="label" x="410.5" y="844.0" text-anchor="start">Urbanisme</text>
+<circle class="node" cx="507.1" cy="407.0" r="11.7" fill="#2a9d8f" opacity="0.88"><title>France: 30 articles, weighted degree 270</title></circle>
+<text class="label" x="522.8" y="411.0" text-anchor="start">France</text>
+<circle class="node" cx="504.5" cy="710.5" r="11.8" fill="#2a9d8f" opacity="0.88"><title>Famille: 31 articles, weighted degree 279</title></circle>
+<text class="label" x="520.3" y="714.5" text-anchor="start">Famille</text>
+<circle class="node" cx="625.4" cy="180.7" r="11.9" fill="#2a9d8f" opacity="0.88"><title>Industrie: 32 articles, weighted degree 288</title></circle>
+<text class="label" x="641.3" y="184.7" text-anchor="start">Industrie</text>
+<circle class="node" cx="707.2" cy="728.8" r="11.9" fill="#2a9d8f" opacity="0.88"><title>Ethnographie: 32 articles, weighted degree 288</title></circle>
+<text class="label" x="723.0" y="732.8" text-anchor="start">Ethnographie</text>
+<circle class="node" cx="805.9" cy="711.5" r="12.0" fill="#2a9d8f" opacity="0.88"><title>Croyance: 33 articles, weighted degree 297</title></circle>
+<text class="label" x="821.8" y="715.5" text-anchor="start">Croyance</text>
+<circle class="node" cx="813.6" cy="127.6" r="12.2" fill="#2a9d8f" opacity="0.88"><title>Corps: 35 articles, weighted degree 315</title></circle>
+<text class="label" x="829.8" y="131.6" text-anchor="start">Corps</text>
+<circle class="node" cx="672.2" cy="327.0" r="12.3" fill="#2a9d8f" opacity="0.88"><title>Mémoire: 36 articles, weighted degree 324</title></circle>
+<text class="label" x="688.4" y="331.0" text-anchor="start">Mémoire</text>
+<circle class="node" cx="616.3" cy="723.1" r="12.5" fill="#2a9d8f" opacity="0.88"><title>Relations sociales: 39 articles, weighted degree 351</title></circle>
+<text class="label" x="632.8" y="727.1" text-anchor="start">Relations sociales</text>
+<circle class="node" cx="738.1" cy="191.4" r="12.6" fill="#2a9d8f" opacity="0.88"><title>Technologie: 40 articles, weighted degree 360</title></circle>
+<text class="label" x="754.7" y="195.4" text-anchor="start">Technologie</text>
+<circle class="node" cx="1011.6" cy="430.9" r="12.7" fill="#2a9d8f" opacity="0.88"><title>Économie: 41 articles, weighted degree 369</title></circle>
+<text class="label" x="994.9" y="434.9" text-anchor="end">Économie</text>
+<circle class="node" cx="875.1" cy="284.5" r="13.6" fill="#2a9d8f" opacity="0.88"><title>Travail: 52 articles, weighted degree 468</title></circle>
+<text class="label" x="892.7" y="288.5" text-anchor="start">Travail</text>
+<circle class="node" cx="805.3" cy="620.9" r="13.6" fill="#2a9d8f" opacity="0.88"><title>Rituel: 52 articles, weighted degree 468</title></circle>
+<text class="label" x="822.9" y="624.9" text-anchor="start">Rituel</text>
+<circle class="node" cx="862.9" cy="648.6" r="13.8" fill="#2a9d8f" opacity="0.88"><title>Représentation: 54 articles, weighted degree 486</title></circle>
+<text class="label" x="880.6" y="652.6" text-anchor="start">Représentation</text>
+<circle class="node" cx="632.7" cy="537.1" r="14.6" fill="#2a9d8f" opacity="0.88"><title>Ethnologie: 66 articles, weighted degree 594</title></circle>
+<text class="label" x="651.4" y="541.1" text-anchor="start">Ethnologie</text>
+<circle class="node" cx="807.0" cy="352.1" r="15.1" fill="#2a9d8f" opacity="0.88"><title>Politique: 73 articles, weighted degree 657</title></circle>
+<text class="label" x="826.1" y="356.1" text-anchor="start">Politique</text>
+<circle class="node" cx="534.7" cy="479.7" r="16.2" fill="#2a9d8f" opacity="0.88"><title>Patrimoine: 90 articles, weighted degree 810</title></circle>
+<text class="label" x="554.9" y="483.7" text-anchor="start">Patrimoine</text>
+<circle class="node" cx="766.1" cy="466.4" r="16.7" fill="#2a9d8f" opacity="0.88"><title>Identité: 99 articles, weighted degree 891</title></circle>
+<text class="label" x="786.8" y="470.4" text-anchor="start">Identité</text>
+<circle class="node" cx="702.4" cy="482.9" r="16.9" fill="#2a9d8f" opacity="0.88"><title>Histoire: 102 articles, weighted degree 918</title></circle>
+<text class="label" x="723.3" y="486.9" text-anchor="start">Histoire</text>
+<circle class="node" cx="930.8" cy="594.1" r="17.7" fill="#2a9d8f" opacity="0.88"><title>Religion: 117 articles, weighted degree 1054</title></circle>
+<text class="label" x="952.4" y="598.1" text-anchor="start">Religion</text>
+<circle class="node" cx="736.7" cy="608.9" r="19.1" fill="#2a9d8f" opacity="0.88"><title>Anthropologie: 146 articles, weighted degree 1314</title></circle>
+<text class="label" x="759.8" y="612.9" text-anchor="start">Anthropologie</text>
+<circle class="node" cx="658.7" cy="628.8" r="19.7" fill="#2a9d8f" opacity="0.88"><title>Sociologie: 159 articles, weighted degree 1431</title></circle>
+<text class="label" x="682.4" y="632.8" text-anchor="start">Sociologie</text>
+<circle class="node" cx="841.9" cy="509.4" r="26.4" fill="#2a9d8f" opacity="0.88"><title>Culture: 346 articles, weighted degree 3114</title></circle>
+<text class="label" x="872.3" y="513.4" text-anchor="start">Culture</text>
+<circle class="node" cx="649.7" cy="398.8" r="26.5" fill="#2a9d8f" opacity="0.88"><title>Société: 348 articles, weighted degree 3132</title></circle>
+<text class="label" x="680.2" y="402.8" text-anchor="start">Société</text>
+<text x="48" y="896" class="small">Generated from BAHIA diagnostic keyword rows.</text>
+</svg></section>
+  <section class="grid">
+    <div class="panel"><h2>Top nodes</h2><table><thead><tr><th>keyword</th><th>article_count</th><th>weighted_degree</th><th>degree</th></tr></thead><tbody><tr><td>Société</td><td>348</td><td>3132</td><td>1623</td></tr><tr><td>Culture</td><td>346</td><td>3114</td><td>1548</td></tr><tr><td>Sociologie</td><td>159</td><td>1431</td><td>841</td></tr><tr><td>Anthropologie</td><td>146</td><td>1314</td><td>743</td></tr><tr><td>Religion</td><td>117</td><td>1054</td><td>623</td></tr><tr><td>Histoire</td><td>102</td><td>918</td><td>558</td></tr><tr><td>Identité</td><td>99</td><td>891</td><td>540</td></tr><tr><td>Patrimoine</td><td>90</td><td>810</td><td>472</td></tr><tr><td>Politique</td><td>73</td><td>657</td><td>410</td></tr><tr><td>Ethnologie</td><td>66</td><td>594</td><td>334</td></tr><tr><td>Représentation</td><td>54</td><td>486</td><td>333</td></tr><tr><td>Travail</td><td>52</td><td>468</td><td>311</td></tr></tbody></table></div>
+    <div class="panel"><h2>Top edges</h2><table><thead><tr><th>source_keyword</th><th>target_keyword</th><th>weight</th></tr></thead><tbody><tr><td>Culture</td><td>Société</td><td>170</td></tr><tr><td>Anthropologie</td><td>Culture</td><td>87</td></tr><tr><td>Culture</td><td>Sociologie</td><td>74</td></tr><tr><td>Religion</td><td>Société</td><td>60</td></tr><tr><td>Anthropologie</td><td>Société</td><td>56</td></tr><tr><td>Anthropologie</td><td>Sociologie</td><td>54</td></tr><tr><td>Culture</td><td>Identité</td><td>53</td></tr><tr><td>Politique</td><td>Société</td><td>51</td></tr><tr><td>Identité</td><td>Société</td><td>49</td></tr><tr><td>Histoire</td><td>Société</td><td>48</td></tr><tr><td>Culture</td><td>Patrimoine</td><td>46</td></tr><tr><td>Culture</td><td>Religion</td><td>46</td></tr></tbody></table></div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Clusters humains BAHIA k=5</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; margin: 32px; color: #1f2933; }
+    h1 { margin-bottom: 0; }
+    .note { color: #52606d; margin-top: 6px; }
+    iframe { border: 1px solid #d9e2ec; width: 100%; min-height: 620px; margin: 18px 0 32px; }
+    table { border-collapse: collapse; width: 100%; margin: 12px 0 32px; font-size: 14px; }
+    th, td { border: 1px solid #d9e2ec; padding: 8px; text-align: left; vertical-align: top; }
+    th { background: #f0f4f8; }
+  </style>
+</head>
+<body>
+  <h1>Vision 2D du meilleur clustering humain</h1>
+  <p class="note">Données: mots-clés humains du corpus terrain. Méthode: KMeans k=5, projection PCA.</p>
+  <h2>Projection PCA</h2>
+  <iframe src="human_cluster_pca_scatter_k5.svg"></iframe>
+  <h2>Taille des clusters</h2>
+  <iframe src="human_cluster_sizes_k5.svg" style="min-height:500px"></iframe>
+  <h2>Heatmap des profils</h2>
+  <iframe src="human_cluster_profile_heatmap_k5.svg" style="min-height:520px"></iframe>
+  <h2>Résumé des profils</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>rows</th>
+      <th>interpretation</th>
+      <th>text_distance</th>
+      <th>tfidf_similarity_score</th>
+      <th>generic_rate</th>
+      <th>a_verifier</th>
+      <th>extractif</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>214</td>
+      <td>humain fortement ancré dans le titre</td>
+      <td>0.056</td>
+      <td>0.439</td>
+      <td>0.0</td>
+      <td>0.000</td>
+      <td>0.963</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>487</td>
+      <td>humain éloigné du texte à relire</td>
+      <td>0.811</td>
+      <td>0.115</td>
+      <td>0.0</td>
+      <td>0.889</td>
+      <td>0.000</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>1326</td>
+      <td>humain profil mixte à examiner</td>
+      <td>0.357</td>
+      <td>0.157</td>
+      <td>0.0</td>
+      <td>0.000</td>
+      <td>0.932</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>50</td>
+      <td>humain générique ou très fréquent</td>
+      <td>0.363</td>
+      <td>0.206</td>
+      <td>1.0</td>
+      <td>0.060</td>
+      <td>0.920</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>308</td>
+      <td>humain fortement ancré dans le résumé</td>
+      <td>0.131</td>
+      <td>0.396</td>
+      <td>0.0</td>
+      <td>0.000</td>
+      <td>0.974</td>
+    </tr>
+  </tbody>
+</table>
+  <h2>Exemples par cluster</h2>
+  <table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>cluster</th>
+      <th>top_keywords</th>
+      <th>distant_examples</th>
+      <th>close_examples</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>Diable, catastrophe, mort, poésie, sang, temps, musique, nostalgie, apprentissage, genre</td>
+      <td>médias et sciences sociales (0.52) | difficulté de la relation ethnographique (0.40) | mauvais œil (0.40) | évènement sexuel (0.40) | technique (0.40)</td>
+      <td>techniques du corps (0.00) | dauphin (0.00) | raison (0.00) | enfants (0.00) | Grande Guerre (0.00)</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>évolution, islam, censure, écologie, nationalisme, Amazonie, hindouisme, culture visuelle, expertise, esthétique</td>
+      <td>islam (1.00) | USA (1.00) | Abidjan (1.00) | recyclage neuronal (0.99) | empathie (0.99)</td>
+      <td>écologisme (0.32) | Animalisme (0.38) | masculinité (0.46) | exorcisme (0.46) | situation sociale (0.46)</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>rituel, corps, représentation, politique, émotion, violence, mort, identité, transmission, temporalité</td>
+      <td>imagerie cérébrale fonctionnelle (0.64) | histoire des sciences et des techniques (0.64) | art aborigène australien (0.63) | indisponibilité de l’état des personnes (0.61) | costaleros (porteurs de chars de procession) (0.59)</td>
+      <td>événement (0.10) | répertoire verbal (0.10) | danse contemporaine (0.10) | mal (0.10) | religieux (0.10)</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>mémoire, patrimoine, histoire, culture, anthropologie, philosophie, science, vie quotidienne, sociologie</td>
+      <td>anthropologie (0.99) | philosophie (0.91) | anthropologie (0.90) | vie quotidienne (0.66) | culture (0.55)</td>
+      <td>philosophie (0.00) | patrimoine (0.00) | mémoire (0.00) | patrimoine (0.00) | mémoire (0.10)</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Inde, musique, photographie, métier, danse, mensonge, travail, diplomatie, nostalgie, Vietnam</td>
+      <td>milices « maï-maï » République démocratique du Congo (0.48) | temporalité (0.46) | Cap-Vert (0.46) | vih/sida (0.46) | Liban (0.46)</td>
+      <td>récit légendaire des origines (0.04) | photographie (0.10) | apparition (0.10) | nostalgie (0.10) | esthétique (0.10)</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

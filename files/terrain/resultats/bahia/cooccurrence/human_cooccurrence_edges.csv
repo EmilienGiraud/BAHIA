@@ -1,0 +1,68 @@
+source_article_count,source_keyword,source_normalized,target_article_count,target_keyword,target_normalized,weight
+15,mémoire,memoire,12,patrimoine,patrimoine,4
+6,apprentissage,apprentissage,7,enfant,enfant,3
+6,attente,attente,7,temps,temp,3
+7,histoire,histoire,15,mémoire,memoire,3
+15,mémoire,memoire,3,monument,monument,3
+9,nostalgie,nostalgie,8,temporalité,temporalite,3
+7,poésie,poesie,9,politique,politique,3
+6,Amazonie,amazonie,16,rituel,rituel,2
+7,animal,animal,5,langage,langage,2
+4,architecture,architecture,2,nature,nature,2
+4,argent,argent,8,famille,famille,2
+6,attente,attente,3,queue,queue,2
+2,bénévoles,benevole,2,charité,charite,2
+2,bénévoles,benevole,7,France,france,2
+2,bénévoles,benevole,2,insertion sociale,insertion sociale,2
+2,bénévoles,benevole,2,Secours catholique,secour catholique,2
+2,biosécurité,biosecurite,2,grippe aviaire,grippe aviaire,2
+2,Bosnie-Herzégovine,bosnie-herzegovine,3,guerre,guerre,2
+3,cadavre,cadavre,5,deuil,deuil,2
+6,censure,censure,3,cinéma,cinema,2
+6,chant,chant,16,rituel,rituel,2
+2,charité,charite,7,France,france,2
+2,charité,charite,2,insertion sociale,insertion sociale,2
+2,charité,charite,2,Secours catholique,secour catholique,2
+5,cognition,cognition,6,écriture,ecriture,2
+2,comité de direction,comite direction,4,entreprise,entreprise,2
+3,complicités,complicite,4,ethnographie,ethnographie,2
+13,corps,corp,13,émotion,emotion,2
+13,corps,corp,3,peur,peur,2
+4,couple,couple,8,famille,famille,2
+3,crise,crise,5,migration,migration,2
+3,crise,crise,2,monde postsoviétique,monde postsovietique,2
+5,culture,culture,15,mémoire,memoire,2
+5,culture,culture,12,patrimoine,patrimoine,2
+8,danse,danse,16,rituel,rituel,2
+7,diplomatie,diplomatie,16,rituel,rituel,2
+2,échanges,echange,3,réciprocité,reciprocite,2
+5,écologie,ecologie,9,politique,politique,2
+13,émotion,emotion,14,musique,musique,2
+8,famille,famille,6,parenté,parente,2
+8,famille,famille,3,séparation,separation,2
+6,femmes,femme,2,mariage,mariage,2
+6,femmes,femme,7,temps,temp,2
+7,France,france,2,insertion sociale,insertion sociale,2
+7,France,france,2,Secours catholique,secour catholique,2
+10,identité,identite,9,politique,politique,2
+6,image,image,6,silence,silence,2
+6,initiation,initiation,16,rituel,rituel,2
+2,insertion sociale,insertion sociale,2,Secours catholique,secour catholique,2
+2,intentionnalité,intentionnalite,4,théorie de l’esprit,theorie l'esprit,2
+5,islam,islam,3,manuscrits,manuscrit,2
+2,jouissance,jouissance,2,sensation,sensation,2
+5,justice,justice,6,silence,silence,2
+5,langage,langage,3,profession,profession,2
+3,mal,mal,2,satanisme,satanisme,2
+15,mémoire,memoire,9,nostalgie,nostalgie,2
+3,métier,metier,7,travail,travail,2
+5,migration,migration,2,monde postsoviétique,monde postsovietique,2
+3,monument,monument,12,patrimoine,patrimoine,2
+14,musique,musique,16,rituel,rituel,2
+9,nostalgie,nostalgie,9,transmission,transmission,2
+3,parole,parole,6,silence,silence,2
+12,patrimoine,patrimoine,9,transmission,transmission,2
+7,poésie,poesie,2,régionalisme,regionalisme,2
+5,possession,possession,2,thérapie,therapie,2
+2,prison,prison,7,temps,temp,2
+6,tourisme,tourisme,4,tradition,tradition,2
