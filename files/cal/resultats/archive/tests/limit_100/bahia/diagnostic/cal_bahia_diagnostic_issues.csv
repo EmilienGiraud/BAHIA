@@ -1,0 +1,331 @@
+article_id,detail,issue_type,keyword,related_keyword,severity
+89,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,classes sociales,,medium
+89,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,inégalités,,medium
+89,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mobilité,,medium
+107,Distance au texte élevée (0.73).,distant_suggested_keyword,classe sociale,,medium
+111,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,relations internationales,,medium
+118,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Mapuches,,medium
+118,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,communauté,,medium
+118,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+118,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,modernité,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,monde médiéval,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,monde antique,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,Monde romain,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,Monde phénicien,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,identité culturelle,,medium
+118,Distance au texte élevée (0.73).,distant_suggested_keyword,interactions dynamiques,,medium
+133,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,aires protégées,,medium
+133,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+133,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,environnement,,medium
+133,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+133,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,études d’impact,,medium
+133,Doublon normalisé: developpement durable,duplicate_exact,développement durable,développement durable,medium
+149,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Mapuches,,medium
+149,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+149,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mouvements sociaux,,medium
+149,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,étudiants,,medium
+149,Distance au texte élevée (0.70).,distant_suggested_keyword,parti politique,,medium
+149,Doublon normalisé: politique,duplicate_exact,politique,politique,medium
+168,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,financiarisation,,medium
+168,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+168,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,économie,,medium
+168,Distance au texte élevée (0.73).,distant_suggested_keyword,changement social,,medium
+168,Distance au texte élevée (0.73).,distant_suggested_keyword,inégalité sociale,,medium
+168,Doublon normalisé: crise economique,duplicate_exact,crise économique,crise économique,medium
+187,Distance au texte élevée (0.73).,distant_suggested_keyword,Séville,,medium
+190,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+190,Distance au texte élevée (0.73).,distant_suggested_keyword,discours politique,,medium
+193,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,adolescence,,medium
+193,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,exploitation sexuelle,,medium
+193,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,famille,,medium
+193,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,genre,,medium
+193,Doublon normalisé: prostitution,duplicate_exact,prostitution,prostitution,medium
+213,Distance au texte élevée (0.73).,distant_suggested_keyword,politique,,medium
+213,Distance au texte élevée (0.73).,distant_suggested_keyword,période historique,,medium
+213,Distance au texte élevée (0.73).,distant_suggested_keyword,mouvement,,medium
+213,Distance au texte élevée (0.73).,distant_suggested_keyword,Cadix,,medium
+230,Distance au texte élevée (0.73).,distant_suggested_keyword,Méditerranée occidentale,,medium
+230,Distance au texte élevée (0.73).,distant_suggested_keyword,XXIe siècle,,medium
+234,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+234,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire culturelle,,medium
+234,Distance au texte élevée (0.73).,distant_suggested_keyword,évangélisation,,medium
+234,Distance au texte élevée (0.73).,distant_suggested_keyword,syncrétisme,,medium
+234,Distance au texte élevée (0.73).,distant_suggested_keyword,religion ibérique,,medium
+238,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,catéchisme,,medium
+238,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,nahuatl,,medium
+238,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,évangélisation,,medium
+238,Doublon normalisé: enseignement,duplicate_exact,enseignement,enseignement,medium
+252,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Nouvelle-Espagne,,medium
+252,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Valadés,,medium
+252,Doublon normalisé: creole,duplicate_exact,créole,Créoles,medium
+252,Doublon normalisé: franciscain,duplicate_exact,franciscains,Franciscains,medium
+262,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,encomenderos,,medium
+262,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,période coloniale,,medium
+262,Doublon normalisé: charite,duplicate_exact,charité,charité,medium
+262,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+262,Doublon normalisé: evangelisation,duplicate_exact,évangélisation,évangélisation,medium
+273,Doublon normalisé: chamanisme,duplicate_exact,chamanisme,chamanisme,medium
+273,Doublon normalisé: jesuite,duplicate_exact,jésuites,Jésuites,medium
+273,Doublon normalisé: evangelisation,duplicate_exact,évangélisation,évangélisation,medium
+287,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Vierge du Carmen,,medium
+287,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indépendance,,medium
+287,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,militaire,,medium
+287,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,religion,,medium
+287,Distance au texte élevée (0.73).,distant_suggested_keyword,culte à mystères,,medium
+299,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,OIT,,medium
+299,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,ONU,,medium
+299,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+299,Distance au texte élevée (0.73).,distant_suggested_keyword,cordillère des Andes,,medium
+299,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+316,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,arts plastiques,,medium
+316,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,relations internationales,,medium
+316,Distance au texte élevée (0.73).,distant_suggested_keyword,Allemagne de l'Ouest,,medium
+341,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,démographie,,medium
+341,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,identité,,medium
+341,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,nation,,medium
+341,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,racialisation,,medium
+341,Doublon normalisé: recensement,duplicate_exact,recensement,recensement,medium
+361,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+361,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,néolibéralisme,,medium
+361,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimonialisation,,medium
+361,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,peuples indigènes,,medium
+361,Doublon normalisé: multiculturalisme,duplicate_exact,multiculturalisme,multiculturalisme,medium
+383,Distance au texte élevée (0.73).,distant_suggested_keyword,cultures américaines,,medium
+388,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,autonomie,,medium
+388,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mouvements sociaux,,medium
+402,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,action collective,,medium
+402,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,femmes,,medium
+402,Distance au texte élevée (0.73).,distant_suggested_keyword,quartier industriel,,medium
+402,Distance au texte élevée (0.73).,distant_suggested_keyword,statut du travailleur,,medium
+402,Doublon normalisé: frontiere,duplicate_exact,frontière,frontière,medium
+414,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,action collective,,medium
+414,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,décentralisation,,medium
+414,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mouvements sociaux,,medium
+414,Distance au texte élevée (0.73).,distant_suggested_keyword,bidonville,,medium
+414,Distance au texte élevée (0.73).,distant_suggested_keyword,espace public,,medium
+414,Distance au texte élevée (0.73).,distant_suggested_keyword,travailleur,,medium
+414,Doublon normalisé: territoire,duplicate_exact,territoire,territoire,medium
+439,Distance au texte élevée (0.73).,distant_suggested_keyword,pouvoir politique,,medium
+442,Distance au texte élevée (0.73).,distant_suggested_keyword,événements historiques,,medium
+451,Distance au texte élevée (0.73).,distant_suggested_keyword,société,,medium
+454,Distance au texte élevée (0.73).,distant_suggested_keyword,changement,,medium
+454,Distance au texte élevée (0.86).,distant_suggested_keyword,accroissement démographique,,medium
+457,Distance au texte élevée (0.73).,distant_suggested_keyword,conflit social,,medium
+457,Distance au texte élevée (0.73).,distant_suggested_keyword,changement social,,medium
+463,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,autogestion,,medium
+463,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,ouvriers,,medium
+463,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,paternalisme,,medium
+463,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,usines récupérées,,medium
+463,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+463,Distance au texte élevée (0.73).,distant_suggested_keyword,vie sociale,,medium
+463,Distance au texte élevée (0.73).,distant_suggested_keyword,milieu urbain,,medium
+478,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Alliance Populaire Révolutionnaire Américaine (APRA),,medium
+478,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,action collective,,medium
+478,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politisation,,medium
+478,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,réseaux sociaux,,medium
+478,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+478,Doublon normalisé: nationalisme,duplicate_exact,nationalisme,nationalisme,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Uitoto,,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,guérisseurs,,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,identité,,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,maloca,,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,migration,,medium
+501,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,urbain,,medium
+501,Distance au texte élevée (0.73).,distant_suggested_keyword,groupe social,,medium
+501,Doublon normalisé: communaute,duplicate_exact,communauté,communauté,medium
+501,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+503,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,assainissement,,medium
+503,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,eau,,medium
+503,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,privatisation,,medium
+503,Distance au texte élevée (0.70).,distant_suggested_keyword,approvisionnement en eau,,medium
+503,Distance au texte élevée (0.70).,distant_suggested_keyword,gestion des ressources en eau,,medium
+515,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,tradition civiliste,,medium
+515,Doublon normalisé: guerre,duplicate_exact,guerre,guerres,medium
+515,Doublon normalisé: politique,duplicate_exact,politique,politique,medium
+532,Distance au texte élevée (0.73).,distant_suggested_keyword,Mexique,,medium
+538,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+541,Distance au texte élevée (0.73).,distant_suggested_keyword,forêt amazonienne,,medium
+541,Distance au texte élevée (0.73).,distant_suggested_keyword,déforestation,,medium
+541,Distance au texte élevée (0.73).,distant_suggested_keyword,système économique et social,,medium
+541,Distance au texte élevée (0.73).,distant_suggested_keyword,mouvement de population,,medium
+547,Distance au texte élevée (0.73).,distant_suggested_keyword,capitalisme,,medium
+567,Distance au texte élevée (0.73).,distant_suggested_keyword,élite,,medium
+567,Similarité lexicale: 90,variant_lexical,immigration,migration,medium
+571,Distance au texte élevée (0.73).,distant_suggested_keyword,conflit social,,medium
+571,Distance au texte élevée (0.73).,distant_suggested_keyword,parti politique,,medium
+574,Distance au texte élevée (0.73).,distant_suggested_keyword,Haïti,,medium
+577,Distance au texte élevée (0.73).,distant_suggested_keyword,identité culturelle,,medium
+577,Distance au texte élevée (0.73).,distant_suggested_keyword,groupe social,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Nahuas,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Teenek,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,catholicisme,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,droits,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimonialisation,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,peuples indigènes,,medium
+580,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,philosophie de la libération,,medium
+580,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+580,Doublon normalisé: rituel,duplicate_exact,rituels,rituel,medium
+601,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimonialisation,,medium
+601,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,régionalisation,,medium
+601,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,économie,,medium
+601,Doublon normalisé: artisanat,duplicate_exact,artisanat,artisanat,medium
+601,Doublon normalisé: tourisme,duplicate_exact,tourisme,tourisme,medium
+619,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+619,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,néocolonialisme,,medium
+619,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimonialisation,,medium
+619,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,peuples indigènes,,medium
+619,Distance au texte élevée (0.73).,distant_suggested_keyword,anthropologie historique,,medium
+619,Doublon normalisé: tourisme,duplicate_exact,tourisme,tourisme,medium
+634,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Tapeba,,medium
+634,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mémoire,,medium
+634,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,métissage,,medium
+634,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimoine,,medium
+634,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,transculturalité,,medium
+634,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+651,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+651,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimoine,,medium
+651,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimonialisation,,medium
+651,Doublon normalisé: tourisme,duplicate_exact,tourisme,tourisme,medium
+651,Doublon normalisé: tradition,duplicate_exact,tradition,tradition,medium
+665,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,médicine,,medium
+665,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,relations internationales,,medium
+665,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,revues,,medium
+665,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,sciences,,medium
+665,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,échanges scientifiques,,medium
+679,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,dépense publique,,medium
+679,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,revenus,,medium
+679,Distance au texte élevée (0.73).,distant_suggested_keyword,dépendance socio-économique,,medium
+679,Doublon normalisé: pauvrete,duplicate_exact,pauvreté,pauvreté,medium
+695,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,desastre,,medium
+695,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,risques naturels,,medium
+695,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,vulnérabilité,,medium
+695,Distance au texte élevée (0.73).,distant_suggested_keyword,anthropologie sociale,,medium
+695,Distance au texte élevée (0.73).,distant_suggested_keyword,province,,medium
+695,Distance au texte élevée (0.73).,distant_suggested_keyword,différenciation sociale,,medium
+695,Similarité lexicale: 92,variant_lexical,construction,reconstruction,medium
+710,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,afro-descendants,,medium
+710,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,discrimination,,medium
+710,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,pluriethnicité,,medium
+729,Distance au texte élevée (0.73).,distant_suggested_keyword,fiscalité,,medium
+732,Distance au texte élevée (0.73).,distant_suggested_keyword,répression politique,,medium
+733,Distance au texte élevée (0.73).,distant_suggested_keyword,histoire sociale,,medium
+736,Distance au texte élevée (0.73).,distant_suggested_keyword,classe sociale,,medium
+736,Distance au texte élevée (0.73).,distant_suggested_keyword,période historique,,medium
+736,Distance au texte élevée (0.73).,distant_suggested_keyword,bourgeoisie,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,aménagement du territoire,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,assainissement,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement durable,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,eau,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,urbain,,medium
+769,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,ville,,medium
+769,Distance au texte élevée (0.73).,distant_suggested_keyword,inégalité sociale,,medium
+769,Distance au texte élevée (0.73).,distant_suggested_keyword,inondation,,medium
+769,Doublon normalisé: drainage,duplicate_exact,drainage,drainage,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,histoire sociale,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,organisation sociale,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,différenciation sociale,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,condition sociale,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,mobilité sociale,,medium
+788,Distance au texte élevée (0.73).,distant_suggested_keyword,Amazonas,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,administration provinciale,,medium
+788,Distance au texte élevée (0.86).,distant_suggested_keyword,Régions autonomes,,medium
+790,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,démocratie,,medium
+790,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,désertification,,medium
+790,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+790,Doublon normalisé: eau,duplicate_exact,eau,eau,medium
+790,Doublon normalisé: genre,duplicate_exact,genre,genre,medium
+803,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+803,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement régional,,medium
+803,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+803,Doublon normalisé: secheresse,duplicate_exact,sécheresse,sécheresse,medium
+814,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,coopérative de crédit,,medium
+814,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement,,medium
+814,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,développement rural,,medium
+814,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,microfinance,,medium
+814,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,rural,,medium
+814,Distance au texte élevée (0.73).,distant_suggested_keyword,Amérique latine,,medium
+831,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,emplois verts,,medium
+831,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,participation,,medium
+831,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+831,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,État,,medium
+831,Doublon normalisé: developpement durable,duplicate_exact,développement durable,développement durable,medium
+847,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,gouvernance,,medium
+847,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,politiques publiques,,medium
+847,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,ségrégation,,medium
+847,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,urbain,,medium
+861,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,presse,,medium
+861,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,église,,medium
+861,Doublon normalisé: catholicisme,duplicate_exact,catholicisme,catholicisme,medium
+861,Doublon normalisé: opinion publique,duplicate_exact,opinion publique,opinion publique,medium
+872,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,action collective,,medium
+872,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,analyse des cadres,,medium
+872,Doublon normalisé: indien,duplicate_exact,indiens,Indiens,medium
+886,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,chamanisme,,medium
+886,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,livre,,medium
+886,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,prophétisme,,medium
+886,Distance au texte élevée (0.73).,distant_suggested_keyword,Amérique,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Tukano,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,indiens,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,livre,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,patrimoine immatériel,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,peuples indigènes,,medium
+895,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,éducation,,medium
+895,Distance au texte élevée (0.73).,distant_suggested_keyword,oralité/écriture,,medium
+895,Distance au texte élevée (0.73).,distant_suggested_keyword,littérature populaire,,medium
+895,Doublon normalisé: patrimoine,duplicate_exact,patrimoine,patrimoine,medium
+912,Distance au texte élevée (0.73).,distant_suggested_keyword,Minas Gerais,,medium
+912,Distance au texte élevée (0.80).,distant_suggested_keyword,Rio Grande do Norte,,medium
+912,Distance au texte élevée (0.73).,distant_suggested_keyword,fonctionnaire,,medium
+916,Distance au texte élevée (0.73).,distant_suggested_keyword,société,,medium
+916,Distance au texte élevée (0.70).,distant_suggested_keyword,Atlantique Nord,,medium
+916,Distance au texte élevée (0.73).,distant_suggested_keyword,abolition de l'esclavage,,medium
+916,Distance au texte élevée (0.82).,distant_suggested_keyword,Républiques d'Asie centrale,,medium
+916,Distance au texte élevée (0.73).,distant_suggested_keyword,Mexique,,medium
+916,Distance au texte élevée (0.73).,distant_suggested_keyword,souveraineté,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,mouvement,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,régime politique,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,XIXe siècle,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,lutte politique,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,dictature,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,réforme,,medium
+924,Distance au texte élevée (0.73).,distant_suggested_keyword,Amérique centrale,,medium
+927,Distance au texte élevée (0.70).,distant_suggested_keyword,lutte politique,,medium
+927,Distance au texte élevée (0.82).,distant_suggested_keyword,groupe social minoritaire,,medium
+930,Distance au texte élevée (0.73).,distant_suggested_keyword,élection,,medium
+947,Distance au texte élevée (0.73).,distant_suggested_keyword,Argentine,,medium
+952,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,intermédiation,,medium
+952,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,participation,,medium
+952,Distance au texte élevée (0.73).,distant_suggested_keyword,groupe social,,medium
+952,Doublon normalisé: clientelisme,duplicate_exact,clientélisme,clientélisme,medium
+952,Doublon normalisé: quartier,duplicate_exact,quartier,quartier,medium
+970,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,autonomisation,,medium
+970,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,conseils communaux,,medium
+970,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,subordination,,medium
+970,Distance au texte élevée (0.73).,distant_suggested_keyword,groupe social,,medium
+984,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,militantisme,,medium
+984,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mouvements sociaux,,medium
+984,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,partis politiques,,medium
+984,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,paysans,,medium
+998,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,action collective,,medium
+998,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,ancrage,,medium
+998,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,participation,,medium
+998,Doublon normalisé: mobilite,duplicate_exact,mobilité,mobilité,medium
+998,Doublon normalisé: quartier,duplicate_exact,quartier,Le Quartier,medium
+1012,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,Parti des travailleurs,,medium
+1012,Distance au texte élevée (0.73).,distant_suggested_keyword,développement économique,,medium
+1012,Doublon normalisé: clientelisme,duplicate_exact,clientélisme,clientélisme,medium
+1014,Distance au texte élevée (0.73).,distant_suggested_keyword,parti politique,,medium
+1015,Distance au texte élevée (0.73).,distant_suggested_keyword,comportement social,,medium
+1015,Distance au texte élevée (0.73).,distant_suggested_keyword,classe sociale,,medium
+1015,Distance au texte élevée (0.73).,distant_suggested_keyword,périphérie urbaine,,medium
+1015,Distance au texte élevée (0.73).,distant_suggested_keyword,élection,,medium
+1017,Distance au texte élevée (0.70).,distant_suggested_keyword,Amérique du Sud,,medium
+1030,Distance au texte élevée (0.73).,distant_suggested_keyword,capitalisme,,medium
+1033,Distance au texte élevée (0.73).,distant_suggested_keyword,forêt amazonienne,,medium
+1033,Distance au texte élevée (0.73).,distant_suggested_keyword,organisation sociale,,medium
+1036,Distance au texte élevée (0.73).,distant_suggested_keyword,conflit social,,medium
+1036,Distance au texte élevée (0.73).,distant_suggested_keyword,organisation sociale,,medium
+1036,Distance au texte élevée (0.73).,distant_suggested_keyword,lutte politique,,medium
+,Suggestion fréquente absente du vocabulaire humain: 54 articles.,frequent_suggested_not_human,société,,low

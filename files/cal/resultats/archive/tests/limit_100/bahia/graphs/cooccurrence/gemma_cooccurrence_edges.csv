@@ -1,0 +1,20 @@
+source_article_count,source_keyword,source_normalized,target_article_count,target_keyword,target_normalized,weight
+70,politique,politique,54,société,societe,37
+17,Amérique latine,amerique latine,70,politique,politique,16
+15,mouvement,mouvement,70,politique,politique,13
+19,culture,culture,70,politique,politique,12
+70,politique,politique,19,population,population,12
+19,culture,culture,54,société,societe,11
+11,démocratie,democratie,70,politique,politique,11
+12,Chili,chili,70,politique,politique,10
+14,histoire,histoire,70,politique,politique,10
+70,politique,politique,17,territoire,territoire,10
+19,population,population,54,société,societe,10
+54,société,societe,17,territoire,territoire,10
+12,Brésil,bresil,70,politique,politique,9
+12,communauté,communaute,70,politique,politique,9
+14,histoire,histoire,54,société,societe,9
+8,Bolivie,bolivie,70,politique,politique,8
+12,communauté,communaute,54,société,societe,8
+15,Indiens,indien,70,politique,politique,8
+12,Mexique,mexique,70,politique,politique,8

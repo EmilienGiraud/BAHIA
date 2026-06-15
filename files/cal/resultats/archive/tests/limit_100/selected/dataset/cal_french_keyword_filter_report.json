@@ -1,0 +1,24 @@
+{
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/dataset/articles.json",
+  "output": "files/cal/resultats/archive/tests/limit_100/selected/dataset/cal_articles_all_french_keywords.json",
+  "article_count": 100,
+  "original_language_counts": {
+    "es": 8,
+    "fr": 91,
+    "pt": 1
+  },
+  "articles_with_french_reference_keywords": 48,
+  "kept_keyword_occurrences": 209,
+  "removed_keyword_occurrences": 2,
+  "top_removed_keywords": [
+    {
+      "keyword": "concertación",
+      "count": 1
+    },
+    {
+      "keyword": "biennale de São Paulo",
+      "count": 1
+    }
+  ],
+  "policy": "All CAL articles are kept. LLM output is forced to French by setting lang='fr'. Human reference keywords are filtered with a conservative non-French heuristic."
+}

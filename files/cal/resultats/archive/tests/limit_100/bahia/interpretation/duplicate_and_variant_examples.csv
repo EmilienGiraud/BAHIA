@@ -1,0 +1,49 @@
+issue_type,article_id,keyword,related_keyword,detail,severity
+duplicate_exact,133,développement durable,développement durable,Doublon normalisé: developpement durable,medium
+duplicate_exact,149,politique,politique,Doublon normalisé: politique,medium
+duplicate_exact,168,crise économique,crise économique,Doublon normalisé: crise economique,medium
+duplicate_exact,193,prostitution,prostitution,Doublon normalisé: prostitution,medium
+duplicate_exact,238,enseignement,enseignement,Doublon normalisé: enseignement,medium
+duplicate_exact,252,créole,Créoles,Doublon normalisé: creole,medium
+duplicate_exact,252,franciscains,Franciscains,Doublon normalisé: franciscain,medium
+duplicate_exact,262,charité,charité,Doublon normalisé: charite,medium
+duplicate_exact,262,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,262,évangélisation,évangélisation,Doublon normalisé: evangelisation,medium
+duplicate_exact,273,chamanisme,chamanisme,Doublon normalisé: chamanisme,medium
+duplicate_exact,273,jésuites,Jésuites,Doublon normalisé: jesuite,medium
+duplicate_exact,273,évangélisation,évangélisation,Doublon normalisé: evangelisation,medium
+duplicate_exact,299,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,341,recensement,recensement,Doublon normalisé: recensement,medium
+duplicate_exact,361,multiculturalisme,multiculturalisme,Doublon normalisé: multiculturalisme,medium
+duplicate_exact,402,frontière,frontière,Doublon normalisé: frontiere,medium
+duplicate_exact,414,territoire,territoire,Doublon normalisé: territoire,medium
+duplicate_exact,478,nationalisme,nationalisme,Doublon normalisé: nationalisme,medium
+duplicate_exact,501,communauté,communauté,Doublon normalisé: communaute,medium
+duplicate_exact,501,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,515,guerre,guerres,Doublon normalisé: guerre,medium
+duplicate_exact,515,politique,politique,Doublon normalisé: politique,medium
+variant_lexical,567,immigration,migration,Similarité lexicale: 90,medium
+duplicate_exact,580,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,580,rituels,rituel,Doublon normalisé: rituel,medium
+duplicate_exact,601,artisanat,artisanat,Doublon normalisé: artisanat,medium
+duplicate_exact,601,tourisme,tourisme,Doublon normalisé: tourisme,medium
+duplicate_exact,619,tourisme,tourisme,Doublon normalisé: tourisme,medium
+duplicate_exact,634,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,651,tourisme,tourisme,Doublon normalisé: tourisme,medium
+duplicate_exact,651,tradition,tradition,Doublon normalisé: tradition,medium
+duplicate_exact,679,pauvreté,pauvreté,Doublon normalisé: pauvrete,medium
+variant_lexical,695,construction,reconstruction,Similarité lexicale: 92,medium
+duplicate_exact,769,drainage,drainage,Doublon normalisé: drainage,medium
+duplicate_exact,790,eau,eau,Doublon normalisé: eau,medium
+duplicate_exact,790,genre,genre,Doublon normalisé: genre,medium
+duplicate_exact,803,sécheresse,sécheresse,Doublon normalisé: secheresse,medium
+duplicate_exact,831,développement durable,développement durable,Doublon normalisé: developpement durable,medium
+duplicate_exact,861,catholicisme,catholicisme,Doublon normalisé: catholicisme,medium
+duplicate_exact,861,opinion publique,opinion publique,Doublon normalisé: opinion publique,medium
+duplicate_exact,872,indiens,Indiens,Doublon normalisé: indien,medium
+duplicate_exact,895,patrimoine,patrimoine,Doublon normalisé: patrimoine,medium
+duplicate_exact,952,clientélisme,clientélisme,Doublon normalisé: clientelisme,medium
+duplicate_exact,952,quartier,quartier,Doublon normalisé: quartier,medium
+duplicate_exact,998,mobilité,mobilité,Doublon normalisé: mobilite,medium
+duplicate_exact,998,quartier,Le Quartier,Doublon normalisé: quartier,medium
+duplicate_exact,1012,clientélisme,clientélisme,Doublon normalisé: clientelisme,medium

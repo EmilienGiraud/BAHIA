@@ -1,0 +1,498 @@
+Source,Target,Type,Weight,cluster,kmeans_distance,source_label,target_label
+kw_80d975f6c4a13b5e,kw_a72ba21b64bd3739,Undirected,0.997115,1,0.002894,éducation,réseaux sociaux
+kw_5a2cd0f4f8269f3c,kw_c919bf26d5232bcb,Undirected,0.989844,7,0.01026,enseignement,privatisation
+kw_ce482f2aed384e8c,kw_e5ce41f4e323861a,Undirected,0.984105,3,0.016151,pluriethnicité,prophétisme
+kw_53193829f8d99379,kw_81caa67f32e0e0cd,Undirected,0.982004,1,0.018326,famille,démocratie
+kw_45cd4b78ecdb9160,kw_d05f736047487c5e,Undirected,0.980831,0,0.019543,tradition,microfinance
+kw_749e39a60f18ee4f,kw_da8a24c01a10784f,Undirected,0.980147,1,0.020255,religion,aires protégées
+kw_065f340f98ad96ca,kw_e5ce41f4e323861a,Undirected,0.977888,3,0.022612,démographie,prophétisme
+kw_0d8c350996186539,kw_71666bb3a33634f0,Undirected,0.977375,1,0.023148,femmes,revues
+kw_a0428ed9cdda7ee6,kw_ccde6fa15d7d1245,Undirected,0.967195,3,0.033918,néolibéralisme,adolescence
+kw_065f340f98ad96ca,kw_ce482f2aed384e8c,Undirected,0.962683,3,0.038763,démographie,pluriethnicité
+kw_53193829f8d99379,kw_749e39a60f18ee4f,Undirected,0.947022,1,0.055942,famille,religion
+kw_36375989fa740895,kw_cadd87319d04553d,Undirected,0.940278,0,0.063516,tradition civiliste,études d’impact
+kw_749e39a60f18ee4f,kw_81caa67f32e0e0cd,Undirected,0.930866,1,0.074268,religion,démocratie
+kw_831e50d91d99936d,kw_ec20046af7b4fa59,Undirected,0.929445,3,0.075911,médicine,autogestion
+kw_53193829f8d99379,kw_da8a24c01a10784f,Undirected,0.929198,1,0.076197,famille,aires protégées
+kw_df9956fc59a3e301,kw_dfd30df69b5a426c,Undirected,0.927077,7,0.078659,Nahuas,Teenek
+kw_065f340f98ad96ca,kw_81e2d1dbd49fe00f,Undirected,0.925278,3,0.080756,démographie,guérisseurs
+kw_81caa67f32e0e0cd,kw_972c34735429a6d8,Undirected,0.924228,1,0.081984,démocratie,église
+kw_136900c71fce3203,kw_e91b80020f1cf2b3,Undirected,0.922521,3,0.083987,gouvernance,racialisation
+kw_136900c71fce3203,kw_a0428ed9cdda7ee6,Undirected,0.921148,3,0.085602,gouvernance,néolibéralisme
+kw_39029a4a80d67bea,kw_532592046a1667b6,Undirected,0.914346,3,0.093677,État,militantisme
+kw_81caa67f32e0e0cd,kw_da8a24c01a10784f,Undirected,0.91364,1,0.094523,démocratie,aires protégées
+kw_53193829f8d99379,kw_972c34735429a6d8,Undirected,0.908835,1,0.10031,famille,église
+kw_81e2d1dbd49fe00f,kw_e5ce41f4e323861a,Undirected,0.906316,3,0.103368,guérisseurs,prophétisme
+kw_972c34735429a6d8,kw_a72ba21b64bd3739,Undirected,0.905659,1,0.104168,église,réseaux sociaux
+kw_80d975f6c4a13b5e,kw_972c34735429a6d8,Undirected,0.903292,1,0.107062,éducation,église
+kw_136900c71fce3203,kw_ccde6fa15d7d1245,Undirected,0.89324,3,0.11952,gouvernance,adolescence
+kw_81e2d1dbd49fe00f,kw_ce482f2aed384e8c,Undirected,0.89324,3,0.11952,guérisseurs,pluriethnicité
+kw_0d8c350996186539,kw_a1c551bcf0b3f01e,Undirected,0.886304,1,0.128281,femmes,ville
+kw_21a2f9a71e45af3b,kw_6f1cece30dfa0e9d,Undirected,0.875895,0,0.141689,revenus,financiarisation
+kw_71666bb3a33634f0,kw_a1c551bcf0b3f01e,Undirected,0.868486,1,0.151429,revues,ville
+kw_749e39a60f18ee4f,kw_972c34735429a6d8,Undirected,0.864863,1,0.156252,religion,église
+kw_39029a4a80d67bea,kw_bc9b847d445471e2,Undirected,0.864553,3,0.156667,État,ONU
+kw_7855277649201d07,kw_f6b8949d6c695fa3,Undirected,0.859346,0,0.163675,emplois verts,modernité
+kw_0be19c461458c343,kw_419cd63378c40b70,Undirected,0.858558,3,0.164743,intermédiation,régionalisation
+kw_a0428ed9cdda7ee6,kw_e91b80020f1cf2b3,Undirected,0.855002,3,0.169588,néolibéralisme,racialisation
+kw_22ea390efeb9df75,kw_2b543ba6ec0e3844,Undirected,0.853472,1,0.171684,étudiants,droits
+kw_a8b15ff787d3b176,kw_cd119199c8a85ae2,Undirected,0.853462,2,0.171698,créole,frontière
+kw_972c34735429a6d8,kw_da8a24c01a10784f,Undirected,0.849974,1,0.176507,église,aires protégées
+kw_81caa67f32e0e0cd,kw_a72ba21b64bd3739,Undirected,0.843062,1,0.186152,démocratie,réseaux sociaux
+kw_45cd4b78ecdb9160,kw_8f83e4984e6a91a8,Undirected,0.841677,0,0.188104,tradition,paternalisme
+kw_80d975f6c4a13b5e,kw_81caa67f32e0e0cd,Undirected,0.841011,1,0.189046,éducation,démocratie
+kw_b2e59181d321d2a6,kw_d05f736047487c5e,Undirected,0.83823,0,0.19299,nahuatl,microfinance
+kw_ccde6fa15d7d1245,kw_e91b80020f1cf2b3,Undirected,0.830906,3,0.203506,adolescence,racialisation
+kw_53193829f8d99379,kw_a72ba21b64bd3739,Undirected,0.830235,1,0.204478,famille,réseaux sociaux
+kw_53193829f8d99379,kw_80d975f6c4a13b5e,Undirected,0.828245,1,0.207372,famille,éducation
+kw_8f83e4984e6a91a8,kw_d05f736047487c5e,Undirected,0.828056,0,0.207648,paternalisme,microfinance
+kw_45cd4b78ecdb9160,kw_b2e59181d321d2a6,Undirected,0.824719,0,0.212533,tradition,nahuatl
+kw_8f72fc9251cf9a6e,kw_dfd30df69b5a426c,Undirected,0.824281,7,0.213178,presse,Teenek
+kw_1a4867a93e0553d7,kw_54a5919641afb795,Undirected,0.821366,2,0.217484,ségrégation,militaire
+kw_4c83f66546e80d0b,kw_b3dc59ba9f879765,Undirected,0.816505,1,0.224733,patrimoine immatériel,OIT
+kw_419cd63378c40b70,kw_ccde6fa15d7d1245,Undirected,0.812372,3,0.230963,régionalisation,adolescence
+kw_32e0479daa926055,kw_ec20046af7b4fa59,Undirected,0.810246,3,0.234194,désertification,autogestion
+kw_532592046a1667b6,kw_bc9b847d445471e2,Undirected,0.799779,3,0.250345,militantisme,ONU
+kw_749e39a60f18ee4f,kw_a72ba21b64bd3739,Undirected,0.793386,1,0.26042,religion,réseaux sociaux
+kw_81e2d1dbd49fe00f,kw_831e50d91d99936d,Undirected,0.791599,3,0.263266,guérisseurs,médicine
+kw_749e39a60f18ee4f,kw_80d975f6c4a13b5e,Undirected,0.791569,1,0.263314,religion,éducation
+kw_419cd63378c40b70,kw_a0428ed9cdda7ee6,Undirected,0.790588,3,0.264881,régionalisation,néolibéralisme
+kw_741392a9e7dfff5e,kw_e91b80020f1cf2b3,Undirected,0.78958,3,0.266496,migration,racialisation
+kw_568ec490f96b8ef8,kw_cadd87319d04553d,Undirected,0.786681,0,0.271163,artisanat,études d’impact
+kw_a72ba21b64bd3739,kw_da8a24c01a10784f,Undirected,0.780838,1,0.280675,réseaux sociaux,aires protégées
+kw_8f72fc9251cf9a6e,kw_df9956fc59a3e301,Undirected,0.774091,7,0.291838,presse,Nahuas
+kw_0be19c461458c343,kw_32e0479daa926055,Undirected,0.765184,3,0.306874,intermédiation,désertification
+kw_22ea390efeb9df75,kw_da8a24c01a10784f,Undirected,0.764149,1,0.308646,étudiants,aires protégées
+kw_32e0479daa926055,kw_831e50d91d99936d,Undirected,0.763298,3,0.310105,désertification,médicine
+kw_03e4cfbed31f5372,kw_b46742c086f29f93,Undirected,0.752688,0,0.328572,paysans,pauvreté
+kw_22ea390efeb9df75,kw_749e39a60f18ee4f,Undirected,0.752502,1,0.328901,étudiants,religion
+kw_36375989fa740895,kw_568ec490f96b8ef8,Undirected,0.749244,0,0.334679,tradition civiliste,artisanat
+kw_81e2d1dbd49fe00f,kw_ec20046af7b4fa59,Undirected,0.746727,3,0.339177,guérisseurs,autogestion
+kw_065f340f98ad96ca,kw_831e50d91d99936d,Undirected,0.744035,3,0.344022,démographie,médicine
+kw_136900c71fce3203,kw_419cd63378c40b70,Undirected,0.740476,3,0.350483,gouvernance,régionalisation
+kw_136900c71fce3203,kw_741392a9e7dfff5e,Undirected,0.740476,3,0.350483,gouvernance,migration
+kw_831e50d91d99936d,kw_e5ce41f4e323861a,Undirected,0.731725,3,0.366634,médicine,prophétisme
+kw_831e50d91d99936d,kw_ce482f2aed384e8c,Undirected,0.723178,3,0.382785,médicine,pluriethnicité
+kw_22ea390efeb9df75,kw_53193829f8d99379,Undirected,0.722104,1,0.384843,étudiants,famille
+kw_0be19c461458c343,kw_ccde6fa15d7d1245,Undirected,0.716483,3,0.395706,intermédiation,adolescence
+kw_5ac830679f018e46,kw_85283990e814cfe5,Undirected,0.714397,6,0.399782,encomenderos,desastre
+kw_8f83e4984e6a91a8,kw_b2e59181d321d2a6,Undirected,0.71396,0,0.400638,paternalisme,nahuatl
+kw_22ea390efeb9df75,kw_81caa67f32e0e0cd,Undirected,0.712673,1,0.403169,étudiants,démocratie
+kw_065f340f98ad96ca,kw_ec20046af7b4fa59,Undirected,0.704258,3,0.419933,démographie,autogestion
+kw_0be19c461458c343,kw_a0428ed9cdda7ee6,Undirected,0.699485,3,0.429624,intermédiation,néolibéralisme
+kw_419cd63378c40b70,kw_e91b80020f1cf2b3,Undirected,0.697122,3,0.43447,régionalisation,racialisation
+kw_741392a9e7dfff5e,kw_a0428ed9cdda7ee6,Undirected,0.696338,3,0.436085,migration,néolibéralisme
+kw_e5ce41f4e323861a,kw_ec20046af7b4fa59,Undirected,0.693219,3,0.442545,prophétisme,autogestion
+kw_1850256e89af9569,kw_94f350b99e436e8d,Undirected,0.69149,6,0.446152,prostitution,ancrage
+kw_ce482f2aed384e8c,kw_ec20046af7b4fa59,Undirected,0.685544,3,0.458697,pluriethnicité,autogestion
+kw_741392a9e7dfff5e,kw_ccde6fa15d7d1245,Undirected,0.680271,3,0.470002,migration,adolescence
+kw_344ffd7ed8e69415,kw_4c83f66546e80d0b,Undirected,0.679955,1,0.470685,transculturalité,patrimoine immatériel
+kw_32e0479daa926055,kw_419cd63378c40b70,Undirected,0.679524,3,0.471618,désertification,régionalisation
+kw_2b543ba6ec0e3844,kw_da8a24c01a10784f,Undirected,0.675525,1,0.48033,droits,aires protégées
+kw_532592046a1667b6,kw_ce482f2aed384e8c,Undirected,0.669965,3,0.492614,militantisme,pluriethnicité
+kw_36375989fa740895,kw_8f83e4984e6a91a8,Undirected,0.666855,0,0.499576,tradition civiliste,paternalisme
+kw_2b543ba6ec0e3844,kw_749e39a60f18ee4f,Undirected,0.666407,1,0.500585,droits,religion
+kw_532592046a1667b6,kw_e5ce41f4e323861a,Undirected,0.662794,3,0.508765,militantisme,prophétisme
+kw_0be19c461458c343,kw_136900c71fce3203,Undirected,0.659968,3,0.515226,intermédiation,gouvernance
+kw_065f340f98ad96ca,kw_532592046a1667b6,Undirected,0.653007,3,0.531377,démographie,militantisme
+kw_2b543ba6ec0e3844,kw_53193829f8d99379,Undirected,0.642456,1,0.556527,droits,famille
+kw_8f83e4984e6a91a8,kw_cadd87319d04553d,Undirected,0.639758,0,0.563092,paternalisme,études d’impact
+kw_32e0479daa926055,kw_81e2d1dbd49fe00f,Undirected,0.635578,3,0.573371,désertification,guérisseurs
+kw_2b543ba6ec0e3844,kw_81caa67f32e0e0cd,Undirected,0.63498,1,0.574853,droits,démocratie
+kw_39029a4a80d67bea,kw_ce482f2aed384e8c,Undirected,0.630401,3,0.586292,État,pluriethnicité
+kw_4d815a31300308f4,kw_d9e3f193519bb5b4,Undirected,0.62798,0,0.592407,vulnérabilité,dépense publique
+kw_6afeba2e6a5f633a,kw_6e862714e9c5b2fc,Undirected,0.625782,1,0.598002,territoire,métissage
+kw_39029a4a80d67bea,kw_e5ce41f4e323861a,Undirected,0.624047,3,0.602443,État,prophétisme
+kw_03e4cfbed31f5372,kw_6f1cece30dfa0e9d,Undirected,0.61896,0,0.615614,paysans,financiarisation
+kw_065f340f98ad96ca,kw_39029a4a80d67bea,Undirected,0.615364,3,0.625055,démographie,État
+kw_a2cd2256c7187dd9,kw_b46742c086f29f93,Undirected,0.602117,0,0.660808,multiculturalisme,pauvreté
+kw_82f3df712ecabee1,kw_d7fa191667434956,Undirected,0.599302,4,0.668608,Tukano,drainage
+kw_a42027ab1fcfa21b,kw_b4c79069b7cfb464,Undirected,0.597927,4,0.672445,subordination,guerre
+kw_36375989fa740895,kw_45cd4b78ecdb9160,Undirected,0.592529,0,0.68768,tradition civiliste,tradition
+kw_344ffd7ed8e69415,kw_b3dc59ba9f879765,Undirected,0.589825,1,0.695418,transculturalité,OIT
+kw_419cd63378c40b70,kw_741392a9e7dfff5e,Undirected,0.587901,3,0.700966,régionalisation,migration
+kw_36375989fa740895,kw_d05f736047487c5e,Undirected,0.585746,0,0.707224,tradition civiliste,microfinance
+kw_35d888ee4cc35359,kw_3e85bacaaee091eb,Undirected,0.581257,4,0.720409,conseils communaux,Parti des travailleurs
+kw_bc9b847d445471e2,kw_ce482f2aed384e8c,Undirected,0.573737,3,0.742959,ONU,pluriethnicité
+kw_45cd4b78ecdb9160,kw_cadd87319d04553d,Undirected,0.571038,0,0.751196,tradition,études d’impact
+kw_03e4cfbed31f5372,kw_21a2f9a71e45af3b,Undirected,0.569054,0,0.757303,paysans,revenus
+kw_bc9b847d445471e2,kw_e5ce41f4e323861a,Undirected,0.568469,3,0.75911,ONU,prophétisme
+kw_cadd87319d04553d,kw_d05f736047487c5e,Undirected,0.564736,0,0.770739,études d’impact,microfinance
+kw_065f340f98ad96ca,kw_bc9b847d445471e2,Undirected,0.561255,3,0.781722,démographie,ONU
+kw_21a2f9a71e45af3b,kw_7855277649201d07,Undirected,0.555916,0,0.798833,revenus,emplois verts
+kw_568ec490f96b8ef8,kw_8f83e4984e6a91a8,Undirected,0.54518,0,0.834255,artisanat,paternalisme
+kw_5a2cd0f4f8269f3c,kw_df9956fc59a3e301,Undirected,0.543427,7,0.840173,enseignement,Nahuas
+kw_c919bf26d5232bcb,kw_df9956fc59a3e301,Undirected,0.540414,7,0.850433,privatisation,Nahuas
+kw_2708635fb734fe50,kw_2e6ccc7c2190778e,Undirected,0.528216,3,0.893166,indépendance,néocolonialisme
+kw_36375989fa740895,kw_b2e59181d321d2a6,Undirected,0.526257,0,0.900214,tradition civiliste,nahuatl
+kw_5a2cd0f4f8269f3c,kw_dfd30df69b5a426c,Undirected,0.52115,7,0.918832,enseignement,Teenek
+kw_c919bf26d5232bcb,kw_dfd30df69b5a426c,Undirected,0.518379,7,0.929092,privatisation,Teenek
+kw_6f1cece30dfa0e9d,kw_7855277649201d07,Undirected,0.515325,0,0.940522,financiarisation,emplois verts
+kw_6f1cece30dfa0e9d,kw_b46742c086f29f93,Undirected,0.514354,0,0.944186,financiarisation,pauvreté
+kw_635f772d11f69f9b,kw_80d975f6c4a13b5e,Undirected,0.513824,1,0.946193,décentralisation,éducation
+kw_635f772d11f69f9b,kw_a72ba21b64bd3739,Undirected,0.513061,1,0.949086,décentralisation,réseaux sociaux
+kw_21a2f9a71e45af3b,kw_f6b8949d6c695fa3,Undirected,0.509552,0,0.962508,revenus,modernité
+kw_b2e59181d321d2a6,kw_cadd87319d04553d,Undirected,0.509235,0,0.963729,nahuatl,études d’impact
+kw_03e4cfbed31f5372,kw_a2cd2256c7187dd9,Undirected,0.502669,0,0.98938,paysans,multiculturalisme
+kw_1850256e89af9569,kw_43cbb7d2d4347ebe,Undirected,0.497006,6,1.012047,prostitution,jésuites
+kw_2e6ccc7c2190778e,kw_741392a9e7dfff5e,Undirected,0.494863,3,1.020761,néocolonialisme,migration
+kw_45cd4b78ecdb9160,kw_568ec490f96b8ef8,Undirected,0.494472,0,1.022359,tradition,artisanat
+kw_568ec490f96b8ef8,kw_d05f736047487c5e,Undirected,0.489739,0,1.041903,artisanat,microfinance
+kw_43cbb7d2d4347ebe,kw_94f350b99e436e8d,Undirected,0.488056,6,1.048943,jésuites,ancrage
+kw_635f772d11f69f9b,kw_972c34735429a6d8,Undirected,0.487032,1,1.053254,décentralisation,église
+kw_43cbb7d2d4347ebe,kw_6b2aee8152d074e0,Undirected,0.482446,6,1.072769,jésuites,Vierge du Carmen
+kw_21a2f9a71e45af3b,kw_b46742c086f29f93,Undirected,0.479415,0,1.085875,revenus,pauvreté
+kw_216ea147ae21da0e,kw_cd119199c8a85ae2,Undirected,0.475929,2,1.101155,Valadés,frontière
+kw_6f1cece30dfa0e9d,kw_f6b8949d6c695fa3,Undirected,0.475241,0,1.104197,financiarisation,modernité
+kw_5a2cd0f4f8269f3c,kw_8f72fc9251cf9a6e,Undirected,0.469041,7,1.13201,enseignement,presse
+kw_635f772d11f69f9b,kw_81caa67f32e0e0cd,Undirected,0.468332,1,1.135238,décentralisation,démocratie
+kw_8f72fc9251cf9a6e,kw_c919bf26d5232bcb,Undirected,0.466794,7,1.14227,presse,privatisation
+kw_53193829f8d99379,kw_635f772d11f69f9b,Undirected,0.464346,1,1.153564,famille,décentralisation
+kw_4c83f66546e80d0b,kw_61278f064cb02c34,Undirected,0.446596,1,1.239158,patrimoine immatériel,aménagement du territoire
+kw_168784daa0da2283,kw_635f772d11f69f9b,Undirected,0.446372,1,1.240283,assainissement,décentralisation
+kw_344ffd7ed8e69415,kw_61278f064cb02c34,Undirected,0.444353,1,1.250464,transculturalité,aménagement du territoire
+kw_8c8266b9e3c17e48,kw_f3c6ffb37c34ffdb,Undirected,0.44407,4,1.251899,arts plastiques,autonomisation
+kw_168784daa0da2283,kw_deeb88b02344f581,Undirected,0.441059,1,1.267268,assainissement,économie
+kw_216ea147ae21da0e,kw_a8b15ff787d3b176,Undirected,0.439976,2,1.272853,Valadés,créole
+kw_2e6ccc7c2190778e,kw_e91b80020f1cf2b3,Undirected,0.437205,3,1.287257,néocolonialisme,racialisation
+kw_61278f064cb02c34,kw_b3dc59ba9f879765,Undirected,0.435632,1,1.295514,aménagement du territoire,OIT
+kw_2076d3c0ff8b94cf,kw_edc404e8b714e3d3,Undirected,0.424729,7,1.354444,exploitation sexuelle,Uitoto
+kw_1850256e89af9569,kw_6b2aee8152d074e0,Undirected,0.421785,6,1.370875,prostitution,Vierge du Carmen
+kw_270c738b5e4151c9,kw_f410ecf4254407bf,Undirected,0.421756,6,1.371039,charité,Nouvelle-Espagne
+kw_136900c71fce3203,kw_2e6ccc7c2190778e,Undirected,0.42172,3,1.371244,gouvernance,néocolonialisme
+kw_52357a52c4b048f0,kw_ae456bd4434260eb,Undirected,0.410317,1,1.43714,tourisme,développement durable
+kw_2076d3c0ff8b94cf,kw_c919bf26d5232bcb,Undirected,0.408893,7,1.445627,exploitation sexuelle,privatisation
+kw_2076d3c0ff8b94cf,kw_5a2cd0f4f8269f3c,Undirected,0.408187,7,1.449856,exploitation sexuelle,enseignement
+kw_2e6ccc7c2190778e,kw_a0428ed9cdda7ee6,Undirected,0.407026,3,1.456846,néocolonialisme,néolibéralisme
+kw_238626cb4a4391ef,kw_94f350b99e436e8d,Undirected,0.405458,6,1.46635,Tapeba,ancrage
+kw_026edd767e4eccb4,kw_f410ecf4254407bf,Undirected,0.403214,6,1.48007,franciscains,Nouvelle-Espagne
+kw_270c738b5e4151c9,kw_43cbb7d2d4347ebe,Undirected,0.399149,6,1.505333,charité,jésuites
+kw_35d888ee4cc35359,kw_a42027ab1fcfa21b,Undirected,0.394006,4,1.53803,conseils communaux,subordination
+kw_c919bf26d5232bcb,kw_edc404e8b714e3d3,Undirected,0.393021,7,1.544394,privatisation,Uitoto
+kw_5a2cd0f4f8269f3c,kw_edc404e8b714e3d3,Undirected,0.392725,7,1.546312,enseignement,Uitoto
+kw_6b2aee8152d074e0,kw_f410ecf4254407bf,Undirected,0.392586,6,1.547213,Vierge du Carmen,Nouvelle-Espagne
+kw_03e4cfbed31f5372,kw_7855277649201d07,Undirected,0.391215,0,1.556136,paysans,emplois verts
+kw_168784daa0da2283,kw_80d975f6c4a13b5e,Undirected,0.390358,1,1.561748,assainissement,éducation
+kw_168784daa0da2283,kw_a72ba21b64bd3739,Undirected,0.39009,1,1.563509,assainissement,réseaux sociaux
+kw_35d888ee4cc35359,kw_b4c79069b7cfb464,Undirected,0.386799,4,1.585325,conseils communaux,guerre
+kw_06ca70641c20575b,kw_43cbb7d2d4347ebe,Undirected,0.38659,6,1.586718,catéchisme,jésuites
+kw_026edd767e4eccb4,kw_270c738b5e4151c9,Undirected,0.385331,6,1.595169,franciscains,charité
+kw_3e85bacaaee091eb,kw_a42027ab1fcfa21b,Undirected,0.384692,4,1.599482,Parti des travailleurs,subordination
+kw_6f1cece30dfa0e9d,kw_a2cd2256c7187dd9,Undirected,0.383878,0,1.604994,financiarisation,multiculturalisme
+kw_168784daa0da2283,kw_972c34735429a6d8,Undirected,0.380368,1,1.629031,assainissement,église
+kw_1850256e89af9569,kw_238626cb4a4391ef,Undirected,0.373558,6,1.67696,prostitution,Tapeba
+kw_6b2aee8152d074e0,kw_94f350b99e436e8d,Undirected,0.369464,6,1.706627,Vierge du Carmen,ancrage
+kw_03e4cfbed31f5372,kw_f6b8949d6c695fa3,Undirected,0.367673,0,1.719811,paysans,modernité
+kw_21a2f9a71e45af3b,kw_a2cd2256c7187dd9,Undirected,0.364075,0,1.746683,revenus,multiculturalisme
+kw_635f772d11f69f9b,kw_deeb88b02344f581,Undirected,0.360664,1,1.772661,décentralisation,économie
+kw_270c738b5e4151c9,kw_5ac830679f018e46,Undirected,0.359675,6,1.780291,charité,encomenderos
+kw_487043f3f770f6fa,kw_ac25ee749061e593,Undirected,0.357002,1,1.801107,clientélisme,ouvriers
+kw_270c738b5e4151c9,kw_85283990e814cfe5,Undirected,0.356821,6,1.802525,charité,desastre
+kw_270c738b5e4151c9,kw_6b2aee8152d074e0,Undirected,0.355839,6,1.81026,charité,Vierge du Carmen
+kw_c30209f5948aa434,kw_ec20046af7b4fa59,Undirected,0.355546,3,1.812578,philosophie de la libération,autogestion
+kw_831e50d91d99936d,kw_c30209f5948aa434,Undirected,0.355035,3,1.816626,médicine,philosophie de la libération
+kw_32e0479daa926055,kw_c30209f5948aa434,Undirected,0.354598,3,1.820093,désertification,philosophie de la libération
+kw_c8255310875d2770,kw_d7fa191667434956,Undirected,0.352725,4,1.835072,usines récupérées,drainage
+kw_80d975f6c4a13b5e,kw_deeb88b02344f581,Undirected,0.351364,1,1.84605,éducation,économie
+kw_a72ba21b64bd3739,kw_deeb88b02344f581,Undirected,0.351245,1,1.847014,réseaux sociaux,économie
+kw_81e2d1dbd49fe00f,kw_c30209f5948aa434,Undirected,0.350284,3,1.854824,guérisseurs,philosophie de la libération
+kw_065f340f98ad96ca,kw_c30209f5948aa434,Undirected,0.34797,3,1.873813,démographie,philosophie de la libération
+kw_972c34735429a6d8,kw_deeb88b02344f581,Undirected,0.346701,1,1.884334,église,économie
+kw_7855277649201d07,kw_b46742c086f29f93,Undirected,0.346656,0,1.884708,emplois verts,pauvreté
+kw_06ca70641c20575b,kw_1850256e89af9569,Undirected,0.346552,6,1.885574,catéchisme,prostitution
+kw_238626cb4a4391ef,kw_43cbb7d2d4347ebe,Undirected,0.346075,6,1.889544,Tapeba,jésuites
+kw_06ca70641c20575b,kw_94f350b99e436e8d,Undirected,0.345524,6,1.894154,catéchisme,ancrage
+kw_df9956fc59a3e301,kw_edc404e8b714e3d3,Undirected,0.345418,7,1.895044,Nahuas,Uitoto
+kw_2708635fb734fe50,kw_741392a9e7dfff5e,Undirected,0.343179,3,1.913927,indépendance,migration
+kw_3e85bacaaee091eb,kw_b4c79069b7cfb464,Undirected,0.342817,4,1.917011,Parti des travailleurs,guerre
+kw_06ca70641c20575b,kw_6b2aee8152d074e0,Undirected,0.339845,6,1.942517,catéchisme,Vierge du Carmen
+kw_dfd30df69b5a426c,kw_edc404e8b714e3d3,Undirected,0.339772,7,1.943148,Teenek,Uitoto
+kw_2076d3c0ff8b94cf,kw_df9956fc59a3e301,Undirected,0.338486,7,1.954328,exploitation sexuelle,Nahuas
+kw_2076d3c0ff8b94cf,kw_dfd30df69b5a426c,Undirected,0.331887,7,2.01307,exploitation sexuelle,Teenek
+kw_d9e3f193519bb5b4,kw_e68472dea31f331a,Undirected,0.330621,0,2.024609,dépense publique,identité
+kw_9aa736706e3b6add,kw_de060858d93e5f5b,Undirected,0.329874,7,2.031463,sécheresse,nationalisme
+kw_a42027ab1fcfa21b,kw_c8255310875d2770,Undirected,0.329473,4,2.03515,subordination,usines récupérées
+kw_2e6ccc7c2190778e,kw_73efcea86f18afed,Undirected,0.329034,3,2.039203,néocolonialisme,analyse des cadres
+kw_026edd767e4eccb4,kw_6b2aee8152d074e0,Undirected,0.32846,6,2.044509,franciscains,Vierge du Carmen
+kw_b46742c086f29f93,kw_f6b8949d6c695fa3,Undirected,0.328043,0,2.048383,pauvreté,modernité
+kw_4d815a31300308f4,kw_e68472dea31f331a,Undirected,0.327793,0,2.05071,vulnérabilité,identité
+kw_026edd767e4eccb4,kw_6b97513cc4bc0418,Undirected,0.326999,6,2.058115,franciscains,inégalités
+kw_9aa736706e3b6add,kw_edc404e8b714e3d3,Undirected,0.326446,7,2.063292,sécheresse,Uitoto
+kw_2076d3c0ff8b94cf,kw_c32aade276b74143,Undirected,0.326147,7,2.066105,exploitation sexuelle,discrimination
+kw_74fc2c2e47463e85,kw_b68fe19776e8451a,Undirected,0.325568,6,2.071558,chamanisme,Mapuches
+kw_43cbb7d2d4347ebe,kw_f410ecf4254407bf,Undirected,0.324724,6,2.079536,jésuites,Nouvelle-Espagne
+kw_8f72fc9251cf9a6e,kw_edc404e8b714e3d3,Undirected,0.324371,7,2.082887,presse,Uitoto
+kw_bfd91f77ed83f865,kw_c08773e3ad65da6e,Undirected,0.32421,3,2.084419,risques naturels,communauté
+kw_de060858d93e5f5b,kw_edc404e8b714e3d3,Undirected,0.324201,7,2.084508,nationalisme,Uitoto
+kw_2708635fb734fe50,kw_73efcea86f18afed,Undirected,0.321949,3,2.106081,indépendance,analyse des cadres
+kw_81d20de0bb4c9bf5,kw_dc62d547847280c8,Undirected,0.32074,1,2.117792,développement régional,échanges scientifiques
+kw_dfc7110e739fd66e,kw_edc404e8b714e3d3,Undirected,0.318645,7,2.138292,recensement,Uitoto
+kw_54a5919641afb795,kw_a8b15ff787d3b176,Undirected,0.31807,2,2.143958,militaire,créole
+kw_54a5919641afb795,kw_849933124e618221,Undirected,0.317495,2,2.149656,militaire,rural
+kw_54a5919641afb795,kw_cd119199c8a85ae2,Undirected,0.314836,2,2.176258,militaire,frontière
+kw_2708635fb734fe50,kw_e91b80020f1cf2b3,Undirected,0.314424,3,2.180424,indépendance,racialisation
+kw_c32aade276b74143,kw_c919bf26d5232bcb,Undirected,0.314274,7,2.181942,discrimination,privatisation
+kw_5ac830679f018e46,kw_f410ecf4254407bf,Undirected,0.313971,6,2.185009,encomenderos,Nouvelle-Espagne
+kw_1a4867a93e0553d7,kw_a8b15ff787d3b176,Undirected,0.313768,2,2.187068,ségrégation,créole
+kw_06ca70641c20575b,kw_270c738b5e4151c9,Undirected,0.313615,6,2.188623,catéchisme,charité
+kw_216ea147ae21da0e,kw_849933124e618221,Undirected,0.313318,2,2.191645,Valadés,rural
+kw_5a2cd0f4f8269f3c,kw_c32aade276b74143,Undirected,0.313263,7,2.192202,enseignement,discrimination
+kw_8c8266b9e3c17e48,kw_d7fa191667434956,Undirected,0.312327,4,2.201768,arts plastiques,drainage
+kw_026edd767e4eccb4,kw_43cbb7d2d4347ebe,Undirected,0.310812,6,2.217378,franciscains,jésuites
+kw_1a4867a93e0553d7,kw_cd119199c8a85ae2,Undirected,0.309071,2,2.235506,ségrégation,frontière
+kw_bfd91f77ed83f865,kw_c30209f5948aa434,Undirected,0.308901,3,2.237284,risques naturels,philosophie de la libération
+kw_82f3df712ecabee1,kw_8c8266b9e3c17e48,Undirected,0.307635,4,2.250602,Tukano,arts plastiques
+kw_6fb6b6224ec5e2f4,kw_dc62d547847280c8,Undirected,0.307281,1,2.254347,environnement,échanges scientifiques
+kw_136900c71fce3203,kw_2708635fb734fe50,Undirected,0.306334,3,2.26441,gouvernance,indépendance
+kw_b4c79069b7cfb464,kw_d7fa191667434956,Undirected,0.305045,4,2.278202,guerre,drainage
+kw_32e0479daa926055,kw_bfd91f77ed83f865,Undirected,0.304895,3,2.279816,désertification,risques naturels
+kw_0be19c461458c343,kw_bfd91f77ed83f865,Undirected,0.30363,3,2.29348,intermédiation,risques naturels
+kw_bfd91f77ed83f865,kw_ec20046af7b4fa59,Undirected,0.303298,3,2.297082,risques naturels,autogestion
+kw_82f3df712ecabee1,kw_b4c79069b7cfb464,Undirected,0.302604,4,2.304652,Tukano,guerre
+kw_a42027ab1fcfa21b,kw_d7fa191667434956,Undirected,0.302539,4,2.305363,subordination,drainage
+kw_a1c551bcf0b3f01e,kw_da8a24c01a10784f,Undirected,0.302368,1,2.307231,ville,aires protégées
+kw_749e39a60f18ee4f,kw_a1c551bcf0b3f01e,Undirected,0.302357,1,2.307345,religion,ville
+kw_71666bb3a33634f0,kw_972c34735429a6d8,Undirected,0.302352,1,2.307399,revues,église
+kw_0d8c350996186539,kw_81caa67f32e0e0cd,Undirected,0.302349,1,2.307436,femmes,démocratie
+kw_0d8c350996186539,kw_53193829f8d99379,Undirected,0.30232,1,2.307753,femmes,famille
+kw_0d8c350996186539,kw_972c34735429a6d8,Undirected,0.302316,1,2.307795,femmes,église
+kw_71666bb3a33634f0,kw_81caa67f32e0e0cd,Undirected,0.30231,1,2.307861,revues,démocratie
+kw_53193829f8d99379,kw_71666bb3a33634f0,Undirected,0.302264,1,2.308363,famille,revues
+kw_53193829f8d99379,kw_a1c551bcf0b3f01e,Undirected,0.302244,1,2.308584,famille,ville
+kw_3e85bacaaee091eb,kw_c8255310875d2770,Undirected,0.300093,4,2.332297,Parti des travailleurs,usines récupérées
+kw_43cbb7d2d4347ebe,kw_5ac830679f018e46,Undirected,0.299921,6,2.334208,jésuites,encomenderos
+kw_43cbb7d2d4347ebe,kw_85283990e814cfe5,Undirected,0.299392,6,2.340104,jésuites,desastre
+kw_026edd767e4eccb4,kw_5ac830679f018e46,Undirected,0.297975,6,2.355983,franciscains,encomenderos
+kw_1a4867a93e0553d7,kw_849933124e618221,Undirected,0.296988,2,2.36714,ségrégation,rural
+kw_468bf332b5c761ce,kw_52357a52c4b048f0,Undirected,0.296565,1,2.371944,mouvements sociaux,tourisme
+kw_73efcea86f18afed,kw_741392a9e7dfff5e,Undirected,0.293486,3,2.407317,analyse des cadres,migration
+kw_c32aade276b74143,kw_edc404e8b714e3d3,Undirected,0.291503,7,2.430494,discrimination,Uitoto
+kw_71666bb3a33634f0,kw_81d20de0bb4c9bf5,Undirected,0.291004,1,2.436374,revues,développement régional
+kw_85283990e814cfe5,kw_f410ecf4254407bf,Undirected,0.290757,6,2.439295,desastre,Nouvelle-Espagne
+kw_635f772d11f69f9b,kw_dc62d547847280c8,Undirected,0.290665,1,2.44039,décentralisation,échanges scientifiques
+kw_2076d3c0ff8b94cf,kw_dfc7110e739fd66e,Undirected,0.290494,7,2.442416,exploitation sexuelle,recensement
+kw_71666bb3a33634f0,kw_ac25ee749061e593,Undirected,0.290315,1,2.444533,revues,ouvriers
+kw_0d8c350996186539,kw_ac25ee749061e593,Undirected,0.290266,1,2.445118,femmes,ouvriers
+kw_06ca70641c20575b,kw_238626cb4a4391ef,Undirected,0.289775,6,2.450958,catéchisme,Tapeba
+kw_a1c551bcf0b3f01e,kw_ac25ee749061e593,Undirected,0.28966,1,2.452318,ville,ouvriers
+kw_6e862714e9c5b2fc,kw_b092df1754a70e2f,Undirected,0.289409,1,2.455323,métissage,nation
+kw_0d8c350996186539,kw_81d20de0bb4c9bf5,Undirected,0.289057,1,2.459523,femmes,développement régional
+kw_359bb2f6946ec286,kw_fc49dcbafa143994,Undirected,0.288741,3,2.463315,genre,peuples indigènes
+kw_b092df1754a70e2f,kw_dc62d547847280c8,Undirected,0.288458,1,2.46671,nation,échanges scientifiques
+kw_82f3df712ecabee1,kw_c8255310875d2770,Undirected,0.288301,4,2.468596,Tukano,usines récupérées
+kw_6afeba2e6a5f633a,kw_b092df1754a70e2f,Undirected,0.28812,1,2.470779,territoire,nation
+kw_635f772d11f69f9b,kw_6fb6b6224ec5e2f4,Undirected,0.28786,1,2.473908,décentralisation,environnement
+kw_201a7daea750bf11,kw_344ffd7ed8e69415,Undirected,0.287326,1,2.480365,opinion publique,transculturalité
+kw_026edd767e4eccb4,kw_85283990e814cfe5,Undirected,0.285199,6,2.506321,franciscains,desastre
+kw_b4c79069b7cfb464,kw_c8255310875d2770,Undirected,0.284743,4,2.511944,guerre,usines récupérées
+kw_82f3df712ecabee1,kw_a42027ab1fcfa21b,Undirected,0.284336,4,2.516967,Tukano,subordination
+kw_1af2291a0e31932b,kw_90b588a03fbe9090,Undirected,0.283953,6,2.521708,politique,livre
+kw_026edd767e4eccb4,kw_112e4ad720d7036e,Undirected,0.282992,6,2.533663,franciscains,classes sociales
+kw_7855277649201d07,kw_a2cd2256c7187dd9,Undirected,0.282046,0,2.545516,emplois verts,multiculturalisme
+kw_6fb6b6224ec5e2f4,kw_81d20de0bb4c9bf5,Undirected,0.282016,1,2.545893,environnement,développement régional
+kw_238626cb4a4391ef,kw_6b2aee8152d074e0,Undirected,0.281794,6,2.548697,Tapeba,Vierge du Carmen
+kw_73efcea86f18afed,kw_e91b80020f1cf2b3,Undirected,0.280715,3,2.562335,analyse des cadres,racialisation
+kw_112e4ad720d7036e,kw_f410ecf4254407bf,Undirected,0.280545,6,2.564488,classes sociales,Nouvelle-Espagne
+kw_81d20de0bb4c9bf5,kw_a1c551bcf0b3f01e,Undirected,0.278722,1,2.587804,développement régional,ville
+kw_136900c71fce3203,kw_73efcea86f18afed,Undirected,0.276632,3,2.614916,gouvernance,analyse des cadres
+kw_8c8266b9e3c17e48,kw_b4c79069b7cfb464,Undirected,0.276077,4,2.622176,arts plastiques,guerre
+kw_216ea147ae21da0e,kw_54a5919641afb795,Undirected,0.273829,2,2.651908,Valadés,militaire
+kw_74fc2c2e47463e85,kw_c96391aa342adbec,Undirected,0.273823,6,2.651999,chamanisme,rituels
+kw_2076d3c0ff8b94cf,kw_de060858d93e5f5b,Undirected,0.273198,7,2.660351,exploitation sexuelle,nationalisme
+kw_35d888ee4cc35359,kw_c8255310875d2770,Undirected,0.273092,4,2.661772,conseils communaux,usines récupérées
+kw_468bf332b5c761ce,kw_ae456bd4434260eb,Undirected,0.271868,1,2.678254,mouvements sociaux,développement durable
+kw_8c8266b9e3c17e48,kw_a42027ab1fcfa21b,Undirected,0.271069,4,2.689095,arts plastiques,subordination
+kw_849933124e618221,kw_cd119199c8a85ae2,Undirected,0.270936,2,2.69091,rural,frontière
+kw_487043f3f770f6fa,kw_71666bb3a33634f0,Undirected,0.270458,1,2.697436,clientélisme,revues
+kw_0d8c350996186539,kw_487043f3f770f6fa,Undirected,0.270122,1,2.702025,femmes,clientélisme
+kw_487043f3f770f6fa,kw_deeb88b02344f581,Undirected,0.269731,1,2.707397,clientélisme,économie
+kw_c919bf26d5232bcb,kw_dfc7110e739fd66e,Undirected,0.269268,7,2.713766,privatisation,recensement
+kw_5a2cd0f4f8269f3c,kw_dfc7110e739fd66e,Undirected,0.268993,7,2.717567,enseignement,recensement
+kw_de060858d93e5f5b,kw_dfc7110e739fd66e,Undirected,0.268402,7,2.725754,nationalisme,recensement
+kw_487043f3f770f6fa,kw_a1c551bcf0b3f01e,Undirected,0.268033,1,2.73088,clientélisme,ville
+kw_168784daa0da2283,kw_dc62d547847280c8,Undirected,0.267667,1,2.735986,assainissement,échanges scientifiques
+kw_35d888ee4cc35359,kw_d7fa191667434956,Undirected,0.267661,4,2.736072,conseils communaux,drainage
+kw_112e4ad720d7036e,kw_6b2aee8152d074e0,Undirected,0.265768,6,2.762677,classes sociales,Vierge du Carmen
+kw_168784daa0da2283,kw_6fb6b6224ec5e2f4,Undirected,0.265617,1,2.764816,assainissement,environnement
+kw_487043f3f770f6fa,kw_52357a52c4b048f0,Undirected,0.264603,1,2.779253,clientélisme,tourisme
+kw_c32aade276b74143,kw_dfc7110e739fd66e,Undirected,0.264184,7,2.785235,discrimination,recensement
+kw_1a4867a93e0553d7,kw_216ea147ae21da0e,Undirected,0.263991,2,2.788006,ségrégation,Valadés
+kw_849933124e618221,kw_a8b15ff787d3b176,Undirected,0.263162,2,2.799936,rural,créole
+kw_201a7daea750bf11,kw_4c83f66546e80d0b,Undirected,0.260877,1,2.833226,opinion publique,patrimoine immatériel
+kw_1a4867a93e0553d7,kw_ee929b8a8c6bec6c,Undirected,0.25911,2,2.859366,ségrégation,développement rural
+kw_6a2e0debee3b2d29,kw_eef73646da7631f7,Undirected,0.258753,1,2.864696,partis politiques,relations internationales
+kw_2076d3c0ff8b94cf,kw_9aa736706e3b6add,Undirected,0.258362,7,2.870544,exploitation sexuelle,sécheresse
+kw_5ac830679f018e46,kw_90b588a03fbe9090,Undirected,0.257946,6,2.876777,encomenderos,livre
+kw_3e85bacaaee091eb,kw_d7fa191667434956,Undirected,0.257705,4,2.880401,Parti des travailleurs,drainage
+kw_85283990e814cfe5,kw_90b588a03fbe9090,Undirected,0.256506,6,2.898552,desastre,livre
+kw_54a5919641afb795,kw_ee929b8a8c6bec6c,Undirected,0.254974,2,2.921975,militaire,développement rural
+kw_201a7daea750bf11,kw_61278f064cb02c34,Undirected,0.253763,1,2.940682,opinion publique,aménagement du territoire
+kw_9aa736706e3b6add,kw_df9956fc59a3e301,Undirected,0.253562,7,2.943807,sécheresse,Nahuas
+kw_339dc5e593b04ec4,kw_dfc7110e739fd66e,Undirected,0.253494,7,2.94486,maloca,recensement
+kw_9aa736706e3b6add,kw_dfd30df69b5a426c,Undirected,0.253254,7,2.948601,sécheresse,Teenek
+kw_ac25ee749061e593,kw_deeb88b02344f581,Undirected,0.251658,1,2.973642,ouvriers,économie
+kw_ba0d59e4880974aa,kw_dfc7110e739fd66e,Undirected,0.250869,7,2.986151,afro-descendants,recensement
+kw_d7fa191667434956,kw_f3c6ffb37c34ffdb,Undirected,0.249627,4,3.005977,drainage,autonomisation
+kw_201a7daea750bf11,kw_b3dc59ba9f879765,Undirected,0.249185,1,3.013082,opinion publique,OIT
+kw_c32aade276b74143,kw_de060858d93e5f5b,Undirected,0.246073,7,3.063842,discrimination,nationalisme
+kw_339dc5e593b04ec4,kw_9aa736706e3b6add,Undirected,0.245668,7,3.070533,maloca,sécheresse
+kw_85283990e814cfe5,kw_c96391aa342adbec,Undirected,0.244789,6,3.085158,desastre,rituels
+kw_568ec490f96b8ef8,kw_7972f5e2b3d835bd,Undirected,0.244497,0,3.090035,artisanat,coopérative de crédit
+kw_52357a52c4b048f0,kw_93f49d8d8968b476,Undirected,0.244381,1,3.091974,tourisme,politiques publiques
+kw_487043f3f770f6fa,kw_a38382497de7f46d,Undirected,0.244353,1,3.092444,clientélisme,autonomie
+kw_7972f5e2b3d835bd,kw_cadd87319d04553d,Undirected,0.241841,0,3.134942,coopérative de crédit,études d’impact
+kw_36375989fa740895,kw_7972f5e2b3d835bd,Undirected,0.241037,0,3.148746,tradition civiliste,coopérative de crédit
+kw_359bb2f6946ec286,kw_c08773e3ad65da6e,Undirected,0.240796,3,3.152889,genre,communauté
+kw_82f3df712ecabee1,kw_f3c6ffb37c34ffdb,Undirected,0.240324,4,3.161041,Tukano,autonomisation
+kw_06ca70641c20575b,kw_112e4ad720d7036e,Undirected,0.239878,6,3.168788,catéchisme,classes sociales
+kw_339dc5e593b04ec4,kw_de060858d93e5f5b,Undirected,0.239181,7,3.180927,maloca,nationalisme
+kw_a38382497de7f46d,kw_ac25ee749061e593,Undirected,0.237427,1,3.211813,autonomie,ouvriers
+kw_5ac830679f018e46,kw_c96391aa342adbec,Undirected,0.237002,6,3.219382,encomenderos,rituels
+kw_74fc2c2e47463e85,kw_90b588a03fbe9090,Undirected,0.236474,6,3.228793,chamanisme,livre
+kw_112e4ad720d7036e,kw_6b97513cc4bc0418,Undirected,0.236385,6,3.230395,classes sociales,inégalités
+kw_93f49d8d8968b476,kw_eef73646da7631f7,Undirected,0.234803,1,3.258893,politiques publiques,relations internationales
+kw_b68fe19776e8451a,kw_c96391aa342adbec,Undirected,0.234154,6,3.270692,Mapuches,rituels
+kw_43cbb7d2d4347ebe,kw_90b588a03fbe9090,Undirected,0.233386,6,3.284739,jésuites,livre
+kw_2076d3c0ff8b94cf,kw_339dc5e593b04ec4,Undirected,0.233207,7,3.288041,exploitation sexuelle,maloca
+kw_7972f5e2b3d835bd,kw_8f83e4984e6a91a8,Undirected,0.232656,0,3.2982,coopérative de crédit,paternalisme
+kw_6fb6b6224ec5e2f4,kw_deeb88b02344f581,Undirected,0.232408,1,3.302785,environnement,économie
+kw_1c0203627c0442c0,kw_2076d3c0ff8b94cf,Undirected,0.231842,7,3.313285,politisation,exploitation sexuelle
+kw_52134ceb88616584,kw_fbebdac12cbb49dd,Undirected,0.231175,3,3.325735,urbain,évangélisation
+kw_c8255310875d2770,kw_f3c6ffb37c34ffdb,Undirected,0.230818,4,3.332424,usines récupérées,autonomisation
+kw_487043f3f770f6fa,kw_ae456bd4434260eb,Undirected,0.229689,1,3.353706,clientélisme,développement durable
+kw_45cd4b78ecdb9160,kw_7972f5e2b3d835bd,Undirected,0.228729,0,3.371983,tradition,coopérative de crédit
+kw_c30209f5948aa434,kw_fc49dcbafa143994,Undirected,0.228133,3,3.383411,philosophie de la libération,peuples indigènes
+kw_93f49d8d8968b476,kw_ae456bd4434260eb,Undirected,0.228101,1,3.384019,politiques publiques,développement durable
+kw_6e862714e9c5b2fc,kw_dc62d547847280c8,Undirected,0.226006,1,3.42466,métissage,échanges scientifiques
+kw_339dc5e593b04ec4,kw_ba0d59e4880974aa,Undirected,0.226005,7,3.424682,maloca,afro-descendants
+kw_6b97513cc4bc0418,kw_f410ecf4254407bf,Undirected,0.223991,6,3.464457,inégalités,Nouvelle-Espagne
+kw_c08773e3ad65da6e,kw_fc49dcbafa143994,Undirected,0.223576,3,3.472744,communauté,peuples indigènes
+kw_52357a52c4b048f0,kw_71666bb3a33634f0,Undirected,0.223307,1,3.478143,tourisme,revues
+kw_bfd91f77ed83f865,kw_fc49dcbafa143994,Undirected,0.221642,3,3.511783,risques naturels,peuples indigènes
+kw_0acb5e7bf27300a6,kw_fbebdac12cbb49dd,Undirected,0.221054,3,3.523785,catholicisme,évangélisation
+kw_270c738b5e4151c9,kw_6b97513cc4bc0418,Undirected,0.220334,6,3.538555,charité,inégalités
+kw_6a2e0debee3b2d29,kw_93f49d8d8968b476,Undirected,0.219171,1,3.562647,partis politiques,politiques publiques
+kw_468bf332b5c761ce,kw_93f49d8d8968b476,Undirected,0.219004,1,3.566136,mouvements sociaux,politiques publiques
+kw_6afeba2e6a5f633a,kw_dc62d547847280c8,Undirected,0.218566,1,3.575284,territoire,échanges scientifiques
+kw_635f772d11f69f9b,kw_b092df1754a70e2f,Undirected,0.218173,1,3.583512,décentralisation,nation
+kw_73efcea86f18afed,kw_c08773e3ad65da6e,Undirected,0.216527,3,3.618356,analyse des cadres,communauté
+kw_06ca70641c20575b,kw_1af2291a0e31932b,Undirected,0.213292,6,3.688417,catéchisme,politique
+kw_238626cb4a4391ef,kw_6b97513cc4bc0418,Undirected,0.213088,6,3.692892,Tapeba,inégalités
+kw_ba0d59e4880974aa,kw_de060858d93e5f5b,Undirected,0.212859,7,3.697952,afro-descendants,nationalisme
+kw_a8b15ff787d3b176,kw_ee929b8a8c6bec6c,Undirected,0.212475,2,3.706429,créole,développement rural
+kw_81d20de0bb4c9bf5,kw_ae456bd4434260eb,Undirected,0.212368,1,3.708818,développement régional,développement durable
+kw_359bb2f6946ec286,kw_bfd91f77ed83f865,Undirected,0.210991,3,3.739532,genre,risques naturels
+kw_a42027ab1fcfa21b,kw_f3c6ffb37c34ffdb,Undirected,0.210754,4,3.744863,subordination,autonomisation
+kw_cd119199c8a85ae2,kw_ee929b8a8c6bec6c,Undirected,0.209717,2,3.768323,frontière,développement rural
+kw_168784daa0da2283,kw_b092df1754a70e2f,Undirected,0.208698,1,3.791623,assainissement,nation
+kw_1af2291a0e31932b,kw_74fc2c2e47463e85,Undirected,0.207231,6,3.825533,politique,chamanisme
+kw_c08773e3ad65da6e,kw_c30209f5948aa434,Undirected,0.206293,3,3.847465,communauté,philosophie de la libération
+kw_fbebdac12cbb49dd,kw_fc49dcbafa143994,Undirected,0.204583,3,3.887986,évangélisation,peuples indigènes
+kw_74fc2c2e47463e85,kw_85283990e814cfe5,Undirected,0.202778,6,3.931512,chamanisme,desastre
+kw_201a7daea750bf11,kw_dc62d547847280c8,Undirected,0.202582,1,3.936273,opinion publique,échanges scientifiques
+kw_81caa67f32e0e0cd,kw_b3dc59ba9f879765,Undirected,0.202073,1,3.948714,démocratie,OIT
+kw_4c83f66546e80d0b,kw_80d975f6c4a13b5e,Undirected,0.202063,1,3.948954,patrimoine immatériel,éducation
+kw_06ca70641c20575b,kw_c96391aa342adbec,Undirected,0.201517,6,3.962353,catéchisme,rituels
+kw_344ffd7ed8e69415,kw_635f772d11f69f9b,Undirected,0.201119,1,3.972172,transculturalité,décentralisation
+kw_6afeba2e6a5f633a,kw_deeb88b02344f581,Undirected,0.200813,1,3.979749,territoire,économie
+kw_a38382497de7f46d,kw_deeb88b02344f581,Undirected,0.200361,1,3.99099,autonomie,économie
+kw_468bf332b5c761ce,kw_487043f3f770f6fa,Undirected,0.200332,1,3.991715,mouvements sociaux,clientélisme
+kw_1faadf5462758b49,kw_35d888ee4cc35359,Undirected,0.199246,4,4.018913,mobilité,conseils communaux
+kw_52134ceb88616584,kw_fc49dcbafa143994,Undirected,0.198075,3,4.048585,urbain,peuples indigènes
+kw_6afeba2e6a5f633a,kw_a38382497de7f46d,Undirected,0.196986,1,4.076513,territoire,autonomie
+kw_6e862714e9c5b2fc,kw_deeb88b02344f581,Undirected,0.195783,1,4.107695,métissage,économie
+kw_359bb2f6946ec286,kw_52134ceb88616584,Undirected,0.19556,3,4.11353,genre,urbain
+kw_61278f064cb02c34,kw_80d975f6c4a13b5e,Undirected,0.194514,1,4.141012,aménagement du territoire,éducation
+kw_849933124e618221,kw_ee929b8a8c6bec6c,Undirected,0.194258,2,4.147794,rural,développement rural
+kw_468bf332b5c761ce,kw_dc62d547847280c8,Undirected,0.194221,1,4.148778,mouvements sociaux,échanges scientifiques
+kw_4d815a31300308f4,kw_f6b8949d6c695fa3,Undirected,0.193921,0,4.156729,vulnérabilité,modernité
+kw_4d815a31300308f4,kw_7855277649201d07,Undirected,0.193867,0,4.158172,vulnérabilité,emplois verts
+kw_1c0203627c0442c0,kw_c919bf26d5232bcb,Undirected,0.193333,7,4.172423,politisation,privatisation
+kw_1c0203627c0442c0,kw_5a2cd0f4f8269f3c,Undirected,0.193273,7,4.174022,politisation,enseignement
+kw_d9e3f193519bb5b4,kw_f6b8949d6c695fa3,Undirected,0.192591,0,4.19235,dépense publique,modernité
+kw_7855277649201d07,kw_d9e3f193519bb5b4,Undirected,0.191687,0,4.216837,emplois verts,dépense publique
+kw_0acb5e7bf27300a6,kw_52134ceb88616584,Undirected,0.191475,3,4.222616,catholicisme,urbain
+kw_1faadf5462758b49,kw_3e85bacaaee091eb,Undirected,0.190926,4,4.237619,mobilité,Parti des travailleurs
+kw_21a2f9a71e45af3b,kw_4d815a31300308f4,Undirected,0.190241,0,4.256503,revenus,vulnérabilité
+kw_487043f3f770f6fa,kw_6e862714e9c5b2fc,Undirected,0.189233,1,4.284477,clientélisme,métissage
+kw_6e862714e9c5b2fc,kw_a38382497de7f46d,Undirected,0.188932,1,4.292908,métissage,autonomie
+kw_359bb2f6946ec286,kw_c30209f5948aa434,Undirected,0.188516,3,4.304589,genre,philosophie de la libération
+kw_1850256e89af9569,kw_1af2291a0e31932b,Undirected,0.188121,6,4.31573,prostitution,politique
+kw_112e4ad720d7036e,kw_1af2291a0e31932b,Undirected,0.187034,6,4.346625,classes sociales,politique
+kw_1c0203627c0442c0,kw_339dc5e593b04ec4,Undirected,0.186222,7,4.369932,politisation,maloca
+kw_52357a52c4b048f0,kw_6a2e0debee3b2d29,Undirected,0.185899,1,4.379272,tourisme,partis politiques
+kw_1c0203627c0442c0,kw_df9956fc59a3e301,Undirected,0.185695,7,4.38518,politisation,Nahuas
+kw_21a2f9a71e45af3b,kw_d9e3f193519bb5b4,Undirected,0.184428,0,4.422173,revenus,dépense publique
+kw_4d5507fc62a2d3c9,kw_c4ec44c3d78c013b,Undirected,0.184128,5,4.430993,patrimoine,mémoire
+kw_ba0d59e4880974aa,kw_c32aade276b74143,Undirected,0.183224,7,4.457807,afro-descendants,discrimination
+kw_6a2e0debee3b2d29,kw_ae456bd4434260eb,Undirected,0.182797,1,4.470538,partis politiques,développement durable
+kw_1af2291a0e31932b,kw_b68fe19776e8451a,Undirected,0.182362,6,4.483613,politique,Mapuches
+kw_359bb2f6946ec286,kw_fbebdac12cbb49dd,Undirected,0.18225,3,4.486968,genre,évangélisation
+kw_1faadf5462758b49,kw_273ff792514f4e63,Undirected,0.181929,4,4.496641,mobilité,quartier
+kw_ba0d59e4880974aa,kw_edc404e8b714e3d3,Undirected,0.18184,7,4.499343,afro-descendants,Uitoto
+kw_52134ceb88616584,kw_c08773e3ad65da6e,Undirected,0.180687,3,4.534432,urbain,communauté
+kw_1faadf5462758b49,kw_b4c79069b7cfb464,Undirected,0.17929,4,4.577543,mobilité,guerre
+kw_4d5507fc62a2d3c9,kw_510faae148494c3a,Undirected,0.177879,5,4.621789,patrimoine,sciences
+kw_90b588a03fbe9090,kw_b68fe19776e8451a,Undirected,0.176602,6,4.662455,livre,Mapuches
+kw_1a4867a93e0553d7,kw_dde0a49f6e0cf1b9,Undirected,0.176593,2,4.662729,ségrégation,développement
+kw_468bf332b5c761ce,kw_6a2e0debee3b2d29,Undirected,0.176318,1,4.671566,mouvements sociaux,partis politiques
+kw_0acb5e7bf27300a6,kw_359bb2f6946ec286,Undirected,0.175956,3,4.683247,catholicisme,genre
+kw_510faae148494c3a,kw_c4ec44c3d78c013b,Undirected,0.175716,5,4.690989,sciences,mémoire
+kw_1faadf5462758b49,kw_a42027ab1fcfa21b,Undirected,0.17571,4,4.691191,mobilité,subordination
+kw_54a5919641afb795,kw_dde0a49f6e0cf1b9,Undirected,0.175167,2,4.708844,militaire,développement
+kw_273ff792514f4e63,kw_35d888ee4cc35359,Undirected,0.175001,4,4.714244,quartier,conseils communaux
+kw_dde0a49f6e0cf1b9,kw_ee929b8a8c6bec6c,Undirected,0.173836,2,4.75254,développement,développement rural
+kw_468bf332b5c761ce,kw_eef73646da7631f7,Undirected,0.17292,1,4.783018,mouvements sociaux,relations internationales
+kw_deeb88b02344f581,kw_eef73646da7631f7,Undirected,0.171103,1,4.844439,économie,relations internationales
+kw_a8b15ff787d3b176,kw_dde0a49f6e0cf1b9,Undirected,0.171063,2,4.845805,créole,développement
+kw_52357a52c4b048f0,kw_eef73646da7631f7,Undirected,0.17101,1,4.847608,tourisme,relations internationales
+kw_cd119199c8a85ae2,kw_dde0a49f6e0cf1b9,Undirected,0.169521,2,4.898968,frontière,développement
+kw_273ff792514f4e63,kw_3e85bacaaee091eb,Undirected,0.169189,4,4.910546,quartier,Parti des travailleurs
+kw_359bb2f6946ec286,kw_e0c6f6bae25549b6,Undirected,0.167963,3,4.953686,genre,période coloniale
+kw_43ddfc13f518baa0,kw_fc49dcbafa143994,Undirected,0.165778,3,5.032166,indiens,peuples indigènes
+kw_e0c6f6bae25549b6,kw_fc49dcbafa143994,Undirected,0.165683,3,5.035629,période coloniale,peuples indigènes
+kw_bfd91f77ed83f865,kw_e0c6f6bae25549b6,Undirected,0.163185,3,5.128003,risques naturels,période coloniale
+kw_273ff792514f4e63,kw_b4c79069b7cfb464,Undirected,0.161454,4,5.193704,quartier,guerre
+kw_c30209f5948aa434,kw_e0c6f6bae25549b6,Undirected,0.159651,3,5.26365,philosophie de la libération,période coloniale
+kw_0acb5e7bf27300a6,kw_fc49dcbafa143994,Undirected,0.158767,3,5.298527,catholicisme,peuples indigènes
+kw_273ff792514f4e63,kw_a42027ab1fcfa21b,Undirected,0.158692,4,5.301508,quartier,subordination
+kw_b2e59181d321d2a6,kw_e68472dea31f331a,Undirected,0.156911,0,5.373055,nahuatl,identité
+kw_d05f736047487c5e,kw_e68472dea31f331a,Undirected,0.156712,0,5.381121,microfinance,identité
+kw_45cd4b78ecdb9160,kw_e68472dea31f331a,Undirected,0.156683,0,5.382323,tradition,identité
+kw_359bb2f6946ec286,kw_43ddfc13f518baa0,Undirected,0.156379,3,5.394723,genre,indiens
+kw_73efcea86f18afed,kw_e0c6f6bae25549b6,Undirected,0.15584,3,5.416825,analyse des cadres,période coloniale
+kw_85283990e814cfe5,kw_b68fe19776e8451a,Undirected,0.155409,6,5.434617,desastre,Mapuches
+kw_52152ecb5dc4fce3,kw_df9956fc59a3e301,Undirected,0.155143,7,5.44565,eau,Nahuas
+kw_52152ecb5dc4fce3,kw_dfd30df69b5a426c,Undirected,0.15508,7,5.448298,eau,Teenek
+kw_c30209f5948aa434,kw_fbebdac12cbb49dd,Undirected,0.154914,3,5.455215,philosophie de la libération,évangélisation
+kw_52152ecb5dc4fce3,kw_8f72fc9251cf9a6e,Undirected,0.154771,7,5.461166,eau,presse
+kw_52152ecb5dc4fce3,kw_5a2cd0f4f8269f3c,Undirected,0.154129,7,5.488078,eau,enseignement
+kw_52152ecb5dc4fce3,kw_c919bf26d5232bcb,Undirected,0.154098,7,5.489389,eau,privatisation
+kw_43ddfc13f518baa0,kw_52134ceb88616584,Undirected,0.153477,3,5.515638,indiens,urbain
+kw_43ddfc13f518baa0,kw_e0c6f6bae25549b6,Undirected,0.152036,3,5.577403,indiens,période coloniale
+kw_4bde515690dd2573,kw_7972f5e2b3d835bd,Undirected,0.150124,0,5.661174,participation,coopérative de crédit
+kw_43ddfc13f518baa0,kw_fbebdac12cbb49dd,Undirected,0.146014,3,5.848653,indiens,évangélisation
+kw_7972f5e2b3d835bd,kw_fdc4d9e0f03a947b,Undirected,0.145331,0,5.880846,coopérative de crédit,patrimonialisation
+kw_4bde515690dd2573,kw_fdc4d9e0f03a947b,Undirected,0.142549,0,6.015122,participation,patrimonialisation
+kw_e68472dea31f331a,kw_fdc4d9e0f03a947b,Undirected,0.141271,0,6.078613,identité,patrimonialisation
+kw_8377d1d7b119bbe1,kw_c8255310875d2770,Undirected,0.140757,4,6.104451,Alliance Populaire Révolutionnaire Américaine (APRA),usines récupérées
+kw_0acb5e7bf27300a6,kw_c08773e3ad65da6e,Undirected,0.137636,3,6.265515,catholicisme,communauté
+kw_8377d1d7b119bbe1,kw_f3c6ffb37c34ffdb,Undirected,0.134097,4,6.457268,Alliance Populaire Révolutionnaire Américaine (APRA),autonomisation
+kw_8377d1d7b119bbe1,kw_8c8266b9e3c17e48,Undirected,0.132887,4,6.525202,Alliance Populaire Révolutionnaire Américaine (APRA),arts plastiques
+kw_4d815a31300308f4,kw_fdc4d9e0f03a947b,Undirected,0.132452,0,6.549932,vulnérabilité,patrimonialisation
+kw_e74470659f087a25,kw_ee929b8a8c6bec6c,Undirected,0.131542,2,6.602115,action collective,développement rural
+kw_8377d1d7b119bbe1,kw_d7fa191667434956,Undirected,0.131007,4,6.633153,Alliance Populaire Révolutionnaire Américaine (APRA),drainage
+kw_a2cd2256c7187dd9,kw_fdc4d9e0f03a947b,Undirected,0.130995,0,6.633899,multiculturalisme,patrimonialisation
+kw_8377d1d7b119bbe1,kw_a42027ab1fcfa21b,Undirected,0.13037,4,6.670485,Alliance Populaire Révolutionnaire Américaine (APRA),subordination
+kw_2076d3c0ff8b94cf,kw_f97bd670b535b8bb,Undirected,0.130232,7,6.678586,exploitation sexuelle,crise économique
+kw_dfc7110e739fd66e,kw_f97bd670b535b8bb,Undirected,0.129945,7,6.695548,recensement,crise économique
+kw_dde0a49f6e0cf1b9,kw_e74470659f087a25,Undirected,0.129611,2,6.715376,développement,action collective
+kw_edc404e8b714e3d3,kw_f97bd670b535b8bb,Undirected,0.128884,7,6.758916,Uitoto,crise économique
+kw_c32aade276b74143,kw_f97bd670b535b8bb,Undirected,0.126164,7,6.92621,discrimination,crise économique
+kw_1c0203627c0442c0,kw_f97bd670b535b8bb,Undirected,0.12552,7,6.966889,politisation,crise économique
+kw_a8b15ff787d3b176,kw_e74470659f087a25,Undirected,0.124028,2,7.062668,créole,action collective
+kw_cd119199c8a85ae2,kw_e74470659f087a25,Undirected,0.123953,2,7.067558,frontière,action collective
+kw_216ea147ae21da0e,kw_e74470659f087a25,Undirected,0.121998,2,7.196885,Valadés,action collective
+kw_4bde515690dd2573,kw_568ec490f96b8ef8,Undirected,0.121834,0,7.207901,participation,artisanat
+kw_4bde515690dd2573,kw_cadd87319d04553d,Undirected,0.12128,0,7.245407,participation,études d’impact
+kw_36375989fa740895,kw_4bde515690dd2573,Undirected,0.121129,0,7.255629,tradition civiliste,participation

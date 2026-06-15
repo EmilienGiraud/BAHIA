@@ -1,0 +1,31 @@
+{
+  "source": "human",
+  "row_count": 209,
+  "selected_k": 8,
+  "selected_silhouette": 0.3304,
+  "features": [
+    "lexical_score",
+    "structural_score_title",
+    "structural_score_subtitle",
+    "structural_score_abstract",
+    "structural_score_introduction",
+    "structural_score_conclusion",
+    "structural_score_fulltext",
+    "tfidf_similarity_score",
+    "embedding_similarity_score",
+    "text_distance",
+    "log_global_frequency",
+    "matched_human_keyword",
+    "is_generic_candidate"
+  ],
+  "pca_explained_variance_ratio": [
+    0.3898,
+    0.127
+  ],
+  "files": {
+    "model_selection": "files/cal/resultats/archive/tests/limit_100/bahia/clustering/human/human_model_selection.csv",
+    "best_profiles": "files/cal/resultats/archive/tests/limit_100/bahia/clustering/human/human_cluster_profiles_k8.csv",
+    "best_examples": "files/cal/resultats/archive/tests/limit_100/bahia/clustering/human/human_cluster_examples_k8.csv",
+    "best_clusters": "files/cal/resultats/archive/tests/limit_100/bahia/clustering/human/human_keyword_clusters_k8.csv"
+  }
+}

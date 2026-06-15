@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1426" height="382" viewBox="0 0 1426 382">
+<style>text{font-family:Arial,sans-serif}.title{font-size:22px;font-weight:700}.label{font-size:11px}</style>
+<rect width="1426" height="382" fill="#ffffff"/>
+<text x="28" y="38" class="title">Human keywords cluster profiles</text>
+<text x="190" y="84" class="label" transform="rotate(-35 190 84)">lexical score</text>
+<text x="282" y="84" class="label" transform="rotate(-35 282 84)">structural score title</text>
+<text x="374" y="84" class="label" transform="rotate(-35 374 84)">structural score subtitle</text>
+<text x="466" y="84" class="label" transform="rotate(-35 466 84)">structural score abstract</text>
+<text x="558" y="84" class="label" transform="rotate(-35 558 84)">structural score introduction</text>
+<text x="650" y="84" class="label" transform="rotate(-35 650 84)">structural score conclusion</text>
+<text x="742" y="84" class="label" transform="rotate(-35 742 84)">structural score fulltext</text>
+<text x="834" y="84" class="label" transform="rotate(-35 834 84)">tfidf similarity score</text>
+<text x="926" y="84" class="label" transform="rotate(-35 926 84)">embedding similarity score</text>
+<text x="1018" y="84" class="label" transform="rotate(-35 1018 84)">text distance</text>
+<text x="1110" y="84" class="label" transform="rotate(-35 1110 84)">log global frequency</text>
+<text x="1202" y="84" class="label" transform="rotate(-35 1202 84)">matched human keyword</text>
+<text x="1294" y="84" class="label" transform="rotate(-35 1294 84)">is generic candidate</text>
+<text x="28" y="118" class="label">cluster 0</text>
+<rect x="190" y="96" width="90" height="32" fill="rgb(96,102,203)"><title>lexical_score: 0.96</title></rect>
+<rect x="282" y="96" width="90" height="32" fill="rgb(243,249,255)"><title>structural_score_title: 0.01</title></rect>
+<rect x="374" y="96" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="96" width="90" height="32" fill="rgb(111,117,208)"><title>structural_score_abstract: 0.864</title></rect>
+<rect x="558" y="96" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_introduction: 0.0</title></rect>
+<rect x="650" y="96" width="90" height="32" fill="rgb(243,249,255)"><title>structural_score_conclusion: 0.0075</title></rect>
+<rect x="742" y="96" width="90" height="32" fill="rgb(217,223,246)"><title>structural_score_fulltext: 0.18</title></rect>
+<rect x="834" y="96" width="90" height="32" fill="rgb(217,223,246)"><title>tfidf_similarity_score: 0.1771</title></rect>
+<rect x="926" y="96" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="96" width="90" height="32" fill="rgb(223,229,248)"><title>text_distance: 0.136</title></rect>
+<rect x="1110" y="96" width="90" height="32" fill="rgb(200,206,240)"><title>log_global_frequency: 1.141</title></rect>
+<rect x="1202" y="96" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="96" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="152" class="label">cluster 1</text>
+<rect x="190" y="130" width="90" height="32" fill="rgb(102,108,205)"><title>lexical_score: 0.92</title></rect>
+<rect x="282" y="130" width="90" height="32" fill="rgb(235,241,252)"><title>structural_score_title: 0.06</title></rect>
+<rect x="374" y="130" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="130" width="90" height="32" fill="rgb(225,231,248)"><title>structural_score_abstract: 0.1276</title></rect>
+<rect x="558" y="130" width="90" height="32" fill="rgb(243,249,255)"><title>structural_score_introduction: 0.0123</title></rect>
+<rect x="650" y="130" width="90" height="32" fill="rgb(228,234,250)"><title>structural_score_conclusion: 0.1036</title></rect>
+<rect x="742" y="130" width="90" height="32" fill="rgb(180,186,233)"><title>structural_score_fulltext: 0.414</title></rect>
+<rect x="834" y="130" width="90" height="32" fill="rgb(220,226,247)"><title>tfidf_similarity_score: 0.1607</title></rect>
+<rect x="926" y="130" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="130" width="90" height="32" fill="rgb(159,165,225)"><title>text_distance: 0.5497</title></rect>
+<rect x="1110" y="130" width="90" height="32" fill="rgb(200,206,240)"><title>log_global_frequency: 1.1511</title></rect>
+<rect x="1202" y="130" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="130" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="186" class="label">cluster 2</text>
+<rect x="190" y="164" width="90" height="32" fill="rgb(90,96,200)"><title>lexical_score: 1.0</title></rect>
+<rect x="282" y="164" width="90" height="32" fill="rgb(240,246,254)"><title>structural_score_title: 0.0273</title></rect>
+<rect x="374" y="164" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="164" width="90" height="32" fill="rgb(112,118,208)"><title>structural_score_abstract: 0.855</title></rect>
+<rect x="558" y="164" width="90" height="32" fill="rgb(195,201,238)"><title>structural_score_introduction: 0.3205</title></rect>
+<rect x="650" y="164" width="90" height="32" fill="rgb(144,150,220)"><title>structural_score_conclusion: 0.6477</title></rect>
+<rect x="742" y="164" width="90" height="32" fill="rgb(177,183,232)"><title>structural_score_fulltext: 0.4336</title></rect>
+<rect x="834" y="164" width="90" height="32" fill="rgb(215,221,245)"><title>tfidf_similarity_score: 0.1877</title></rect>
+<rect x="926" y="164" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="164" width="90" height="32" fill="rgb(227,233,249)"><title>text_distance: 0.1136</title></rect>
+<rect x="1110" y="164" width="90" height="32" fill="rgb(189,195,236)"><title>log_global_frequency: 1.4229</title></rect>
+<rect x="1202" y="164" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="164" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="220" class="label">cluster 3</text>
+<rect x="190" y="198" width="90" height="32" fill="rgb(236,242,252)"><title>lexical_score: 0.0568</title></rect>
+<rect x="282" y="198" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_title: 0.0</title></rect>
+<rect x="374" y="198" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="198" width="90" height="32" fill="rgb(238,244,253)"><title>structural_score_abstract: 0.0438</title></rect>
+<rect x="558" y="198" width="90" height="32" fill="rgb(244,250,255)"><title>structural_score_introduction: 0.0061</title></rect>
+<rect x="650" y="198" width="90" height="32" fill="rgb(244,250,255)"><title>structural_score_conclusion: 0.0061</title></rect>
+<rect x="742" y="198" width="90" height="32" fill="rgb(243,249,255)"><title>structural_score_fulltext: 0.0109</title></rect>
+<rect x="834" y="198" width="90" height="32" fill="rgb(229,235,250)"><title>tfidf_similarity_score: 0.103</title></rect>
+<rect x="926" y="198" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="198" width="90" height="32" fill="rgb(108,114,207)"><title>text_distance: 0.8777</title></rect>
+<rect x="1110" y="198" width="90" height="32" fill="rgb(203,209,241)"><title>log_global_frequency: 1.0599</title></rect>
+<rect x="1202" y="198" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="198" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="254" class="label">cluster 4</text>
+<rect x="190" y="232" width="90" height="32" fill="rgb(94,100,202)"><title>lexical_score: 0.9711</title></rect>
+<rect x="282" y="232" width="90" height="32" fill="rgb(97,103,203)"><title>structural_score_title: 0.9489</title></rect>
+<rect x="374" y="232" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="232" width="90" height="32" fill="rgb(169,175,229)"><title>structural_score_abstract: 0.487</title></rect>
+<rect x="558" y="232" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_introduction: 0.0</title></rect>
+<rect x="650" y="232" width="90" height="32" fill="rgb(241,247,254)"><title>structural_score_conclusion: 0.025</title></rect>
+<rect x="742" y="232" width="90" height="32" fill="rgb(183,189,234)"><title>structural_score_fulltext: 0.3945</title></rect>
+<rect x="834" y="232" width="90" height="32" fill="rgb(187,193,235)"><title>tfidf_similarity_score: 0.3726</title></rect>
+<rect x="926" y="232" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="232" width="90" height="32" fill="rgb(240,246,254)"><title>text_distance: 0.0277</title></rect>
+<rect x="1110" y="232" width="90" height="32" fill="rgb(204,210,241)"><title>log_global_frequency: 1.0353</title></rect>
+<rect x="1202" y="232" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="232" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="288" class="label">cluster 5</text>
+<rect x="190" y="266" width="90" height="32" fill="rgb(90,96,200)"><title>lexical_score: 1.0</title></rect>
+<rect x="282" y="266" width="90" height="32" fill="rgb(226,232,249)"><title>structural_score_title: 0.12</title></rect>
+<rect x="374" y="266" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="266" width="90" height="32" fill="rgb(133,139,216)"><title>structural_score_abstract: 0.72</title></rect>
+<rect x="558" y="266" width="90" height="32" fill="rgb(198,204,239)"><title>structural_score_introduction: 0.3</title></rect>
+<rect x="650" y="266" width="90" height="32" fill="rgb(198,204,239)"><title>structural_score_conclusion: 0.3</title></rect>
+<rect x="742" y="266" width="90" height="32" fill="rgb(175,181,231)"><title>structural_score_fulltext: 0.45</title></rect>
+<rect x="834" y="266" width="90" height="32" fill="rgb(215,221,245)"><title>tfidf_similarity_score: 0.192</title></rect>
+<rect x="926" y="266" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="266" width="90" height="32" fill="rgb(215,221,245)"><title>text_distance: 0.19</title></rect>
+<rect x="1110" y="266" width="90" height="32" fill="rgb(202,208,240)"><title>log_global_frequency: 1.109</title></rect>
+<rect x="1202" y="266" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="266" width="90" height="32" fill="rgb(90,96,200)"><title>is_generic_candidate: 1.0</title></rect>
+<text x="28" y="322" class="label">cluster 6</text>
+<rect x="190" y="300" width="90" height="32" fill="rgb(90,96,200)"><title>lexical_score: 1.0</title></rect>
+<rect x="282" y="300" width="90" height="32" fill="rgb(102,108,205)"><title>structural_score_title: 0.92</title></rect>
+<rect x="374" y="300" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="300" width="90" height="32" fill="rgb(132,138,216)"><title>structural_score_abstract: 0.7272</title></rect>
+<rect x="558" y="300" width="90" height="32" fill="rgb(199,205,239)"><title>structural_score_introduction: 0.291</title></rect>
+<rect x="650" y="300" width="90" height="32" fill="rgb(139,145,218)"><title>structural_score_conclusion: 0.678</title></rect>
+<rect x="742" y="300" width="90" height="32" fill="rgb(175,181,231)"><title>structural_score_fulltext: 0.45</title></rect>
+<rect x="834" y="300" width="90" height="32" fill="rgb(199,205,239)"><title>tfidf_similarity_score: 0.2953</title></rect>
+<rect x="926" y="300" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="300" width="90" height="32" fill="rgb(236,242,252)"><title>text_distance: 0.056</title></rect>
+<rect x="1110" y="300" width="90" height="32" fill="rgb(206,212,242)"><title>log_global_frequency: 0.9925</title></rect>
+<rect x="1202" y="300" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="300" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+<text x="28" y="356" class="label">cluster 7</text>
+<rect x="190" y="334" width="90" height="32" fill="rgb(93,99,202)"><title>lexical_score: 0.9765</title></rect>
+<rect x="282" y="334" width="90" height="32" fill="rgb(222,228,247)"><title>structural_score_title: 0.1471</title></rect>
+<rect x="374" y="334" width="90" height="32" fill="rgb(245,251,255)"><title>structural_score_subtitle: 0.0</title></rect>
+<rect x="466" y="334" width="90" height="32" fill="rgb(190,196,236)"><title>structural_score_abstract: 0.3547</title></rect>
+<rect x="558" y="334" width="90" height="32" fill="rgb(134,140,216)"><title>structural_score_introduction: 0.7147</title></rect>
+<rect x="650" y="334" width="90" height="32" fill="rgb(229,235,250)"><title>structural_score_conclusion: 0.0971</title></rect>
+<rect x="742" y="334" width="90" height="32" fill="rgb(176,182,231)"><title>structural_score_fulltext: 0.4394</title></rect>
+<rect x="834" y="334" width="90" height="32" fill="rgb(215,221,245)"><title>tfidf_similarity_score: 0.1913</title></rect>
+<rect x="926" y="334" width="90" height="32" fill="rgb(245,251,255)"><title>embedding_similarity_score: 0.0</title></rect>
+<rect x="1018" y="334" width="90" height="32" fill="rgb(212,218,244)"><title>text_distance: 0.2124</title></rect>
+<rect x="1110" y="334" width="90" height="32" fill="rgb(215,221,245)"><title>log_global_frequency: 0.7578</title></rect>
+<rect x="1202" y="334" width="90" height="32" fill="rgb(90,96,200)"><title>matched_human_keyword: 1.0</title></rect>
+<rect x="1294" y="334" width="90" height="32" fill="rgb(245,251,255)"><title>is_generic_candidate: 0.0</title></rect>
+</svg>

@@ -20,11 +20,11 @@ def load_env_file():
 
 
 def get_mongodb_uri():
-    return os.getenv("MONGODB_URI", "mongodb://localhost:27017")
+    return os.getenv("MONGODB_URI") or os.getenv("MONGODB_ADDON_URI") or "mongodb://localhost:27017"
 
 
 def get_database_name():
-    return os.getenv("MONGODB_DB_NAME", "openedition_scraper")
+    return os.getenv("MONGODB_DB_NAME") or os.getenv("MONGODB_ADDON_DB") or "openedition_scraper"
 
 
 class MongoBackend:
@@ -48,6 +48,11 @@ class MongoBackend:
         self.db.dataset_manifests.create_index("review_slug", unique=True)
         self.db.dataset_keyword_stats.create_index("review_slug", unique=True)
         self.db.dataset_article_indices.create_index([("review_slug", 1), ("kind", 1), ("key", 1)], unique=True)
+        self.db.thesaurus_manifests.create_index("source", unique=True)
+        self.db.thesaurus_concepts.create_index(
+            [("source", 1), ("thesaurus_id", 1), ("concept_id", 1)],
+            unique=True,
+        )
 
         self.db.dataset_articles.create_index([("review_slug", 1), ("journal.year", 1)])
         self.db.dataset_articles.create_index([("review_slug", 1), ("source_keywords", 1)])
@@ -57,6 +62,12 @@ class MongoBackend:
         self.db.dataset_articles.create_index(
             [("title", "text"), ("subtitle", "text"), ("fulltext", "text")],
             name="dataset_articles_fulltext_text",
+        )
+        self.db.thesaurus_concepts.create_index([("source", 1), ("language", 1), ("normalized_label", 1)])
+        self.db.thesaurus_concepts.create_index([("source", 1), ("ark_id", 1)])
+        self.db.thesaurus_concepts.create_index(
+            [("pref_label", "text")],
+            name="thesaurus_concepts_pref_label_text",
         )
 
     def close(self):
@@ -145,6 +156,30 @@ class MongoBackend:
             self.db.review_terms.bulk_write(term_ops, ordered=False)
         if index_ops:
             self.db.dataset_article_indices.bulk_write(index_ops, ordered=False)
+
+    def write_thesaurus(self, source: str, payload: dict):
+        self.ensure_indexes()
+        concepts = payload.get("concepts", [])
+        self.db.thesaurus_concepts.delete_many({"source": source})
+
+        batch = []
+        for concept in concepts:
+            doc = {
+                "_id": f"{source}:{concept['thesaurus_id']}:{concept['concept_id']}",
+                **concept,
+            }
+            batch.append(ReplaceOne({"_id": doc["_id"]}, doc, upsert=True))
+            if len(batch) >= 1000:
+                self.db.thesaurus_concepts.bulk_write(batch, ordered=False)
+                batch = []
+        if batch:
+            self.db.thesaurus_concepts.bulk_write(batch, ordered=False)
+
+        self.db.thesaurus_manifests.replace_one(
+            {"source": source},
+            {"source": source, **payload.get("meta", {})},
+            upsert=True,
+        )
 
 
 def mongodb_available():

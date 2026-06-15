@@ -1,0 +1,19 @@
+{
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/dataset/articles.json",
+  "output": "files/cal/resultats/archive/tests/limit_20/selected/dataset/cal_articles_all_french_keywords.json",
+  "article_count": 20,
+  "original_language_counts": {
+    "es": 1,
+    "fr": 19
+  },
+  "articles_with_french_reference_keywords": 13,
+  "kept_keyword_occurrences": 53,
+  "removed_keyword_occurrences": 1,
+  "top_removed_keywords": [
+    {
+      "keyword": "concertación",
+      "count": 1
+    }
+  ],
+  "policy": "All CAL articles are kept. LLM output is forced to French by setting lang='fr'. Human reference keywords are filtered with a conservative non-French heuristic."
+}

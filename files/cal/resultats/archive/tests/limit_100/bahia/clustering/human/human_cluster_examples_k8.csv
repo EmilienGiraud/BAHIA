@@ -1,0 +1,90 @@
+article_id,cluster,keyword,keyword_type,lexical_score,source_category,text_distance,tfidf_similarity_score,title
+695,0,vulnérabilité,reformulatif,0.6,human,0.46,0.1096,Más allá del desastre. Reproducción de la vulnerabilidad en el estado Vargas (Venezuela)
+872,0,indiens,strategique,0.6,human,0.46,0.1076,El factor indígena y los marcos de la acción colectiva en Bolivia (2000-2005) No pienses en un Indio
+679,0,dépense publique,reformulatif,0.6,human,0.46,0.0611,La disminución de la pobreza en Venezuela entre 2001 y 2007 : alcance y sostenibilidad
+361,0,multiculturalisme,extractif,1.0,human,0.1,0.3277,Patrimonializar al indígena. Imaginación del multiculturalismo neoliberal en Chile
+803,0,développement,extractif,1.0,human,0.1,0.2992,Le grand projet du président Lula : le détournement polémique des eaux du São Francisco
+831,0,participation,extractif,1.0,human,0.1,0.2761,O novo desenvolvimento regional sob arranjo : participação social e empregos ambientais no Nordeste nos governos FHC e Lula
+679,0,pauvreté,extractif,1.0,human,0.1,0.2736,La disminución de la pobreza en Venezuela entre 2001 y 2007 : alcance y sostenibilidad
+361,0,patrimonialisation,extractif,1.0,human,0.1,0.2688,Patrimonializar al indígena. Imaginación del multiculturalismo neoliberal en Chile
+984,0,paysans,extractif,1.0,human,0.1,0.2467,De las rutas a las urnas. Intercambios y lealtades en el movimiento campesino paraguayo
+984,0,partis politiques,extractif,1.0,human,0.1,0.2242,De las rutas a las urnas. Intercambios y lealtades en el movimiento campesino paraguayo
+814,0,coopérative de crédit,extractif,1.0,human,0.1,0.2207,"Le crédit, outil d’inclusion sociale : le cas de Valente (Bahia)"
+501,0,indiens,extractif,1.0,human,0.1,0.2163,"Trasplantar el árbol de la sabiduría: malocas, maloqueros urbanos y comunidades de pensamiento en Bogotá"
+634,1,transculturalité,a_verifier,0.6,human,0.73,0.1571,Métissages et espaces transculturels : reflet d’image et mises en scène chez les Indiens Tapeba
+414,1,action collective,a_verifier,0.6,human,0.73,0.1539,De la démobilisation au réinvestissement « local ». Mouvements sociaux locaux et territoires au Chili
+580,1,peuples indigènes,a_verifier,0.6,human,0.73,0.1461,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+769,1,aménagement du territoire,a_verifier,0.6,human,0.73,0.1296,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+895,1,patrimoine immatériel,a_verifier,0.6,human,0.73,0.1083,Entre l’image et l’écrit. La politique tukano de patrimonialisation en Amazonie
+149,1,mouvements sociaux,a_verifier,0.6,human,0.73,0.0915,Stabilité politique et crise de la représentation au Chili
+299,1,OIT,a_verifier,0.6,human,0.73,0.085,Le Programme indien-andin des Nations unies (années 1950-1960)
+998,1,action collective,a_verifier,0.6,human,0.73,0.0802,L’usage du quartier dans les politiques de « participation citoyenne ». Vers un « ancrage mobile » aux marges de Rosario et de Montevideo ?
+861,1,opinion publique,reformulatif,0.6,human,0.6608,0.3392,"Le catholicisme et la conquête de l’opinion publique (Colombie, 1845-1886)"
+133,1,politiques publiques,extractif,1.0,human,0.55,0.3859,Un cycle de politiques environnementales
+665,1,échanges scientifiques,extractif,1.0,human,0.55,0.3484,La science médicale entre la France et le Brésil : stratégies d’échange scientifique dans l’entre-deux-guerres
+111,1,relations internationales,reformulatif,0.6,human,0.55,0.3292,La politique extérieure du Chili : le retour aux origines
+769,2,politiques publiques,extractif,1.0,human,0.25,0.2341,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+478,2,action collective,extractif,1.0,human,0.25,0.2167,L’Alliance populaire révolutionnaire américaine (APRA) comme dynamique transnationale. Du réseau à la fabrication d’un discours nationaliste
+388,2,mouvements sociaux,extractif,1.0,human,0.1,0.3153,Le réinvestissement de l’espace local par les mouvements mexicains : refuge après les impasses politiques ou creuset d’une nouvelle culture politique ?
+580,2,indiens,extractif,1.0,human,0.1,0.2568,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+402,2,action collective,extractif,1.0,human,0.1,0.2288,"Une action locale à portée transfrontalière. Le Colectivo Chilpancingo à Tijuana, Mexique"
+814,2,développement rural,extractif,1.0,human,0.1,0.2199,"Le crédit, outil d’inclusion sociale : le cas de Valente (Bahia)"
+814,2,développement,extractif,1.0,human,0.1,0.2158,"Le crédit, outil d’inclusion sociale : le cas de Valente (Bahia)"
+133,2,développement,extractif,1.0,human,0.1,0.203,Un cycle de politiques environnementales
+952,2,participation,extractif,1.0,human,0.1,0.2019,De l’association de quartier au réseau de soutien partisan. Éléments pour une analyse localisée des relations clientélaires au Costa Rica
+998,2,mobilité,extractif,1.0,human,0.1,0.2017,L’usage du quartier dans les politiques de « participation citoyenne ». Vers un « ancrage mobile » aux marges de Rosario et de Montevideo ?
+262,2,indiens,extractif,1.0,human,0.1,0.1956,"De l’ encomendero au marchand : charité et évangélisation dans le Pérou colonial, xvi e - xvii e siècles"
+847,2,ségrégation,extractif,1.0,human,0.1,0.1883,Le Parti des Travailleurs gouverne la ville de Recife
+193,3,genre,a_verifier,0.0,human,0.9907,0.0093,Prostitution adolescente et économie domestique dans le contexte portuaire de Pucallpa (Amazonie péruvienne)
+299,3,ONU,a_verifier,0.0,human,0.9839,0.0161,Le Programme indien-andin des Nations unies (années 1950-1960)
+619,3,indiens,strategique,0.0,human,0.9794,0.0206,"El tesoro de Kuna Yala. Turismo, inversiones extranjeras y neocolonialismo en Panamá"
+831,3,État,a_verifier,0.0,human,0.9742,0.0258,O novo desenvolvimento regional sob arranjo : participação social e empregos ambientais no Nordeste nos governos FHC e Lula
+580,3,catholicisme,a_verifier,0.0,human,0.9737,0.0263,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+118,3,communauté,a_verifier,0.0,human,0.9719,0.0281,"Los Mapuches: historia, cultura y conflicto"
+984,3,militantisme,a_verifier,0.0,human,0.9684,0.0316,De las rutas a las urnas. Intercambios y lealtades en el movimiento campesino paraguayo
+501,3,urbain,a_verifier,0.0,human,0.9496,0.0504,"Trasplantar el árbol de la sabiduría: malocas, maloqueros urbanos y comunidades de pensamiento en Bogotá"
+501,3,identité,a_verifier,0.0,human,0.9388,0.0612,"Trasplantar el árbol de la sabiduría: malocas, maloqueros urbanos y comunidades de pensamiento en Bogotá"
+118,3,indiens,strategique,0.0,human,0.9387,0.0613,"Los Mapuches: historia, cultura y conflicto"
+619,3,peuples indigènes,a_verifier,0.0,human,0.9386,0.0614,"El tesoro de Kuna Yala. Turismo, inversiones extranjeras y neocolonialismo en Panamá"
+710,3,pluriethnicité,a_verifier,0.0,human,0.9379,0.0621,Des Afro-descendants dans un pays « blanc ». Vers l’effectivité de l’égalité raciale au Costa Rica
+478,4,Alliance Populaire Révolutionnaire Américaine (APRA),reformulatif,0.48,human,0.3978,0.6022,L’Alliance populaire révolutionnaire américaine (APRA) comme dynamique transnationale. Du réseau à la fabrication d’un discours nationaliste
+769,4,développement durable,extractif,1.0,human,0.1,0.415,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+651,4,patrimonialisation,extractif,1.0,human,0.0,0.7113,"Tourisme, patrimonialisation et politique"
+463,4,usines récupérées,extractif,1.0,human,0.0,0.4936,Usines récupérées d’Argentine : des mobilisations ouvrières à dimension locale
+414,4,mouvements sociaux,extractif,1.0,human,0.0,0.4472,De la démobilisation au réinvestissement « local ». Mouvements sociaux locaux et territoires au Chili
+1012,4,Parti des travailleurs,extractif,1.0,human,0.0,0.4121,Implantation locale et relations clientélaires. Le cas du Parti des travailleurs à Brasilia
+769,4,urbain,extractif,1.0,human,0.0,0.366,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+970,4,subordination,extractif,1.0,human,0.0,0.3606,La démocratie participative entre subordination et autonomisation politique. Les Conseils communaux à Maracaibo (Venezuela)
+970,4,autonomisation,extractif,1.0,human,0.0,0.3556,La démocratie participative entre subordination et autonomisation politique. Les Conseils communaux à Maracaibo (Venezuela)
+970,4,conseils communaux,extractif,1.0,human,0.0,0.337,La démocratie participative entre subordination et autonomisation politique. Les Conseils communaux à Maracaibo (Venezuela)
+769,4,développement,extractif,1.0,human,0.0,0.33,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+769,4,drainage,extractif,1.0,human,0.0,0.3159,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+895,5,patrimoine,extractif,1.0,human,0.55,0.159,Entre l’image et l’écrit. La politique tukano de patrimonialisation en Amazonie
+665,5,sciences,extractif,1.0,human,0.1,0.2794,La science médicale entre la France et le Brésil : stratégies d’échange scientifique dans l’entre-deux-guerres
+651,5,patrimoine,extractif,1.0,human,0.1,0.2544,"Tourisme, patrimonialisation et politique"
+634,5,patrimoine,extractif,1.0,human,0.1,0.1452,Métissages et espaces transculturels : reflet d’image et mises en scène chez les Indiens Tapeba
+634,5,mémoire,extractif,1.0,human,0.1,0.1218,Métissages et espaces transculturels : reflet d’image et mises en scène chez les Indiens Tapeba
+651,6,tourisme,extractif,1.0,human,0.4,0.2788,"Tourisme, patrimonialisation et politique"
+118,6,Mapuches,extractif,1.0,human,0.4,0.2519,"Los Mapuches: historia, cultura y conflicto"
+580,6,rituels,extractif,1.0,human,0.4,0.1667,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+262,6,encomenderos,extractif,1.0,human,0.1,0.2671,"De l’ encomendero au marchand : charité et évangélisation dans le Pérou colonial, xvi e - xvii e siècles"
+695,6,desastre,extractif,1.0,human,0.1,0.2352,Más allá del desastre. Reproducción de la vulnerabilidad en el estado Vargas (Venezuela)
+580,6,patrimonialisation,extractif,1.0,human,0.0,0.5407,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+89,6,classes sociales,extractif,1.0,human,0.0,0.4699,"Que sont les classes sociales devenues ? Stratification, inégalités et mobilité sociale au Chili"
+252,6,Nouvelle-Espagne,extractif,1.0,human,0.0,0.3685,Christianisme et criollismo : les franciscains et la société de Nouvelle-Espagne au xvi e siècle
+886,6,livre,extractif,1.0,human,0.0,0.3674,Rituels du livre en Amazonie
+149,6,politique,extractif,1.0,human,0.0,0.3638,Stabilité politique et crise de la représentation au Chili
+287,6,Vierge du Carmen,extractif,1.0,human,0.0,0.3395,La Vierge du Carmen et l’Indépendance du Chili : Une patronne céleste pour l’armée… et la Nation ?
+89,6,inégalités,extractif,1.0,human,0.0,0.3289,"Que sont les classes sociales devenues ? Stratification, inégalités et mobilité sociale au Chili"
+168,7,crise économique,reformulatif,0.6,human,0.46,0.2711,L’économie chilienne depuis la crise globale
+710,7,discrimination,extractif,1.0,human,0.25,0.354,Des Afro-descendants dans un pays « blanc ». Vers l’effectivité de l’égalité raciale au Costa Rica
+341,7,recensement,extractif,1.0,human,0.25,0.2504,"Description ou prescription ? Les catégories ethnico-raciales comme outils de construction de la nation. Les recensements au Belize, xix e - xx e siècles"
+478,7,politisation,extractif,1.0,human,0.25,0.2192,L’Alliance populaire révolutionnaire américaine (APRA) comme dynamique transnationale. Du réseau à la fabrication d’un discours nationaliste
+193,7,exploitation sexuelle,extractif,1.0,human,0.25,0.2145,Prostitution adolescente et économie domestique dans le contexte portuaire de Pucallpa (Amazonie péruvienne)
+501,7,Uitoto,extractif,1.0,human,0.25,0.1875,"Trasplantar el árbol de la sabiduría: malocas, maloqueros urbanos y comunidades de pensamiento en Bogotá"
+503,7,privatisation,extractif,1.0,human,0.25,0.1626,La gestion privée des services d’eau et d’assainissement en Amérique latine : que reste-t-il des politiques pro-marché de la dernière décennie ?
+238,7,enseignement,extractif,1.0,human,0.25,0.1617,Prier en suivant les sillons : lecture d’un catéchisme pictographique mexicain conservé à Berlin
+580,7,Nahuas,extractif,1.0,human,0.25,0.088,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+580,7,Teenek,extractif,1.0,human,0.25,0.0811,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+861,7,presse,extractif,1.0,human,0.25,0.0624,"Le catholicisme et la conquête de l’opinion publique (Colombie, 1845-1886)"
+503,7,eau,extractif,1.0,human,0.25,0.0507,La gestion privée des services d’eau et d’assainissement en Amérique latine : que reste-t-il des politiques pro-marché de la dernière décennie ?

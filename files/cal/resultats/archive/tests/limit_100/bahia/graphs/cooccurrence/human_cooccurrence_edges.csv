@@ -1,0 +1,17 @@
+source_article_count,source_keyword,source_normalized,target_article_count,target_keyword,target_normalized,weight
+12,indiens,indien,5,patrimonialisation,patrimonialisation,4
+12,indiens,indien,4,peuples indigènes,peuple indigene,4
+6,développement,developpement,6,politiques publiques,politique publique,3
+3,développement durable,developpement durable,6,politiques publiques,politique publique,3
+12,indiens,indien,3,patrimoine,patrimoine,3
+5,patrimonialisation,patrimonialisation,4,peuples indigènes,peuple indigene,3
+5,patrimonialisation,patrimonialisation,3,tourisme,tourisme,3
+2,assainissement,assainissement,3,eau,eau,2
+2,communauté,communaute,12,indiens,indien,2
+6,développement,developpement,3,développement durable,developpement durable,2
+6,développement,developpement,3,eau,eau,2
+12,indiens,indien,2,Mapuches,mapuche,2
+12,indiens,indien,3,tourisme,tourisme,2
+4,mouvements sociaux,mouvement social,3,partis politiques,partis politique,2
+3,participation,participation,2,quartier,quartier,2
+6,politiques publiques,politique publique,3,urbain,urbain,2

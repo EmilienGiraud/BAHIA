@@ -1,0 +1,106 @@
+{
+  "prepared_articles": "files/cal/resultats/archive/tests/limit_1_dry/selected/dataset/cal_articles_all_french_keywords.json",
+  "filter_report": "files/cal/resultats/archive/tests/limit_1_dry/selected/dataset/cal_french_keyword_filter_report.json",
+  "llm_output": "files/cal/resultats/archive/tests/limit_1_dry/selected/llm/cal_gemma4_v7_pactols_strict_fr_general_specialized_8p20k_full_dataset.json",
+  "diagnostic_dir": "files/cal/resultats/archive/tests/limit_1_dry/bahia/diagnostic",
+  "interpretation_dir": "files/cal/resultats/archive/tests/limit_1_dry/bahia/interpretation",
+  "article_count": 1,
+  "llm_summary": {
+    "article_count": 1,
+    "articles_with_reference_keywords": 1,
+    "articles_with_matches": 0,
+    "total_reference_keywords": 3,
+    "total_predicted_keywords": 0,
+    "total_matched_keywords": 0,
+    "mean_precision": 0.0,
+    "mean_recall": 0.0,
+    "mean_f1": 0.0,
+    "strict": {
+      "article_count": 1,
+      "articles_with_reference_keywords": 1,
+      "articles_with_matches": 0,
+      "total_reference_keywords": 3,
+      "total_predicted_keywords": 0,
+      "total_matched_keywords": 0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_f1": 0.0
+    },
+    "relaxed": {
+      "article_count": 1,
+      "articles_with_reference_keywords": 1,
+      "articles_with_matches": 0,
+      "total_reference_keywords": 3,
+      "total_predicted_keywords": 0,
+      "total_matched_keywords": 0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_f1": 0.0
+    },
+    "by_language": {
+      "fr": {
+        "strict": {
+          "article_count": 1,
+          "articles_with_reference_keywords": 1,
+          "articles_with_matches": 0,
+          "total_reference_keywords": 3,
+          "total_predicted_keywords": 0,
+          "total_matched_keywords": 0,
+          "mean_precision": 0.0,
+          "mean_recall": 0.0,
+          "mean_f1": 0.0
+        },
+        "relaxed": {
+          "article_count": 1,
+          "articles_with_reference_keywords": 1,
+          "articles_with_matches": 0,
+          "total_reference_keywords": 3,
+          "total_predicted_keywords": 0,
+          "total_matched_keywords": 0,
+          "mean_precision": 0.0,
+          "mean_recall": 0.0,
+          "mean_f1": 0.0
+        }
+      }
+    },
+    "pipeline": {
+      "controlled_alignment_rate": 0.0,
+      "final_aligned_share": 0.0,
+      "final_unaligned_share": 0.0,
+      "noise_reduction_rate": 0.0,
+      "raw_keyword_total": 0,
+      "final_keyword_total": 0,
+      "aligned_keyword_total": 0
+    },
+    "error_types": {
+      "empty_or_short_output": 1
+    }
+  },
+  "diagnostic_summary": {
+    "row_count": 3,
+    "article_count": 1,
+    "source_counts": {
+      "human": 3
+    },
+    "keyword_type_counts": {
+      "extractif": 3
+    },
+    "issue_counts": {
+      "human_keyword_not_retrieved": 3
+    },
+    "suggested_keyword_count": 0,
+    "distant_suggested_keyword_count": 0,
+    "mean_lexical_score": 1.0,
+    "mean_structural_score": 1.0,
+    "mean_structural_score_title": 1.0,
+    "mean_structural_score_subtitle": 0.0,
+    "mean_structural_score_abstract": 0.48000000000000004,
+    "mean_structural_score_introduction": 0.075,
+    "mean_structural_score_conclusion": 0.4,
+    "mean_structural_score_fulltext": 0.45,
+    "mean_tfidf_similarity_score": 0.36163333333333336,
+    "mean_embedding_similarity_score": 0.0,
+    "mean_semantic_score": 0.36163333333333336,
+    "mean_text_distance": 0.0
+  }
+}

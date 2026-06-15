@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from datetime import datetime, timezone
+from pathlib import Path
 from typing import Iterable
 
 from openedition_scraper.llm.client import (
@@ -11,7 +12,13 @@ from openedition_scraper.llm.client import (
     OllamaClient,
 )
 from openedition_scraper.llm.prompts import PROMPT_VERSION, build_keyword_prompt
-from openedition_scraper.llm.vocabulary import align_keyword_to_vocabulary, build_controlled_vocabulary
+from openedition_scraper.llm.vocabulary import (
+    align_keyword_to_vocabulary,
+    build_controlled_vocabulary,
+    build_vocabulary_subset,
+    load_controlled_vocabulary,
+    rank_vocabulary_candidates,
+)
 from openedition_scraper.nlp.extractor import extract_keywords_batch
 from openedition_scraper.nlp.evaluator import compare_keywords, summarize_results
 from openedition_scraper.nlp.preprocess import build_input_text, normalize_keyword, normalize_text, select_abstract
@@ -90,6 +97,43 @@ def get_keyword_limit_from_response(payload: dict, *, top_n: int) -> int:
     if has_general or has_specialized:
         return max(1, top_n) * 2
     return max(1, top_n)
+
+
+def align_response_categories_to_vocabulary(
+    payload: dict,
+    *,
+    vocabulary: dict,
+    language: str | None,
+    fuzzy_threshold: int,
+    allowed_keywords: set[str] | None = None,
+) -> dict[str, list[str]]:
+    categories = {}
+    seen = set()
+    for key in ("general_keywords", "specialized_keywords"):
+        matched_keywords = []
+        values = payload.get(key, [])
+        if not isinstance(values, list):
+            categories[key] = matched_keywords
+            continue
+        for keyword in values:
+            if not isinstance(keyword, str):
+                continue
+            detail = align_keyword_to_vocabulary(
+                keyword,
+                vocabulary=vocabulary,
+                language=language,
+                fuzzy_threshold=fuzzy_threshold,
+            )
+            matched_keyword = detail.get("matched_keyword")
+            normalized = normalize_keyword(matched_keyword or "", aggressive=True, language=language)
+            if not matched_keyword or not normalized or normalized in seen:
+                continue
+            if allowed_keywords is not None and normalized not in allowed_keywords:
+                continue
+            seen.add(normalized)
+            matched_keywords.append(matched_keyword)
+        categories[key] = matched_keywords
+    return categories
 
 
 def _count_occurrences(text: str, keyword: str, *, language: str | None = None) -> int:
@@ -214,6 +258,9 @@ def process_articles(
     tfidf_candidate_count: int = 8,
     controlled_vocabulary: bool = True,
     controlled_vocab_fuzzy_threshold: int = 90,
+    controlled_vocabulary_path: str | Path | None = None,
+    strict_controlled_vocabulary: bool = False,
+    controlled_vocabulary_candidate_count: int = 120,
     dry_run: bool = False,
     compact: bool = True,
 ) -> dict:
@@ -225,7 +272,12 @@ def process_articles(
         )
         for article in articles
     ]
-    vocabulary = build_controlled_vocabulary(articles) if controlled_vocabulary else None
+    if controlled_vocabulary_path:
+        vocabulary = load_controlled_vocabulary(controlled_vocabulary_path)
+    else:
+        vocabulary = build_controlled_vocabulary(articles) if controlled_vocabulary else None
+    if strict_controlled_vocabulary and vocabulary is None:
+        raise ValueError("strict_controlled_vocabulary requires a controlled vocabulary.")
     tfidf_candidates_by_article: list[list[str]] = [[] for _ in prepared_articles]
     if rerank_with_tfidf and prepared_articles:
         tfidf_candidates_by_article = extract_keywords_batch(
@@ -252,6 +304,22 @@ def process_articles(
     results = []
     summary_results = []
     for index, prepared_article in enumerate(prepared_articles):
+        language = (prepared_article.get("lang") or "").lower() or None
+        article_vocabulary = vocabulary
+        vocabulary_candidates = []
+        allowed_keywords = None
+        if vocabulary is not None and controlled_vocabulary_path:
+            candidate_entries = rank_vocabulary_candidates(
+                prepared_article["input_text"],
+                vocabulary=vocabulary,
+                language=language,
+                limit=controlled_vocabulary_candidate_count,
+            )
+            if candidate_entries:
+                article_vocabulary = build_vocabulary_subset(vocabulary, candidate_entries)
+                vocabulary_candidates = [entry["original"] for entry in candidate_entries]
+                allowed_keywords = vocabulary_candidates
+
         prompt = build_keyword_prompt(
             title=prepared_article["title"],
             subtitle=prepared_article["subtitle"],
@@ -259,6 +327,7 @@ def process_articles(
             input_text=prepared_article["input_text"],
             top_n=top_n,
             max_input_chars=max_input_chars,
+            allowed_keywords=allowed_keywords,
         )
 
         parse_error = None
@@ -288,7 +357,6 @@ def process_articles(
                 top_n=top_n,
                 language=(prepared_article.get("lang") or "").lower() or None,
             )
-        language = (prepared_article.get("lang") or "").lower() or None
         alignment_details = []
         aligned_keywords = []
         aligned_seen = set()
@@ -299,13 +367,15 @@ def process_articles(
                 "matched_keyword": None,
                 "similarity": None,
             }
-            if vocabulary is not None:
+            if article_vocabulary is not None:
                 detail = align_keyword_to_vocabulary(
                     keyword,
-                    vocabulary=vocabulary,
+                    vocabulary=article_vocabulary,
                     language=language,
                     fuzzy_threshold=controlled_vocab_fuzzy_threshold,
                 )
+            if strict_controlled_vocabulary and not detail.get("matched_keyword"):
+                continue
             alignment_details.append(detail)
             matched_keyword = detail.get("matched_keyword")
             if not matched_keyword:
@@ -346,14 +416,17 @@ def process_articles(
                     "score": score,
                     "signals": signals,
                     "source": "aligned" if detail.get("matched_keyword") else "llm_cleaned",
+                    "alignment_detail": detail,
                 }
             )
 
-        fallback_candidates = [
-            keyword
-            for keyword in llm_cleaned_keywords
-            if keyword not in aligned_inputs
-        ]
+        fallback_candidates = []
+        if not strict_controlled_vocabulary:
+            fallback_candidates = [
+                keyword
+                for keyword in llm_cleaned_keywords
+                if keyword not in aligned_inputs
+            ]
         for keyword in fallback_candidates:
             score, signals = _compute_keyword_score(
                 keyword,
@@ -389,7 +462,39 @@ def process_articles(
             if len(final_keywords) >= keyword_limit:
                 break
 
+        if strict_controlled_vocabulary and article_vocabulary is not None:
+            final_normalized = {
+                normalize_keyword(keyword, aggressive=True, language=language)
+                for keyword in final_keywords
+            }
+            llm_payload.update(
+                align_response_categories_to_vocabulary(
+                    llm_payload,
+                    vocabulary=article_vocabulary,
+                    language=language,
+                    fuzzy_threshold=controlled_vocab_fuzzy_threshold,
+                    allowed_keywords=final_normalized,
+                )
+            )
         llm_payload["keywords"] = final_keywords
+
+        controlled_concepts = []
+        for item in rerank_signals:
+            detail = item.get("alignment_detail") or {}
+            if not detail.get("matched_keyword"):
+                continue
+            controlled_concepts.append(
+                {
+                    "keyword": detail["matched_keyword"],
+                    "source": detail.get("matched_source"),
+                    "thesaurus_id": detail.get("matched_thesaurus_id"),
+                    "thesaurus_name": detail.get("matched_thesaurus_name"),
+                    "concept_id": detail.get("matched_concept_id"),
+                    "ark_id": detail.get("matched_ark_id"),
+                    "ark_uri": detail.get("matched_ark_uri"),
+                    "uri": detail.get("matched_uri"),
+                }
+            )
 
         comparison = compare_keywords(
             final_keywords,
@@ -449,6 +554,8 @@ def process_articles(
                     "llm_cleaned_keywords": llm_cleaned_keywords,
                     "aligned_keywords": aligned_keywords,
                     "alignment_details": alignment_details,
+                    "controlled_concepts": controlled_concepts,
+                    "controlled_vocabulary_candidates": vocabulary_candidates,
                     "tfidf_candidates": tfidf_candidates,
                     "rerank_signals": rerank_signals,
                     "final_keywords": final_keywords,
@@ -484,6 +591,10 @@ def process_articles(
             "controlled_vocabulary": controlled_vocabulary,
             "controlled_vocab_size": vocabulary["size"] if vocabulary else 0,
             "controlled_vocab_fuzzy_threshold": controlled_vocab_fuzzy_threshold if controlled_vocabulary else None,
+            "controlled_vocabulary_path": str(controlled_vocabulary_path) if controlled_vocabulary_path else None,
+            "controlled_vocabulary_source": vocabulary.get("source") if vocabulary else None,
+            "strict_controlled_vocabulary": strict_controlled_vocabulary,
+            "controlled_vocabulary_candidate_count": controlled_vocabulary_candidate_count,
             "dry_run": dry_run,
             "compact": compact,
             "processed_at_utc": processed_at,

@@ -1,0 +1,388 @@
+Source,Target,Type,Weight,source_article_count,source_label,source_normalized,target_article_count,target_label,target_normalized
+kw_cb8877bc9c14d6e0,kw_5096562b0aa83a89,Undirected,4,12,indiens,indien,5,patrimonialisation,patrimonialisation
+kw_cb8877bc9c14d6e0,kw_eeddabd1181fcd8a,Undirected,4,12,indiens,indien,4,peuples indigènes,peuple indigene
+kw_a77d8b7cf5178cd5,kw_514bd78945c2310f,Undirected,3,6,développement,developpement,6,politiques publiques,politique publique
+kw_9d9beca143be8c9c,kw_514bd78945c2310f,Undirected,3,3,développement durable,developpement durable,6,politiques publiques,politique publique
+kw_cb8877bc9c14d6e0,kw_74d8f88996a5b7f7,Undirected,3,12,indiens,indien,3,patrimoine,patrimoine
+kw_5096562b0aa83a89,kw_eeddabd1181fcd8a,Undirected,3,5,patrimonialisation,patrimonialisation,4,peuples indigènes,peuple indigene
+kw_5096562b0aa83a89,kw_6daf4da6a1b8bdbd,Undirected,3,5,patrimonialisation,patrimonialisation,3,tourisme,tourisme
+kw_fe513518112be284,kw_849ddd456f560625,Undirected,2,2,assainissement,assainissement,3,eau,eau
+kw_1e10c9b7b598733f,kw_cb8877bc9c14d6e0,Undirected,2,2,communauté,communaute,12,indiens,indien
+kw_a77d8b7cf5178cd5,kw_9d9beca143be8c9c,Undirected,2,6,développement,developpement,3,développement durable,developpement durable
+kw_a77d8b7cf5178cd5,kw_849ddd456f560625,Undirected,2,6,développement,developpement,3,eau,eau
+kw_cb8877bc9c14d6e0,kw_16cf7232d3eaab61,Undirected,2,12,indiens,indien,2,Mapuches,mapuche
+kw_cb8877bc9c14d6e0,kw_6daf4da6a1b8bdbd,Undirected,2,12,indiens,indien,3,tourisme,tourisme
+kw_23ca4a2abaab476a,kw_a460f5b43f73ceb1,Undirected,2,4,mouvements sociaux,mouvement social,3,partis politiques,partis politique
+kw_3cccf3ed1eb4b437,kw_440b27d61421fe76,Undirected,2,3,participation,participation,2,quartier,quartier
+kw_514bd78945c2310f,kw_27e36a0dd2f1d6c5,Undirected,2,6,politiques publiques,politique publique,3,urbain,urbain
+kw_74cdedbea34240b8,kw_56b9cc976dafd694,Undirected,1,5,action collective,action collective,1,Alliance Populaire Révolutionnaire Américaine (APRA),alliance populaire revolutionnaire americaine apra
+kw_74cdedbea34240b8,kw_5c203722e5396de8,Undirected,1,5,action collective,action collective,1,analyse des cadres,analyse cadre
+kw_74cdedbea34240b8,kw_4b6ae948a6ddc1c9,Undirected,1,5,action collective,action collective,1,ancrage,ancrage
+kw_74cdedbea34240b8,kw_47f3b610260e5611,Undirected,1,5,action collective,action collective,1,décentralisation,decentralisation
+kw_74cdedbea34240b8,kw_a0884f17576524d4,Undirected,1,5,action collective,action collective,1,femmes,femme
+kw_74cdedbea34240b8,kw_e7cd09785d25ec00,Undirected,1,5,action collective,action collective,1,frontière,frontiere
+kw_74cdedbea34240b8,kw_cb8877bc9c14d6e0,Undirected,1,5,action collective,action collective,12,indiens,indien
+kw_74cdedbea34240b8,kw_a744d14324fbbdaa,Undirected,1,5,action collective,action collective,2,mobilité,mobilite
+kw_74cdedbea34240b8,kw_23ca4a2abaab476a,Undirected,1,5,action collective,action collective,4,mouvements sociaux,mouvement social
+kw_74cdedbea34240b8,kw_a430d5453138933b,Undirected,1,5,action collective,action collective,1,nationalisme,nationalisme
+kw_74cdedbea34240b8,kw_3cccf3ed1eb4b437,Undirected,1,5,action collective,action collective,3,participation,participation
+kw_74cdedbea34240b8,kw_e26e9dddb3f0de68,Undirected,1,5,action collective,action collective,1,politisation,politisation
+kw_74cdedbea34240b8,kw_440b27d61421fe76,Undirected,1,5,action collective,action collective,2,quartier,quartier
+kw_74cdedbea34240b8,kw_9057f6f272be7a29,Undirected,1,5,action collective,action collective,1,réseaux sociaux,reseal social
+kw_74cdedbea34240b8,kw_c1d1ef7fc0217f42,Undirected,1,5,action collective,action collective,1,territoire,territoire
+kw_6c7bd5219214e469,kw_a6582d571c912201,Undirected,1,1,adolescence,adolescence,1,exploitation sexuelle,exploitation sexuelle
+kw_6c7bd5219214e469,kw_6478d3b7c8791981,Undirected,1,1,adolescence,adolescence,1,famille,famille
+kw_6c7bd5219214e469,kw_19a5c065230f2001,Undirected,1,1,adolescence,adolescence,2,genre,genre
+kw_6c7bd5219214e469,kw_4d970724dda5d89a,Undirected,1,1,adolescence,adolescence,1,prostitution,prostitution
+kw_7643aab459c7a72c,kw_8f076d823a1189d6,Undirected,1,1,afro-descendants,afro-descendant,1,discrimination,discrimination
+kw_7643aab459c7a72c,kw_231f9cee5ac3c2fb,Undirected,1,1,afro-descendants,afro-descendant,1,pluriethnicité,pluriethnicite
+kw_7d4d60ce02a66fc1,kw_a77d8b7cf5178cd5,Undirected,1,1,aires protégées,aire protegee,6,développement,developpement
+kw_7d4d60ce02a66fc1,kw_9d9beca143be8c9c,Undirected,1,1,aires protégées,aire protegee,3,développement durable,developpement durable
+kw_7d4d60ce02a66fc1,kw_97559609fededff1,Undirected,1,1,aires protégées,aire protegee,1,environnement,environnement
+kw_7d4d60ce02a66fc1,kw_583466ca4061265b,Undirected,1,1,aires protégées,aire protegee,1,études d’impact,etude d'impact
+kw_7d4d60ce02a66fc1,kw_514bd78945c2310f,Undirected,1,1,aires protégées,aire protegee,6,politiques publiques,politique publique
+kw_56b9cc976dafd694,kw_a430d5453138933b,Undirected,1,1,Alliance Populaire Révolutionnaire Américaine (APRA),alliance populaire revolutionnaire americaine apra,1,nationalisme,nationalisme
+kw_56b9cc976dafd694,kw_e26e9dddb3f0de68,Undirected,1,1,Alliance Populaire Révolutionnaire Américaine (APRA),alliance populaire revolutionnaire americaine apra,1,politisation,politisation
+kw_56b9cc976dafd694,kw_9057f6f272be7a29,Undirected,1,1,Alliance Populaire Révolutionnaire Américaine (APRA),alliance populaire revolutionnaire americaine apra,1,réseaux sociaux,reseal social
+kw_45ffa6bef93ffdbb,kw_fe513518112be284,Undirected,1,1,aménagement du territoire,amenagement territoire,2,assainissement,assainissement
+kw_45ffa6bef93ffdbb,kw_a77d8b7cf5178cd5,Undirected,1,1,aménagement du territoire,amenagement territoire,6,développement,developpement
+kw_45ffa6bef93ffdbb,kw_9d9beca143be8c9c,Undirected,1,1,aménagement du territoire,amenagement territoire,3,développement durable,developpement durable
+kw_45ffa6bef93ffdbb,kw_104f3c72d9aa542f,Undirected,1,1,aménagement du territoire,amenagement territoire,1,drainage,drainage
+kw_45ffa6bef93ffdbb,kw_849ddd456f560625,Undirected,1,1,aménagement du territoire,amenagement territoire,3,eau,eau
+kw_45ffa6bef93ffdbb,kw_514bd78945c2310f,Undirected,1,1,aménagement du territoire,amenagement territoire,6,politiques publiques,politique publique
+kw_45ffa6bef93ffdbb,kw_27e36a0dd2f1d6c5,Undirected,1,1,aménagement du territoire,amenagement territoire,3,urbain,urbain
+kw_45ffa6bef93ffdbb,kw_fc5c457b1c4bf8ff,Undirected,1,1,aménagement du territoire,amenagement territoire,1,ville,ville
+kw_5c203722e5396de8,kw_cb8877bc9c14d6e0,Undirected,1,1,analyse des cadres,analyse cadre,12,indiens,indien
+kw_4b6ae948a6ddc1c9,kw_a744d14324fbbdaa,Undirected,1,1,ancrage,ancrage,2,mobilité,mobilite
+kw_4b6ae948a6ddc1c9,kw_3cccf3ed1eb4b437,Undirected,1,1,ancrage,ancrage,3,participation,participation
+kw_4b6ae948a6ddc1c9,kw_440b27d61421fe76,Undirected,1,1,ancrage,ancrage,2,quartier,quartier
+kw_9b37027930d30f02,kw_44282b5ded25b015,Undirected,1,1,arts plastiques,art plastique,3,relations internationales,relation internationale
+kw_9baa8e599f01196d,kw_892c73be2d74aa0c,Undirected,1,1,artisanat,artisanat,2,économie,economie
+kw_9baa8e599f01196d,kw_5096562b0aa83a89,Undirected,1,1,artisanat,artisanat,5,patrimonialisation,patrimonialisation
+kw_9baa8e599f01196d,kw_1ad3f73bbcc94617,Undirected,1,1,artisanat,artisanat,1,régionalisation,regionalisation
+kw_9baa8e599f01196d,kw_6daf4da6a1b8bdbd,Undirected,1,1,artisanat,artisanat,3,tourisme,tourisme
+kw_fe513518112be284,kw_a77d8b7cf5178cd5,Undirected,1,2,assainissement,assainissement,6,développement,developpement
+kw_fe513518112be284,kw_9d9beca143be8c9c,Undirected,1,2,assainissement,assainissement,3,développement durable,developpement durable
+kw_fe513518112be284,kw_104f3c72d9aa542f,Undirected,1,2,assainissement,assainissement,1,drainage,drainage
+kw_fe513518112be284,kw_514bd78945c2310f,Undirected,1,2,assainissement,assainissement,6,politiques publiques,politique publique
+kw_fe513518112be284,kw_14d6983a7e6305e0,Undirected,1,2,assainissement,assainissement,1,privatisation,privatisation
+kw_fe513518112be284,kw_27e36a0dd2f1d6c5,Undirected,1,2,assainissement,assainissement,3,urbain,urbain
+kw_fe513518112be284,kw_fc5c457b1c4bf8ff,Undirected,1,2,assainissement,assainissement,1,ville,ville
+kw_da8379e14ceda96f,kw_6e57b5b64604a5c9,Undirected,1,1,autogestion,autogestion,1,ouvriers,ouvrier
+kw_da8379e14ceda96f,kw_ec57fc142d4f6b9d,Undirected,1,1,autogestion,autogestion,1,paternalisme,paternalisme
+kw_da8379e14ceda96f,kw_2811925659469607,Undirected,1,1,autogestion,autogestion,1,usines récupérées,usine recuperee
+kw_8d5e6c2528aa99d2,kw_23ca4a2abaab476a,Undirected,1,1,autonomie,autonomie,4,mouvements sociaux,mouvement social
+kw_044692b237057f26,kw_0b0b7361e4536d17,Undirected,1,1,autonomisation,autonomisation,1,conseils communaux,conseil communal
+kw_044692b237057f26,kw_b16bd09fecf27e7e,Undirected,1,1,autonomisation,autonomisation,1,subordination,subordination
+kw_fd1ebf8ff6e41466,kw_aaa75293a00e9f59,Undirected,1,1,catéchisme,catechisme,1,enseignement,enseignement
+kw_fd1ebf8ff6e41466,kw_690edff8fc956727,Undirected,1,1,catéchisme,catechisme,3,évangélisation,evangelisation
+kw_fd1ebf8ff6e41466,kw_e112bee716ea30af,Undirected,1,1,catéchisme,catechisme,1,nahuatl,nahuatl
+kw_6124ae3d7a19e02f,kw_2d05d18d9a672c9d,Undirected,1,2,catholicisme,catholicisme,1,droits,droit
+kw_6124ae3d7a19e02f,kw_9239c1b4083499e9,Undirected,1,2,catholicisme,catholicisme,1,église,eglise
+kw_6124ae3d7a19e02f,kw_cb8877bc9c14d6e0,Undirected,1,2,catholicisme,catholicisme,12,indiens,indien
+kw_6124ae3d7a19e02f,kw_ff24671768f08518,Undirected,1,2,catholicisme,catholicisme,1,Nahuas,nahua
+kw_6124ae3d7a19e02f,kw_ef5b01bde90a7a1b,Undirected,1,2,catholicisme,catholicisme,1,opinion publique,opinion publique
+kw_6124ae3d7a19e02f,kw_5096562b0aa83a89,Undirected,1,2,catholicisme,catholicisme,5,patrimonialisation,patrimonialisation
+kw_6124ae3d7a19e02f,kw_eeddabd1181fcd8a,Undirected,1,2,catholicisme,catholicisme,4,peuples indigènes,peuple indigene
+kw_6124ae3d7a19e02f,kw_d146ee3bf83f5834,Undirected,1,2,catholicisme,catholicisme,1,philosophie de la libération,philosophie liberation
+kw_6124ae3d7a19e02f,kw_4ae7668c5ca90028,Undirected,1,2,catholicisme,catholicisme,1,presse,presse
+kw_6124ae3d7a19e02f,kw_9d44a4e1f0c9603d,Undirected,1,2,catholicisme,catholicisme,1,rituels,rituel
+kw_6124ae3d7a19e02f,kw_2f12f3abcee214f2,Undirected,1,2,catholicisme,catholicisme,1,Teenek,teenek
+kw_6cce953ef12b9831,kw_690edff8fc956727,Undirected,1,2,chamanisme,chamanisme,3,évangélisation,evangelisation
+kw_6cce953ef12b9831,kw_c6c1f57b41f80f7e,Undirected,1,2,chamanisme,chamanisme,1,jésuites,jesuite
+kw_6cce953ef12b9831,kw_c9904cff579a83a6,Undirected,1,2,chamanisme,chamanisme,2,livre,livre
+kw_6cce953ef12b9831,kw_8dd70aac491dc1b0,Undirected,1,2,chamanisme,chamanisme,1,prophétisme,prophetisme
+kw_366decdeff7b0721,kw_1e5432ca9c162319,Undirected,1,1,charité,charite,1,encomenderos,encomendero
+kw_366decdeff7b0721,kw_690edff8fc956727,Undirected,1,1,charité,charite,3,évangélisation,evangelisation
+kw_366decdeff7b0721,kw_cb8877bc9c14d6e0,Undirected,1,1,charité,charite,12,indiens,indien
+kw_366decdeff7b0721,kw_b54408ef3f354f9d,Undirected,1,1,charité,charite,1,période coloniale,periode coloniale
+kw_42624ae30eb6694a,kw_0e65c66d103aa0e7,Undirected,1,1,classes sociales,classe sociale,1,inégalités,inegalite
+kw_42624ae30eb6694a,kw_a744d14324fbbdaa,Undirected,1,1,classes sociales,classe sociale,2,mobilité,mobilite
+kw_396fb670a6c604d4,kw_375452ad8c258ae7,Undirected,1,2,clientélisme,clientelisme,1,intermédiation,intermediation
+kw_396fb670a6c604d4,kw_1d468390a95c38d2,Undirected,1,2,clientélisme,clientelisme,1,Parti des travailleurs,parti travailleur
+kw_396fb670a6c604d4,kw_3cccf3ed1eb4b437,Undirected,1,2,clientélisme,clientelisme,3,participation,participation
+kw_396fb670a6c604d4,kw_a460f5b43f73ceb1,Undirected,1,2,clientélisme,clientelisme,3,partis politiques,partis politique
+kw_396fb670a6c604d4,kw_440b27d61421fe76,Undirected,1,2,clientélisme,clientelisme,2,quartier,quartier
+kw_1e10c9b7b598733f,kw_c27faed7d4bd5f76,Undirected,1,2,communauté,communaute,1,guérisseurs,guerisseur
+kw_1e10c9b7b598733f,kw_fabd906573206acf,Undirected,1,2,communauté,communaute,2,identité,identite
+kw_1e10c9b7b598733f,kw_726dff5efaa7cb5a,Undirected,1,2,communauté,communaute,1,maloca,maloca
+kw_1e10c9b7b598733f,kw_16cf7232d3eaab61,Undirected,1,2,communauté,communaute,2,Mapuches,mapuche
+kw_1e10c9b7b598733f,kw_c5590b164e570f69,Undirected,1,2,communauté,communaute,1,migration,migration
+kw_1e10c9b7b598733f,kw_f0ab1c851a9f5432,Undirected,1,2,communauté,communaute,1,modernité,modernite
+kw_1e10c9b7b598733f,kw_c4c6f0e53ba79cb2,Undirected,1,2,communauté,communaute,1,Uitoto,uitoto
+kw_1e10c9b7b598733f,kw_27e36a0dd2f1d6c5,Undirected,1,2,communauté,communaute,3,urbain,urbain
+kw_0b0b7361e4536d17,kw_b16bd09fecf27e7e,Undirected,1,1,conseils communaux,conseil communal,1,subordination,subordination
+kw_980d5496652e531f,kw_a77d8b7cf5178cd5,Undirected,1,1,coopérative de crédit,cooperative credit,6,développement,developpement
+kw_980d5496652e531f,kw_78d262302a244631,Undirected,1,1,coopérative de crédit,cooperative credit,1,développement rural,developpement rural
+kw_980d5496652e531f,kw_c6105ecbf2200a73,Undirected,1,1,coopérative de crédit,cooperative credit,1,microfinance,microfinance
+kw_980d5496652e531f,kw_9ba97332d196a4d3,Undirected,1,1,coopérative de crédit,cooperative credit,1,rural,rural
+kw_87c7470136798bc1,kw_58d295358f07d4de,Undirected,1,1,créole,creole,1,franciscains,franciscain
+kw_87c7470136798bc1,kw_9e27ca1747488f5e,Undirected,1,1,créole,creole,1,Nouvelle-Espagne,nouvelle-espagne
+kw_87c7470136798bc1,kw_59fc5117eb6afabe,Undirected,1,1,créole,creole,1,Valadés,valade
+kw_66efad0a820a0b74,kw_892c73be2d74aa0c,Undirected,1,1,crise économique,crise economique,2,économie,economie
+kw_66efad0a820a0b74,kw_53d9580471869223,Undirected,1,1,crise économique,crise economique,1,financiarisation,financiarisation
+kw_66efad0a820a0b74,kw_514bd78945c2310f,Undirected,1,1,crise économique,crise economique,6,politiques publiques,politique publique
+kw_47f3b610260e5611,kw_23ca4a2abaab476a,Undirected,1,1,décentralisation,decentralisation,4,mouvements sociaux,mouvement social
+kw_47f3b610260e5611,kw_c1d1ef7fc0217f42,Undirected,1,1,décentralisation,decentralisation,1,territoire,territoire
+kw_b87bcab8349472f8,kw_ab16912a7aaac71f,Undirected,1,1,démocratie,democratie,1,désertification,desertification
+kw_b87bcab8349472f8,kw_a77d8b7cf5178cd5,Undirected,1,1,démocratie,democratie,6,développement,developpement
+kw_b87bcab8349472f8,kw_849ddd456f560625,Undirected,1,1,démocratie,democratie,3,eau,eau
+kw_b87bcab8349472f8,kw_19a5c065230f2001,Undirected,1,1,démocratie,democratie,2,genre,genre
+kw_5fcf4b705fe21497,kw_fabd906573206acf,Undirected,1,1,démographie,demographie,2,identité,identite
+kw_5fcf4b705fe21497,kw_f6908a01e19f8e04,Undirected,1,1,démographie,demographie,1,nation,nation
+kw_5fcf4b705fe21497,kw_7a3208c956b60f61,Undirected,1,1,démographie,demographie,1,racialisation,racialisation
+kw_5fcf4b705fe21497,kw_dce28dd8378f9436,Undirected,1,1,démographie,demographie,1,recensement,recensement
+kw_f7c7003a4adf0da7,kw_e60d63276bd468a7,Undirected,1,1,dépense publique,depense publique,1,pauvreté,pauvrete
+kw_f7c7003a4adf0da7,kw_e9a34280c8a16269,Undirected,1,1,dépense publique,depense publique,1,revenus,revenus
+kw_080def27a5f1f2aa,kw_879d15fc67b64dba,Undirected,1,1,desastre,desastre,1,risques naturels,risque naturel
+kw_080def27a5f1f2aa,kw_0ad85c19d0bd1be4,Undirected,1,1,desastre,desastre,1,vulnérabilité,vulnerabilite
+kw_ab16912a7aaac71f,kw_a77d8b7cf5178cd5,Undirected,1,1,désertification,desertification,6,développement,developpement
+kw_ab16912a7aaac71f,kw_849ddd456f560625,Undirected,1,1,désertification,desertification,3,eau,eau
+kw_ab16912a7aaac71f,kw_19a5c065230f2001,Undirected,1,1,désertification,desertification,2,genre,genre
+kw_a77d8b7cf5178cd5,kw_63f1d2f2d9efc423,Undirected,1,6,développement,developpement,1,développement régional,developpement regional
+kw_a77d8b7cf5178cd5,kw_78d262302a244631,Undirected,1,6,développement,developpement,1,développement rural,developpement rural
+kw_a77d8b7cf5178cd5,kw_104f3c72d9aa542f,Undirected,1,6,développement,developpement,1,drainage,drainage
+kw_a77d8b7cf5178cd5,kw_97559609fededff1,Undirected,1,6,développement,developpement,1,environnement,environnement
+kw_a77d8b7cf5178cd5,kw_583466ca4061265b,Undirected,1,6,développement,developpement,1,études d’impact,etude d'impact
+kw_a77d8b7cf5178cd5,kw_19a5c065230f2001,Undirected,1,6,développement,developpement,2,genre,genre
+kw_a77d8b7cf5178cd5,kw_cb8877bc9c14d6e0,Undirected,1,6,développement,developpement,12,indiens,indien
+kw_a77d8b7cf5178cd5,kw_c6105ecbf2200a73,Undirected,1,6,développement,developpement,1,microfinance,microfinance
+kw_a77d8b7cf5178cd5,kw_f80965ed5fab22a3,Undirected,1,6,développement,developpement,1,OIT,oit
+kw_a77d8b7cf5178cd5,kw_26bd3c449c468266,Undirected,1,6,développement,developpement,1,ONU,onu
+kw_a77d8b7cf5178cd5,kw_9ba97332d196a4d3,Undirected,1,6,développement,developpement,1,rural,rural
+kw_a77d8b7cf5178cd5,kw_2f7ba0eb515c5dec,Undirected,1,6,développement,developpement,1,sécheresse,secheresse
+kw_a77d8b7cf5178cd5,kw_27e36a0dd2f1d6c5,Undirected,1,6,développement,developpement,3,urbain,urbain
+kw_a77d8b7cf5178cd5,kw_fc5c457b1c4bf8ff,Undirected,1,6,développement,developpement,1,ville,ville
+kw_9d9beca143be8c9c,kw_104f3c72d9aa542f,Undirected,1,3,développement durable,developpement durable,1,drainage,drainage
+kw_9d9beca143be8c9c,kw_849ddd456f560625,Undirected,1,3,développement durable,developpement durable,3,eau,eau
+kw_9d9beca143be8c9c,kw_be46d82351bfd89b,Undirected,1,3,développement durable,developpement durable,1,emplois verts,emplois vert
+kw_9d9beca143be8c9c,kw_97559609fededff1,Undirected,1,3,développement durable,developpement durable,1,environnement,environnement
+kw_9d9beca143be8c9c,kw_84dfd676417c7c76,Undirected,1,3,développement durable,developpement durable,1,État,etat
+kw_9d9beca143be8c9c,kw_583466ca4061265b,Undirected,1,3,développement durable,developpement durable,1,études d’impact,etude d'impact
+kw_9d9beca143be8c9c,kw_3cccf3ed1eb4b437,Undirected,1,3,développement durable,developpement durable,3,participation,participation
+kw_9d9beca143be8c9c,kw_27e36a0dd2f1d6c5,Undirected,1,3,développement durable,developpement durable,3,urbain,urbain
+kw_9d9beca143be8c9c,kw_fc5c457b1c4bf8ff,Undirected,1,3,développement durable,developpement durable,1,ville,ville
+kw_63f1d2f2d9efc423,kw_514bd78945c2310f,Undirected,1,1,développement régional,developpement regional,6,politiques publiques,politique publique
+kw_63f1d2f2d9efc423,kw_2f7ba0eb515c5dec,Undirected,1,1,développement régional,developpement regional,1,sécheresse,secheresse
+kw_78d262302a244631,kw_c6105ecbf2200a73,Undirected,1,1,développement rural,developpement rural,1,microfinance,microfinance
+kw_78d262302a244631,kw_9ba97332d196a4d3,Undirected,1,1,développement rural,developpement rural,1,rural,rural
+kw_8f076d823a1189d6,kw_231f9cee5ac3c2fb,Undirected,1,1,discrimination,discrimination,1,pluriethnicité,pluriethnicite
+kw_104f3c72d9aa542f,kw_849ddd456f560625,Undirected,1,1,drainage,drainage,3,eau,eau
+kw_104f3c72d9aa542f,kw_514bd78945c2310f,Undirected,1,1,drainage,drainage,6,politiques publiques,politique publique
+kw_104f3c72d9aa542f,kw_27e36a0dd2f1d6c5,Undirected,1,1,drainage,drainage,3,urbain,urbain
+kw_104f3c72d9aa542f,kw_fc5c457b1c4bf8ff,Undirected,1,1,drainage,drainage,1,ville,ville
+kw_2d05d18d9a672c9d,kw_cb8877bc9c14d6e0,Undirected,1,1,droits,droit,12,indiens,indien
+kw_2d05d18d9a672c9d,kw_ff24671768f08518,Undirected,1,1,droits,droit,1,Nahuas,nahua
+kw_2d05d18d9a672c9d,kw_5096562b0aa83a89,Undirected,1,1,droits,droit,5,patrimonialisation,patrimonialisation
+kw_2d05d18d9a672c9d,kw_eeddabd1181fcd8a,Undirected,1,1,droits,droit,4,peuples indigènes,peuple indigene
+kw_2d05d18d9a672c9d,kw_d146ee3bf83f5834,Undirected,1,1,droits,droit,1,philosophie de la libération,philosophie liberation
+kw_2d05d18d9a672c9d,kw_9d44a4e1f0c9603d,Undirected,1,1,droits,droit,1,rituels,rituel
+kw_2d05d18d9a672c9d,kw_2f12f3abcee214f2,Undirected,1,1,droits,droit,1,Teenek,teenek
+kw_849ddd456f560625,kw_19a5c065230f2001,Undirected,1,3,eau,eau,2,genre,genre
+kw_849ddd456f560625,kw_514bd78945c2310f,Undirected,1,3,eau,eau,6,politiques publiques,politique publique
+kw_849ddd456f560625,kw_14d6983a7e6305e0,Undirected,1,3,eau,eau,1,privatisation,privatisation
+kw_849ddd456f560625,kw_27e36a0dd2f1d6c5,Undirected,1,3,eau,eau,3,urbain,urbain
+kw_849ddd456f560625,kw_fc5c457b1c4bf8ff,Undirected,1,3,eau,eau,1,ville,ville
+kw_72727041d845a30a,kw_ea5eb8e27f6e7dd7,Undirected,1,1,échanges scientifiques,echange scientifique,1,médicine,medicine
+kw_72727041d845a30a,kw_44282b5ded25b015,Undirected,1,1,échanges scientifiques,echange scientifique,3,relations internationales,relation internationale
+kw_72727041d845a30a,kw_e40d3f857ddedb50,Undirected,1,1,échanges scientifiques,echange scientifique,1,revues,revue
+kw_72727041d845a30a,kw_b92336a2fb8af631,Undirected,1,1,échanges scientifiques,echange scientifique,1,sciences,science
+kw_892c73be2d74aa0c,kw_53d9580471869223,Undirected,1,2,économie,economie,1,financiarisation,financiarisation
+kw_892c73be2d74aa0c,kw_5096562b0aa83a89,Undirected,1,2,économie,economie,5,patrimonialisation,patrimonialisation
+kw_892c73be2d74aa0c,kw_514bd78945c2310f,Undirected,1,2,économie,economie,6,politiques publiques,politique publique
+kw_892c73be2d74aa0c,kw_1ad3f73bbcc94617,Undirected,1,2,économie,economie,1,régionalisation,regionalisation
+kw_892c73be2d74aa0c,kw_6daf4da6a1b8bdbd,Undirected,1,2,économie,economie,3,tourisme,tourisme
+kw_24e7451df05ed5cd,kw_cb8877bc9c14d6e0,Undirected,1,1,éducation,education,12,indiens,indien
+kw_24e7451df05ed5cd,kw_c9904cff579a83a6,Undirected,1,1,éducation,education,2,livre,livre
+kw_24e7451df05ed5cd,kw_74d8f88996a5b7f7,Undirected,1,1,éducation,education,3,patrimoine,patrimoine
+kw_24e7451df05ed5cd,kw_3b884b50f8d3345d,Undirected,1,1,éducation,education,1,patrimoine immatériel,patrimoine immateriel
+kw_24e7451df05ed5cd,kw_eeddabd1181fcd8a,Undirected,1,1,éducation,education,4,peuples indigènes,peuple indigene
+kw_24e7451df05ed5cd,kw_1579b5ab19ca2bb2,Undirected,1,1,éducation,education,1,Tukano,tukano
+kw_9239c1b4083499e9,kw_ef5b01bde90a7a1b,Undirected,1,1,église,eglise,1,opinion publique,opinion publique
+kw_9239c1b4083499e9,kw_4ae7668c5ca90028,Undirected,1,1,église,eglise,1,presse,presse
+kw_be46d82351bfd89b,kw_84dfd676417c7c76,Undirected,1,1,emplois verts,emplois vert,1,État,etat
+kw_be46d82351bfd89b,kw_3cccf3ed1eb4b437,Undirected,1,1,emplois verts,emplois vert,3,participation,participation
+kw_be46d82351bfd89b,kw_514bd78945c2310f,Undirected,1,1,emplois verts,emplois vert,6,politiques publiques,politique publique
+kw_1e5432ca9c162319,kw_690edff8fc956727,Undirected,1,1,encomenderos,encomendero,3,évangélisation,evangelisation
+kw_1e5432ca9c162319,kw_cb8877bc9c14d6e0,Undirected,1,1,encomenderos,encomendero,12,indiens,indien
+kw_1e5432ca9c162319,kw_b54408ef3f354f9d,Undirected,1,1,encomenderos,encomendero,1,période coloniale,periode coloniale
+kw_aaa75293a00e9f59,kw_690edff8fc956727,Undirected,1,1,enseignement,enseignement,3,évangélisation,evangelisation
+kw_aaa75293a00e9f59,kw_e112bee716ea30af,Undirected,1,1,enseignement,enseignement,1,nahuatl,nahuatl
+kw_97559609fededff1,kw_583466ca4061265b,Undirected,1,1,environnement,environnement,1,études d’impact,etude d'impact
+kw_97559609fededff1,kw_514bd78945c2310f,Undirected,1,1,environnement,environnement,6,politiques publiques,politique publique
+kw_84dfd676417c7c76,kw_3cccf3ed1eb4b437,Undirected,1,1,État,etat,3,participation,participation
+kw_84dfd676417c7c76,kw_514bd78945c2310f,Undirected,1,1,État,etat,6,politiques publiques,politique publique
+kw_583466ca4061265b,kw_514bd78945c2310f,Undirected,1,1,études d’impact,etude d'impact,6,politiques publiques,politique publique
+kw_0bbf31d9da625147,kw_cb8877bc9c14d6e0,Undirected,1,1,étudiants,etudiant,12,indiens,indien
+kw_0bbf31d9da625147,kw_16cf7232d3eaab61,Undirected,1,1,étudiants,etudiant,2,Mapuches,mapuche
+kw_0bbf31d9da625147,kw_23ca4a2abaab476a,Undirected,1,1,étudiants,etudiant,4,mouvements sociaux,mouvement social
+kw_0bbf31d9da625147,kw_a460f5b43f73ceb1,Undirected,1,1,étudiants,etudiant,3,partis politiques,partis politique
+kw_0bbf31d9da625147,kw_7f18f8f88e98247a,Undirected,1,1,étudiants,etudiant,2,politique,politique
+kw_690edff8fc956727,kw_cb8877bc9c14d6e0,Undirected,1,3,évangélisation,evangelisation,12,indiens,indien
+kw_690edff8fc956727,kw_c6c1f57b41f80f7e,Undirected,1,3,évangélisation,evangelisation,1,jésuites,jesuite
+kw_690edff8fc956727,kw_e112bee716ea30af,Undirected,1,3,évangélisation,evangelisation,1,nahuatl,nahuatl
+kw_690edff8fc956727,kw_b54408ef3f354f9d,Undirected,1,3,évangélisation,evangelisation,1,période coloniale,periode coloniale
+kw_a6582d571c912201,kw_6478d3b7c8791981,Undirected,1,1,exploitation sexuelle,exploitation sexuelle,1,famille,famille
+kw_a6582d571c912201,kw_19a5c065230f2001,Undirected,1,1,exploitation sexuelle,exploitation sexuelle,2,genre,genre
+kw_a6582d571c912201,kw_4d970724dda5d89a,Undirected,1,1,exploitation sexuelle,exploitation sexuelle,1,prostitution,prostitution
+kw_6478d3b7c8791981,kw_19a5c065230f2001,Undirected,1,1,famille,famille,2,genre,genre
+kw_6478d3b7c8791981,kw_4d970724dda5d89a,Undirected,1,1,famille,famille,1,prostitution,prostitution
+kw_a0884f17576524d4,kw_e7cd09785d25ec00,Undirected,1,1,femmes,femme,1,frontière,frontiere
+kw_53d9580471869223,kw_514bd78945c2310f,Undirected,1,1,financiarisation,financiarisation,6,politiques publiques,politique publique
+kw_58d295358f07d4de,kw_9e27ca1747488f5e,Undirected,1,1,franciscains,franciscain,1,Nouvelle-Espagne,nouvelle-espagne
+kw_58d295358f07d4de,kw_59fc5117eb6afabe,Undirected,1,1,franciscains,franciscain,1,Valadés,valade
+kw_19a5c065230f2001,kw_4d970724dda5d89a,Undirected,1,2,genre,genre,1,prostitution,prostitution
+kw_e91d99b75ba1827b,kw_514bd78945c2310f,Undirected,1,1,gouvernance,gouvernance,6,politiques publiques,politique publique
+kw_e91d99b75ba1827b,kw_b4023bbd62ec2f30,Undirected,1,1,gouvernance,gouvernance,1,ségrégation,segregation
+kw_e91d99b75ba1827b,kw_27e36a0dd2f1d6c5,Undirected,1,1,gouvernance,gouvernance,3,urbain,urbain
+kw_c27faed7d4bd5f76,kw_fabd906573206acf,Undirected,1,1,guérisseurs,guerisseur,2,identité,identite
+kw_c27faed7d4bd5f76,kw_cb8877bc9c14d6e0,Undirected,1,1,guérisseurs,guerisseur,12,indiens,indien
+kw_c27faed7d4bd5f76,kw_726dff5efaa7cb5a,Undirected,1,1,guérisseurs,guerisseur,1,maloca,maloca
+kw_c27faed7d4bd5f76,kw_c5590b164e570f69,Undirected,1,1,guérisseurs,guerisseur,1,migration,migration
+kw_c27faed7d4bd5f76,kw_c4c6f0e53ba79cb2,Undirected,1,1,guérisseurs,guerisseur,1,Uitoto,uitoto
+kw_c27faed7d4bd5f76,kw_27e36a0dd2f1d6c5,Undirected,1,1,guérisseurs,guerisseur,3,urbain,urbain
+kw_4f78a9dc15af5d9c,kw_7f18f8f88e98247a,Undirected,1,1,guerre,guerre,2,politique,politique
+kw_4f78a9dc15af5d9c,kw_7ae9d01c3f771bb2,Undirected,1,1,guerre,guerre,1,tradition civiliste,tradition civiliste
+kw_fabd906573206acf,kw_cb8877bc9c14d6e0,Undirected,1,2,identité,identite,12,indiens,indien
+kw_fabd906573206acf,kw_726dff5efaa7cb5a,Undirected,1,2,identité,identite,1,maloca,maloca
+kw_fabd906573206acf,kw_c5590b164e570f69,Undirected,1,2,identité,identite,1,migration,migration
+kw_fabd906573206acf,kw_f6908a01e19f8e04,Undirected,1,2,identité,identite,1,nation,nation
+kw_fabd906573206acf,kw_7a3208c956b60f61,Undirected,1,2,identité,identite,1,racialisation,racialisation
+kw_fabd906573206acf,kw_dce28dd8378f9436,Undirected,1,2,identité,identite,1,recensement,recensement
+kw_fabd906573206acf,kw_c4c6f0e53ba79cb2,Undirected,1,2,identité,identite,1,Uitoto,uitoto
+kw_fabd906573206acf,kw_27e36a0dd2f1d6c5,Undirected,1,2,identité,identite,3,urbain,urbain
+kw_541f8d89f00a036d,kw_a6c330737a236c4c,Undirected,1,1,indépendance,independance,1,militaire,militaire
+kw_541f8d89f00a036d,kw_c2368a3344c2da8a,Undirected,1,1,indépendance,independance,1,religion,religion
+kw_541f8d89f00a036d,kw_3e54a1754a844243,Undirected,1,1,indépendance,independance,1,Vierge du Carmen,vierge carmen
+kw_cb8877bc9c14d6e0,kw_c9904cff579a83a6,Undirected,1,12,indiens,indien,2,livre,livre
+kw_cb8877bc9c14d6e0,kw_726dff5efaa7cb5a,Undirected,1,12,indiens,indien,1,maloca,maloca
+kw_cb8877bc9c14d6e0,kw_c4762a49f726c645,Undirected,1,12,indiens,indien,1,mémoire,memoire
+kw_cb8877bc9c14d6e0,kw_1dca0d85dd54e541,Undirected,1,12,indiens,indien,1,métissage,metissage
+kw_cb8877bc9c14d6e0,kw_c5590b164e570f69,Undirected,1,12,indiens,indien,1,migration,migration
+kw_cb8877bc9c14d6e0,kw_f0ab1c851a9f5432,Undirected,1,12,indiens,indien,1,modernité,modernite
+kw_cb8877bc9c14d6e0,kw_23ca4a2abaab476a,Undirected,1,12,indiens,indien,4,mouvements sociaux,mouvement social
+kw_cb8877bc9c14d6e0,kw_674280f9956673d7,Undirected,1,12,indiens,indien,1,multiculturalisme,multiculturalisme
+kw_cb8877bc9c14d6e0,kw_ff24671768f08518,Undirected,1,12,indiens,indien,1,Nahuas,nahua
+kw_cb8877bc9c14d6e0,kw_e121260af3c84e55,Undirected,1,12,indiens,indien,1,néocolonialisme,neocolonialisme
+kw_cb8877bc9c14d6e0,kw_4f6326e150ba8418,Undirected,1,12,indiens,indien,1,néolibéralisme,neoliberalisme
+kw_cb8877bc9c14d6e0,kw_f80965ed5fab22a3,Undirected,1,12,indiens,indien,1,OIT,oit
+kw_cb8877bc9c14d6e0,kw_26bd3c449c468266,Undirected,1,12,indiens,indien,1,ONU,onu
+kw_cb8877bc9c14d6e0,kw_a460f5b43f73ceb1,Undirected,1,12,indiens,indien,3,partis politiques,partis politique
+kw_cb8877bc9c14d6e0,kw_3b884b50f8d3345d,Undirected,1,12,indiens,indien,1,patrimoine immatériel,patrimoine immateriel
+kw_cb8877bc9c14d6e0,kw_b54408ef3f354f9d,Undirected,1,12,indiens,indien,1,période coloniale,periode coloniale
+kw_cb8877bc9c14d6e0,kw_d146ee3bf83f5834,Undirected,1,12,indiens,indien,1,philosophie de la libération,philosophie liberation
+kw_cb8877bc9c14d6e0,kw_7f18f8f88e98247a,Undirected,1,12,indiens,indien,2,politique,politique
+kw_cb8877bc9c14d6e0,kw_9d44a4e1f0c9603d,Undirected,1,12,indiens,indien,1,rituels,rituel
+kw_cb8877bc9c14d6e0,kw_1744d680567de917,Undirected,1,12,indiens,indien,1,Tapeba,tapeba
+kw_cb8877bc9c14d6e0,kw_2f12f3abcee214f2,Undirected,1,12,indiens,indien,1,Teenek,teenek
+kw_cb8877bc9c14d6e0,kw_56d99310d2462709,Undirected,1,12,indiens,indien,1,tradition,tradition
+kw_cb8877bc9c14d6e0,kw_fbc2f6e8ab1c900c,Undirected,1,12,indiens,indien,1,transculturalité,transculturalite
+kw_cb8877bc9c14d6e0,kw_1579b5ab19ca2bb2,Undirected,1,12,indiens,indien,1,Tukano,tukano
+kw_cb8877bc9c14d6e0,kw_c4c6f0e53ba79cb2,Undirected,1,12,indiens,indien,1,Uitoto,uitoto
+kw_cb8877bc9c14d6e0,kw_27e36a0dd2f1d6c5,Undirected,1,12,indiens,indien,3,urbain,urbain
+kw_0e65c66d103aa0e7,kw_a744d14324fbbdaa,Undirected,1,1,inégalités,inegalite,2,mobilité,mobilite
+kw_375452ad8c258ae7,kw_3cccf3ed1eb4b437,Undirected,1,1,intermédiation,intermediation,3,participation,participation
+kw_375452ad8c258ae7,kw_440b27d61421fe76,Undirected,1,1,intermédiation,intermediation,2,quartier,quartier
+kw_c9904cff579a83a6,kw_74d8f88996a5b7f7,Undirected,1,2,livre,livre,3,patrimoine,patrimoine
+kw_c9904cff579a83a6,kw_3b884b50f8d3345d,Undirected,1,2,livre,livre,1,patrimoine immatériel,patrimoine immateriel
+kw_c9904cff579a83a6,kw_eeddabd1181fcd8a,Undirected,1,2,livre,livre,4,peuples indigènes,peuple indigene
+kw_c9904cff579a83a6,kw_8dd70aac491dc1b0,Undirected,1,2,livre,livre,1,prophétisme,prophetisme
+kw_c9904cff579a83a6,kw_1579b5ab19ca2bb2,Undirected,1,2,livre,livre,1,Tukano,tukano
+kw_726dff5efaa7cb5a,kw_c5590b164e570f69,Undirected,1,1,maloca,maloca,1,migration,migration
+kw_726dff5efaa7cb5a,kw_c4c6f0e53ba79cb2,Undirected,1,1,maloca,maloca,1,Uitoto,uitoto
+kw_726dff5efaa7cb5a,kw_27e36a0dd2f1d6c5,Undirected,1,1,maloca,maloca,3,urbain,urbain
+kw_16cf7232d3eaab61,kw_f0ab1c851a9f5432,Undirected,1,2,Mapuches,mapuche,1,modernité,modernite
+kw_16cf7232d3eaab61,kw_23ca4a2abaab476a,Undirected,1,2,Mapuches,mapuche,4,mouvements sociaux,mouvement social
+kw_16cf7232d3eaab61,kw_a460f5b43f73ceb1,Undirected,1,2,Mapuches,mapuche,3,partis politiques,partis politique
+kw_16cf7232d3eaab61,kw_7f18f8f88e98247a,Undirected,1,2,Mapuches,mapuche,2,politique,politique
+kw_ea5eb8e27f6e7dd7,kw_44282b5ded25b015,Undirected,1,1,médicine,medicine,3,relations internationales,relation internationale
+kw_ea5eb8e27f6e7dd7,kw_e40d3f857ddedb50,Undirected,1,1,médicine,medicine,1,revues,revue
+kw_ea5eb8e27f6e7dd7,kw_b92336a2fb8af631,Undirected,1,1,médicine,medicine,1,sciences,science
+kw_c4762a49f726c645,kw_1dca0d85dd54e541,Undirected,1,1,mémoire,memoire,1,métissage,metissage
+kw_c4762a49f726c645,kw_74d8f88996a5b7f7,Undirected,1,1,mémoire,memoire,3,patrimoine,patrimoine
+kw_c4762a49f726c645,kw_1744d680567de917,Undirected,1,1,mémoire,memoire,1,Tapeba,tapeba
+kw_c4762a49f726c645,kw_fbc2f6e8ab1c900c,Undirected,1,1,mémoire,memoire,1,transculturalité,transculturalite
+kw_1dca0d85dd54e541,kw_74d8f88996a5b7f7,Undirected,1,1,métissage,metissage,3,patrimoine,patrimoine
+kw_1dca0d85dd54e541,kw_1744d680567de917,Undirected,1,1,métissage,metissage,1,Tapeba,tapeba
+kw_1dca0d85dd54e541,kw_fbc2f6e8ab1c900c,Undirected,1,1,métissage,metissage,1,transculturalité,transculturalite
+kw_c6105ecbf2200a73,kw_9ba97332d196a4d3,Undirected,1,1,microfinance,microfinance,1,rural,rural
+kw_c5590b164e570f69,kw_c4c6f0e53ba79cb2,Undirected,1,1,migration,migration,1,Uitoto,uitoto
+kw_c5590b164e570f69,kw_27e36a0dd2f1d6c5,Undirected,1,1,migration,migration,3,urbain,urbain
+kw_a6c330737a236c4c,kw_c2368a3344c2da8a,Undirected,1,1,militaire,militaire,1,religion,religion
+kw_a6c330737a236c4c,kw_3e54a1754a844243,Undirected,1,1,militaire,militaire,1,Vierge du Carmen,vierge carmen
+kw_a0aedc393223bd19,kw_23ca4a2abaab476a,Undirected,1,1,militantisme,militantisme,4,mouvements sociaux,mouvement social
+kw_a0aedc393223bd19,kw_a460f5b43f73ceb1,Undirected,1,1,militantisme,militantisme,3,partis politiques,partis politique
+kw_a0aedc393223bd19,kw_f86603ed477e9ac6,Undirected,1,1,militantisme,militantisme,1,paysans,paysan
+kw_a744d14324fbbdaa,kw_3cccf3ed1eb4b437,Undirected,1,2,mobilité,mobilite,3,participation,participation
+kw_a744d14324fbbdaa,kw_440b27d61421fe76,Undirected,1,2,mobilité,mobilite,2,quartier,quartier
+kw_23ca4a2abaab476a,kw_f86603ed477e9ac6,Undirected,1,4,mouvements sociaux,mouvement social,1,paysans,paysan
+kw_23ca4a2abaab476a,kw_7f18f8f88e98247a,Undirected,1,4,mouvements sociaux,mouvement social,2,politique,politique
+kw_23ca4a2abaab476a,kw_c1d1ef7fc0217f42,Undirected,1,4,mouvements sociaux,mouvement social,1,territoire,territoire
+kw_674280f9956673d7,kw_4f6326e150ba8418,Undirected,1,1,multiculturalisme,multiculturalisme,1,néolibéralisme,neoliberalisme
+kw_674280f9956673d7,kw_5096562b0aa83a89,Undirected,1,1,multiculturalisme,multiculturalisme,5,patrimonialisation,patrimonialisation
+kw_674280f9956673d7,kw_eeddabd1181fcd8a,Undirected,1,1,multiculturalisme,multiculturalisme,4,peuples indigènes,peuple indigene
+kw_ff24671768f08518,kw_5096562b0aa83a89,Undirected,1,1,Nahuas,nahua,5,patrimonialisation,patrimonialisation
+kw_ff24671768f08518,kw_eeddabd1181fcd8a,Undirected,1,1,Nahuas,nahua,4,peuples indigènes,peuple indigene
+kw_ff24671768f08518,kw_d146ee3bf83f5834,Undirected,1,1,Nahuas,nahua,1,philosophie de la libération,philosophie liberation
+kw_ff24671768f08518,kw_9d44a4e1f0c9603d,Undirected,1,1,Nahuas,nahua,1,rituels,rituel
+kw_ff24671768f08518,kw_2f12f3abcee214f2,Undirected,1,1,Nahuas,nahua,1,Teenek,teenek
+kw_f6908a01e19f8e04,kw_7a3208c956b60f61,Undirected,1,1,nation,nation,1,racialisation,racialisation
+kw_f6908a01e19f8e04,kw_dce28dd8378f9436,Undirected,1,1,nation,nation,1,recensement,recensement
+kw_a430d5453138933b,kw_e26e9dddb3f0de68,Undirected,1,1,nationalisme,nationalisme,1,politisation,politisation
+kw_a430d5453138933b,kw_9057f6f272be7a29,Undirected,1,1,nationalisme,nationalisme,1,réseaux sociaux,reseal social
+kw_e121260af3c84e55,kw_5096562b0aa83a89,Undirected,1,1,néocolonialisme,neocolonialisme,5,patrimonialisation,patrimonialisation
+kw_e121260af3c84e55,kw_eeddabd1181fcd8a,Undirected,1,1,néocolonialisme,neocolonialisme,4,peuples indigènes,peuple indigene
+kw_e121260af3c84e55,kw_6daf4da6a1b8bdbd,Undirected,1,1,néocolonialisme,neocolonialisme,3,tourisme,tourisme
+kw_4f6326e150ba8418,kw_5096562b0aa83a89,Undirected,1,1,néolibéralisme,neoliberalisme,5,patrimonialisation,patrimonialisation
+kw_4f6326e150ba8418,kw_eeddabd1181fcd8a,Undirected,1,1,néolibéralisme,neoliberalisme,4,peuples indigènes,peuple indigene
+kw_9e27ca1747488f5e,kw_59fc5117eb6afabe,Undirected,1,1,Nouvelle-Espagne,nouvelle-espagne,1,Valadés,valade
+kw_f80965ed5fab22a3,kw_26bd3c449c468266,Undirected,1,1,OIT,oit,1,ONU,onu
+kw_ef5b01bde90a7a1b,kw_4ae7668c5ca90028,Undirected,1,1,opinion publique,opinion publique,1,presse,presse
+kw_6e57b5b64604a5c9,kw_ec57fc142d4f6b9d,Undirected,1,1,ouvriers,ouvrier,1,paternalisme,paternalisme
+kw_6e57b5b64604a5c9,kw_2811925659469607,Undirected,1,1,ouvriers,ouvrier,1,usines récupérées,usine recuperee
+kw_1d468390a95c38d2,kw_a460f5b43f73ceb1,Undirected,1,1,Parti des travailleurs,parti travailleur,3,partis politiques,partis politique
+kw_3cccf3ed1eb4b437,kw_514bd78945c2310f,Undirected,1,3,participation,participation,6,politiques publiques,politique publique
+kw_a460f5b43f73ceb1,kw_f86603ed477e9ac6,Undirected,1,3,partis politiques,partis politique,1,paysans,paysan
+kw_a460f5b43f73ceb1,kw_7f18f8f88e98247a,Undirected,1,3,partis politiques,partis politique,2,politique,politique
+kw_ec57fc142d4f6b9d,kw_2811925659469607,Undirected,1,1,paternalisme,paternalisme,1,usines récupérées,usine recuperee
+kw_74d8f88996a5b7f7,kw_3b884b50f8d3345d,Undirected,1,3,patrimoine,patrimoine,1,patrimoine immatériel,patrimoine immateriel
+kw_74d8f88996a5b7f7,kw_5096562b0aa83a89,Undirected,1,3,patrimoine,patrimoine,5,patrimonialisation,patrimonialisation
+kw_74d8f88996a5b7f7,kw_eeddabd1181fcd8a,Undirected,1,3,patrimoine,patrimoine,4,peuples indigènes,peuple indigene
+kw_74d8f88996a5b7f7,kw_1744d680567de917,Undirected,1,3,patrimoine,patrimoine,1,Tapeba,tapeba
+kw_74d8f88996a5b7f7,kw_6daf4da6a1b8bdbd,Undirected,1,3,patrimoine,patrimoine,3,tourisme,tourisme
+kw_74d8f88996a5b7f7,kw_56d99310d2462709,Undirected,1,3,patrimoine,patrimoine,1,tradition,tradition
+kw_74d8f88996a5b7f7,kw_fbc2f6e8ab1c900c,Undirected,1,3,patrimoine,patrimoine,1,transculturalité,transculturalite
+kw_74d8f88996a5b7f7,kw_1579b5ab19ca2bb2,Undirected,1,3,patrimoine,patrimoine,1,Tukano,tukano
+kw_3b884b50f8d3345d,kw_eeddabd1181fcd8a,Undirected,1,1,patrimoine immatériel,patrimoine immateriel,4,peuples indigènes,peuple indigene
+kw_3b884b50f8d3345d,kw_1579b5ab19ca2bb2,Undirected,1,1,patrimoine immatériel,patrimoine immateriel,1,Tukano,tukano
+kw_5096562b0aa83a89,kw_d146ee3bf83f5834,Undirected,1,5,patrimonialisation,patrimonialisation,1,philosophie de la libération,philosophie liberation
+kw_5096562b0aa83a89,kw_1ad3f73bbcc94617,Undirected,1,5,patrimonialisation,patrimonialisation,1,régionalisation,regionalisation
+kw_5096562b0aa83a89,kw_9d44a4e1f0c9603d,Undirected,1,5,patrimonialisation,patrimonialisation,1,rituels,rituel
+kw_5096562b0aa83a89,kw_2f12f3abcee214f2,Undirected,1,5,patrimonialisation,patrimonialisation,1,Teenek,teenek
+kw_5096562b0aa83a89,kw_56d99310d2462709,Undirected,1,5,patrimonialisation,patrimonialisation,1,tradition,tradition
+kw_e60d63276bd468a7,kw_e9a34280c8a16269,Undirected,1,1,pauvreté,pauvrete,1,revenus,revenus
+kw_eeddabd1181fcd8a,kw_d146ee3bf83f5834,Undirected,1,4,peuples indigènes,peuple indigene,1,philosophie de la libération,philosophie liberation
+kw_eeddabd1181fcd8a,kw_9d44a4e1f0c9603d,Undirected,1,4,peuples indigènes,peuple indigene,1,rituels,rituel
+kw_eeddabd1181fcd8a,kw_2f12f3abcee214f2,Undirected,1,4,peuples indigènes,peuple indigene,1,Teenek,teenek
+kw_eeddabd1181fcd8a,kw_6daf4da6a1b8bdbd,Undirected,1,4,peuples indigènes,peuple indigene,3,tourisme,tourisme
+kw_eeddabd1181fcd8a,kw_1579b5ab19ca2bb2,Undirected,1,4,peuples indigènes,peuple indigene,1,Tukano,tukano
+kw_d146ee3bf83f5834,kw_9d44a4e1f0c9603d,Undirected,1,1,philosophie de la libération,philosophie liberation,1,rituels,rituel
+kw_d146ee3bf83f5834,kw_2f12f3abcee214f2,Undirected,1,1,philosophie de la libération,philosophie liberation,1,Teenek,teenek
+kw_7f18f8f88e98247a,kw_7ae9d01c3f771bb2,Undirected,1,2,politique,politique,1,tradition civiliste,tradition civiliste
+kw_514bd78945c2310f,kw_2f7ba0eb515c5dec,Undirected,1,6,politiques publiques,politique publique,1,sécheresse,secheresse
+kw_514bd78945c2310f,kw_b4023bbd62ec2f30,Undirected,1,6,politiques publiques,politique publique,1,ségrégation,segregation
+kw_514bd78945c2310f,kw_fc5c457b1c4bf8ff,Undirected,1,6,politiques publiques,politique publique,1,ville,ville
+kw_e26e9dddb3f0de68,kw_9057f6f272be7a29,Undirected,1,1,politisation,politisation,1,réseaux sociaux,reseal social
+kw_7a3208c956b60f61,kw_dce28dd8378f9436,Undirected,1,1,racialisation,racialisation,1,recensement,recensement
+kw_1ad3f73bbcc94617,kw_6daf4da6a1b8bdbd,Undirected,1,1,régionalisation,regionalisation,3,tourisme,tourisme
+kw_44282b5ded25b015,kw_e40d3f857ddedb50,Undirected,1,3,relations internationales,relation internationale,1,revues,revue
+kw_44282b5ded25b015,kw_b92336a2fb8af631,Undirected,1,3,relations internationales,relation internationale,1,sciences,science
+kw_c2368a3344c2da8a,kw_3e54a1754a844243,Undirected,1,1,religion,religion,1,Vierge du Carmen,vierge carmen
+kw_e40d3f857ddedb50,kw_b92336a2fb8af631,Undirected,1,1,revues,revue,1,sciences,science
+kw_879d15fc67b64dba,kw_0ad85c19d0bd1be4,Undirected,1,1,risques naturels,risque naturel,1,vulnérabilité,vulnerabilite
+kw_9d44a4e1f0c9603d,kw_2f12f3abcee214f2,Undirected,1,1,rituels,rituel,1,Teenek,teenek
+kw_b4023bbd62ec2f30,kw_27e36a0dd2f1d6c5,Undirected,1,1,ségrégation,segregation,3,urbain,urbain
+kw_1744d680567de917,kw_fbc2f6e8ab1c900c,Undirected,1,1,Tapeba,tapeba,1,transculturalité,transculturalite
+kw_6daf4da6a1b8bdbd,kw_56d99310d2462709,Undirected,1,3,tourisme,tourisme,1,tradition,tradition
+kw_c4c6f0e53ba79cb2,kw_27e36a0dd2f1d6c5,Undirected,1,1,Uitoto,uitoto,3,urbain,urbain
+kw_27e36a0dd2f1d6c5,kw_fc5c457b1c4bf8ff,Undirected,1,3,urbain,urbain,1,ville,ville

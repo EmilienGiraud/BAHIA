@@ -1,0 +1,817 @@
+{
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/diagnostic/cal_bahia_diagnostic_keywords.csv",
+  "output_dir": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence",
+  "files": {
+    "human": {
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/human_cooccurrence_graph.html"
+    },
+    "gemma": {
+      "nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_nodes.csv",
+      "edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_edges.csv",
+      "gephi_nodes": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_gephi_nodes.csv",
+      "gephi_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_gephi_edges.csv",
+      "gephi_filtered_edges": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_gephi_filtered_edges.csv",
+      "gexf": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.gexf",
+      "summary": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_summary.json",
+      "svg": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.svg",
+      "html": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/resultats/archive/tests/limit_100/bahia/graphs/cooccurrence/gemma_cooccurrence_graph.html"
+    }
+  },
+  "summaries": {
+    "human": {
+      "source": "Human keywords",
+      "article_count": 48,
+      "node_count": 143,
+      "edge_count": 387,
+      "filtered_edge_count": 16,
+      "gephi_edge_count": 387,
+      "visual_node_count": 20,
+      "visual_edge_count": 16,
+      "min_edge_weight": 2,
+      "max_nodes": 80,
+      "top_nodes": [
+        {
+          "normalized_keyword": "indien",
+          "keyword": "indiens",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 44,
+          "weighted_degree": 55,
+          "source_categories": "human",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "developpement",
+          "keyword": "développement",
+          "article_count": 6,
+          "row_count": 6,
+          "degree": 23,
+          "weighted_degree": 27,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "politique publique",
+          "keyword": "politiques publiques",
+          "article_count": 6,
+          "row_count": 6,
+          "degree": 21,
+          "weighted_degree": 26,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "patrimonialisation",
+          "keyword": "patrimonialisation",
+          "article_count": 5,
+          "row_count": 5,
+          "degree": 17,
+          "weighted_degree": 24,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "peuple indigene",
+          "keyword": "peuples indigènes",
+          "article_count": 4,
+          "row_count": 4,
+          "degree": 17,
+          "weighted_degree": 22,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "urbain",
+          "keyword": "urbain",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 17,
+          "weighted_degree": 18,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "developpement durable",
+          "keyword": "développement durable",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 14,
+          "weighted_degree": 17,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "action collective",
+          "keyword": "action collective",
+          "article_count": 5,
+          "row_count": 5,
+          "degree": 15,
+          "weighted_degree": 15,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "patrimoine",
+          "keyword": "patrimoine",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 13,
+          "weighted_degree": 15,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "eau",
+          "keyword": "eau",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 12,
+          "weighted_degree": 14,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "mouvement social",
+          "keyword": "mouvements sociaux",
+          "article_count": 4,
+          "row_count": 4,
+          "degree": 11,
+          "weighted_degree": 12,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "tourisme",
+          "keyword": "tourisme",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 9,
+          "weighted_degree": 12,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "participation",
+          "keyword": "participation",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 10,
+          "weighted_degree": 11,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "identite",
+          "keyword": "identité",
+          "article_count": 2,
+          "row_count": 2,
+          "degree": 11,
+          "weighted_degree": 11,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "catholicisme",
+          "keyword": "catholicisme",
+          "article_count": 2,
+          "row_count": 2,
+          "degree": 11,
+          "weighted_degree": 11,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "partis politique",
+          "keyword": "partis politiques",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 9,
+          "weighted_degree": 10,
+          "source_categories": "human",
+          "keyword_types": "extractif; reformulatif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "communaute",
+          "keyword": "communauté",
+          "article_count": 2,
+          "row_count": 2,
+          "degree": 9,
+          "weighted_degree": 10,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "assainissement",
+          "keyword": "assainissement",
+          "article_count": 2,
+          "row_count": 2,
+          "degree": 9,
+          "weighted_degree": 10,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "evangelisation",
+          "keyword": "évangélisation",
+          "article_count": 3,
+          "row_count": 3,
+          "degree": 9,
+          "weighted_degree": 9,
+          "source_categories": "human",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "mapuche",
+          "keyword": "Mapuches",
+          "article_count": 2,
+          "row_count": 2,
+          "degree": 7,
+          "weighted_degree": 8,
+          "source_categories": "human",
+          "keyword_types": "extractif",
+          "visualized": true
+        }
+      ],
+      "top_edges": [
+        {
+          "source_normalized": "indien",
+          "target_normalized": "patrimonialisation",
+          "source_keyword": "indiens",
+          "target_keyword": "patrimonialisation",
+          "weight": 4,
+          "source_article_count": 12,
+          "target_article_count": 5
+        },
+        {
+          "source_normalized": "indien",
+          "target_normalized": "peuple indigene",
+          "source_keyword": "indiens",
+          "target_keyword": "peuples indigènes",
+          "weight": 4,
+          "source_article_count": 12,
+          "target_article_count": 4
+        },
+        {
+          "source_normalized": "developpement",
+          "target_normalized": "politique publique",
+          "source_keyword": "développement",
+          "target_keyword": "politiques publiques",
+          "weight": 3,
+          "source_article_count": 6,
+          "target_article_count": 6
+        },
+        {
+          "source_normalized": "developpement durable",
+          "target_normalized": "politique publique",
+          "source_keyword": "développement durable",
+          "target_keyword": "politiques publiques",
+          "weight": 3,
+          "source_article_count": 3,
+          "target_article_count": 6
+        },
+        {
+          "source_normalized": "indien",
+          "target_normalized": "patrimoine",
+          "source_keyword": "indiens",
+          "target_keyword": "patrimoine",
+          "weight": 3,
+          "source_article_count": 12,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "patrimonialisation",
+          "target_normalized": "peuple indigene",
+          "source_keyword": "patrimonialisation",
+          "target_keyword": "peuples indigènes",
+          "weight": 3,
+          "source_article_count": 5,
+          "target_article_count": 4
+        },
+        {
+          "source_normalized": "patrimonialisation",
+          "target_normalized": "tourisme",
+          "source_keyword": "patrimonialisation",
+          "target_keyword": "tourisme",
+          "weight": 3,
+          "source_article_count": 5,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "assainissement",
+          "target_normalized": "eau",
+          "source_keyword": "assainissement",
+          "target_keyword": "eau",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "communaute",
+          "target_normalized": "indien",
+          "source_keyword": "communauté",
+          "target_keyword": "indiens",
+          "weight": 2,
+          "source_article_count": 2,
+          "target_article_count": 12
+        },
+        {
+          "source_normalized": "developpement",
+          "target_normalized": "developpement durable",
+          "source_keyword": "développement",
+          "target_keyword": "développement durable",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "developpement",
+          "target_normalized": "eau",
+          "source_keyword": "développement",
+          "target_keyword": "eau",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "indien",
+          "target_normalized": "mapuche",
+          "source_keyword": "indiens",
+          "target_keyword": "Mapuches",
+          "weight": 2,
+          "source_article_count": 12,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "indien",
+          "target_normalized": "tourisme",
+          "source_keyword": "indiens",
+          "target_keyword": "tourisme",
+          "weight": 2,
+          "source_article_count": 12,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "mouvement social",
+          "target_normalized": "partis politique",
+          "source_keyword": "mouvements sociaux",
+          "target_keyword": "partis politiques",
+          "weight": 2,
+          "source_article_count": 4,
+          "target_article_count": 3
+        },
+        {
+          "source_normalized": "participation",
+          "target_normalized": "quartier",
+          "source_keyword": "participation",
+          "target_keyword": "quartier",
+          "weight": 2,
+          "source_article_count": 3,
+          "target_article_count": 2
+        },
+        {
+          "source_normalized": "politique publique",
+          "target_normalized": "urbain",
+          "source_keyword": "politiques publiques",
+          "target_keyword": "urbain",
+          "weight": 2,
+          "source_article_count": 6,
+          "target_article_count": 3
+        }
+      ]
+    },
+    "gemma": {
+      "source": "Gemma keywords",
+      "article_count": 100,
+      "node_count": 333,
+      "edge_count": 2934,
+      "filtered_edge_count": 19,
+      "gephi_edge_count": 2934,
+      "visual_node_count": 16,
+      "visual_edge_count": 19,
+      "min_edge_weight": 8,
+      "max_nodes": 80,
+      "top_nodes": [
+        {
+          "normalized_keyword": "politique",
+          "keyword": "politique",
+          "article_count": 70,
+          "row_count": 70,
+          "degree": 247,
+          "weighted_degree": 572,
+          "source_categories": "general",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "societe",
+          "keyword": "société",
+          "article_count": 54,
+          "row_count": 54,
+          "degree": 201,
+          "weighted_degree": 441,
+          "source_categories": "general",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "population",
+          "keyword": "population",
+          "article_count": 19,
+          "row_count": 19,
+          "degree": 98,
+          "weighted_degree": 154,
+          "source_categories": "general",
+          "keyword_types": "extractif; reformulatif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "culture",
+          "keyword": "culture",
+          "article_count": 19,
+          "row_count": 19,
+          "degree": 90,
+          "weighted_degree": 153,
+          "source_categories": "general",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "territoire",
+          "keyword": "territoire",
+          "article_count": 17,
+          "row_count": 17,
+          "degree": 86,
+          "weighted_degree": 145,
+          "source_categories": "general",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "amerique latine",
+          "keyword": "Amérique latine",
+          "article_count": 17,
+          "row_count": 17,
+          "degree": 93,
+          "weighted_degree": 142,
+          "source_categories": "general; specialized",
+          "keyword_types": "a_verifier; extractif; reformulatif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "indien",
+          "keyword": "Indiens",
+          "article_count": 15,
+          "row_count": 15,
+          "degree": 77,
+          "weighted_degree": 125,
+          "source_categories": "specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "mouvement",
+          "keyword": "mouvement",
+          "article_count": 15,
+          "row_count": 15,
+          "degree": 70,
+          "weighted_degree": 121,
+          "source_categories": "general; specialized",
+          "keyword_types": "a_verifier; extractif; reformulatif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "histoire",
+          "keyword": "histoire",
+          "article_count": 14,
+          "row_count": 14,
+          "degree": 75,
+          "weighted_degree": 114,
+          "source_categories": "general",
+          "keyword_types": "extractif; theorique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "bresil",
+          "keyword": "Brésil",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 72,
+          "weighted_degree": 104,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; reformulatif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "mexique",
+          "keyword": "Mexique",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 71,
+          "weighted_degree": 101,
+          "source_categories": "general; specialized",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "chili",
+          "keyword": "Chili",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 74,
+          "weighted_degree": 100,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; reformulatif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "communaute",
+          "keyword": "communauté",
+          "article_count": 12,
+          "row_count": 12,
+          "degree": 68,
+          "weighted_degree": 94,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif; strategique",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "democratie",
+          "keyword": "démocratie",
+          "article_count": 11,
+          "row_count": 11,
+          "degree": 62,
+          "weighted_degree": 94,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "argentine",
+          "keyword": "Argentine",
+          "article_count": 11,
+          "row_count": 11,
+          "degree": 68,
+          "weighted_degree": 94,
+          "source_categories": "specialized",
+          "keyword_types": "a_verifier; extractif",
+          "visualized": true
+        },
+        {
+          "normalized_keyword": "pouvoir",
+          "keyword": "pouvoir",
+          "article_count": 11,
+          "row_count": 11,
+          "degree": 72,
+          "weighted_degree": 93,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "travail",
+          "keyword": "travail",
+          "article_count": 10,
+          "row_count": 10,
+          "degree": 63,
+          "weighted_degree": 84,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "gouvernement",
+          "keyword": "gouvernement",
+          "article_count": 9,
+          "row_count": 9,
+          "degree": 57,
+          "weighted_degree": 77,
+          "source_categories": "general",
+          "keyword_types": "extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "perou",
+          "keyword": "Pérou",
+          "article_count": 8,
+          "row_count": 8,
+          "degree": 48,
+          "weighted_degree": 68,
+          "source_categories": "specialized",
+          "keyword_types": "extractif",
+          "visualized": false
+        },
+        {
+          "normalized_keyword": "colonisation",
+          "keyword": "colonisation",
+          "article_count": 8,
+          "row_count": 8,
+          "degree": 53,
+          "weighted_degree": 68,
+          "source_categories": "general; specialized",
+          "keyword_types": "extractif",
+          "visualized": false
+        }
+      ],
+      "top_edges": [
+        {
+          "source_normalized": "politique",
+          "target_normalized": "societe",
+          "source_keyword": "politique",
+          "target_keyword": "société",
+          "weight": 37,
+          "source_article_count": 70,
+          "target_article_count": 54
+        },
+        {
+          "source_normalized": "amerique latine",
+          "target_normalized": "politique",
+          "source_keyword": "Amérique latine",
+          "target_keyword": "politique",
+          "weight": 16,
+          "source_article_count": 17,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "mouvement",
+          "target_normalized": "politique",
+          "source_keyword": "mouvement",
+          "target_keyword": "politique",
+          "weight": 13,
+          "source_article_count": 15,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "politique",
+          "source_keyword": "culture",
+          "target_keyword": "politique",
+          "weight": 12,
+          "source_article_count": 19,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "politique",
+          "target_normalized": "population",
+          "source_keyword": "politique",
+          "target_keyword": "population",
+          "weight": 12,
+          "source_article_count": 70,
+          "target_article_count": 19
+        },
+        {
+          "source_normalized": "culture",
+          "target_normalized": "societe",
+          "source_keyword": "culture",
+          "target_keyword": "société",
+          "weight": 11,
+          "source_article_count": 19,
+          "target_article_count": 54
+        },
+        {
+          "source_normalized": "democratie",
+          "target_normalized": "politique",
+          "source_keyword": "démocratie",
+          "target_keyword": "politique",
+          "weight": 11,
+          "source_article_count": 11,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "chili",
+          "target_normalized": "politique",
+          "source_keyword": "Chili",
+          "target_keyword": "politique",
+          "weight": 10,
+          "source_article_count": 12,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "histoire",
+          "target_normalized": "politique",
+          "source_keyword": "histoire",
+          "target_keyword": "politique",
+          "weight": 10,
+          "source_article_count": 14,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "politique",
+          "target_normalized": "territoire",
+          "source_keyword": "politique",
+          "target_keyword": "territoire",
+          "weight": 10,
+          "source_article_count": 70,
+          "target_article_count": 17
+        },
+        {
+          "source_normalized": "population",
+          "target_normalized": "societe",
+          "source_keyword": "population",
+          "target_keyword": "société",
+          "weight": 10,
+          "source_article_count": 19,
+          "target_article_count": 54
+        },
+        {
+          "source_normalized": "societe",
+          "target_normalized": "territoire",
+          "source_keyword": "société",
+          "target_keyword": "territoire",
+          "weight": 10,
+          "source_article_count": 54,
+          "target_article_count": 17
+        },
+        {
+          "source_normalized": "bresil",
+          "target_normalized": "politique",
+          "source_keyword": "Brésil",
+          "target_keyword": "politique",
+          "weight": 9,
+          "source_article_count": 12,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "communaute",
+          "target_normalized": "politique",
+          "source_keyword": "communauté",
+          "target_keyword": "politique",
+          "weight": 9,
+          "source_article_count": 12,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "histoire",
+          "target_normalized": "societe",
+          "source_keyword": "histoire",
+          "target_keyword": "société",
+          "weight": 9,
+          "source_article_count": 14,
+          "target_article_count": 54
+        },
+        {
+          "source_normalized": "bolivie",
+          "target_normalized": "politique",
+          "source_keyword": "Bolivie",
+          "target_keyword": "politique",
+          "weight": 8,
+          "source_article_count": 8,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "communaute",
+          "target_normalized": "societe",
+          "source_keyword": "communauté",
+          "target_keyword": "société",
+          "weight": 8,
+          "source_article_count": 12,
+          "target_article_count": 54
+        },
+        {
+          "source_normalized": "indien",
+          "target_normalized": "politique",
+          "source_keyword": "Indiens",
+          "target_keyword": "politique",
+          "weight": 8,
+          "source_article_count": 15,
+          "target_article_count": 70
+        },
+        {
+          "source_normalized": "mexique",
+          "target_normalized": "politique",
+          "source_keyword": "Mexique",
+          "target_keyword": "politique",
+          "weight": 8,
+          "source_article_count": 12,
+          "target_article_count": 70
+        }
+      ]
+    }
+  }
+}

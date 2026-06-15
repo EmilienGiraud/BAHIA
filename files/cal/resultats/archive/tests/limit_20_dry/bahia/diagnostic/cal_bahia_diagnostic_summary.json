@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "review_slug": "cal",
+    "source_result_prompt_version": "documentary_keywords_v6_general_specialized_explained",
+    "semantic_backend_requested": "tfidf",
+    "semantic_backend_used": "tfidf",
+    "tfidf_backend_requested": "tfidf",
+    "tfidf_backend_used": "tfidf",
+    "embedding_backend_requested": "none",
+    "embedding_backend_used": "none",
+    "semantic_model": "",
+    "embedding_model": "",
+    "variant_threshold": 88,
+    "distant_threshold": 0.7
+  },
+  "summary": {
+    "row_count": 53,
+    "article_count": 13,
+    "source_counts": {
+      "human": 53
+    },
+    "keyword_type_counts": {
+      "a_verifier": 10,
+      "extractif": 40,
+      "reformulatif": 3
+    },
+    "issue_counts": {
+      "human_keyword_not_retrieved": 53
+    },
+    "suggested_keyword_count": 0,
+    "distant_suggested_keyword_count": 0,
+    "mean_lexical_score": 0.8169811320754717,
+    "mean_structural_score": 0.6347169811320755,
+    "mean_structural_score_title": 0.2849056603773585,
+    "mean_structural_score_subtitle": 0.0,
+    "mean_structural_score_abstract": 0.43132075471698117,
+    "mean_structural_score_introduction": 0.16273584905660377,
+    "mean_structural_score_conclusion": 0.3070754716981132,
+    "mean_structural_score_fulltext": 0.3506603773584906,
+    "mean_tfidf_similarity_score": 0.1970943396226415,
+    "mean_embedding_similarity_score": 0.0,
+    "mean_semantic_score": 0.1970943396226415,
+    "mean_text_distance": 0.3530867924528302
+  }
+}

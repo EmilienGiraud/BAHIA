@@ -1,0 +1,380 @@
+{
+  "source": "Human keywords",
+  "article_count": 48,
+  "node_count": 143,
+  "edge_count": 387,
+  "filtered_edge_count": 16,
+  "gephi_edge_count": 387,
+  "visual_node_count": 20,
+  "visual_edge_count": 16,
+  "min_edge_weight": 2,
+  "max_nodes": 80,
+  "top_nodes": [
+    {
+      "normalized_keyword": "indien",
+      "keyword": "indiens",
+      "article_count": 12,
+      "row_count": 12,
+      "degree": 44,
+      "weighted_degree": 55,
+      "source_categories": "human",
+      "keyword_types": "extractif; strategique",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "developpement",
+      "keyword": "développement",
+      "article_count": 6,
+      "row_count": 6,
+      "degree": 23,
+      "weighted_degree": 27,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "politique publique",
+      "keyword": "politiques publiques",
+      "article_count": 6,
+      "row_count": 6,
+      "degree": 21,
+      "weighted_degree": 26,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "patrimonialisation",
+      "keyword": "patrimonialisation",
+      "article_count": 5,
+      "row_count": 5,
+      "degree": 17,
+      "weighted_degree": 24,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "peuple indigene",
+      "keyword": "peuples indigènes",
+      "article_count": 4,
+      "row_count": 4,
+      "degree": 17,
+      "weighted_degree": 22,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "urbain",
+      "keyword": "urbain",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 17,
+      "weighted_degree": 18,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "developpement durable",
+      "keyword": "développement durable",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 14,
+      "weighted_degree": 17,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "action collective",
+      "keyword": "action collective",
+      "article_count": 5,
+      "row_count": 5,
+      "degree": 15,
+      "weighted_degree": 15,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "patrimoine",
+      "keyword": "patrimoine",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 13,
+      "weighted_degree": 15,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "eau",
+      "keyword": "eau",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 12,
+      "weighted_degree": 14,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "mouvement social",
+      "keyword": "mouvements sociaux",
+      "article_count": 4,
+      "row_count": 4,
+      "degree": 11,
+      "weighted_degree": 12,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "tourisme",
+      "keyword": "tourisme",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 9,
+      "weighted_degree": 12,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "participation",
+      "keyword": "participation",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 10,
+      "weighted_degree": 11,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "identite",
+      "keyword": "identité",
+      "article_count": 2,
+      "row_count": 2,
+      "degree": 11,
+      "weighted_degree": 11,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "catholicisme",
+      "keyword": "catholicisme",
+      "article_count": 2,
+      "row_count": 2,
+      "degree": 11,
+      "weighted_degree": 11,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "partis politique",
+      "keyword": "partis politiques",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 9,
+      "weighted_degree": 10,
+      "source_categories": "human",
+      "keyword_types": "extractif; reformulatif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "communaute",
+      "keyword": "communauté",
+      "article_count": 2,
+      "row_count": 2,
+      "degree": 9,
+      "weighted_degree": 10,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "assainissement",
+      "keyword": "assainissement",
+      "article_count": 2,
+      "row_count": 2,
+      "degree": 9,
+      "weighted_degree": 10,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    },
+    {
+      "normalized_keyword": "evangelisation",
+      "keyword": "évangélisation",
+      "article_count": 3,
+      "row_count": 3,
+      "degree": 9,
+      "weighted_degree": 9,
+      "source_categories": "human",
+      "keyword_types": "a_verifier; extractif",
+      "visualized": false
+    },
+    {
+      "normalized_keyword": "mapuche",
+      "keyword": "Mapuches",
+      "article_count": 2,
+      "row_count": 2,
+      "degree": 7,
+      "weighted_degree": 8,
+      "source_categories": "human",
+      "keyword_types": "extractif",
+      "visualized": true
+    }
+  ],
+  "top_edges": [
+    {
+      "source_normalized": "indien",
+      "target_normalized": "patrimonialisation",
+      "source_keyword": "indiens",
+      "target_keyword": "patrimonialisation",
+      "weight": 4,
+      "source_article_count": 12,
+      "target_article_count": 5
+    },
+    {
+      "source_normalized": "indien",
+      "target_normalized": "peuple indigene",
+      "source_keyword": "indiens",
+      "target_keyword": "peuples indigènes",
+      "weight": 4,
+      "source_article_count": 12,
+      "target_article_count": 4
+    },
+    {
+      "source_normalized": "developpement",
+      "target_normalized": "politique publique",
+      "source_keyword": "développement",
+      "target_keyword": "politiques publiques",
+      "weight": 3,
+      "source_article_count": 6,
+      "target_article_count": 6
+    },
+    {
+      "source_normalized": "developpement durable",
+      "target_normalized": "politique publique",
+      "source_keyword": "développement durable",
+      "target_keyword": "politiques publiques",
+      "weight": 3,
+      "source_article_count": 3,
+      "target_article_count": 6
+    },
+    {
+      "source_normalized": "indien",
+      "target_normalized": "patrimoine",
+      "source_keyword": "indiens",
+      "target_keyword": "patrimoine",
+      "weight": 3,
+      "source_article_count": 12,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "patrimonialisation",
+      "target_normalized": "peuple indigene",
+      "source_keyword": "patrimonialisation",
+      "target_keyword": "peuples indigènes",
+      "weight": 3,
+      "source_article_count": 5,
+      "target_article_count": 4
+    },
+    {
+      "source_normalized": "patrimonialisation",
+      "target_normalized": "tourisme",
+      "source_keyword": "patrimonialisation",
+      "target_keyword": "tourisme",
+      "weight": 3,
+      "source_article_count": 5,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "assainissement",
+      "target_normalized": "eau",
+      "source_keyword": "assainissement",
+      "target_keyword": "eau",
+      "weight": 2,
+      "source_article_count": 2,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "communaute",
+      "target_normalized": "indien",
+      "source_keyword": "communauté",
+      "target_keyword": "indiens",
+      "weight": 2,
+      "source_article_count": 2,
+      "target_article_count": 12
+    },
+    {
+      "source_normalized": "developpement",
+      "target_normalized": "developpement durable",
+      "source_keyword": "développement",
+      "target_keyword": "développement durable",
+      "weight": 2,
+      "source_article_count": 6,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "developpement",
+      "target_normalized": "eau",
+      "source_keyword": "développement",
+      "target_keyword": "eau",
+      "weight": 2,
+      "source_article_count": 6,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "indien",
+      "target_normalized": "mapuche",
+      "source_keyword": "indiens",
+      "target_keyword": "Mapuches",
+      "weight": 2,
+      "source_article_count": 12,
+      "target_article_count": 2
+    },
+    {
+      "source_normalized": "indien",
+      "target_normalized": "tourisme",
+      "source_keyword": "indiens",
+      "target_keyword": "tourisme",
+      "weight": 2,
+      "source_article_count": 12,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "mouvement social",
+      "target_normalized": "partis politique",
+      "source_keyword": "mouvements sociaux",
+      "target_keyword": "partis politiques",
+      "weight": 2,
+      "source_article_count": 4,
+      "target_article_count": 3
+    },
+    {
+      "source_normalized": "participation",
+      "target_normalized": "quartier",
+      "source_keyword": "participation",
+      "target_keyword": "quartier",
+      "weight": 2,
+      "source_article_count": 3,
+      "target_article_count": 2
+    },
+    {
+      "source_normalized": "politique publique",
+      "target_normalized": "urbain",
+      "source_keyword": "politiques publiques",
+      "target_keyword": "urbain",
+      "weight": 2,
+      "source_article_count": 6,
+      "target_article_count": 3
+    }
+  ]
+}

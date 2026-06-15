@@ -1,0 +1,17 @@
+Source,Target,Type,Weight,source_article_count,source_label,source_normalized,target_article_count,target_label,target_normalized
+kw_cb8877bc9c14d6e0,kw_5096562b0aa83a89,Undirected,4,12,indiens,indien,5,patrimonialisation,patrimonialisation
+kw_cb8877bc9c14d6e0,kw_eeddabd1181fcd8a,Undirected,4,12,indiens,indien,4,peuples indigènes,peuple indigene
+kw_a77d8b7cf5178cd5,kw_514bd78945c2310f,Undirected,3,6,développement,developpement,6,politiques publiques,politique publique
+kw_9d9beca143be8c9c,kw_514bd78945c2310f,Undirected,3,3,développement durable,developpement durable,6,politiques publiques,politique publique
+kw_cb8877bc9c14d6e0,kw_74d8f88996a5b7f7,Undirected,3,12,indiens,indien,3,patrimoine,patrimoine
+kw_5096562b0aa83a89,kw_eeddabd1181fcd8a,Undirected,3,5,patrimonialisation,patrimonialisation,4,peuples indigènes,peuple indigene
+kw_5096562b0aa83a89,kw_6daf4da6a1b8bdbd,Undirected,3,5,patrimonialisation,patrimonialisation,3,tourisme,tourisme
+kw_fe513518112be284,kw_849ddd456f560625,Undirected,2,2,assainissement,assainissement,3,eau,eau
+kw_1e10c9b7b598733f,kw_cb8877bc9c14d6e0,Undirected,2,2,communauté,communaute,12,indiens,indien
+kw_a77d8b7cf5178cd5,kw_9d9beca143be8c9c,Undirected,2,6,développement,developpement,3,développement durable,developpement durable
+kw_a77d8b7cf5178cd5,kw_849ddd456f560625,Undirected,2,6,développement,developpement,3,eau,eau
+kw_cb8877bc9c14d6e0,kw_16cf7232d3eaab61,Undirected,2,12,indiens,indien,2,Mapuches,mapuche
+kw_cb8877bc9c14d6e0,kw_6daf4da6a1b8bdbd,Undirected,2,12,indiens,indien,3,tourisme,tourisme
+kw_23ca4a2abaab476a,kw_a460f5b43f73ceb1,Undirected,2,4,mouvements sociaux,mouvement social,3,partis politiques,partis politique
+kw_3cccf3ed1eb4b437,kw_440b27d61421fe76,Undirected,2,3,participation,participation,2,quartier,quartier
+kw_514bd78945c2310f,kw_27e36a0dd2f1d6c5,Undirected,2,6,politiques publiques,politique publique,3,urbain,urbain

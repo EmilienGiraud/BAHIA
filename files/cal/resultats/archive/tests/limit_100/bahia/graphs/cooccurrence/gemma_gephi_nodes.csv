@@ -1,0 +1,334 @@
+Id,Label,article_count,degree,keyword_types,normalized_keyword,row_count,source_categories,weighted_degree
+kw_7f18f8f88e98247a,politique,70,247,extractif; theorique,politique,70,general,572
+kw_5c894c7cbc866532,société,54,201,extractif; theorique,societe,54,general,441
+kw_db4d330579352723,population,19,98,extractif; reformulatif,population,19,general,154
+kw_8f2e7cd784967d6a,culture,19,90,extractif,culture,19,general,153
+kw_c1d1ef7fc0217f42,territoire,17,86,extractif,territoire,17,general,145
+kw_a99f218a2d03a74c,Amérique latine,17,93,a_verifier; extractif; reformulatif; theorique,amerique latine,17,general; specialized,142
+kw_cb8877bc9c14d6e0,Indiens,15,77,extractif; strategique,indien,15,specialized,125
+kw_21f2db0be9b2a1dc,mouvement,15,70,a_verifier; extractif; reformulatif,mouvement,15,general; specialized,121
+kw_a6c3985ce05ad394,histoire,14,75,extractif; theorique,histoire,14,general,114
+kw_b032f2e5db02a0a7,Brésil,12,72,extractif; reformulatif,bresil,12,general; specialized,104
+kw_32c852f895c38fc7,Mexique,12,71,a_verifier; extractif,mexique,12,general; specialized,101
+kw_15fb0570b6214845,Chili,12,74,extractif; reformulatif,chili,12,general; specialized,100
+kw_1e10c9b7b598733f,communauté,12,68,extractif; strategique,communaute,12,general; specialized,94
+kw_b87bcab8349472f8,démocratie,11,62,extractif,democratie,11,general; specialized,94
+kw_e25722c24b530203,Argentine,11,68,a_verifier; extractif,argentine,11,specialized,94
+kw_3db01bf62ab6f987,pouvoir,11,72,extractif,pouvoir,11,general; specialized,93
+kw_8c577c0b70a6c65b,travail,10,63,extractif,travail,10,general; specialized,84
+kw_b0fa54285d86d674,gouvernement,9,57,extractif,gouvernement,9,general,77
+kw_343cbf76d85b2ef9,Pérou,8,48,extractif,perou,8,specialized,68
+kw_639ae82ec84bf400,colonisation,8,53,extractif,colonisation,8,general; specialized,68
+kw_71c2de34df2fc9a9,Bolivie,8,45,extractif,bolivie,8,specialized,67
+kw_a465f978d14c37b6,Venezuela,7,47,extractif; reformulatif,venezuela,7,specialized,61
+kw_05a1a8f0684fa3d8,peuples,7,47,extractif,peuple,7,general,59
+kw_dda0fd05edb44376,histoire sociale,7,47,a_verifier,histoire sociale,7,general,58
+kw_6daf4da6a1b8bdbd,tourisme,7,36,extractif,tourisme,7,general; specialized,56
+kw_e60d63276bd468a7,pauvreté,7,40,extractif; reformulatif,pauvrete,7,general; specialized,56
+kw_3c3d839b3dffe1db,Amérique,7,43,a_verifier; extractif,amerique,7,general,56
+kw_9206305f31405442,parti politique,6,38,a_verifier; extractif; reformulatif,parti politique,6,specialized,50
+kw_f1778546feb06755,dictature,6,36,a_verifier; extractif,dictature,6,specialized,50
+kw_396fb670a6c604d4,clientélisme,6,39,extractif,clientelisme,6,specialized,50
+kw_75d625211c6682d4,révolution,6,35,extractif,revolution,6,general; specialized,49
+kw_15ea68ad84f0d51a,changement,6,39,a_verifier; extractif,changement,6,general,49
+kw_1b207ba383923a33,commerce,6,37,extractif,commerce,6,general; specialized,47
+kw_468fa735d3c98c35,organisation sociale,6,40,a_verifier; extractif; reformulatif,organisation sociale,6,general; specialized,46
+kw_1535cd51ddc927cc,Espagnols,5,32,extractif,espagnol,5,specialized,44
+kw_74d8f88996a5b7f7,patrimoine,5,32,extractif,patrimoine,5,general; specialized,43
+kw_c2368a3344c2da8a,religion,5,35,extractif,religion,5,general,42
+kw_233623c7aabdd25f,mondialisation,5,33,extractif,mondialisation,5,general; specialized,42
+kw_fc5c457b1c4bf8ff,La Ville,5,35,extractif; strategique,ville,5,general,41
+kw_c6c1f57b41f80f7e,Jésuites,5,32,extractif,jesuite,5,specialized,41
+kw_87c7470136798bc1,Créoles,5,37,extractif,creole,5,specialized,41
+kw_892c73be2d74aa0c,économie,5,33,extractif,economie,5,general,40
+kw_8e5db7e3d45974c9,république,5,31,extractif,republique,5,general; specialized,38
+kw_debcbad3833e1a71,développement économique,4,28,a_verifier; extractif; reformulatif,developpement economique,4,general; specialized,36
+kw_e7cd09785d25ec00,frontière,4,28,extractif,frontiere,4,general; specialized,35
+kw_96cdff219e9d3196,lutte politique,4,29,a_verifier; reformulatif,lutte politique,4,general; specialized,34
+kw_9a2e69ed0fed0c8d,Nordeste,4,24,extractif,nordeste,4,specialized,33
+kw_42624ae30eb6694a,classe sociale,4,27,a_verifier; strategique,classe sociale,4,general; specialized,33
+kw_83b06bef2cd71047,géographie,4,26,extractif,geographie,4,general,32
+kw_8cd8ab8aaba44c67,groupe social,4,25,a_verifier,groupe social,4,general; specialized,32
+kw_ed9c23eac641c152,élection,4,26,a_verifier; extractif,election,4,specialized,31
+kw_23e591e8c36dda98,France,4,24,extractif,france,4,general; specialized,31
+kw_9d9beca143be8c9c,développement durable,4,19,extractif,developpement durable,4,general; specialized,28
+kw_33d8f27dfc586c3d,mode de vie,3,24,extractif; reformulatif,mode vie,3,general; specialized,27
+kw_fce9a33bb658c4dc,indigène,3,22,extractif; reformulatif,indigene,3,specialized,27
+kw_6478d3b7c8791981,familles,3,22,extractif,famille,3,specialized,27
+kw_9bd654836a9cb222,colonie,3,25,extractif,colonie,3,general; specialized,27
+kw_25c56287448f5786,changement social,3,22,a_verifier; extractif,changement social,3,general,27
+kw_690edff8fc956727,évangélisation,3,21,a_verifier; extractif,evangelisation,3,specialized,26
+kw_c8ceaa59d3031a31,violence,3,23,extractif,violence,3,general; specialized,26
+kw_0f9ccc9c2caa0f3c,souveraineté,3,20,a_verifier; extractif,souverainete,3,general; specialized,26
+kw_674280f9956673d7,multiculturalisme,3,23,extractif,multiculturalisme,3,general; specialized,26
+kw_772b87766e86303b,inégalité sociale,3,23,a_verifier; theorique,inegalite sociale,3,general; specialized,26
+kw_91c15fd5d990bd83,empire,3,24,extractif; reformulatif,empire,3,general,26
+kw_c4efabb0b889b497,Costa Rica,3,21,extractif,costa rica,3,specialized,26
+kw_ac5f758472e8c1dd,conflit social,3,20,a_verifier,conflit social,3,general; specialized,26
+kw_9ae9e80c1aed5dd6,États-Unis,3,24,extractif; reformulatif,etats-unis,3,specialized,25
+kw_300f2b2e13f19875,monarchie,3,24,extractif,monarchie,3,general; specialized,25
+kw_c5590b164e570f69,migration,3,24,extractif,migration,3,general,25
+kw_4f78a9dc15af5d9c,guerre,3,20,extractif,guerre,3,general; specialized,25
+kw_cf9a4332efc7febe,Chiapas,3,18,extractif; reformulatif,chiapa,3,specialized,25
+kw_67bf72f36d136ead,vie sociale,3,20,a_verifier; reformulatif,vie sociale,3,general,24
+kw_56d99310d2462709,tradition,3,20,extractif,tradition,3,general; specialized,24
+kw_0b9a37027143f52b,structure sociale,3,20,extractif; reformulatif,structure sociale,3,general,24
+kw_8393198f1c9b189d,forêt amazonienne,3,20,a_verifier; extractif,foret amazonienne,3,specialized,24
+kw_b563c514463b689e,espace public,3,17,a_verifier; extractif,espace public,3,general; specialized,24
+kw_735a59cefab04639,discours politique,3,20,a_verifier; extractif; reformulatif,discour politique,3,specialized,24
+kw_15919048ba0f84be,Cochabamba,3,19,extractif,cochabamba,3,specialized,24
+kw_9d44a4e1f0c9603d,rituel,3,21,extractif,rituel,3,specialized,23
+kw_534e992dd7be5dc7,Europe,3,18,extractif,europe,3,general,23
+kw_0352b95f61ad0c8e,christianisme,3,21,extractif,christianisme,3,general; specialized,23
+kw_61d3a426266d9021,Patagonie,3,20,extractif,patagonie,3,specialized,22
+kw_f8cbe439e57290e1,vie quotidienne,2,18,extractif; theorique,vie quotidienne,2,general,18
+kw_1a1c3c8573f7a194,vie politique,2,16,extractif,vie politique,2,general,18
+kw_01da0d1054cb8150,système économique et social,2,17,a_verifier; reformulatif,systeme economique social,2,general; specialized,18
+kw_ff65a88cb398d919,sociologie,2,17,extractif,sociologie,2,general,18
+kw_63731e0ff83dbd55,rapports sociaux,2,16,extractif,rapport social,2,general,18
+kw_440b27d61421fe76,quartier,2,16,extractif,quartier,2,specialized,18
+kw_40e61a659e09bda6,Pueblos,2,18,extractif,pueblo,2,specialized,18
+kw_8877ec5196fe62e2,mobilité sociale,2,18,a_verifier; extractif,mobilite sociale,2,general,18
+kw_601eaa1913d1f54b,Michoacan,2,17,extractif,michoacan,2,specialized,18
+kw_a6790c1b43b67b40,identité culturelle,2,18,a_verifier,identite culturelle,2,specialized,18
+kw_b3adf23921ac10d5,histoire culturelle,2,17,a_verifier; reformulatif,histoire culturelle,2,general,18
+kw_66efad0a820a0b74,crise économique,2,16,extractif; strategique,crise economique,2,general,18
+kw_cf2e9e01da32ee9f,crise politique,2,16,reformulatif,crise politique,2,general; specialized,18
+kw_a4e153742f1f8a65,condition sociale,2,18,a_verifier; reformulatif,condition sociale,2,general,18
+kw_74d80d097dcea535,civilisation,2,18,extractif,civilisation,2,general,18
+kw_7cdaafc410474685,cartographie,2,17,extractif,cartographie,2,specialized,18
+kw_9e892b3482bcff5a,Amérique centrale,2,17,a_verifier; extractif,amerique centrale,2,specialized,18
+kw_fd63f1ed328da340,vote,2,14,extractif,vote,2,specialized,17
+kw_8c68518175a6cab4,période historique,2,16,a_verifier,periode historique,2,general,17
+kw_7c6ea1fb3cd67180,médecine,2,16,extractif,medecine,2,general; specialized,17
+kw_1d6f6c8c7c784151,Français,2,17,extractif,francais,2,specialized,17
+kw_863f3ec8c96dd657,différenciation sociale,2,16,a_verifier,differenciation sociale,2,general; specialized,17
+kw_e116e286843b251e,citoyenneté,2,15,extractif,citoyennete,2,specialized,17
+kw_d6f2615e0d61100f,capitalisme,2,14,a_verifier,capitalisme,2,specialized,17
+kw_6e418b87db0f4705,bourgeoisie,2,15,a_verifier; extractif,bourgeoisie,2,specialized,17
+kw_99e9f82d4e451083,altérité,2,15,extractif,alterite,2,specialized,17
+kw_182a3a8ac961d4e0,São Paulo,2,15,extractif,sao paulo,2,specialized,16
+kw_85541ef48590a28d,syndicat,2,15,extractif,syndicat,2,specialized,16
+kw_325b62a7f65289cc,société civile,2,14,extractif,societe civile,2,specialized,16
+kw_b6ef977de9ebfca1,réforme,2,15,a_verifier; extractif,reforme,2,specialized,16
+kw_6530dfe471612d42,Paraguay,2,15,extractif,paraguay,2,specialized,16
+kw_d3177e8151832607,musique,2,15,extractif,musique,2,general; specialized,16
+kw_37d77bb0f230a14a,milieu urbain,2,16,a_verifier; extractif,milieu urbain,2,general; specialized,16
+kw_f0d7b8589889e3f5,littérature,2,15,extractif,litterature,2,general,16
+kw_510ea4e52eabb339,Guyane,2,15,extractif,guyane,2,specialized,16
+kw_879d95651bafb99c,fleuve,2,16,extractif,fleuve,2,specialized,16
+kw_6b477edddead465b,Colombie,2,14,extractif; reformulatif,colombie,2,specialized,16
+kw_6124ae3d7a19e02f,catholicisme,2,16,extractif,catholicisme,2,specialized,16
+kw_ebea432bcedada40,Amérique du Sud,2,16,a_verifier; reformulatif,amerique sud,2,general; specialized,16
+kw_411208530fffce30,acteur,2,15,extractif; reformulatif,acteur,2,specialized,16
+kw_a430d5453138933b,nationalisme,2,14,extractif,nationalisme,2,general; specialized,15
+kw_a744d14324fbbdaa,mobilité,2,14,extractif,mobilite,2,general; specialized,15
+kw_da9959e147396ca4,crise sociale,2,13,extractif,crise sociale,2,general; specialized,14
+kw_59797c0e68c3d058,langue,2,12,extractif,langue,2,general,12
+kw_8fc09b916932134f,élite,1,9,a_verifier,elite,1,specialized,9
+kw_a5820889e476fa6a,zone semi-aride,1,9,extractif,zone semi-aride,1,specialized,9
+kw_59e9eddb9ca210a9,Zapotèques,1,9,extractif,zapoteque,1,specialized,9
+kw_ad42d0370359f5d5,XIXe siècle,1,9,a_verifier,19 siecle,1,specialized,9
+kw_2711b0f909276d55,vie intellectuelle,1,9,extractif,vie intellectuelle,1,specialized,9
+kw_39f69c278f461654,Vals,1,9,extractif,val,1,specialized,9
+kw_0dc5a18878525257,Uruguay,1,9,reformulatif,uruguay,1,specialized,9
+kw_cad9c5dda2bffd9d,tuberculose,1,9,extractif,tuberculose,1,specialized,9
+kw_a8e6012e4ab8ed7b,transport,1,9,reformulatif,transport,1,specialized,9
+kw_dfb2dcbbeeb465e7,transfert de population,1,9,reformulatif,transfert population,1,specialized,9
+kw_2ae78e528f19e265,tradition orale,1,9,extractif,tradition orale,1,specialized,9
+kw_2f7ba0eb515c5dec,sécheresse,1,9,extractif,secheresse,1,specialized,9
+kw_0a7f5cd7275df68e,système bancaire,1,9,extractif,systeme bancaire,1,specialized,9
+kw_f160728f240ac374,syncrétisme,1,9,a_verifier,syncretisme,1,specialized,9
+kw_3bd2cfd67fa9b69e,statut du travailleur,1,9,a_verifier,statut travailleur,1,specialized,9
+kw_c7071d9ba6aae289,socialisme,1,9,extractif,socialisme,1,specialized,9
+kw_8e6f180a712b6157,Révolution française,1,9,extractif,revolution francaise,1,specialized,9
+kw_6715ea9ae44c62a2,Républiques d'Asie centrale,1,9,a_verifier,republique d'asie centrale,1,specialized,9
+kw_4946650b25f324eb,Régions autonomes,1,9,a_verifier,region autonome,1,specialized,9
+kw_28f20702da152f7c,régime politique,1,9,a_verifier,regime politique,1,general,9
+kw_74c6a80b07f19aa6,Rio Grande do Norte,1,9,a_verifier,rio grande do norte,1,specialized,9
+kw_5b9b43ff1bb58954,rhétorique,1,9,extractif,rhetorique,1,specialized,9
+kw_1f57a20a715537d8,religion ibérique,1,9,a_verifier,religion iberique,1,specialized,9
+kw_12a0a1f83bbe87ae,relations économiques,1,9,extractif,relation economique,1,general,9
+kw_5e74b60b16d38029,relation dominant/dominé,1,9,reformulatif,relation dominant domine,1,general,9
+kw_e552e6ee90893a74,relation colon/indigène,1,9,reformulatif,relation colon indigene,1,specialized,9
+kw_dce28dd8378f9436,recensement,1,9,extractif,recensement,1,specialized,9
+kw_de4bedce64a13c43,race,1,9,extractif,race,1,specialized,9
+kw_f06327763e7f9227,quartier industriel,1,9,a_verifier,quartier industriel,1,specialized,9
+kw_3c4bd4d0d0d1e076,Pâris,1,9,extractif,paris,1,specialized,9
+kw_a80fb1f7facb40fb,protection de l'environnement,1,9,extractif,protection l'environnement,1,general,9
+kw_97de8c82cc8a2dd2,pouvoir politique,1,9,a_verifier,pouvoir politique,1,general,9
+kw_7cc790d0366e3125,politique économique,1,9,extractif,politique economique,1,general,9
+kw_bed97175b06e68eb,plan,1,9,extractif,plan,1,specialized,9
+kw_d9c92bf01d269a99,philosophie,1,9,extractif,philosophie,1,general,9
+kw_8a8b302fb276ce3d,Philippines,1,9,extractif,philippine,1,specialized,9
+kw_25ecb3cd55ba16bc,peuples amérindiens,1,9,extractif,peuple amerindien,1,specialized,9
+kw_9bf0ba98625e4135,organisations,1,9,extractif,organisation,1,specialized,9
+kw_4a41fda3ee8fa965,oligarchie,1,9,extractif,oligarchie,1,specialized,9
+kw_0eb1b02840c494ab,métropole,1,9,extractif,metropole,1,specialized,9
+kw_a46a0d9a1f0740e5,mouvement de population,1,9,a_verifier,mouvement population,1,specialized,9
+kw_b7afd1edec60a9af,Monde romain,1,9,a_verifier,monde romain,1,general,9
+kw_a10c1832a0abb531,Monde phénicien,1,9,a_verifier,monde phenicien,1,general,9
+kw_3d8d6c86501cf9e7,monde médiéval,1,9,a_verifier,monde medieval,1,general,9
+kw_80a12fcc2a394973,monde antique,1,9,a_verifier,monde antique,1,general,9
+kw_0275e57e8281c039,mise en scène,1,9,extractif,mise en scene,1,specialized,9
+kw_af433f9e7b06eaaf,Minas Gerais,1,9,a_verifier,mina gerais,1,specialized,9
+kw_d523a1849b121a79,Mexico (ville),1,9,reformulatif,mexico ville,1,specialized,9
+kw_352e44224c2ecd50,masque,1,9,extractif,masque,1,specialized,9
+kw_8e05a0651ef4f27e,marché du travail,1,9,extractif,marche travail,1,specialized,9
+kw_7028141d6b7cee8a,marché,1,9,extractif,marche,1,specialized,9
+kw_9b047921aa912f02,lutte,1,9,extractif,lutte,1,specialized,9
+kw_0c1a4b1f89557735,Limas,1,9,reformulatif,lima,1,specialized,9
+kw_09146685ddaf7561,journal personnel,1,9,extractif,journal personnel,1,specialized,9
+kw_918f0d64942d3e10,jeunesse,1,9,extractif,jeunesse,1,specialized,9
+kw_9222606f43869a23,interactions dynamiques,1,9,a_verifier,interaction dynamique,1,specialized,9
+kw_2f4776837ad84c03,immigration,1,9,extractif,immigration,1,general,9
+kw_bf814c633b6aeafd,Huastèques,1,9,extractif,huasteque,1,specialized,9
+kw_3940872de6ca9fe4,honneur,1,9,extractif,honneur,1,specialized,9
+kw_7559e7794e7a8215,groupe social minoritaire,1,9,a_verifier,groupe social minoritaire,1,specialized,9
+kw_4b57a4cc1b3d5380,gestion des ressources en eau,1,9,a_verifier,gestion ressource en eau,1,specialized,9
+kw_3f0f370ff13ccce9,Garcia,1,9,extractif,garcia,1,specialized,9
+kw_8617fe435615a3e1,fonctionnaire,1,9,a_verifier,fonctionnaire,1,specialized,9
+kw_703f7f352c1e4dcb,dépendance socio-économique,1,9,a_verifier,dependance socio-economique,1,specialized,9
+kw_cca6ff5ca0b43025,déforestation,1,9,a_verifier,deforestation,1,specialized,9
+kw_046af54730775c51,décolonisation,1,9,extractif,decolonisation,1,specialized,9
+kw_0f366d4d8834bb4e,droit international,1,9,reformulatif,droit international,1,specialized,9
+kw_2ddcb6b7de83e787,droit coutumier,1,9,reformulatif,droit coutumier,1,specialized,9
+kw_b3287dcc16b25a0c,District fédéral,1,9,extractif,district federal,1,specialized,9
+kw_34f7e1c6fe760eac,discours,1,9,extractif,discour,1,specialized,9
+kw_7d1ca2d2feb01ae2,culture amérindienne,1,9,reformulatif,culture amerindienne,1,specialized,9
+kw_38cc7103ea02b329,cuivre,1,9,extractif,cuivre,1,specialized,9
+kw_1615a75def717339,courtier,1,9,extractif,courtier,1,specialized,9
+kw_c4587d77b4b3e70a,corruption,1,9,extractif,corruption,1,specialized,9
+kw_23fb30b997720b3e,cordillère des Andes,1,9,a_verifier,cordillere ande,1,specialized,9
+kw_ef7573952f0b6222,constitution,1,9,extractif,constitution,1,specialized,9
+kw_4dd939c4153f6afe,condition de travail,1,9,reformulatif,condition travail,1,specialized,9
+kw_36591fbb8d47873b,concurrence,1,9,extractif,concurrence,1,specialized,9
+kw_e7665acc6ffc88fe,colonialisme,1,9,extractif,colonialisme,1,general,9
+kw_1ec430da3d0766ff,clientèle,1,9,extractif,clientele,1,general,9
+kw_72af4739cc81e1db,chanson,1,9,extractif,chanson,1,specialized,9
+kw_6cce953ef12b9831,chamanisme,1,9,extractif,chamanisme,1,specialized,9
+kw_a274138f69d4b17e,Chaco,1,9,extractif,chaco,1,specialized,9
+kw_d37a8c94eb2827d8,Belize,1,9,extractif,belize,1,specialized,9
+kw_8dfa30e0245064df,balance,1,9,extractif,balance,1,specialized,9
+kw_9399970135282375,autochtonie,1,9,extractif,autochtonie,1,specialized,9
+kw_b9bca32153892211,Atlantique Nord,1,9,a_verifier,atlantique nord,1,specialized,9
+kw_9baa8e599f01196d,artisanat,1,9,extractif,artisanat,1,specialized,9
+kw_8ccac8b1f3c856e3,approvisionnement en eau,1,9,a_verifier,approvisionnement en eau,1,specialized,9
+kw_bc9800b9d52a24cc,Andres,1,9,extractif,andre,1,specialized,9
+kw_42a20484ea5a250f,Amazonas,1,9,a_verifier,amazona,1,specialized,9
+kw_289414acf7708412,adolescent,1,9,reformulatif,adolescent,1,specialized,9
+kw_1e98f9817d8f7fe6,administration provinciale,1,9,a_verifier,administration provinciale,1,specialized,9
+kw_90858a0c9231ed1b,accroissement démographique,1,9,a_verifier,accroissement demographique,1,specialized,9
+kw_81e923e286ee39ec,abolition de l'esclavage,1,9,a_verifier,abolition l'esclavage,1,specialized,9
+kw_84dfd676417c7c76,État,1,8,extractif,etat,1,general,8
+kw_2569d13f36d91776,XXIe siècle,1,8,a_verifier,21 siecle,1,specialized,8
+kw_4664dbd5d8af5a21,viticulture,1,8,extractif,viticulture,1,specialized,8
+kw_3bdc3ec682bfbb47,village,1,8,extractif,village,1,specialized,8
+kw_b96bdff2e8b6ed48,travailleur,1,8,a_verifier,travailleur,1,specialized,8
+kw_a8947051fc7936b9,Séville,1,8,a_verifier,seville,1,specialized,8
+kw_ba0f487b3ecc893b,Suriname,1,8,extractif,suriname,1,specialized,8
+kw_1e8ef17c436538a9,soldat,1,8,reformulatif,soldat,1,specialized,8
+kw_7e436977fd68246a,sciences humaines et sociales,1,8,extractif,science humaine sociale,1,general,8
+kw_181efea957d9c802,résistance,1,8,extractif,resistance,1,specialized,8
+kw_d42ee2bb311131ef,répression politique,1,8,a_verifier,repression politique,1,general,8
+kw_57bad4d553356025,Rio de Janeiro,1,8,extractif,rio janeiro,1,specialized,8
+kw_a253b715e412ff83,reconstruction,1,8,reformulatif,reconstruction,1,specialized,8
+kw_7ebe3bc8392539ad,racisme,1,8,extractif,racisme,1,specialized,8
+kw_d7b883c2e9425b10,périphérie urbaine,1,8,a_verifier,peripherie urbaine,1,specialized,8
+kw_8611a25f5eac0c53,province,1,8,a_verifier,province,1,specialized,8
+kw_6d3d5627f489a7e8,protestantisme,1,8,extractif,protestantisme,1,specialized,8
+kw_90a8834de7632686,production,1,8,extractif,production,1,general,8
+kw_614b0fc64fab9258,plaidoyer,1,8,extractif,plaidoyer,1,specialized,8
+kw_541392660ace986d,Pauvres,1,8,extractif,pauvre,1,specialized,8
+kw_d39da65e2e62ba9e,palafitte,1,8,reformulatif,palafitte,1,specialized,8
+kw_ad55c4d3959ec9c5,Méditerranée occidentale,1,8,a_verifier,mediterranee occidentale,1,specialized,8
+kw_37366bfb6f4f6d98,musée,1,8,extractif,musee,1,specialized,8
+kw_17b9c1d61ec2cada,marais,1,8,extractif,marais,1,specialized,8
+kw_058f437c7ca8cc26,magistrat,1,8,extractif,magistrat,1,specialized,8
+kw_8c6451df7b25ee54,législation,1,8,extractif,legislation,1,specialized,8
+kw_9fb5f34c312477c8,Louisiane,1,8,extractif,louisiane,1,specialized,8
+kw_d784f965e05b28b2,littoral,1,8,extractif,littoral,1,general,8
+kw_5f8992a5f5df2e39,Le Mas,1,8,extractif,mas,1,specialized,8
+kw_cce9f2c55f599147,intellectuel,1,8,extractif,intellectuel,1,specialized,8
+kw_8502b8447fa67369,inondation,1,8,a_verifier,inondation,1,specialized,8
+kw_8809c12f038f4db3,Haïti,1,8,a_verifier,haiti,1,specialized,8
+kw_c24e897b8cd23e3f,guerre civile,1,8,extractif,guerre civile,1,general,8
+kw_6005aaf844c56460,grève,1,8,extractif,greve,1,specialized,8
+kw_0731c22faa3c09c3,fiscalité,1,8,a_verifier,fiscalite,1,specialized,8
+kw_3c45a81df613e18c,esclavage,1,8,extractif,esclavage,1,specialized,8
+kw_b5e062b1f66df68d,développement urbain,1,8,extractif,developpement urbain,1,general,8
+kw_226100d4cb8856c0,droits de l'Homme,1,8,extractif,droit l'homme,1,general,8
+kw_104f3c72d9aa542f,drainage,1,8,extractif,drainage,1,specialized,8
+kw_c6fbbcc823401b21,distribution,1,8,extractif,distribution,1,specialized,8
+kw_779e2f502781c780,dialogue,1,8,extractif,dialogue,1,general,8
+kw_3b7393597c593335,cultures américaines,1,8,a_verifier,culture americaine,1,general,8
+kw_69403c59d2a1c2dd,culte à mystères,1,8,a_verifier,culte a mystere,1,specialized,8
+kw_9cf5e7cd8fcf3949,crédit,1,8,extractif,credit,1,specialized,8
+kw_535ae678fd33caa2,construction,1,8,extractif,construction,1,general,8
+kw_8d930329bd88383b,comportement social,1,8,a_verifier,comportement social,1,general,8
+kw_60c58ad2ef34d96f,communication,1,8,extractif,communication,1,general,8
+kw_f5dd2af7f09da24e,chômage,1,8,extractif,chomage,1,specialized,8
+kw_366decdeff7b0721,charité,1,8,extractif,charite,1,specialized,8
+kw_5e44fda4b16d95f4,catholiques,1,8,extractif,catholique,1,specialized,8
+kw_2b0b5e5f789b8e9c,carnaval,1,8,extractif,carnaval,1,specialized,8
+kw_3ef9321adc2e7cc5,canne à sucre,1,8,extractif,canne a sucre,1,specialized,8
+kw_6853b1f44e41838c,Cadix,1,8,a_verifier,cadix,1,specialized,8
+kw_c774cae9a381b79b,Bourgogne,1,8,extractif,bourgogne,1,specialized,8
+kw_b0c1228fb51f96f2,Bourbons,1,8,extractif,bourbon,1,specialized,8
+kw_8c8974c43f5e525a,Bordeaux,1,8,extractif,bordeal,1,specialized,8
+kw_49488c446057091a,bidonville,1,8,a_verifier,bidonville,1,specialized,8
+kw_9d21b496fc25908f,Bayonne,1,8,extractif,bayonne,1,specialized,8
+kw_e78d5d98ef183bf3,assassinat,1,8,extractif,assassinat,1,specialized,8
+kw_eaa0594768976f2f,art contemporain,1,8,reformulatif,art contemporain,1,specialized,8
+kw_4f468a6824d620bf,art,1,8,extractif,art,1,general,8
+kw_758b1d84fd4b5b85,anthropologie sociale,1,8,a_verifier,anthropologie sociale,1,general,8
+kw_b83e9ff3dec2a38f,amnistie,1,8,extractif,amnistie,1,specialized,8
+kw_a8a23a577517b9ea,Allemagne de l'Ouest,1,8,a_verifier,allemagne l'ouest,1,specialized,8
+kw_15016de135f77a15,événements historiques,1,7,a_verifier,evenement historique,1,general,7
+kw_0469868c28c345a2,Trujillo,1,7,extractif,trujillo,1,specialized,7
+kw_4c81862f0f2d4e0c,tabac,1,7,extractif,tabac,1,specialized,7
+kw_a698718bf3ee01e0,San Pedro,1,7,extractif,san pedro,1,specialized,7
+kw_8851815c3893901d,salaire,1,7,extractif,salaire,1,specialized,7
+kw_31a2f0fa4c26600b,réalisme,1,7,extractif,realisme,1,specialized,7
+kw_4d970724dda5d89a,prostitution,1,7,extractif,prostitution,1,specialized,7
+kw_fa68ad6fb0a8ef3d,propagande,1,7,extractif,propagande,1,specialized,7
+kw_062d8a9dec0fa507,port,1,7,extractif,port,1,specialized,7
+kw_17ae4b945cdaaa4d,personnage,1,7,extractif,personnage,1,general,7
+kw_a496c14f907be442,parenté,1,7,extractif,parente,1,general,7
+kw_164a9ccaac1b87c7,organisation du travail,1,7,reformulatif,organisation travail,1,specialized,7
+kw_d762e96b16d95c43,oralité/écriture,1,7,a_verifier,oralite ecriture,1,specialized,7
+kw_ef5b01bde90a7a1b,opinion publique,1,7,reformulatif,opinion publique,1,specialized,7
+kw_1b97691ba91d8c44,mythe,1,7,reformulatif,mythe,1,specialized,7
+kw_396939796eee5cc1,Marquise,1,7,extractif,marquise,1,specialized,7
+kw_950c23d2ef191545,Londres,1,7,reformulatif,londre,1,specialized,7
+kw_93084ffb337b2386,littérature populaire,1,7,a_verifier,litterature populaire,1,specialized,7
+kw_f008f75738260737,homme,1,7,extractif,homme,1,general,7
+kw_19a5c065230f2001,genre,1,7,extractif,genre,1,general,7
+kw_58d295358f07d4de,Franciscains,1,7,extractif,franciscain,1,specialized,7
+kw_732d18e71a683741,forum,1,7,extractif,forum,1,specialized,7
+kw_a0884f17576524d4,femme,1,7,extractif,femme,1,general,7
+kw_849ddd456f560625,eau,1,7,extractif,eau,1,specialized,7
+kw_178252064e2c0259,Dominicains,1,7,reformulatif,dominicain,1,specialized,7
+kw_220e60c702ce8157,division sexuelle,1,7,extractif,division sexuelle,1,specialized,7
+kw_3785ba87d2d4df12,danse,1,7,extractif,danse,1,specialized,7
+kw_c4e7ac099dfd65af,Cuba,1,7,extractif,cuba,1,specialized,7
+kw_bec833f59fe1e78e,couvent,1,7,extractif,couvent,1,specialized,7
+kw_ee0bfd2552fbd840,corps,1,7,extractif,corp,1,specialized,7
+kw_ba9ec771ba045b6e,Congo,1,7,extractif,congo,1,specialized,7
+kw_12cc27c0b5822b39,concile,1,7,extractif,concile,1,specialized,7
+kw_af94c74c2fcadc4e,Coca,1,7,extractif,coca,1,specialized,7
+kw_af37725e8b758db4,cloître,1,7,extractif,cloitre,1,specialized,7
+kw_db34ec9a08779a1b,citerne,1,7,extractif,citerne,1,specialized,7
+kw_ef4d54d14e10f1ea,cinéma,1,7,extractif,cinema,1,general,7
+kw_0a9aa993b9e7ced0,carnet de terrain,1,7,extractif,carnet terrain,1,specialized,7
+kw_383d407b8cacf822,Bible,1,7,extractif,bible,1,specialized,7
+kw_1520c394073894e3,richesse,1,6,reformulatif,richesse,1,general,6
+kw_298a9339422643c3,Patrimonio,1,6,extractif,patrimonio,1,specialized,6
+kw_04e211be7c0964a2,Panama,1,6,extractif,panama,1,specialized,6
+kw_17f1ba6fa22c145a,mine d'or,1,6,extractif,mine d'or,1,specialized,6
+kw_6a2b9f101b1ab0f1,Bogota,1,6,extractif,bogota,1,specialized,6
+kw_32799db9a9fc499f,anthropologie historique,1,6,a_verifier,anthropologie historique,1,general,6
+kw_d609b974b1b94083,manuscrit,1,5,extractif,manuscrit,1,general,5
+kw_0629622143f256e6,iconographie,1,5,extractif,iconographie,1,general,5
+kw_aaa75293a00e9f59,enseignement,1,5,extractif,enseignement,1,general,5
+kw_c9f5ccc17700f2d0,Berlin,1,5,extractif,berlin,1,specialized,5

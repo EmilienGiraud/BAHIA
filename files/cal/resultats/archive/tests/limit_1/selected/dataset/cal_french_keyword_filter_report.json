@@ -1,0 +1,13 @@
+{
+  "input": "/home/egiraud/Documents/extraction_mots-cle_stat/files/cal/dataset/articles.json",
+  "output": "files/cal/resultats/archive/tests/limit_1/selected/dataset/cal_articles_all_french_keywords.json",
+  "article_count": 1,
+  "original_language_counts": {
+    "fr": 1
+  },
+  "articles_with_french_reference_keywords": 1,
+  "kept_keyword_occurrences": 3,
+  "removed_keyword_occurrences": 0,
+  "top_removed_keywords": [],
+  "policy": "All CAL articles are kept. LLM output is forced to French by setting lang='fr'. Human reference keywords are filtered with a conservative non-French heuristic."
+}

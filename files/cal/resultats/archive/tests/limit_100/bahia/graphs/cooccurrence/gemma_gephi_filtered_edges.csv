@@ -1,0 +1,20 @@
+Source,Target,Type,Weight,source_article_count,source_label,source_normalized,target_article_count,target_label,target_normalized
+kw_7f18f8f88e98247a,kw_5c894c7cbc866532,Undirected,37,70,politique,politique,54,société,societe
+kw_a99f218a2d03a74c,kw_7f18f8f88e98247a,Undirected,16,17,Amérique latine,amerique latine,70,politique,politique
+kw_21f2db0be9b2a1dc,kw_7f18f8f88e98247a,Undirected,13,15,mouvement,mouvement,70,politique,politique
+kw_8f2e7cd784967d6a,kw_7f18f8f88e98247a,Undirected,12,19,culture,culture,70,politique,politique
+kw_7f18f8f88e98247a,kw_db4d330579352723,Undirected,12,70,politique,politique,19,population,population
+kw_8f2e7cd784967d6a,kw_5c894c7cbc866532,Undirected,11,19,culture,culture,54,société,societe
+kw_b87bcab8349472f8,kw_7f18f8f88e98247a,Undirected,11,11,démocratie,democratie,70,politique,politique
+kw_15fb0570b6214845,kw_7f18f8f88e98247a,Undirected,10,12,Chili,chili,70,politique,politique
+kw_a6c3985ce05ad394,kw_7f18f8f88e98247a,Undirected,10,14,histoire,histoire,70,politique,politique
+kw_7f18f8f88e98247a,kw_c1d1ef7fc0217f42,Undirected,10,70,politique,politique,17,territoire,territoire
+kw_db4d330579352723,kw_5c894c7cbc866532,Undirected,10,19,population,population,54,société,societe
+kw_5c894c7cbc866532,kw_c1d1ef7fc0217f42,Undirected,10,54,société,societe,17,territoire,territoire
+kw_b032f2e5db02a0a7,kw_7f18f8f88e98247a,Undirected,9,12,Brésil,bresil,70,politique,politique
+kw_1e10c9b7b598733f,kw_7f18f8f88e98247a,Undirected,9,12,communauté,communaute,70,politique,politique
+kw_a6c3985ce05ad394,kw_5c894c7cbc866532,Undirected,9,14,histoire,histoire,54,société,societe
+kw_71c2de34df2fc9a9,kw_7f18f8f88e98247a,Undirected,8,8,Bolivie,bolivie,70,politique,politique
+kw_1e10c9b7b598733f,kw_5c894c7cbc866532,Undirected,8,12,communauté,communaute,54,société,societe
+kw_cb8877bc9c14d6e0,kw_7f18f8f88e98247a,Undirected,8,15,Indiens,indien,70,politique,politique
+kw_32c852f895c38fc7,kw_7f18f8f88e98247a,Undirected,8,12,Mexique,mexique,70,politique,politique

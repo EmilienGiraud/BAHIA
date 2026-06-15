@@ -1,0 +1,4 @@
+article_id,detail,issue_type,keyword,related_keyword,severity
+89,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,inégalités,,medium
+89,Mot-clé humain absent des suggestions Gemma alignées.,human_keyword_not_retrieved,mobilité,,medium
+89,Doublon normalisé: classe sociale,duplicate_exact,classes sociales,classe sociale,medium

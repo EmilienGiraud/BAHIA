@@ -44,6 +44,10 @@ openedition-llm-run = "openedition_scraper.llm.main:main"
 openedition-bahia-diagnostic = "openedition_scraper.bahia.main:main"
 openedition-bahia-cooccurrence = "openedition_scraper.bahia.cooccurrence:main"
 openedition-bahia-kmeans-graph = "openedition_scraper.bahia.kmeans_distance_graph:main"
+openedition-bahia-clustering = "openedition_scraper.bahia.clustering:main"
+openedition-berose-keywords = "openedition_scraper.berose.keywords:main"
+openedition-cal-study = "openedition_scraper.cal.study:main"
+openedition-pactols-import = "openedition_scraper.thesaurus.pactols:main"
 
 [tool.setuptools.packages.find]
 include = ["openedition_scraper*"]

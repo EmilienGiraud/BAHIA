@@ -1,0 +1,89 @@
+article_id,cluster,keyword,keyword_type,lexical_score,source_category,text_distance,tfidf_similarity_score,title
+111,0,Pérou,extractif,1.0,specialized,0.25,0.0724,La politique extérieure du Chili : le retour aux origines
+984,0,mouvement,extractif,1.0,general,0.1,0.3355,De las rutas a las urnas. Intercambios y lealtades en el movimiento campesino paraguayo
+803,0,gouvernement,extractif,1.0,general,0.1,0.3061,Le grand projet du président Lula : le détournement polémique des eaux du São Francisco
+710,0,législation,extractif,1.0,specialized,0.1,0.2659,Des Afro-descendants dans un pays « blanc ». Vers l’effectivité de l’égalité raciale au Costa Rica
+970,0,communauté,extractif,1.0,general,0.1,0.2637,La démocratie participative entre subordination et autonomisation politique. Les Conseils communaux à Maracaibo (Venezuela)
+695,0,construction,extractif,1.0,general,0.1,0.2526,Más allá del desastre. Reproducción de la vulnerabilidad en el estado Vargas (Venezuela)
+149,0,gouvernement,extractif,1.0,general,0.1,0.2457,Stabilité politique et crise de la représentation au Chili
+847,0,gouvernement,extractif,1.0,general,0.1,0.2311,Le Parti des Travailleurs gouverne la ville de Recife
+501,0,population,extractif,1.0,general,0.1,0.2144,"Trasplantar el árbol de la sabiduría: malocas, maloqueros urbanos y comunidades de pensamiento en Bogotá"
+361,0,gouvernement,extractif,1.0,general,0.1,0.211,Patrimonializar al indígena. Imaginación del multiculturalismo neoliberal en Chile
+388,0,changement social,extractif,1.0,general,0.1,0.2067,Le réinvestissement de l’espace local par les mouvements mexicains : refuge après les impasses politiques ou creuset d’une nouvelle culture politique ?
+665,0,Français,extractif,1.0,specialized,0.1,0.193,La science médicale entre la France et le Brésil : stratégies d’échange scientifique dans l’entre-deux-guerres
+1030,1,colonialisme,extractif,1.0,general,0.55,0.321,"Luis Martínez Andrade, Religión sin redención. Contradicciones sociales y sueños despiertos en América Latina"
+463,1,Argentine,extractif,1.0,specialized,0.55,0.295,Usines récupérées d’Argentine : des mobilisations ouvrières à dimension locale
+111,1,relations économiques,extractif,1.0,general,0.55,0.2555,La politique extérieure du Chili : le retour aux origines
+1030,1,décolonisation,extractif,1.0,specialized,0.55,0.249,"Luis Martínez Andrade, Religión sin redención. Contradicciones sociales y sueños despiertos en América Latina"
+927,1,révolution,extractif,1.0,general,0.55,0.247,"Forrest Hylton et Sinclair Thomson , Horizons révolutionnaires. Histoire et actualité politiques de la Bolivie"
+564,1,migration,extractif,1.0,general,0.55,0.2423,"Frédéric Piantoni, Migrants en Guyane"
+234,1,colonisation,extractif,1.0,general,0.55,0.2375,Introduction
+651,1,Argentine,extractif,1.0,specialized,0.55,0.2278,"Tourisme, patrimonialisation et politique"
+451,1,peuples amérindiens,extractif,1.0,specialized,0.55,0.2233,"François-Michel Le Tourneau, Les Yanomami du Brésil. Géographie d’un territoire amérindien"
+769,1,milieu urbain,extractif,1.0,general,0.55,0.2212,La gestion urbaine des années Lula. Le drainage comme enjeu du développement urbain durable à Recife
+168,1,développement économique,extractif,1.0,general,0.55,0.2124,L’économie chilienne depuis la crise globale
+478,1,parti politique,extractif,1.0,specialized,0.55,0.202,L’Alliance populaire révolutionnaire américaine (APRA) comme dynamique transnationale. Du réseau à la fabrication d’un discours nationaliste
+149,2,parti politique,a_verifier,0.6,specialized,0.7,0.2689,Stabilité politique et crise de la représentation au Chili
+861,2,opinion publique,reformulatif,0.6,specialized,0.6608,0.3392,"Le catholicisme et la conquête de l’opinion publique (Colombie, 1845-1886)"
+273,2,évangélisation,extractif,1.0,specialized,0.55,0.1878,Les frontières religieuses dans le Brésil du xvi e siècle : le chamanisme colonial des missionnaires jésuites et des Indiens tupinamba
+133,2,développement durable,extractif,1.0,specialized,0.55,0.1636,Un cycle de politiques environnementales
+895,2,patrimoine,extractif,1.0,general,0.55,0.159,Entre l’image et l’écrit. La politique tukano de patrimonialisation en Amazonie
+952,2,clientélisme,extractif,1.0,specialized,0.55,0.1342,De l’association de quartier au réseau de soutien partisan. Éléments pour une analyse localisée des relations clientélaires au Costa Rica
+601,2,tourisme,extractif,1.0,general,0.55,0.1261,"« Mucho han caminado las mascaras » : l’artisanat boruca, les entrepreneurs culturels et la construction d’un patrimoine centraméricain"
+168,2,crise économique,strategique,0.6,general,0.46,0.2711,L’économie chilienne depuis la crise globale
+1012,2,parti politique,reformulatif,0.6,specialized,0.46,0.2467,Implantation locale et relations clientélaires. Le cas du Parti des travailleurs à Brasilia
+872,2,Indiens,strategique,0.6,specialized,0.46,0.1076,El factor indígena y los marcos de la acción colectiva en Bolivia (2000-2005) No pienses en un Indio
+515,2,guerres,extractif,1.0,specialized,0.4,0.2905,Penser la guerre interne de Colombie : nouvelles orientations
+651,2,tourisme,extractif,1.0,general,0.4,0.2788,"Tourisme, patrimonialisation et politique"
+454,3,accroissement démographique,a_verifier,0.3,specialized,0.865,0.1314,"Bernard Tallet et Antonine Ribardière, Atlas Mexico"
+788,3,administration provinciale,a_verifier,0.3,specialized,0.865,0.0972,Descentralización : la reforma inconclusa
+788,3,condition sociale,a_verifier,0.3,general,0.865,0.062,Descentralización : la reforma inconclusa
+788,3,différenciation sociale,a_verifier,0.3,general,0.865,0.0619,Descentralización : la reforma inconclusa
+788,3,organisation sociale,a_verifier,0.3,general,0.865,0.0613,Descentralización : la reforma inconclusa
+788,3,Régions autonomes,a_verifier,0.3,specialized,0.865,0.0478,Descentralización : la reforma inconclusa
+788,3,histoire sociale,a_verifier,0.3,general,0.865,0.0442,Descentralización : la reforma inconclusa
+788,3,mobilité sociale,a_verifier,0.3,general,0.865,0.0413,Descentralización : la reforma inconclusa
+916,3,Républiques d'Asie centrale,a_verifier,0.4,specialized,0.82,0.1785,"Federica Morelli, Clément Thibaud et Geneviève Verdo (éd.), Les empires atlantiques : des Lumières au libéralisme, 1763-1865"
+927,3,groupe social minoritaire,a_verifier,0.4,specialized,0.82,0.0621,"Forrest Hylton et Sinclair Thomson , Horizons révolutionnaires. Histoire et actualité politiques de la Bolivie"
+912,3,Rio Grande do Norte,a_verifier,0.45,specialized,0.7975,0.0814,"Lula, homme de la cohésion nationale"
+234,3,évangélisation,a_verifier,0.6,specialized,0.73,0.2179,Introduction
+89,4,inégalité sociale,theorique,0.6,general,0.4,0.4774,"Que sont les classes sociales devenues ? Stratification, inégalités et mobilité sociale au Chili"
+149,4,crise politique,reformulatif,0.6,specialized,0.4,0.4674,Stabilité politique et crise de la représentation au Chili
+385,4,mouvement,extractif,1.0,specialized,0.4,0.3715,La localisation des mouvements sociaux
+947,4,histoire,extractif,1.0,general,0.4,0.3627,Histoires du nouveau cinéma argentin. De Historias breves (1995) à Historias extraordinarias (2008)
+414,4,mouvement,extractif,1.0,general,0.4,0.3121,De la démobilisation au réinvestissement « local ». Mouvements sociaux locaux et territoires au Chili
+230,4,Amérique latine,extractif,1.0,specialized,0.4,0.296,Les Cahiers des Amériques latines : bilan d’étape et perspectives
+790,4,citerne,extractif,1.0,specialized,0.4,0.232,Femmes et eau dans le Sertão. Le programme « Un million de citernes »
+695,4,Venezuela,extractif,1.0,specialized,0.4,0.2145,Más allá del desastre. Reproducción de la vulnerabilidad en el estado Vargas (Venezuela)
+133,4,politique,extractif,1.0,general,0.25,0.4041,Un cycle de politiques environnementales
+886,4,rituel,extractif,1.0,specialized,0.25,0.3069,Rituels du livre en Amazonie
+388,4,mouvement,extractif,1.0,specialized,0.25,0.2544,Le réinvestissement de l’espace local par les mouvements mexicains : refuge après les impasses politiques ou creuset d’une nouvelle culture politique ?
+478,4,discours politique,extractif,1.0,specialized,0.1,0.2855,L’Alliance populaire révolutionnaire américaine (APRA) comme dynamique transnationale. Du réseau à la fabrication d’un discours nationaliste
+442,5,Londres,reformulatif,0.6,specialized,0.46,0.1996,"Fred Halliday, Caamaño in London. The Exile of Latin American Revolutionary"
+567,5,Pâris,extractif,1.0,specialized,0.46,0.016,"Pauline Raquillet, Alfred Ebelot, Le parcours migratoire d’un Français en Argentine au xix e siècle"
+1024,5,Limas,reformulatif,0.6,specialized,0.4,0.0569,"Robin Cavagnoud, Entre la escuela y la supervivencia, Trabajo adolescente y dinámicas familiares en Lima"
+529,5,Michoacan,extractif,1.0,specialized,0.0,0.0956,"Claudia Espejel Carbajal, La justicia y el fuego. Dos claves para leer la Relación de Michoacán"
+213,6,politique,theorique,0.6,general,0.73,0.108,"Manuel Chust (éd.), Las independencias iberoamericanas en su laberinto. Controversias, cuestiones, interpretaciones"
+916,6,société,theorique,0.6,general,0.73,0.0424,"Federica Morelli, Clément Thibaud et Geneviève Verdo (éd.), Les empires atlantiques : des Lumières au libéralisme, 1763-1865"
+451,6,société,theorique,0.6,general,0.73,0.0369,"François-Michel Le Tourneau, Les Yanomami du Brésil. Géographie d’un territoire amérindien"
+1015,6,politique,extractif,1.0,general,0.55,0.26,« Le clientélisme de papier » : autour des usages du concept comme étiquette du sens commun
+924,6,politique,theorique,0.6,general,0.55,0.2152,"Gabriel Vommaro, La « carte rouge » de l’Amérique latine"
+457,6,politique,extractif,1.0,general,0.55,0.206,"Adrian J. Pearce (ed.), Evo Morales and the Movimiento Al Socialismo in Bolivia. The first term in context , 2006-2010"
+1030,6,politique,extractif,1.0,general,0.55,0.1919,"Luis Martínez Andrade, Religión sin redención. Contradicciones sociales y sueños despiertos en América Latina"
+577,6,culture,extractif,1.0,general,0.55,0.1723,Étudier le tourisme : vers de nouveaux horizons
+726,6,politique,extractif,1.0,general,0.55,0.1554,"Félix de Azara, Voyages dans l’Amérique méridionale, 1781-1801 , suivi de Thadeaus Haencke, Descripción de la Provincia de Cochabamba"
+538,6,politique,extractif,1.0,general,0.55,0.1454,"Franck Poupeau, Carnets boliviens. Un goût de poussière"
+916,6,politique,theorique,0.6,general,0.55,0.1419,"Federica Morelli, Clément Thibaud et Geneviève Verdo (éd.), Les empires atlantiques : des Lumières au libéralisme, 1763-1865"
+930,6,histoire,extractif,1.0,general,0.55,0.1371,"Alain Labrousse, Les Tupamaros. Des armes aux urnes"
+118,7,Pueblos,extractif,1.0,specialized,0.55,0.2204,"Los Mapuches: historia, cultura y conflicto"
+1036,7,mouvement,extractif,1.0,general,0.55,0.2181,"Hélène Combes, Faire parti. Trajectoires de gauche au Mexique"
+732,7,mouvement,extractif,1.0,general,0.55,0.1641,"Laura Castellanos, Le Mexique en armes. Guérilla et contre-insurrection, 1943-1981"
+930,7,mouvement,extractif,1.0,general,0.55,0.1575,"Alain Labrousse, Les Tupamaros. Des armes aux urnes"
+385,7,territoire,extractif,1.0,general,0.55,0.1508,La localisation des mouvements sociaux
+149,7,démocratie,extractif,1.0,general,0.55,0.1224,Stabilité politique et crise de la représentation au Chili
+89,7,structure sociale,extractif,1.0,general,0.46,0.2426,"Que sont les classes sociales devenues ? Stratification, inégalités et mobilité sociale au Chili"
+299,7,Amérique latine,extractif,1.0,general,0.46,0.1695,Le Programme indien-andin des Nations unies (années 1950-1960)
+580,7,Huastèques,extractif,1.0,specialized,0.46,0.157,Patrimonialisation et politisation de la cérémonie du Feu nouveau : du rituel au spectacle
+998,7,La Ville,extractif,1.0,general,0.46,0.118,L’usage du quartier dans les politiques de « participation citoyenne ». Vers un « ancrage mobile » aux marges de Rosario et de Montevideo ?
+949,7,démocratie,extractif,1.0,general,0.46,0.0959,Relations clientélaires ou politisation : pour dépasser certaines limites de l’étude du clientélisme
+970,7,Venezuela,extractif,1.0,specialized,0.4,0.1911,La démocratie participative entre subordination et autonomisation politique. Les Conseils communaux à Maracaibo (Venezuela)

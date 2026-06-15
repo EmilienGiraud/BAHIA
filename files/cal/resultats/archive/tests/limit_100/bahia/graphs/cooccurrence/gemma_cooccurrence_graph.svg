@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="930" viewBox="0 0 1400 930" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke-linecap:round}.node{stroke:#ffffff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1400" height="930" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Gemma keywords Co-occurrence Network</text>
+<text x="48" y="76" class="subtitle">Two keywords are connected when they appear in the same article. Node size = article frequency; edge width = co-occurrence count.</text>
+<line class="edge" x1="455.8" y1="522.1" x2="649.5" y2="604.8" stroke="#7a8f8b" stroke-width="6.40" opacity="0.66"><title>politique + société: 37 articles</title></line>
+<line class="edge" x1="281.0" y1="840.0" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="3.69" opacity="0.50"><title>Amérique latine + politique: 16 articles</title></line>
+<line class="edge" x1="90.0" y1="406.4" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="3.25" opacity="0.47"><title>mouvement + politique: 13 articles</title></line>
+<line class="edge" x1="666.4" y1="840.0" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="3.09" opacity="0.46"><title>culture + politique: 12 articles</title></line>
+<line class="edge" x1="455.8" y1="522.1" x2="813.7" y2="744.0" stroke="#7a8f8b" stroke-width="3.09" opacity="0.46"><title>politique + population: 12 articles</title></line>
+<line class="edge" x1="666.4" y1="840.0" x2="649.5" y2="604.8" stroke="#7a8f8b" stroke-width="2.94" opacity="0.45"><title>culture + société: 11 articles</title></line>
+<line class="edge" x1="541.2" y1="90.0" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.94" opacity="0.45"><title>démocratie + politique: 11 articles</title></line>
+<line class="edge" x1="304.5" y1="99.8" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.77" opacity="0.44"><title>Chili + politique: 10 articles</title></line>
+<line class="edge" x1="637.8" y1="315.6" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.77" opacity="0.44"><title>histoire + politique: 10 articles</title></line>
+<line class="edge" x1="455.8" y1="522.1" x2="496.2" y2="840.0" stroke="#7a8f8b" stroke-width="2.77" opacity="0.44"><title>politique + territoire: 10 articles</title></line>
+<line class="edge" x1="813.7" y1="744.0" x2="649.5" y2="604.8" stroke="#7a8f8b" stroke-width="2.77" opacity="0.44"><title>population + société: 10 articles</title></line>
+<line class="edge" x1="649.5" y1="604.8" x2="496.2" y2="840.0" stroke="#7a8f8b" stroke-width="2.77" opacity="0.44"><title>société + territoire: 10 articles</title></line>
+<line class="edge" x1="90.0" y1="616.8" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.61" opacity="0.43"><title>Brésil + politique: 9 articles</title></line>
+<line class="edge" x1="818.5" y1="388.3" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.61" opacity="0.43"><title>communauté + politique: 9 articles</title></line>
+<line class="edge" x1="637.8" y1="315.6" x2="649.5" y2="604.8" stroke="#7a8f8b" stroke-width="2.61" opacity="0.43"><title>histoire + société: 9 articles</title></line>
+<line class="edge" x1="976.3" y1="560.4" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.44" opacity="0.41"><title>Bolivie + politique: 8 articles</title></line>
+<line class="edge" x1="818.5" y1="388.3" x2="649.5" y2="604.8" stroke="#7a8f8b" stroke-width="2.44" opacity="0.41"><title>communauté + société: 8 articles</title></line>
+<line class="edge" x1="90.0" y1="840.0" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.44" opacity="0.41"><title>Indiens + politique: 8 articles</title></line>
+<line class="edge" x1="90.0" y1="188.9" x2="455.8" y2="522.1" stroke="#7a8f8b" stroke-width="2.44" opacity="0.41"><title>Mexique + politique: 8 articles</title></line>
+<circle class="node" cx="976.3" cy="560.4" r="12.6" fill="#2a9d8f" opacity="0.88"><title>Bolivie: 8 articles, weighted degree 67</title></circle>
+<text class="label" x="992.9" y="564.4" text-anchor="start">Bolivie</text>
+<circle class="node" cx="541.2" cy="90.0" r="13.8" fill="#2a9d8f" opacity="0.88"><title>démocratie: 11 articles, weighted degree 94</title></circle>
+<text class="label" x="559.1" y="94.0" text-anchor="start">démocratie</text>
+<circle class="node" cx="1310.0" cy="90.0" r="13.8" fill="#2a9d8f" opacity="0.88"><title>Argentine: 11 articles, weighted degree 94</title></circle>
+<text class="label" x="1292.2" y="94.0" text-anchor="end">Argentine</text>
+<circle class="node" cx="90.0" cy="616.8" r="14.2" fill="#2a9d8f" opacity="0.88"><title>Brésil: 12 articles, weighted degree 104</title></circle>
+<text class="label" x="108.2" y="620.8" text-anchor="start">Brésil</text>
+<circle class="node" cx="90.0" cy="188.9" r="14.2" fill="#2a9d8f" opacity="0.88"><title>Mexique: 12 articles, weighted degree 101</title></circle>
+<text class="label" x="108.2" y="192.9" text-anchor="start">Mexique</text>
+<circle class="node" cx="304.5" cy="99.8" r="14.2" fill="#2a9d8f" opacity="0.88"><title>Chili: 12 articles, weighted degree 100</title></circle>
+<text class="label" x="322.7" y="103.8" text-anchor="start">Chili</text>
+<circle class="node" cx="818.5" cy="388.3" r="14.2" fill="#2a9d8f" opacity="0.88"><title>communauté: 12 articles, weighted degree 94</title></circle>
+<text class="label" x="836.6" y="392.3" text-anchor="start">communauté</text>
+<circle class="node" cx="637.8" cy="315.6" r="14.9" fill="#2a9d8f" opacity="0.88"><title>histoire: 14 articles, weighted degree 114</title></circle>
+<text class="label" x="656.7" y="319.6" text-anchor="start">histoire</text>
+<circle class="node" cx="90.0" cy="840.0" r="15.2" fill="#2a9d8f" opacity="0.88"><title>Indiens: 15 articles, weighted degree 125</title></circle>
+<text class="label" x="109.2" y="844.0" text-anchor="start">Indiens</text>
+<circle class="node" cx="90.0" cy="406.4" r="15.2" fill="#2a9d8f" opacity="0.88"><title>mouvement: 15 articles, weighted degree 121</title></circle>
+<text class="label" x="109.2" y="410.4" text-anchor="start">mouvement</text>
+<circle class="node" cx="496.2" cy="840.0" r="15.8" fill="#2a9d8f" opacity="0.88"><title>territoire: 17 articles, weighted degree 145</title></circle>
+<text class="label" x="516.0" y="844.0" text-anchor="start">territoire</text>
+<circle class="node" cx="281.0" cy="840.0" r="15.8" fill="#2a9d8f" opacity="0.88"><title>Amérique latine: 17 articles, weighted degree 142</title></circle>
+<text class="label" x="300.8" y="844.0" text-anchor="start">Amérique latine</text>
+<circle class="node" cx="813.7" cy="744.0" r="16.4" fill="#2a9d8f" opacity="0.88"><title>population: 19 articles, weighted degree 154</title></circle>
+<text class="label" x="834.2" y="748.0" text-anchor="start">population</text>
+<circle class="node" cx="666.4" cy="840.0" r="16.4" fill="#2a9d8f" opacity="0.88"><title>culture: 19 articles, weighted degree 153</title></circle>
+<text class="label" x="686.8" y="844.0" text-anchor="start">culture</text>
+<circle class="node" cx="649.5" cy="604.8" r="23.9" fill="#2a9d8f" opacity="0.88"><title>société: 54 articles, weighted degree 441</title></circle>
+<text class="label" x="677.4" y="608.8" text-anchor="start">société</text>
+<circle class="node" cx="455.8" cy="522.1" r="26.5" fill="#2a9d8f" opacity="0.88"><title>politique: 70 articles, weighted degree 572</title></circle>
+<text class="label" x="486.3" y="526.1" text-anchor="start">politique</text>
+<text x="48" y="896" class="small">Generated from BAHIA diagnostic keyword rows.</text>
+</svg>

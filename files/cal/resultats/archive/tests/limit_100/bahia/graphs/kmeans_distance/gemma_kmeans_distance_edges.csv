@@ -1,0 +1,1143 @@
+Source,Target,Type,Weight,cluster,kmeans_distance,source_label,target_label
+kw_12d151922083c89a,kw_607e9703bceaffda,Undirected,1.0,1,0.0,Bordeaux,Andres
+kw_1778ecac6095c888,kw_37fca8fa1ca3a078,Undirected,1.0,1,0.0,mine d'or,Bayonne
+kw_37fca8fa1ca3a078,kw_e64b66e402bfd972,Undirected,0.998367,1,0.001635,Bayonne,Louisiane
+kw_37fca8fa1ca3a078,kw_930b7836aa172579,Undirected,0.998367,1,0.001635,Bayonne,Garcia
+kw_0b7b878628277a54,kw_af068eac3ff9e101,Undirected,0.998367,1,0.001635,amnistie,Philippines
+kw_1778ecac6095c888,kw_e64b66e402bfd972,Undirected,0.998367,1,0.001635,mine d'or,Louisiane
+kw_1778ecac6095c888,kw_930b7836aa172579,Undirected,0.998367,1,0.001635,mine d'or,Garcia
+kw_930b7836aa172579,kw_e64b66e402bfd972,Undirected,0.99674,1,0.00327,Garcia,Louisiane
+kw_ebc0fb05aeb23819,kw_f877f8bf8af21ce2,Undirected,0.995118,1,0.004906,Patrimonio,tabac
+kw_dd8d07869b9f2f66,kw_ec439225fff01f88,Undirected,0.995118,1,0.004906,honneur,Bourbons
+kw_289abdd2dde652f4,kw_99b9f8654892cb73,Undirected,0.995118,1,0.004906,marché,cuivre
+kw_8e351bf4d0c0097a,kw_bd23722ebbcb9d59,Undirected,0.995118,1,0.004906,réalisme,marché du travail
+kw_4d23a392a7021cac,kw_b968e1131b67d535,Undirected,0.99493,3,0.005096,XXIe siècle,syncrétisme
+kw_12d151922083c89a,kw_376b4e6ace9c8f25,Undirected,0.993502,1,0.006541,Bordeaux,Trujillo
+kw_376b4e6ace9c8f25,kw_607e9703bceaffda,Undirected,0.993502,1,0.006541,Trujillo,Andres
+kw_289abdd2dde652f4,kw_60f763a402e0079e,Undirected,0.993502,1,0.006541,marché,race
+kw_06428b3004414804,kw_fe72cecd15d29ba8,Undirected,0.993502,1,0.006541,salaire,viticulture
+kw_bd23722ebbcb9d59,kw_f9ae19d2f5b2bb3d,Undirected,0.99189,1,0.008176,marché du travail,balance
+kw_91106443bc433c7a,kw_e5e4aa44ee5e3c6a,Undirected,0.990284,1,0.009811,esclavage,assassinat
+kw_0b7b878628277a54,kw_dd8d07869b9f2f66,Undirected,0.988683,1,0.011447,amnistie,honneur
+kw_904218ad0c4f9a75,kw_9aaf36755dba33a7,Undirected,0.988683,1,0.011447,communication,socialisme
+kw_60f763a402e0079e,kw_99b9f8654892cb73,Undirected,0.988683,1,0.011447,race,cuivre
+kw_af068eac3ff9e101,kw_dd8d07869b9f2f66,Undirected,0.987087,1,0.013082,Philippines,honneur
+kw_8e351bf4d0c0097a,kw_f9ae19d2f5b2bb3d,Undirected,0.987087,1,0.013082,réalisme,balance
+kw_607e9703bceaffda,kw_800a22aa4b3217c8,Undirected,0.985496,1,0.014717,Andres,chômage
+kw_12d151922083c89a,kw_800a22aa4b3217c8,Undirected,0.985496,1,0.014717,Bordeaux,chômage
+kw_001f13b0a639d3c6,kw_5cc3bbf3d5f5f1bb,Undirected,0.984942,3,0.015288,bidonville,XIXe siècle
+kw_0b7b878628277a54,kw_ec439225fff01f88,Undirected,0.983911,1,0.016352,amnistie,Bourbons
+kw_4796e6d1a4a727bd,kw_99b9f8654892cb73,Undirected,0.983911,1,0.016352,plaidoyer,cuivre
+kw_af068eac3ff9e101,kw_ec439225fff01f88,Undirected,0.98233,1,0.017988,Philippines,Bourbons
+kw_76bd6c2e9702c373,kw_7fa8bd4e49af3e4e,Undirected,0.980755,1,0.019623,Suriname,carnaval
+kw_800a22aa4b3217c8,kw_e64b66e402bfd972,Undirected,0.980755,1,0.019623,chômage,Louisiane
+kw_57063dee2adb06aa,kw_ce1220a7bf9177e3,Undirected,0.980023,3,0.020384,déforestation,Haïti
+kw_2bc901476cb3504b,kw_9b1659b7919fa15b,Undirected,0.979205,7,0.021236,Marquise,Bourgogne
+kw_37fca8fa1ca3a078,kw_800a22aa4b3217c8,Undirected,0.979184,1,0.021258,Bayonne,chômage
+kw_376b4e6ace9c8f25,kw_800a22aa4b3217c8,Undirected,0.979184,1,0.021258,Trujillo,chômage
+kw_289abdd2dde652f4,kw_4796e6d1a4a727bd,Undirected,0.979184,1,0.021258,marché,plaidoyer
+kw_1778ecac6095c888,kw_800a22aa4b3217c8,Undirected,0.979184,1,0.021258,mine d'or,chômage
+kw_800a22aa4b3217c8,kw_930b7836aa172579,Undirected,0.977619,1,0.022893,chômage,Garcia
+kw_91106443bc433c7a,kw_b198c2f728d4fc1b,Undirected,0.977619,1,0.022893,esclavage,dialogue
+kw_4d23a392a7021cac,kw_f334c6282192977f,Undirected,0.975153,3,0.02548,XXIe siècle,Minas Gerais
+kw_30ef2b11af919ed9,kw_870f9c2778661377,Undirected,0.974503,1,0.026164,discours,concurrence
+kw_deac062d2b3b5a01,kw_fe72cecd15d29ba8,Undirected,0.972953,1,0.027799,Congo,viticulture
+kw_4796e6d1a4a727bd,kw_60f763a402e0079e,Undirected,0.972953,1,0.027799,plaidoyer,race
+kw_2cc2fba611d96257,kw_c763e7593ca763f9,Undirected,0.970331,3,0.030576,fiscalité,province
+kw_b968e1131b67d535,kw_f334c6282192977f,Undirected,0.970331,3,0.030576,syncrétisme,Minas Gerais
+kw_f332c389df795f24,kw_f35ca839b22ce88b,Undirected,0.970331,3,0.030576,événements historiques,quartier industriel
+kw_3fff8d01822a9742,kw_731eea20a6c9d02a,Undirected,0.969867,1,0.03107,distribution,intellectuel
+kw_60f763a402e0079e,kw_b5ba7c5e7bd7b7c0,Undirected,0.969867,1,0.03107,race,oligarchie
+kw_b198c2f728d4fc1b,kw_e5e4aa44ee5e3c6a,Undirected,0.968331,1,0.032705,dialogue,assassinat
+kw_a5194cb2230dcb9f,kw_e5e4aa44ee5e3c6a,Undirected,0.968331,1,0.032705,résistance,assassinat
+kw_607e9703bceaffda,kw_e64b66e402bfd972,Undirected,0.9668,1,0.03434,Andres,Louisiane
+kw_12d151922083c89a,kw_e64b66e402bfd972,Undirected,0.9668,1,0.03434,Bordeaux,Louisiane
+kw_06428b3004414804,kw_deac062d2b3b5a01,Undirected,0.9668,1,0.03434,salaire,Congo
+kw_5cc3bbf3d5f5f1bb,kw_b968e1131b67d535,Undirected,0.965557,3,0.035672,XIXe siècle,syncrétisme
+kw_37fca8fa1ca3a078,kw_607e9703bceaffda,Undirected,0.965274,1,0.035975,Bayonne,Andres
+kw_12d151922083c89a,kw_37fca8fa1ca3a078,Undirected,0.965274,1,0.035975,Bordeaux,Bayonne
+kw_12d151922083c89a,kw_1778ecac6095c888,Undirected,0.965274,1,0.035975,Bordeaux,mine d'or
+kw_acdedbc47e6faa23,kw_b5ba7c5e7bd7b7c0,Undirected,0.965274,1,0.035975,marais,oligarchie
+kw_607e9703bceaffda,kw_930b7836aa172579,Undirected,0.963753,1,0.03761,Andres,Garcia
+kw_deac062d2b3b5a01,kw_f6789f728b520af9,Undirected,0.963753,1,0.03761,Congo,plan
+kw_289abdd2dde652f4,kw_b5ba7c5e7bd7b7c0,Undirected,0.963753,1,0.03761,marché,oligarchie
+kw_633b83116c179300,kw_88404e0431e66166,Undirected,0.963753,1,0.03761,propagande,protestantisme
+kw_00eb5636d2f058d5,kw_c763e7593ca763f9,Undirected,0.9624,3,0.039069,périphérie urbaine,province
+kw_376b4e6ace9c8f25,kw_7fa8bd4e49af3e4e,Undirected,0.962236,1,0.039246,Trujillo,carnaval
+kw_19eb5b4ee1eac901,kw_1b87cec73255d06f,Undirected,0.962236,1,0.039246,État,homme
+kw_aaa40dfbea690ad3,kw_e96280965dfc3f37,Undirected,0.960829,3,0.040768,Monde romain,Monde phénicien
+kw_4d23a392a7021cac,kw_5cc3bbf3d5f5f1bb,Undirected,0.960829,3,0.040768,XXIe siècle,XIXe siècle
+kw_57063dee2adb06aa,kw_72c260589a7b40e3,Undirected,0.960829,3,0.040768,déforestation,statut du travailleur
+kw_2cc2fba611d96257,kw_f334c6282192977f,Undirected,0.960829,3,0.040768,fiscalité,Minas Gerais
+kw_b2bb6c0c4a6b10b4,kw_d95b7f2c2dca6d26,Undirected,0.960725,1,0.040881,Coca,courtier
+kw_376b4e6ace9c8f25,kw_e64b66e402bfd972,Undirected,0.960725,1,0.040881,Trujillo,Louisiane
+kw_1d367be2e23df604,kw_897055f0310030b8,Undirected,0.959264,3,0.042466,Méditerranée occidentale,élite
+kw_76bd6c2e9702c373,kw_f6789f728b520af9,Undirected,0.959218,1,0.042516,Suriname,plan
+kw_99b9f8654892cb73,kw_b5ba7c5e7bd7b7c0,Undirected,0.959218,1,0.042516,cuivre,oligarchie
+kw_91106443bc433c7a,kw_a5194cb2230dcb9f,Undirected,0.959218,1,0.042516,esclavage,résistance
+kw_a5194cb2230dcb9f,kw_b66e74a808e8cea6,Undirected,0.959218,1,0.042516,résistance,magistrat
+kw_30ef2b11af919ed9,kw_b66e74a808e8cea6,Undirected,0.957715,1,0.044151,discours,magistrat
+kw_607e9703bceaffda,kw_7fa8bd4e49af3e4e,Undirected,0.956218,1,0.045787,Andres,carnaval
+kw_12d151922083c89a,kw_7fa8bd4e49af3e4e,Undirected,0.956218,1,0.045787,Bordeaux,carnaval
+kw_06428b3004414804,kw_ec439225fff01f88,Undirected,0.956218,1,0.045787,salaire,Bourbons
+kw_397501bd28e8cf8a,kw_fd9a6c741d0cab6d,Undirected,0.956148,3,0.045863,relation dominant/dominé,Dominicains
+kw_1b87cec73255d06f,kw_b198c2f728d4fc1b,Undirected,0.954725,1,0.047422,homme,dialogue
+kw_06428b3004414804,kw_dd8d07869b9f2f66,Undirected,0.951753,1,0.050692,salaire,honneur
+kw_001f13b0a639d3c6,kw_b968e1131b67d535,Undirected,0.951512,3,0.050959,bidonville,syncrétisme
+kw_2fca167527738647,kw_52fce292cfee40e9,Undirected,0.95065,4,0.051912,femme,cinéma
+kw_ec439225fff01f88,kw_fe72cecd15d29ba8,Undirected,0.950274,1,0.052328,Bourbons,viticulture
+kw_7af7c7f95dceda9d,kw_d4c59dea38e33b6d,Undirected,0.94692,3,0.056055,Amazonas,Séville
+kw_001f13b0a639d3c6,kw_4d23a392a7021cac,Undirected,0.94692,3,0.056055,bidonville,XXIe siècle
+kw_dd8d07869b9f2f66,kw_fe72cecd15d29ba8,Undirected,0.945865,1,0.057233,honneur,viticulture
+kw_00eb5636d2f058d5,kw_d4c59dea38e33b6d,Undirected,0.945399,3,0.057754,périphérie urbaine,Séville
+kw_376b4e6ace9c8f25,kw_76bd6c2e9702c373,Undirected,0.944404,1,0.058869,Trujillo,Suriname
+kw_4796e6d1a4a727bd,kw_b5ba7c5e7bd7b7c0,Undirected,0.944404,1,0.058869,plaidoyer,oligarchie
+kw_4796e6d1a4a727bd,kw_dfe25307d8caf887,Undirected,0.944404,1,0.058869,plaidoyer,tuberculose
+kw_19eb5b4ee1eac901,kw_af068eac3ff9e101,Undirected,0.944404,1,0.058869,État,Philippines
+kw_0b7b878628277a54,kw_19eb5b4ee1eac901,Undirected,0.942948,1,0.060504,amnistie,État
+kw_7fa8bd4e49af3e4e,kw_800a22aa4b3217c8,Undirected,0.942948,1,0.060504,carnaval,chômage
+kw_72c260589a7b40e3,kw_ce1220a7bf9177e3,Undirected,0.942373,3,0.061151,statut du travailleur,Haïti
+kw_7fa8bd4e49af3e4e,kw_f6789f728b520af9,Undirected,0.941496,1,0.062139,carnaval,plan
+kw_bfd7fb70228ad077,kw_dfe25307d8caf887,Undirected,0.941496,1,0.062139,grève,tuberculose
+kw_06428b3004414804,kw_0b7b878628277a54,Undirected,0.941496,1,0.062139,salaire,amnistie
+kw_930b7836aa172579,kw_acdedbc47e6faa23,Undirected,0.940049,1,0.063774,Garcia,marais
+kw_06428b3004414804,kw_af068eac3ff9e101,Undirected,0.940049,1,0.063774,salaire,Philippines
+kw_8d3e3b26183ca10f,kw_a72ccd81ce51d574,Undirected,0.939365,3,0.064549,culture amérindienne,condition de travail
+kw_607e9703bceaffda,kw_76bd6c2e9702c373,Undirected,0.938606,1,0.06541,Andres,Suriname
+kw_37fca8fa1ca3a078,kw_acdedbc47e6faa23,Undirected,0.938606,1,0.06541,Bayonne,marais
+kw_12d151922083c89a,kw_76bd6c2e9702c373,Undirected,0.938606,1,0.06541,Bordeaux,Suriname
+kw_731eea20a6c9d02a,kw_c1f0805c71440026,Undirected,0.938606,1,0.06541,intellectuel,autochtonie
+kw_1778ecac6095c888,kw_acdedbc47e6faa23,Undirected,0.938606,1,0.06541,mine d'or,marais
+kw_f6789f728b520af9,kw_fe72cecd15d29ba8,Undirected,0.938606,1,0.06541,plan,viticulture
+kw_a5194cb2230dcb9f,kw_b198c2f728d4fc1b,Undirected,0.938606,1,0.06541,résistance,dialogue
+kw_5cc3bbf3d5f5f1bb,kw_f334c6282192977f,Undirected,0.937869,3,0.066247,XIXe siècle,Minas Gerais
+kw_2cc2fba611d96257,kw_4d23a392a7021cac,Undirected,0.937869,3,0.066247,fiscalité,XXIe siècle
+kw_60f763a402e0079e,kw_acdedbc47e6faa23,Undirected,0.937168,1,0.067045,race,marais
+kw_00eb5636d2f058d5,kw_2cc2fba611d96257,Undirected,0.93489,3,0.069645,périphérie urbaine,fiscalité
+kw_870f9c2778661377,kw_b66e74a808e8cea6,Undirected,0.934304,1,0.070315,concurrence,magistrat
+kw_1b87cec73255d06f,kw_91106443bc433c7a,Undirected,0.934304,1,0.070315,homme,esclavage
+kw_2cc2fba611d96257,kw_b968e1131b67d535,Undirected,0.933408,3,0.071343,fiscalité,syncrétisme
+kw_c763e7593ca763f9,kw_f334c6282192977f,Undirected,0.933408,3,0.071343,province,Minas Gerais
+kw_5d000624a3b01ac5,kw_88404e0431e66166,Undirected,0.932879,1,0.071951,iconographie,protestantisme
+kw_06428b3004414804,kw_f6789f728b520af9,Undirected,0.932879,1,0.071951,salaire,plan
+kw_19eb5b4ee1eac901,kw_dd8d07869b9f2f66,Undirected,0.932879,1,0.071951,État,honneur
+kw_644a6980b013c6f7,kw_db272bd77219d240,Undirected,0.93193,3,0.073042,fonctionnaire,oralité/écriture
+kw_289abdd2dde652f4,kw_acdedbc47e6faa23,Undirected,0.931458,1,0.073586,marché,marais
+kw_99b9f8654892cb73,kw_dfe25307d8caf887,Undirected,0.930041,1,0.075221,cuivre,tuberculose
+kw_b66e74a808e8cea6,kw_e5e4aa44ee5e3c6a,Undirected,0.930041,1,0.075221,magistrat,assassinat
+kw_1d367be2e23df604,kw_e682b31622ff0fd0,Undirected,0.928989,3,0.076439,Méditerranée occidentale,travailleur
+kw_0a7554d2f012915f,kw_626d9b7b1765eeac,Undirected,0.928989,3,0.076439,abolition de l'esclavage,comportement social
+kw_19eb5b4ee1eac901,kw_ec439225fff01f88,Undirected,0.928629,1,0.076856,État,Bourbons
+kw_deac062d2b3b5a01,kw_ec439225fff01f88,Undirected,0.925817,1,0.080127,Congo,Bourbons
+kw_76bd6c2e9702c373,kw_deac062d2b3b5a01,Undirected,0.925817,1,0.080127,Suriname,Congo
+kw_1b87cec73255d06f,kw_e5e4aa44ee5e3c6a,Undirected,0.925817,1,0.080127,homme,assassinat
+kw_289abdd2dde652f4,kw_dfe25307d8caf887,Undirected,0.925817,1,0.080127,marché,tuberculose
+kw_001f13b0a639d3c6,kw_f334c6282192977f,Undirected,0.924612,3,0.081535,bidonville,Minas Gerais
+kw_91106443bc433c7a,kw_b66e74a808e8cea6,Undirected,0.921631,1,0.085032,esclavage,magistrat
+kw_30ef2b11af919ed9,kw_a5194cb2230dcb9f,Undirected,0.920245,1,0.086668,discours,résistance
+kw_60f763a402e0079e,kw_dfe25307d8caf887,Undirected,0.920245,1,0.086668,race,tuberculose
+kw_19eb5b4ee1eac901,kw_b198c2f728d4fc1b,Undirected,0.920245,1,0.086668,État,dialogue
+kw_71512f9c98d42874,kw_800e78a0d0b2d0db,Undirected,0.912092,7,0.09638,métropole,Bible
+kw_870f9c2778661377,kw_8e351bf4d0c0097a,Undirected,0.91201,1,0.096479,concurrence,réalisme
+kw_3fff8d01822a9742,kw_c1f0805c71440026,Undirected,0.91201,1,0.096479,distribution,autochtonie
+kw_4d23a392a7021cac,kw_c763e7593ca763f9,Undirected,0.911724,3,0.096823,XXIe siècle,province
+kw_c763e7593ca763f9,kw_d4c59dea38e33b6d,Undirected,0.911724,3,0.096823,province,Séville
+kw_1b87cec73255d06f,kw_af068eac3ff9e101,Undirected,0.910652,1,0.098114,homme,Philippines
+kw_633b83116c179300,kw_9f39eed99cc4329a,Undirected,0.909298,1,0.09975,propagande,tradition orale
+kw_870f9c2778661377,kw_bd23722ebbcb9d59,Undirected,0.907948,1,0.101385,concurrence,marché du travail
+kw_3fff8d01822a9742,kw_4ca7fcd675e3e06a,Undirected,0.907948,1,0.101385,distribution,production
+kw_5d000624a3b01ac5,kw_ebc0fb05aeb23819,Undirected,0.907948,1,0.101385,iconographie,Patrimonio
+kw_5d000624a3b01ac5,kw_f877f8bf8af21ce2,Undirected,0.903922,1,0.106291,iconographie,tabac
+kw_2cc2fba611d96257,kw_5cc3bbf3d5f5f1bb,Undirected,0.90333,3,0.107015,fiscalité,XIXe siècle
+kw_870f9c2778661377,kw_f9ae19d2f5b2bb3d,Undirected,0.901257,1,0.109561,concurrence,balance
+kw_5d000624a3b01ac5,kw_633b83116c179300,Undirected,0.901257,1,0.109561,iconographie,propagande
+kw_00eb5636d2f058d5,kw_f334c6282192977f,Undirected,0.900567,3,0.110412,périphérie urbaine,Minas Gerais
+kw_00eb5636d2f058d5,kw_7af7c7f95dceda9d,Undirected,0.89782,3,0.113809,périphérie urbaine,Amazonas
+kw_8d875fe9d9a2fa19,kw_aaa40dfbea690ad3,Undirected,0.896453,3,0.115508,anthropologie historique,Monde romain
+kw_4ca7fcd675e3e06a,kw_d95b7f2c2dca6d26,Undirected,0.894665,1,0.117737,production,courtier
+kw_f877f8bf8af21ce2,kw_f9ae19d2f5b2bb3d,Undirected,0.894665,1,0.117737,tabac,balance
+kw_897055f0310030b8,kw_e682b31622ff0fd0,Undirected,0.893731,3,0.118905,élite,travailleur
+kw_30ef2b11af919ed9,kw_e5e4aa44ee5e3c6a,Undirected,0.893358,1,0.119372,discours,assassinat
+kw_4796e6d1a4a727bd,kw_bfd7fb70228ad077,Undirected,0.892055,1,0.121008,plaidoyer,grève
+kw_001f13b0a639d3c6,kw_2cc2fba611d96257,Undirected,0.891025,3,0.122303,bidonville,fiscalité
+kw_ebc0fb05aeb23819,kw_f9ae19d2f5b2bb3d,Undirected,0.890755,1,0.122643,Patrimonio,balance
+kw_30ef2b11af919ed9,kw_8e351bf4d0c0097a,Undirected,0.890755,1,0.122643,discours,réalisme
+kw_bd23722ebbcb9d59,kw_f877f8bf8af21ce2,Undirected,0.888168,1,0.125913,marché du travail,tabac
+kw_2cc2fba611d96257,kw_d4c59dea38e33b6d,Undirected,0.886998,3,0.127398,fiscalité,Séville
+kw_30ef2b11af919ed9,kw_bd23722ebbcb9d59,Undirected,0.88688,1,0.127549,discours,marché du travail
+kw_cfaa2043f00532a9,kw_e96280965dfc3f37,Undirected,0.885663,3,0.129097,monde médiéval,Monde phénicien
+kw_464e2f3c74b2c75c,kw_626d9b7b1765eeac,Undirected,0.885663,3,0.129097,religion ibérique,comportement social
+kw_bd23722ebbcb9d59,kw_ebc0fb05aeb23819,Undirected,0.884315,1,0.130819,marché du travail,Patrimonio
+kw_8e351bf4d0c0097a,kw_f877f8bf8af21ce2,Undirected,0.884315,1,0.130819,réalisme,tabac
+kw_4ca7fcd675e3e06a,kw_731eea20a6c9d02a,Undirected,0.883038,1,0.132454,production,intellectuel
+kw_6f4218a3aa2b9c7b,kw_c1f0805c71440026,Undirected,0.880495,1,0.135725,masque,autochtonie
+kw_8e351bf4d0c0097a,kw_ebc0fb05aeb23819,Undirected,0.880495,1,0.135725,réalisme,Patrimonio
+kw_99b9f8654892cb73,kw_bfd7fb70228ad077,Undirected,0.879229,1,0.13736,cuivre,grève
+kw_88404e0431e66166,kw_9f39eed99cc4329a,Undirected,0.879229,1,0.13736,protestantisme,tradition orale
+kw_289abdd2dde652f4,kw_bfd7fb70228ad077,Undirected,0.875453,1,0.142266,marché,grève
+kw_7af7c7f95dceda9d,kw_e682b31622ff0fd0,Undirected,0.873832,3,0.144385,Amazonas,travailleur
+kw_19016c240138ce37,kw_adc7171b757c753e,Undirected,0.871709,1,0.147172,sciences humaines et sociales,immigration
+kw_60f763a402e0079e,kw_bfd7fb70228ad077,Undirected,0.870468,1,0.148807,race,grève
+kw_7af7c7f95dceda9d,kw_c763e7593ca763f9,Undirected,0.867394,3,0.152878,Amazonas,province
+kw_800e78a0d0b2d0db,kw_8b5a026f707918b2,Undirected,0.866885,7,0.153555,Bible,rhétorique
+kw_8d875fe9d9a2fa19,kw_e96280965dfc3f37,Undirected,0.864846,3,0.156275,anthropologie historique,Monde phénicien
+kw_19065cc23c51f657,kw_9f7451ac5b14ba8b,Undirected,0.864846,3,0.156275,droit coutumier,transport
+kw_5a8bef4d21f8045b,kw_8b5a026f707918b2,Undirected,0.864437,7,0.156822,personnage,rhétorique
+kw_a4e244f1c239a225,kw_e71620464261e517,Undirected,0.863617,0,0.157921,société civile,fleuve
+kw_4ca7fcd675e3e06a,kw_b2bb6c0c4a6b10b4,Undirected,0.863097,1,0.158618,production,Coca
+kw_5a8bef4d21f8045b,kw_f28e4ab5afd242bb,Undirected,0.858376,7,0.16499,personnage,journal personnel
+kw_d4c59dea38e33b6d,kw_f334c6282192977f,Undirected,0.856043,3,0.168166,Séville,Minas Gerais
+kw_aaa40dfbea690ad3,kw_cfaa2043f00532a9,Undirected,0.8548,3,0.169865,Monde romain,monde médiéval
+kw_9b1659b7919fa15b,kw_a5890b49ab5129bf,Undirected,0.8524,7,0.173158,Bourgogne,cloître
+kw_75157538e39fae50,kw_9aaf36755dba33a7,Undirected,0.852271,1,0.173335,protection de l'environnement,socialisme
+kw_88404e0431e66166,kw_ebc0fb05aeb23819,Undirected,0.852271,1,0.173335,protestantisme,Patrimonio
+kw_8d673465c6268661,kw_fd385dfb75efd194,Undirected,0.851092,3,0.174961,monde antique,dépendance socio-économique
+kw_88404e0431e66166,kw_f877f8bf8af21ce2,Undirected,0.848723,1,0.178241,protestantisme,tabac
+kw_d51a2ae240f1dba6,kw_f36c7daec66a0af4,Undirected,0.846506,7,0.181326,catholiques,couvent
+kw_858128ab31195676,kw_c380791eebc71c4a,Undirected,0.846058,0,0.181952,port,jeunesse
+kw_2cc2fba611d96257,kw_7af7c7f95dceda9d,Undirected,0.844984,3,0.183454,fiscalité,Amazonas
+kw_75157538e39fae50,kw_904218ad0c4f9a75,Undirected,0.844037,1,0.184782,protection de l'environnement,communication
+kw_644a6980b013c6f7,kw_72c260589a7b40e3,Undirected,0.842566,3,0.186851,fonctionnaire,statut du travailleur
+kw_87ec58749c2101d7,kw_f36c7daec66a0af4,Undirected,0.840694,7,0.189494,racisme,couvent
+kw_87ec58749c2101d7,kw_c900db857e33c565,Undirected,0.838391,7,0.192761,racisme,carnet de terrain
+kw_2bc901476cb3504b,kw_a5890b49ab5129bf,Undirected,0.837244,7,0.194395,Marquise,cloître
+kw_4ca7fcd675e3e06a,kw_c1f0805c71440026,Undirected,0.834819,1,0.197864,production,autochtonie
+kw_d4c59dea38e33b6d,kw_e682b31622ff0fd0,Undirected,0.833028,3,0.20044,Séville,travailleur
+kw_6f4218a3aa2b9c7b,kw_731eea20a6c9d02a,Undirected,0.832546,1,0.201134,masque,intellectuel
+kw_9f39eed99cc4329a,kw_b2bb6c0c4a6b10b4,Undirected,0.832546,1,0.201134,tradition orale,Coca
+kw_0a7554d2f012915f,kw_464e2f3c74b2c75c,Undirected,0.829506,3,0.205536,abolition de l'esclavage,religion ibérique
+kw_5d000624a3b01ac5,kw_9f39eed99cc4329a,Undirected,0.826917,1,0.209311,iconographie,tradition orale
+kw_633b83116c179300,kw_ebc0fb05aeb23819,Undirected,0.825801,1,0.210946,propagande,Patrimonio
+kw_633b83116c179300,kw_f877f8bf8af21ce2,Undirected,0.822469,1,0.215852,propagande,tabac
+kw_3fff8d01822a9742,kw_d95b7f2c2dca6d26,Undirected,0.820262,1,0.219122,distribution,courtier
+kw_1d367be2e23df604,kw_7af7c7f95dceda9d,Undirected,0.819119,3,0.220824,Méditerranée occidentale,Amazonas
+kw_a80a4c7c578deeb4,kw_f35ca839b22ce88b,Undirected,0.817981,3,0.222523,régime politique,quartier industriel
+kw_897055f0310030b8,kw_db272bd77219d240,Undirected,0.817981,3,0.222523,élite,oralité/écriture
+kw_57063dee2adb06aa,kw_644a6980b013c6f7,Undirected,0.814585,3,0.227619,déforestation,fonctionnaire
+kw_3fff8d01822a9742,kw_6f4218a3aa2b9c7b,Undirected,0.811554,1,0.232204,distribution,masque
+kw_0f1c0b60d8efe91c,kw_86df3a8267867ed1,Undirected,0.809392,2,0.235496,charité,chamanisme
+kw_9f39eed99cc4329a,kw_d95b7f2c2dca6d26,Undirected,0.805143,1,0.242015,tradition orale,courtier
+kw_644a6980b013c6f7,kw_ce1220a7bf9177e3,Undirected,0.801281,3,0.248002,fonctionnaire,Haïti
+kw_71512f9c98d42874,kw_8b5a026f707918b2,Undirected,0.800041,7,0.249936,métropole,rhétorique
+kw_731eea20a6c9d02a,kw_d95b7f2c2dca6d26,Undirected,0.799877,1,0.250192,intellectuel,courtier
+kw_a80a4c7c578deeb4,kw_f332c389df795f24,Undirected,0.798022,3,0.253098,régime politique,événements historiques
+kw_00eb5636d2f058d5,kw_e682b31622ff0fd0,Undirected,0.79479,3,0.258194,périphérie urbaine,travailleur
+kw_72c260589a7b40e3,kw_db272bd77219d240,Undirected,0.793718,3,0.259893,statut du travailleur,oralité/écriture
+kw_3fff8d01822a9742,kw_b2bb6c0c4a6b10b4,Undirected,0.793649,1,0.260003,distribution,Coca
+kw_7af7c7f95dceda9d,kw_897055f0310030b8,Undirected,0.791584,3,0.26329,Amazonas,élite
+kw_6b0714e785a5cde8,kw_a72ccd81ce51d574,Undirected,0.791584,3,0.26329,transfert de population,condition de travail
+kw_1d367be2e23df604,kw_db272bd77219d240,Undirected,0.790521,3,0.264989,Méditerranée occidentale,oralité/écriture
+kw_ce1220a7bf9177e3,kw_d034b2a9d093f1ba,Undirected,0.785249,3,0.273482,Haïti,inondation
+kw_1d367be2e23df604,kw_d4c59dea38e33b6d,Undirected,0.783159,3,0.276879,Méditerranée occidentale,Séville
+kw_001f13b0a639d3c6,kw_eeb840ae615deb46,Undirected,0.780046,3,0.281975,bidonville,Cadix
+kw_8d875fe9d9a2fa19,kw_cfaa2043f00532a9,Undirected,0.777985,3,0.285373,anthropologie historique,monde médiéval
+kw_731eea20a6c9d02a,kw_b2bb6c0c4a6b10b4,Undirected,0.77455,1,0.291073,intellectuel,Coca
+kw_57063dee2adb06aa,kw_d034b2a9d093f1ba,Undirected,0.772878,3,0.293866,déforestation,inondation
+kw_644a6980b013c6f7,kw_897055f0310030b8,Undirected,0.771864,3,0.295564,fonctionnaire,élite
+kw_2bc901476cb3504b,kw_71512f9c98d42874,Undirected,0.771798,7,0.295676,Marquise,métropole
+kw_3b2e8be446d416c0,kw_f6eb01dc8faa434f,Undirected,0.771618,1,0.295978,Cuba,Chaco
+kw_5cc3bbf3d5f5f1bb,kw_eeb840ae615deb46,Undirected,0.770854,3,0.297263,XIXe siècle,Cadix
+kw_c66069144aa1583a,kw_d6b9c6050ea5e21f,Undirected,0.770015,0,0.298677,division sexuelle,concile
+kw_57063dee2adb06aa,kw_db272bd77219d240,Undirected,0.76884,3,0.30066,déforestation,oralité/écriture
+kw_6ee5756d358c2d02,kw_d51a2ae240f1dba6,Undirected,0.766963,7,0.303844,Rio de Janeiro,catholiques
+kw_5a8bef4d21f8045b,kw_800e78a0d0b2d0db,Undirected,0.763139,7,0.310378,personnage,Bible
+kw_c1f0805c71440026,kw_d95b7f2c2dca6d26,Undirected,0.760109,1,0.315601,autochtonie,courtier
+kw_71512f9c98d42874,kw_9b1659b7919fa15b,Undirected,0.759352,7,0.316912,métropole,Bourgogne
+kw_ce1220a7bf9177e3,kw_db272bd77219d240,Undirected,0.756977,3,0.321044,Haïti,oralité/écriture
+kw_8b5a026f707918b2,kw_f28e4ab5afd242bb,Undirected,0.756537,7,0.321813,rhétorique,journal personnel
+kw_6b0714e785a5cde8,kw_8d3e3b26183ca10f,Undirected,0.753103,3,0.327839,transfert de population,culture amérindienne
+kw_38eb6517e3a4f6ef,kw_e78ea9f287e62526,Undirected,0.751182,3,0.331236,Allemagne de l'Ouest,littérature populaire
+kw_b968e1131b67d535,kw_eeb840ae615deb46,Undirected,0.750224,3,0.332935,syncrétisme,Cadix
+kw_4ca7fcd675e3e06a,kw_6f4218a3aa2b9c7b,Undirected,0.749856,1,0.333589,production,masque
+kw_72c260589a7b40e3,kw_d034b2a9d093f1ba,Undirected,0.749269,3,0.334633,statut du travailleur,inondation
+kw_6ee5756d358c2d02,kw_f28e4ab5afd242bb,Undirected,0.748215,7,0.336515,Rio de Janeiro,journal personnel
+kw_4d23a392a7021cac,kw_eeb840ae615deb46,Undirected,0.747367,3,0.338031,XXIe siècle,Cadix
+kw_8d875fe9d9a2fa19,kw_fd385dfb75efd194,Undirected,0.739853,3,0.35162,anthropologie historique,dépendance socio-économique
+kw_eeb840ae615deb46,kw_f334c6282192977f,Undirected,0.733401,3,0.36351,Cadix,Minas Gerais
+kw_002ca138260c787d,kw_591ed23b5122b32b,Undirected,0.731032,1,0.367929,Zapotèques,Pauvres
+kw_87ec58749c2101d7,kw_d51a2ae240f1dba6,Undirected,0.72949,7,0.37082,racisme,catholiques
+kw_c900db857e33c565,kw_f36c7daec66a0af4,Undirected,0.723456,7,0.382255,carnet de terrain,couvent
+kw_2bc901476cb3504b,kw_800e78a0d0b2d0db,Undirected,0.718362,7,0.392056,Marquise,Bible
+kw_5a8bef4d21f8045b,kw_71512f9c98d42874,Undirected,0.710854,7,0.406758,personnage,métropole
+kw_800e78a0d0b2d0db,kw_9b1659b7919fa15b,Undirected,0.707568,7,0.413293,Bible,Bourgogne
+kw_6f4218a3aa2b9c7b,kw_904218ad0c4f9a75,Undirected,0.705723,1,0.416986,masque,communication
+kw_8d3e3b26183ca10f,kw_f2f134f9d2456a7c,Undirected,0.702759,3,0.422963,culture amérindienne,reconstruction
+kw_6f4218a3aa2b9c7b,kw_9aaf36755dba33a7,Undirected,0.700068,1,0.428433,masque,socialisme
+kw_7916436678355f75,kw_f2f134f9d2456a7c,Undirected,0.688781,3,0.45184,organisation du travail,reconstruction
+kw_aaa40dfbea690ad3,kw_fd385dfb75efd194,Undirected,0.681604,3,0.467128,Monde romain,dépendance socio-économique
+kw_858128ab31195676,kw_d6b9c6050ea5e21f,Undirected,0.679326,0,0.472046,port,concile
+kw_800e78a0d0b2d0db,kw_f28e4ab5afd242bb,Undirected,0.677797,7,0.475368,Bible,journal personnel
+kw_6ee5756d358c2d02,kw_f36c7daec66a0af4,Undirected,0.673324,7,0.48517,Rio de Janeiro,couvent
+kw_a72ccd81ce51d574,kw_f2f134f9d2456a7c,Undirected,0.672264,3,0.487512,condition de travail,reconstruction
+kw_71512f9c98d42874,kw_a5890b49ab5129bf,Undirected,0.671109,7,0.49007,métropole,cloître
+kw_002ca138260c787d,kw_55b5f0cfcf89c1d3,Undirected,0.667952,1,0.497113,Zapotèques,lutte
+kw_5a8bef4d21f8045b,kw_6ee5756d358c2d02,Undirected,0.665998,7,0.501505,personnage,Rio de Janeiro
+kw_e96280965dfc3f37,kw_fd385dfb75efd194,Undirected,0.663176,3,0.507895,Monde phénicien,dépendance socio-économique
+kw_644a6980b013c6f7,kw_d034b2a9d093f1ba,Undirected,0.657253,3,0.521484,fonctionnaire,inondation
+kw_8d673465c6268661,kw_8d875fe9d9a2fa19,Undirected,0.655059,3,0.52658,monde antique,anthropologie historique
+kw_3b2e8be446d416c0,kw_71eb6379e53efcec,Undirected,0.647444,1,0.544535,Cuba,corruption
+kw_2bc901476cb3504b,kw_8b5a026f707918b2,Undirected,0.646993,7,0.545612,Marquise,rhétorique
+kw_19065cc23c51f657,kw_86116898285bebf7,Undirected,0.646427,3,0.546964,droit coutumier,mythe
+kw_904218ad0c4f9a75,kw_c1f0805c71440026,Undirected,0.644035,1,0.552711,communication,autochtonie
+kw_c900db857e33c565,kw_d51a2ae240f1dba6,Undirected,0.639558,7,0.563581,carnet de terrain,catholiques
+kw_9aaf36755dba33a7,kw_c1f0805c71440026,Undirected,0.639322,1,0.564157,socialisme,autochtonie
+kw_8b5a026f707918b2,kw_9b1659b7919fa15b,Undirected,0.638224,7,0.566848,rhétorique,Bourgogne
+kw_71512f9c98d42874,kw_f28e4ab5afd242bb,Undirected,0.636234,7,0.571749,métropole,journal personnel
+kw_a9b586dcf05016bc,kw_cc58031015f760c4,Undirected,0.632536,3,0.580937,administration provinciale,accroissement démographique
+kw_800e78a0d0b2d0db,kw_a5890b49ab5129bf,Undirected,0.630338,7,0.586451,Bible,cloître
+kw_d034b2a9d093f1ba,kw_db272bd77219d240,Undirected,0.627146,3,0.594526,inondation,oralité/écriture
+kw_6f4218a3aa2b9c7b,kw_75157538e39fae50,Undirected,0.62431,1,0.601768,masque,protection de l'environnement
+kw_464e2f3c74b2c75c,kw_848b88540c01b167,Undirected,0.619882,3,0.613211,religion ibérique,mouvement de population
+kw_731eea20a6c9d02a,kw_904218ad0c4f9a75,Undirected,0.618001,1,0.61812,intellectuel,communication
+kw_0a7554d2f012915f,kw_d034b2a9d093f1ba,Undirected,0.616635,3,0.621705,abolition de l'esclavage,inondation
+kw_731eea20a6c9d02a,kw_9aaf36755dba33a7,Undirected,0.61366,1,0.629567,intellectuel,socialisme
+kw_cfaa2043f00532a9,kw_fd385dfb75efd194,Undirected,0.610876,3,0.636992,monde médiéval,dépendance socio-économique
+kw_d51a2ae240f1dba6,kw_f28e4ab5afd242bb,Undirected,0.609623,7,0.640358,catholiques,journal personnel
+kw_8d673465c6268661,kw_aaa40dfbea690ad3,Undirected,0.608981,3,0.642088,monde antique,Monde romain
+kw_c380791eebc71c4a,kw_d6b9c6050ea5e21f,Undirected,0.604595,0,0.653999,jeunesse,concile
+kw_6ee5756d358c2d02,kw_8b5a026f707918b2,Undirected,0.603017,7,0.658328,Rio de Janeiro,rhétorique
+kw_17499d1f9f1f4e06,kw_8d673465c6268661,Undirected,0.602746,3,0.659075,interactions dynamiques,monde antique
+kw_6ee5756d358c2d02,kw_87ec58749c2101d7,Undirected,0.597135,7,0.674663,Rio de Janeiro,racisme
+kw_8d673465c6268661,kw_e96280965dfc3f37,Undirected,0.594228,3,0.682856,monde antique,Monde phénicien
+kw_626d9b7b1765eeac,kw_d034b2a9d093f1ba,Undirected,0.588878,3,0.698144,comportement social,inondation
+kw_267d5e95c2372dc3,kw_e5e4aa44ee5e3c6a,Undirected,0.58797,1,0.700766,altérité,assassinat
+kw_267d5e95c2372dc3,kw_91106443bc433c7a,Undirected,0.587958,1,0.700801,altérité,esclavage
+kw_267d5e95c2372dc3,kw_b198c2f728d4fc1b,Undirected,0.587746,1,0.701415,altérité,dialogue
+kw_267d5e95c2372dc3,kw_a5194cb2230dcb9f,Undirected,0.587667,1,0.701644,altérité,résistance
+kw_86116898285bebf7,kw_9f7451ac5b14ba8b,Undirected,0.587116,3,0.70324,mythe,transport
+kw_267d5e95c2372dc3,kw_b66e74a808e8cea6,Undirected,0.586492,1,0.705054,altérité,magistrat
+kw_c2dfefc6d4c797ea,kw_c380791eebc71c4a,Undirected,0.579343,0,0.726093,forum,jeunesse
+kw_75157538e39fae50,kw_c1f0805c71440026,Undirected,0.575542,1,0.737493,protection de l'environnement,autochtonie
+kw_8b5a026f707918b2,kw_a5890b49ab5129bf,Undirected,0.574711,7,0.740006,rhétorique,cloître
+kw_626d9b7b1765eeac,kw_848b88540c01b167,Undirected,0.573951,3,0.742308,comportement social,mouvement de population
+kw_6b0714e785a5cde8,kw_f2f134f9d2456a7c,Undirected,0.571167,3,0.750802,transfert de population,reconstruction
+kw_2a7391efaa80272c,kw_391c580f5a0a55a3,Undirected,0.56555,1,0.768191,colonie,musique
+kw_858128ab31195676,kw_c66069144aa1583a,Undirected,0.564741,0,0.770723,port,division sexuelle
+kw_c4c808b6cb4d166c,kw_f9c87f4b0a6508f4,Undirected,0.557948,7,0.79228,cartographie,citoyenneté
+kw_731eea20a6c9d02a,kw_75157538e39fae50,Undirected,0.554661,1,0.802902,intellectuel,protection de l'environnement
+kw_8d673465c6268661,kw_cfaa2043f00532a9,Undirected,0.551891,3,0.811953,monde antique,monde médiéval
+kw_0a7554d2f012915f,kw_848b88540c01b167,Undirected,0.549829,3,0.818748,abolition de l'esclavage,mouvement de population
+kw_f28e4ab5afd242bb,kw_f36c7daec66a0af4,Undirected,0.548942,7,0.821684,journal personnel,couvent
+kw_464e2f3c74b2c75c,kw_d034b2a9d093f1ba,Undirected,0.547273,3,0.827241,religion ibérique,inondation
+kw_17499d1f9f1f4e06,kw_fd385dfb75efd194,Undirected,0.545246,3,0.834035,interactions dynamiques,dépendance socio-économique
+kw_5e2347191a6bccff,kw_a9b586dcf05016bc,Undirected,0.543735,3,0.839131,Régions autonomes,administration provinciale
+kw_5d135c641696c828,kw_ba14880aaee660c9,Undirected,0.543544,1,0.839777,sociologie,philosophie
+kw_71eb6379e53efcec,kw_f6eb01dc8faa434f,Undirected,0.543327,1,0.840513,corruption,Chaco
+kw_55b5f0cfcf89c1d3,kw_591ed23b5122b32b,Undirected,0.536181,1,0.865041,lutte,Pauvres
+kw_6ee5756d358c2d02,kw_c900db857e33c565,Undirected,0.535497,7,0.867424,Rio de Janeiro,carnet de terrain
+kw_7916436678355f75,kw_8d3e3b26183ca10f,Undirected,0.533389,3,0.874803,organisation du travail,culture amérindienne
+kw_0a7554d2f012915f,kw_ce1220a7bf9177e3,Undirected,0.527653,3,0.895187,abolition de l'esclavage,Haïti
+kw_858128ab31195676,kw_c2dfefc6d4c797ea,Undirected,0.524097,0,0.908045,port,forum
+kw_22f373cd1bff9253,kw_43be4cd3ec525453,Undirected,0.523983,4,0.90846,Vals,Panama
+kw_a4e244f1c239a225,kw_ee1e409d8bc6fd8f,Undirected,0.522189,0,0.915017,société civile,crise sociale
+kw_e71620464261e517,kw_ee1e409d8bc6fd8f,Undirected,0.520066,0,0.922834,fleuve,crise sociale
+kw_7916436678355f75,kw_a72ccd81ce51d574,Undirected,0.515636,3,0.939351,organisation du travail,condition de travail
+kw_c380791eebc71c4a,kw_c66069144aa1583a,Undirected,0.512118,0,0.952675,jeunesse,division sexuelle
+kw_626d9b7b1765eeac,kw_ce1220a7bf9177e3,Undirected,0.507196,3,0.971626,comportement social,Haïti
+kw_9e09034d65d5aced,kw_c66069144aa1583a,Undirected,0.506772,0,0.973273,clientèle,division sexuelle
+kw_7ef4f3922fdc0eae,kw_c0d07c2860b423d7,Undirected,0.506462,1,0.974481,guerre civile,syndicat
+kw_091246f469381788,kw_5708bd80946f4973,Undirected,0.50627,1,0.975232,religion,économie
+kw_87ec58749c2101d7,kw_f28e4ab5afd242bb,Undirected,0.497221,7,1.011178,racisme,journal personnel
+kw_4d08c711aa645323,kw_d9524f6f80a11276,Undirected,0.492667,3,1.029767,période historique,conflit social
+kw_5b07eba5096fb951,kw_79d491e2a3e774a6,Undirected,0.486817,1,1.054159,dictature,Amérique
+kw_429c74ae84107be9,kw_52fce292cfee40e9,Undirected,0.48372,4,1.067311,corps,cinéma
+kw_b6793d495eaeb2c8,kw_bf97871dea81b6b8,Undirected,0.478313,4,1.090683,Venezuela,Mexique
+kw_464e2f3c74b2c75c,kw_ce1220a7bf9177e3,Undirected,0.476027,3,1.100723,religion ibérique,Haïti
+kw_2fca167527738647,kw_429c74ae84107be9,Undirected,0.471871,4,1.119223,femme,corps
+kw_827cf9768b743c3c,kw_92ce727fedbffb77,Undirected,0.468047,3,1.136539,Atlantique Nord,gestion des ressources en eau
+kw_7599ba1140423af8,kw_f9c87f4b0a6508f4,Undirected,0.467677,7,1.138226,littérature,citoyenneté
+kw_4998c320f7bd2547,kw_4d08c711aa645323,Undirected,0.466415,3,1.144016,système économique et social,période historique
+kw_244a8b1bbaf6f7a3,kw_75157538e39fae50,Undirected,0.464149,1,1.154479,décolonisation,protection de l'environnement
+kw_18bd753f9877a526,kw_4d08c711aa645323,Undirected,0.459383,3,1.176832,histoire culturelle,période historique
+kw_111c06addb3652be,kw_244a8b1bbaf6f7a3,Undirected,0.459269,1,1.177372,colonialisme,décolonisation
+kw_dd721187f4fb69eb,kw_ebc0fb05aeb23819,Undirected,0.458147,1,1.182704,système bancaire,Patrimonio
+kw_dd721187f4fb69eb,kw_f877f8bf8af21ce2,Undirected,0.458131,1,1.182782,système bancaire,tabac
+kw_5d000624a3b01ac5,kw_dd721187f4fb69eb,Undirected,0.457531,1,1.185645,iconographie,système bancaire
+kw_17499d1f9f1f4e06,kw_8d875fe9d9a2fa19,Undirected,0.457529,3,1.185655,interactions dynamiques,anthropologie historique
+kw_dd721187f4fb69eb,kw_f9ae19d2f5b2bb3d,Undirected,0.456468,1,1.190732,système bancaire,balance
+kw_bd23722ebbcb9d59,kw_dd721187f4fb69eb,Undirected,0.456264,1,1.191714,marché du travail,système bancaire
+kw_6b0714e785a5cde8,kw_7916436678355f75,Undirected,0.454,3,1.202642,transfert de population,organisation du travail
+kw_391c580f5a0a55a3,kw_b145036838126f9e,Undirected,0.453972,1,1.202777,musique,Patagonie
+kw_c900db857e33c565,kw_f28e4ab5afd242bb,Undirected,0.453733,7,1.203939,carnet de terrain,journal personnel
+kw_32cdc83a8d6ac699,kw_897055f0310030b8,Undirected,0.451259,3,1.21602,capitalisme,élite
+kw_1d367be2e23df604,kw_32cdc83a8d6ac699,Undirected,0.450627,3,1.21913,Méditerranée occidentale,capitalisme
+kw_32cdc83a8d6ac699,kw_db272bd77219d240,Undirected,0.449656,3,1.223921,capitalisme,oralité/écriture
+kw_32cdc83a8d6ac699,kw_e682b31622ff0fd0,Undirected,0.44875,3,1.228414,capitalisme,travailleur
+kw_32cdc83a8d6ac699,kw_644a6980b013c6f7,Undirected,0.447373,3,1.235273,capitalisme,fonctionnaire
+kw_0d47e6eac89ad510,kw_428dae5154a150ae,Undirected,0.446252,3,1.240885,groupe social minoritaire,Rio Grande do Norte
+kw_7599ba1140423af8,kw_c4c808b6cb4d166c,Undirected,0.444777,7,1.248315,littérature,cartographie
+kw_dd721187f4fb69eb,kw_eeb36a54b0fcde98,Undirected,0.441549,1,1.264756,système bancaire,canne à sucre
+kw_97e13f8cb41386e4,kw_a7e80a7be356ff1a,Undirected,0.440744,3,1.268889,répression politique,pouvoir politique
+kw_9e09034d65d5aced,kw_d6b9c6050ea5e21f,Undirected,0.440151,0,1.27195,clientèle,concile
+kw_22be8a13459f8df8,kw_cc58031015f760c4,Undirected,0.439591,3,1.274841,Républiques d'Asie centrale,accroissement démographique
+kw_2a7391efaa80272c,kw_f6a086d902ddae6a,Undirected,0.439587,1,1.274862,colonie,rapports sociaux
+kw_17499d1f9f1f4e06,kw_aaa40dfbea690ad3,Undirected,0.434563,3,1.301163,interactions dynamiques,Monde romain
+kw_2a7391efaa80272c,kw_b145036838126f9e,Undirected,0.433948,1,1.304422,colonie,Patagonie
+kw_49774932d3358391,kw_fd9a6c741d0cab6d,Undirected,0.432012,3,1.314752,palafitte,Dominicains
+kw_391c580f5a0a55a3,kw_eeb36a54b0fcde98,Undirected,0.431026,1,1.320046,musique,canne à sucre
+kw_244a8b1bbaf6f7a3,kw_9aaf36755dba33a7,Undirected,0.429588,1,1.327814,décolonisation,socialisme
+kw_18bd753f9877a526,kw_4998c320f7bd2547,Undirected,0.429586,3,1.327823,histoire culturelle,système économique et social
+kw_5547a8a3e17aad64,kw_b145036838126f9e,Undirected,0.42942,1,1.328724,monarchie,Patagonie
+kw_244a8b1bbaf6f7a3,kw_904218ad0c4f9a75,Undirected,0.427485,1,1.339261,décolonisation,communication
+kw_17499d1f9f1f4e06,kw_e96280965dfc3f37,Undirected,0.426998,3,1.341931,interactions dynamiques,Monde phénicien
+kw_5f15a15f9c0fd839,kw_858128ab31195676,Undirected,0.425182,0,1.351935,Le Mas,port
+kw_2edca4fa0303e56b,kw_d9524f6f80a11276,Undirected,0.424268,3,1.357001,groupe social,conflit social
+kw_82ed2a73285f138d,kw_9e09034d65d5aced,Undirected,0.424128,0,1.357777,législation,clientèle
+kw_397501bd28e8cf8a,kw_49774932d3358391,Undirected,0.423618,3,1.360616,relation dominant/dominé,palafitte
+kw_c4de013afc7518c9,kw_cbe54787ae132a0d,Undirected,0.421829,0,1.37063,São Paulo,violence
+kw_096ed507b594388f,kw_15d524fc54973a2b,Undirected,0.421739,1,1.371137,Espagnols,république
+kw_5f15a15f9c0fd839,kw_c380791eebc71c4a,Undirected,0.421727,0,1.371203,Le Mas,jeunesse
+kw_76b61f7e37c6e278,kw_d9524f6f80a11276,Undirected,0.421025,3,1.375155,classe sociale,conflit social
+kw_267d5e95c2372dc3,kw_2a7391efaa80272c,Undirected,0.420637,1,1.377346,altérité,colonie
+kw_0f1c0b60d8efe91c,kw_f474b4b1b3da1709,Undirected,0.420633,2,1.377371,charité,Franciscains
+kw_17499d1f9f1f4e06,kw_b6d7513536982f72,Undirected,0.420259,3,1.379486,interactions dynamiques,relation colon/indigène
+kw_c2dfefc6d4c797ea,kw_d6b9c6050ea5e21f,Undirected,0.420152,0,1.380091,forum,concile
+kw_eeb36a54b0fcde98,kw_f6a086d902ddae6a,Undirected,0.419292,1,1.384972,canne à sucre,rapports sociaux
+kw_b66e74a808e8cea6,kw_eeb36a54b0fcde98,Undirected,0.41609,1,1.403324,magistrat,canne à sucre
+kw_30ef2b11af919ed9,kw_eeb36a54b0fcde98,Undirected,0.416015,1,1.403761,discours,canne à sucre
+kw_15d524fc54973a2b,kw_2a81f0f41e81f1e9,Undirected,0.414671,1,1.411551,république,civilisation
+kw_5f15a15f9c0fd839,kw_d6b9c6050ea5e21f,Undirected,0.414194,0,1.414326,Le Mas,concile
+kw_5e2347191a6bccff,kw_cc58031015f760c4,Undirected,0.413211,3,1.420068,Régions autonomes,accroissement démographique
+kw_886bca93c350b755,kw_ab1c228ddee38d0a,Undirected,0.412312,1,1.425348,pouvoir,travail
+kw_391c580f5a0a55a3,kw_f6a086d902ddae6a,Undirected,0.412184,1,1.426102,musique,rapports sociaux
+kw_6b0714e785a5cde8,kw_e8856473c0f3b7f2,Undirected,0.410904,3,1.433658,transfert de population,richesse
+kw_397501bd28e8cf8a,kw_515da3b580203420,Undirected,0.410046,3,1.438753,relation dominant/dominé,adolescent
+kw_848b88540c01b167,kw_d034b2a9d093f1ba,Undirected,0.40976,3,1.440452,mouvement de population,inondation
+kw_72c260589a7b40e3,kw_e78ea9f287e62526,Undirected,0.406836,3,1.457994,statut du travailleur,littérature populaire
+kw_38eb6517e3a4f6ef,kw_d034b2a9d093f1ba,Undirected,0.4068,3,1.458208,Allemagne de l'Ouest,inondation
+kw_644a6980b013c6f7,kw_e78ea9f287e62526,Undirected,0.406764,3,1.458429,fonctionnaire,littérature populaire
+kw_57063dee2adb06aa,kw_e78ea9f287e62526,Undirected,0.406326,3,1.461078,déforestation,littérature populaire
+kw_ce1220a7bf9177e3,kw_e78ea9f287e62526,Undirected,0.406002,3,1.463044,Haïti,littérature populaire
+kw_38eb6517e3a4f6ef,kw_ce1220a7bf9177e3,Undirected,0.405464,3,1.466309,Allemagne de l'Ouest,Haïti
+kw_2ef428bddbe27a54,kw_f6a086d902ddae6a,Undirected,0.405062,1,1.46876,vie politique,rapports sociaux
+kw_38eb6517e3a4f6ef,kw_57063dee2adb06aa,Undirected,0.40503,3,1.468951,Allemagne de l'Ouest,déforestation
+kw_38eb6517e3a4f6ef,kw_72c260589a7b40e3,Undirected,0.404029,3,1.475067,Allemagne de l'Ouest,statut du travailleur
+kw_391c580f5a0a55a3,kw_9665ade2042efcfe,Undirected,0.403035,1,1.481177,musique,Révolution française
+kw_515da3b580203420,kw_fd9a6c741d0cab6d,Undirected,0.402477,3,1.484617,adolescent,Dominicains
+kw_428dae5154a150ae,kw_644a6980b013c6f7,Undirected,0.401782,3,1.488914,Rio Grande do Norte,fonctionnaire
+kw_428dae5154a150ae,kw_db272bd77219d240,Undirected,0.40164,3,1.489789,Rio Grande do Norte,oralité/écriture
+kw_0d47e6eac89ad510,kw_5e2347191a6bccff,Undirected,0.401063,3,1.493372,groupe social minoritaire,Régions autonomes
+kw_428dae5154a150ae,kw_72c260589a7b40e3,Undirected,0.399534,3,1.502918,Rio Grande do Norte,statut du travailleur
+kw_2a7391efaa80272c,kw_eeb36a54b0fcde98,Undirected,0.398841,1,1.507266,colonie,canne à sucre
+kw_428dae5154a150ae,kw_57063dee2adb06aa,Undirected,0.39856,3,1.509034,Rio Grande do Norte,déforestation
+kw_428dae5154a150ae,kw_a9b586dcf05016bc,Undirected,0.397963,3,1.512795,Rio Grande do Norte,administration provinciale
+kw_096ed507b594388f,kw_f6a086d902ddae6a,Undirected,0.396876,1,1.519679,Espagnols,rapports sociaux
+kw_5f15a15f9c0fd839,kw_c66069144aa1583a,Undirected,0.395317,0,1.529613,Le Mas,division sexuelle
+kw_a80a4c7c578deeb4,kw_b7f86c18fa3ff0ba,Undirected,0.394775,3,1.533091,régime politique,cordillère des Andes
+kw_7c7548847f3b9434,kw_a7e80a7be356ff1a,Undirected,0.39473,3,1.533379,culte à mystères,pouvoir politique
+kw_096ed507b594388f,kw_ba10dea9d5460053,Undirected,0.392186,1,1.549808,Espagnols,commerce
+kw_86df3a8267867ed1,kw_f474b4b1b3da1709,Undirected,0.391104,2,1.556864,chamanisme,Franciscains
+kw_79d491e2a3e774a6,kw_a13b84b4ec15fa38,Undirected,0.389295,1,1.568743,Amérique,Argentine
+kw_711d28bb2071de80,kw_dd721187f4fb69eb,Undirected,0.386254,1,1.588967,constitution,système bancaire
+kw_0d47e6eac89ad510,kw_a9b586dcf05016bc,Undirected,0.386169,3,1.589541,groupe social minoritaire,administration provinciale
+kw_428dae5154a150ae,kw_5e2347191a6bccff,Undirected,0.385438,3,1.594449,Rio Grande do Norte,Régions autonomes
+kw_6edf04b2e87b57d7,kw_f6a086d902ddae6a,Undirected,0.38329,1,1.608991,droits de l'Homme,rapports sociaux
+kw_7ef4f3922fdc0eae,kw_939ed8d4e320ab2e,Undirected,0.383278,1,1.609075,guerre civile,vie intellectuelle
+kw_b7f86c18fa3ff0ba,kw_f35ca839b22ce88b,Undirected,0.382122,3,1.616966,cordillère des Andes,quartier industriel
+kw_a13b84b4ec15fa38,kw_e512b675bec38c00,Undirected,0.381351,1,1.622254,Argentine,territoire
+kw_18bd753f9877a526,kw_d9524f6f80a11276,Undirected,0.380683,3,1.626854,histoire culturelle,conflit social
+kw_b7f86c18fa3ff0ba,kw_f332c389df795f24,Undirected,0.380152,3,1.630528,cordillère des Andes,événements historiques
+kw_32cdc83a8d6ac699,kw_4d08c711aa645323,Undirected,0.379876,3,1.632436,capitalisme,période historique
+kw_591ed23b5122b32b,kw_adc7171b757c753e,Undirected,0.379708,1,1.633604,Pauvres,immigration
+kw_0a7554d2f012915f,kw_a80a4c7c578deeb4,Undirected,0.37967,3,1.633866,abolition de l'esclavage,régime politique
+kw_626d9b7b1765eeac,kw_a80a4c7c578deeb4,Undirected,0.379207,3,1.637081,comportement social,régime politique
+kw_76b61f7e37c6e278,kw_c07fc5699ff31ddf,Undirected,0.379072,3,1.638022,classe sociale,lutte politique
+kw_734cd8fa04248281,kw_999e89d62b1a1a90,Undirected,0.378529,4,1.641803,mobilité sociale,crise politique
+kw_80c0f8a42c06b491,kw_bda5b26eb7fcc979,Undirected,0.378286,1,1.643503,District fédéral,médecine
+kw_0a7554d2f012915f,kw_f35ca839b22ce88b,Undirected,0.376922,3,1.65307,abolition de l'esclavage,quartier industriel
+kw_5f15a15f9c0fd839,kw_c2dfefc6d4c797ea,Undirected,0.376225,0,1.657984,Le Mas,forum
+kw_0a7554d2f012915f,kw_f332c389df795f24,Undirected,0.376219,3,1.658027,abolition de l'esclavage,événements historiques
+kw_626d9b7b1765eeac,kw_f35ca839b22ce88b,Undirected,0.375025,3,1.666487,comportement social,quartier industriel
+kw_d034b2a9d093f1ba,kw_f332c389df795f24,Undirected,0.374786,3,1.668187,inondation,événements historiques
+kw_4998c320f7bd2547,kw_b7f86c18fa3ff0ba,Undirected,0.374676,3,1.668974,système économique et social,cordillère des Andes
+kw_7ef4f3922fdc0eae,kw_f6a086d902ddae6a,Undirected,0.37402,1,1.673654,guerre civile,rapports sociaux
+kw_2ef428bddbe27a54,kw_939ed8d4e320ab2e,Undirected,0.373553,1,1.676997,vie politique,vie intellectuelle
+kw_2ef428bddbe27a54,kw_904218ad0c4f9a75,Undirected,0.37346,1,1.677663,vie politique,communication
+kw_886bca93c350b755,kw_e512b675bec38c00,Undirected,0.373431,1,1.677874,pouvoir,territoire
+kw_2ef428bddbe27a54,kw_9aaf36755dba33a7,Undirected,0.373387,1,1.678187,vie politique,socialisme
+kw_c2dfefc6d4c797ea,kw_c66069144aa1583a,Undirected,0.373306,0,1.678768,forum,division sexuelle
+kw_096ed507b594388f,kw_5547a8a3e17aad64,Undirected,0.372797,1,1.682422,Espagnols,monarchie
+kw_5bc8a657e077b126,kw_df140972a447d6cc,Undirected,0.371674,4,1.690529,crédit,Berlin
+kw_799c124e0203f17d,kw_8128f19ef152b0e0,Undirected,0.371318,2,1.693107,eau,drainage
+kw_4998c320f7bd2547,kw_d9524f6f80a11276,Undirected,0.371197,3,1.69399,système économique et social,conflit social
+kw_2ef428bddbe27a54,kw_75157538e39fae50,Undirected,0.370978,1,1.695578,vie politique,protection de l'environnement
+kw_a72ccd81ce51d574,kw_e8856473c0f3b7f2,Undirected,0.37079,3,1.696948,condition de travail,richesse
+kw_2ef428bddbe27a54,kw_711d28bb2071de80,Undirected,0.370628,1,1.698123,vie politique,constitution
+kw_22be8a13459f8df8,kw_a9b586dcf05016bc,Undirected,0.370278,3,1.70067,Républiques d'Asie centrale,administration provinciale
+kw_284db5caee9754f9,kw_a13b84b4ec15fa38,Undirected,0.369919,1,1.703298,peuples,Argentine
+kw_18bd753f9877a526,kw_a7e80a7be356ff1a,Undirected,0.369362,3,1.707371,histoire culturelle,pouvoir politique
+kw_c44e85a53829c556,kw_f3ca2f3f81523fc1,Undirected,0.369039,4,1.70974,France,Costa Rica
+kw_848b88540c01b167,kw_ce1220a7bf9177e3,Undirected,0.368469,3,1.713934,mouvement de population,Haïti
+kw_428dae5154a150ae,kw_cc58031015f760c4,Undirected,0.368457,3,1.714021,Rio Grande do Norte,accroissement démographique
+kw_4d08c711aa645323,kw_f332c389df795f24,Undirected,0.367917,3,1.718003,période historique,événements historiques
+kw_313f36343c9ef451,kw_fc897c9a3b56185d,Undirected,0.367747,2,1.719259,genre,artisanat
+kw_bf97871dea81b6b8,kw_fa9d9a75559ac6ec,Undirected,0.367559,4,1.720655,Mexique,Chili
+kw_7c7548847f3b9434,kw_e78ea9f287e62526,Undirected,0.367476,3,1.721265,culte à mystères,littérature populaire
+kw_5fdf44e1c12b26ab,kw_a7e80a7be356ff1a,Undirected,0.367425,3,1.721641,cultures américaines,pouvoir politique
+kw_22be8a13459f8df8,kw_428dae5154a150ae,Undirected,0.367319,3,1.722426,Républiques d'Asie centrale,Rio Grande do Norte
+kw_2a81f0f41e81f1e9,kw_711d28bb2071de80,Undirected,0.367117,1,1.723931,civilisation,constitution
+kw_4d08c711aa645323,kw_a7e80a7be356ff1a,Undirected,0.366114,3,1.731387,période historique,pouvoir politique
+kw_18bd753f9877a526,kw_f332c389df795f24,Undirected,0.366002,3,1.732223,histoire culturelle,événements historiques
+kw_75157538e39fae50,kw_9665ade2042efcfe,Undirected,0.364673,1,1.742184,protection de l'environnement,Révolution française
+kw_858128ab31195676,kw_9e09034d65d5aced,Undirected,0.364432,0,1.743996,port,clientèle
+kw_391c580f5a0a55a3,kw_5547a8a3e17aad64,Undirected,0.36429,1,1.745064,musique,monarchie
+kw_9665ade2042efcfe,kw_9aaf36755dba33a7,Undirected,0.364241,1,1.745435,Révolution française,socialisme
+kw_904218ad0c4f9a75,kw_9665ade2042efcfe,Undirected,0.364132,1,1.746255,communication,Révolution française
+kw_2edca4fa0303e56b,kw_76b61f7e37c6e278,Undirected,0.363975,3,1.747441,groupe social,classe sociale
+kw_4d08c711aa645323,kw_5fdf44e1c12b26ab,Undirected,0.363747,3,1.749161,période historique,cultures américaines
+kw_33c76404ff57b3a0,kw_6edf04b2e87b57d7,Undirected,0.363533,1,1.750782,San Pedro,droits de l'Homme
+kw_244a8b1bbaf6f7a3,kw_6f4218a3aa2b9c7b,Undirected,0.362812,1,1.756247,décolonisation,masque
+kw_8d3e3b26183ca10f,kw_e8856473c0f3b7f2,Undirected,0.362123,3,1.761496,culture amérindienne,richesse
+kw_6edf04b2e87b57d7,kw_7ef4f3922fdc0eae,Undirected,0.362105,1,1.761629,droits de l'Homme,guerre civile
+kw_4998c320f7bd2547,kw_76b61f7e37c6e278,Undirected,0.36122,3,1.768396,système économique et social,classe sociale
+kw_284db5caee9754f9,kw_b145036838126f9e,Undirected,0.360971,1,1.770307,peuples,Patagonie
+kw_3c19047638940b55,kw_7599ba1140423af8,Undirected,0.360717,7,1.772258,Europe,littérature
+kw_094413bdb6877857,kw_a9b586dcf05016bc,Undirected,0.359884,3,1.778673,différenciation sociale,administration provinciale
+kw_284db5caee9754f9,kw_65c3f38e77007218,Undirected,0.359762,1,1.779615,peuples,colonisation
+kw_19016c240138ce37,kw_591ed23b5122b32b,Undirected,0.359612,1,1.780775,sciences humaines et sociales,Pauvres
+kw_8d673465c6268661,kw_b6d7513536982f72,Undirected,0.359076,3,1.784928,monde antique,relation colon/indigène
+kw_5fdf44e1c12b26ab,kw_97e13f8cb41386e4,Undirected,0.358762,3,1.787365,cultures américaines,répression politique
+kw_18bd753f9877a526,kw_c6cc681bb9ce24c0,Undirected,0.358672,3,1.788064,histoire culturelle,vie sociale
+kw_5fdf44e1c12b26ab,kw_626d9b7b1765eeac,Undirected,0.357072,3,1.800558,cultures américaines,comportement social
+kw_0a7554d2f012915f,kw_5fdf44e1c12b26ab,Undirected,0.357021,3,1.800955,abolition de l'esclavage,cultures américaines
+kw_096ed507b594388f,kw_2a7391efaa80272c,Undirected,0.356829,1,1.802462,Espagnols,colonie
+kw_38eb6517e3a4f6ef,kw_7c7548847f3b9434,Undirected,0.355634,3,1.811878,Allemagne de l'Ouest,culte à mystères
+kw_22977740dad9bd08,kw_c44e85a53829c556,Undirected,0.355472,4,1.81316,Français,France
+kw_2edca4fa0303e56b,kw_ac10f32bca9ae3dc,Undirected,0.355306,3,1.814474,groupe social,histoire sociale
+kw_1abc9c312e4d0d36,kw_c6cc681bb9ce24c0,Undirected,0.354844,3,1.818136,forêt amazonienne,vie sociale
+kw_c0d07c2860b423d7,kw_f6a086d902ddae6a,Undirected,0.354692,1,1.819344,syndicat,rapports sociaux
+kw_3c19047638940b55,kw_f9c87f4b0a6508f4,Undirected,0.354687,7,1.819391,Europe,citoyenneté
+kw_ba10dea9d5460053,kw_c0d07c2860b423d7,Undirected,0.354465,1,1.821157,commerce,syndicat
+kw_18bd753f9877a526,kw_76b61f7e37c6e278,Undirected,0.354445,3,1.821312,histoire culturelle,classe sociale
+kw_2a7391efaa80272c,kw_5547a8a3e17aad64,Undirected,0.353982,1,1.825004,colonie,monarchie
+kw_6f4218a3aa2b9c7b,kw_9665ade2042efcfe,Undirected,0.353922,1,1.825481,masque,Révolution française
+kw_a328c4d2a8fb8444,kw_a775ace8a3ae26bc,Undirected,0.351972,1,1.841135,Jésuites,guerre
+kw_5547a8a3e17aad64,kw_eeb36a54b0fcde98,Undirected,0.351862,1,1.842023,monarchie,canne à sucre
+kw_c07fc5699ff31ddf,kw_d9524f6f80a11276,Undirected,0.350787,3,1.850729,lutte politique,conflit social
+kw_483c2eea1c225892,kw_c7f27bd2896fabb7,Undirected,0.349807,3,1.858721,identité culturelle,condition sociale
+kw_096ed507b594388f,kw_284db5caee9754f9,Undirected,0.349429,1,1.861815,Espagnols,peuples
+kw_094413bdb6877857,kw_cc58031015f760c4,Undirected,0.347783,3,1.875354,différenciation sociale,accroissement démographique
+kw_391c580f5a0a55a3,kw_3b2e8be446d416c0,Undirected,0.347081,1,1.881171,musique,Cuba
+kw_284db5caee9754f9,kw_79d491e2a3e774a6,Undirected,0.34689,1,1.882759,peuples,Amérique
+kw_0d47e6eac89ad510,kw_cc58031015f760c4,Undirected,0.346504,3,1.885965,groupe social minoritaire,accroissement démographique
+kw_7c7548847f3b9434,kw_897055f0310030b8,Undirected,0.345982,3,1.890323,culte à mystères,élite
+kw_1d367be2e23df604,kw_7c7548847f3b9434,Undirected,0.345724,3,1.892478,Méditerranée occidentale,culte à mystères
+kw_3c19047638940b55,kw_c4c808b6cb4d166c,Undirected,0.343646,7,1.909969,Europe,cartographie
+kw_094413bdb6877857,kw_e038022cdcf15ed9,Undirected,0.343629,3,1.910112,différenciation sociale,anthropologie sociale
+kw_b145036838126f9e,kw_eeb36a54b0fcde98,Undirected,0.343499,1,1.911217,Patagonie,canne à sucre
+kw_b6d7513536982f72,kw_fd385dfb75efd194,Undirected,0.342892,3,1.916371,relation colon/indigène,dépendance socio-économique
+kw_904218ad0c4f9a75,kw_939ed8d4e320ab2e,Undirected,0.342663,1,1.918317,communication,vie intellectuelle
+kw_939ed8d4e320ab2e,kw_f6a086d902ddae6a,Undirected,0.342663,1,1.918318,vie intellectuelle,rapports sociaux
+kw_7ef4f3922fdc0eae,kw_870f9c2778661377,Undirected,0.342652,1,1.918411,guerre civile,concurrence
+kw_939ed8d4e320ab2e,kw_9aaf36755dba33a7,Undirected,0.342647,1,1.918458,vie intellectuelle,socialisme
+kw_9665ade2042efcfe,kw_cfb3ce3057cb3668,Undirected,0.342489,1,1.919802,Révolution française,migration
+kw_33c76404ff57b3a0,kw_3b2e8be446d416c0,Undirected,0.342238,1,1.921943,San Pedro,Cuba
+kw_391c580f5a0a55a3,kw_71eb6379e53efcec,Undirected,0.342052,1,1.923532,musique,corruption
+kw_391c580f5a0a55a3,kw_f6eb01dc8faa434f,Undirected,0.342052,1,1.923532,musique,Chaco
+kw_c7f27bd2896fabb7,kw_e78ea9f287e62526,Undirected,0.342052,3,1.923533,condition sociale,littérature populaire
+kw_22be8a13459f8df8,kw_483c2eea1c225892,Undirected,0.342046,3,1.923586,Républiques d'Asie centrale,identité culturelle
+kw_9e09034d65d5aced,kw_c380791eebc71c4a,Undirected,0.34177,0,1.925949,clientèle,jeunesse
+kw_38eb6517e3a4f6ef,kw_c7f27bd2896fabb7,Undirected,0.340676,3,1.935344,Allemagne de l'Ouest,condition sociale
+kw_2a81f0f41e81f1e9,kw_2ef428bddbe27a54,Undirected,0.340314,1,1.938465,civilisation,vie politique
+kw_3d3277b3b3f52ab7,kw_3f2fba584436a06b,Undirected,0.340055,1,1.940697,relations économiques,politique économique
+kw_2837dfa044701da5,kw_76b61f7e37c6e278,Undirected,0.339166,3,1.948413,organisation sociale,classe sociale
+kw_71eb6379e53efcec,kw_9665ade2042efcfe,Undirected,0.338618,1,1.953183,corruption,Révolution française
+kw_094413bdb6877857,kw_5e2347191a6bccff,Undirected,0.337739,3,1.96087,différenciation sociale,Régions autonomes
+kw_33c76404ff57b3a0,kw_f6eb01dc8faa434f,Undirected,0.337532,1,1.962685,San Pedro,Chaco
+kw_33c76404ff57b3a0,kw_71eb6379e53efcec,Undirected,0.337293,1,1.964784,San Pedro,corruption
+kw_76b61f7e37c6e278,kw_ac10f32bca9ae3dc,Undirected,0.336781,3,1.969288,classe sociale,histoire sociale
+kw_97e13f8cb41386e4,kw_a80a4c7c578deeb4,Undirected,0.336533,3,1.971478,répression politique,régime politique
+kw_5b07eba5096fb951,kw_a13b84b4ec15fa38,Undirected,0.336245,1,1.974024,dictature,Argentine
+kw_267d5e95c2372dc3,kw_ba10dea9d5460053,Undirected,0.3361,1,1.975304,altérité,commerce
+kw_2edca4fa0303e56b,kw_32cdc83a8d6ac699,Undirected,0.335205,3,1.983253,groupe social,capitalisme
+kw_2bc901476cb3504b,kw_7599ba1140423af8,Undirected,0.334795,7,1.986904,Marquise,littérature
+kw_7599ba1140423af8,kw_9b1659b7919fa15b,Undirected,0.334749,7,1.987314,littérature,Bourgogne
+kw_483c2eea1c225892,kw_4998c320f7bd2547,Undirected,0.334549,3,1.989095,identité culturelle,système économique et social
+kw_267d5e95c2372dc3,kw_c0d07c2860b423d7,Undirected,0.333582,1,1.997766,altérité,syndicat
+kw_002ca138260c787d,kw_adc7171b757c753e,Undirected,0.333163,1,2.001533,Zapotèques,immigration
+kw_ba10dea9d5460053,kw_f6a086d902ddae6a,Undirected,0.33297,1,2.003271,commerce,rapports sociaux
+kw_22be8a13459f8df8,kw_464e2f3c74b2c75c,Undirected,0.33278,3,2.00499,Républiques d'Asie centrale,religion ibérique
+kw_38eb6517e3a4f6ef,kw_b7f86c18fa3ff0ba,Undirected,0.332493,3,2.007586,Allemagne de l'Ouest,cordillère des Andes
+kw_2a7391efaa80272c,kw_ba10dea9d5460053,Undirected,0.331832,1,2.013576,colonie,commerce
+kw_00e71198c8c49d67,kw_28dbc6352f16cea8,Undirected,0.331678,3,2.014975,Amérique du Sud,approvisionnement en eau
+kw_4d08c711aa645323,kw_97e13f8cb41386e4,Undirected,0.331614,3,2.015556,période historique,répression politique
+kw_65c3f38e77007218,kw_a13b84b4ec15fa38,Undirected,0.329991,1,2.030388,colonisation,Argentine
+kw_ab1c228ddee38d0a,kw_e512b675bec38c00,Undirected,0.329898,1,2.031239,travail,territoire
+kw_15d524fc54973a2b,kw_2ef428bddbe27a54,Undirected,0.328687,1,2.042406,république,vie politique
+kw_519f65329381232c,kw_f3ca2f3f81523fc1,Undirected,0.328309,4,2.045913,Colombie,Costa Rica
+kw_391c580f5a0a55a3,kw_6edf04b2e87b57d7,Undirected,0.327792,1,2.050715,musique,droits de l'Homme
+kw_22977740dad9bd08,kw_f3ca2f3f81523fc1,Undirected,0.327412,4,2.054258,Français,Costa Rica
+kw_65ecc22f86ffa5b9,kw_f7de37e2ac5389aa,Undirected,0.327244,3,2.055821,acteur,soldat
+kw_79d491e2a3e774a6,kw_ab1c228ddee38d0a,Undirected,0.32688,1,2.059229,Amérique,travail
+kw_3c19047638940b55,kw_b50c76913eb6c0a3,Undirected,0.326033,7,2.067175,Europe,mondialisation
+kw_284db5caee9754f9,kw_cfb3ce3057cb3668,Undirected,0.325902,1,2.068408,peuples,migration
+kw_893cfee0b9540597,kw_a2b492eac6c2f6c8,Undirected,0.325867,2,2.068738,crise économique,évangélisation
+kw_97e13f8cb41386e4,kw_f35ca839b22ce88b,Undirected,0.325505,3,2.072153,répression politique,quartier industriel
+kw_6edf04b2e87b57d7,kw_c0d07c2860b423d7,Undirected,0.324724,1,2.079542,droits de l'Homme,syndicat
+kw_5f15a15f9c0fd839,kw_7d0823161afc3c3d,Undirected,0.324572,0,2.080977,Le Mas,littoral
+kw_31f5a54ff8634aa9,kw_6e170d8c27115fd1,Undirected,0.324306,1,2.083512,changement,souveraineté
+kw_3c19047638940b55,kw_4a124ef8613fd342,Undirected,0.323252,7,2.093557,Europe,Pérou
+kw_b50c76913eb6c0a3,kw_c4c808b6cb4d166c,Undirected,0.323251,7,2.093573,mondialisation,cartographie
+kw_1809c9dab66844f7,kw_86df3a8267867ed1,Undirected,0.321267,2,2.112673,quartier,chamanisme
+kw_4998c320f7bd2547,kw_c7f27bd2896fabb7,Undirected,0.320987,3,2.115388,système économique et social,condition sociale
+kw_a328c4d2a8fb8444,kw_bd579ab7cb1cde0c,Undirected,0.3207,1,2.118178,Jésuites,Créoles
+kw_32cdc83a8d6ac699,kw_c7f27bd2896fabb7,Undirected,0.320096,3,2.124058,capitalisme,condition sociale
+kw_18bd753f9877a526,kw_1abc9c312e4d0d36,Undirected,0.319997,3,2.125025,histoire culturelle,forêt amazonienne
+kw_7ef4f3922fdc0eae,kw_80c0f8a42c06b491,Undirected,0.319747,1,2.127469,guerre civile,District fédéral
+kw_0f1c0b60d8efe91c,kw_1809c9dab66844f7,Undirected,0.31889,2,2.135879,charité,quartier
+kw_284db5caee9754f9,kw_5b07eba5096fb951,Undirected,0.318504,1,2.139674,peuples,dictature
+kw_b6793d495eaeb2c8,kw_c44e85a53829c556,Undirected,0.318475,4,2.139968,Venezuela,France
+kw_2edca4fa0303e56b,kw_4d08c711aa645323,Undirected,0.318031,3,2.144349,groupe social,période historique
+kw_094413bdb6877857,kw_c7f27bd2896fabb7,Undirected,0.317821,3,2.14642,différenciation sociale,condition sociale
+kw_094413bdb6877857,kw_483c2eea1c225892,Undirected,0.317756,3,2.147073,différenciation sociale,identité culturelle
+kw_002ca138260c787d,kw_19016c240138ce37,Undirected,0.317591,1,2.148704,Zapotèques,sciences humaines et sociales
+kw_2837dfa044701da5,kw_c07fc5699ff31ddf,Undirected,0.317389,3,2.150706,organisation sociale,lutte politique
+kw_1809c9dab66844f7,kw_b9fddd985588b2d7,Undirected,0.317323,2,2.151359,quartier,prostitution
+kw_886bca93c350b755,kw_a13b84b4ec15fa38,Undirected,0.314981,1,2.174791,pouvoir,Argentine
+kw_62a5d9a4c125ebfb,kw_7e12b01fae843c30,Undirected,0.314199,2,2.182698,développement durable,tourisme
+kw_e8856473c0f3b7f2,kw_f2f134f9d2456a7c,Undirected,0.314025,3,2.184459,richesse,reconstruction
+kw_154a134b838a419d,kw_a2fdc1b0319e3c3d,Undirected,0.313279,1,2.192038,Amérique centrale,bourgeoisie
+kw_b145036838126f9e,kw_f6eb01dc8faa434f,Undirected,0.313076,1,2.194109,Patagonie,Chaco
+kw_0167dce5727d53f0,kw_734cd8fa04248281,Undirected,0.312831,4,2.196612,réforme,mobilité sociale
+kw_8d875fe9d9a2fa19,kw_b6d7513536982f72,Undirected,0.312603,3,2.198949,anthropologie historique,relation colon/indigène
+kw_483c2eea1c225892,kw_4d08c711aa645323,Undirected,0.312571,3,2.199269,identité culturelle,période historique
+kw_15d524fc54973a2b,kw_ba10dea9d5460053,Undirected,0.312546,1,2.199531,république,commerce
+kw_2063884d09f82703,kw_b6793d495eaeb2c8,Undirected,0.31229,4,2.202147,empire,Venezuela
+kw_6c3279d522556ec2,kw_9eaaf3b4f22f750b,Undirected,0.312226,1,2.202803,christianisme,Cochabamba
+kw_b4edd0b5af48b889,kw_f286084a0d3f311b,Undirected,0.31168,0,2.208416,art,Belize
+kw_3b2e8be446d416c0,kw_b145036838126f9e,Undirected,0.311105,1,2.214348,Cuba,Patagonie
+kw_80c0f8a42c06b491,kw_c0d07c2860b423d7,Undirected,0.311011,1,2.215321,District fédéral,syndicat
+kw_4a124ef8613fd342,kw_53ef90995fa69f5b,Undirected,0.310369,7,2.221972,Pérou,géographie
+kw_4d08c711aa645323,kw_c07fc5699ff31ddf,Undirected,0.310077,3,2.225004,période historique,lutte politique
+kw_096ed507b594388f,kw_886bca93c350b755,Undirected,0.309893,1,2.226919,Espagnols,pouvoir
+kw_c44e85a53829c556,kw_fa9d9a75559ac6ec,Undirected,0.308964,4,2.236625,France,Chili
+kw_8d875fe9d9a2fa19,kw_e038022cdcf15ed9,Undirected,0.308493,3,2.24156,anthropologie historique,anthropologie sociale
+kw_68a736d4cf1d0a9b,kw_a66b88725add8641,Undirected,0.308381,1,2.242746,population,communauté
+kw_15d524fc54973a2b,kw_5547a8a3e17aad64,Undirected,0.308221,1,2.244425,république,monarchie
+kw_aaa40dfbea690ad3,kw_e038022cdcf15ed9,Undirected,0.308211,3,2.244534,Monde romain,anthropologie sociale
+kw_e038022cdcf15ed9,kw_e96280965dfc3f37,Undirected,0.307976,3,2.247001,anthropologie sociale,Monde phénicien
+kw_429c74ae84107be9,kw_b0353fdbd4c3e130,Undirected,0.307813,4,2.248725,corps,Guyane
+kw_0d47e6eac89ad510,kw_22be8a13459f8df8,Undirected,0.307002,3,2.257311,groupe social minoritaire,Républiques d'Asie centrale
+kw_bf97871dea81b6b8,kw_c44e85a53829c556,Undirected,0.306892,4,2.258473,Mexique,France
+kw_cfaa2043f00532a9,kw_e038022cdcf15ed9,Undirected,0.306781,3,2.259652,monde médiéval,anthropologie sociale
+kw_49774932d3358391,kw_c6cc681bb9ce24c0,Undirected,0.306573,3,2.261867,palafitte,vie sociale
+kw_76b61f7e37c6e278,kw_c6cc681bb9ce24c0,Undirected,0.306212,3,2.265712,classe sociale,vie sociale
+kw_096ed507b594388f,kw_2a81f0f41e81f1e9,Undirected,0.306074,1,2.267182,Espagnols,civilisation
+kw_79d491e2a3e774a6,kw_886bca93c350b755,Undirected,0.305144,1,2.277145,Amérique,pouvoir
+kw_2063884d09f82703,kw_c44e85a53829c556,Undirected,0.303863,4,2.290961,empire,France
+kw_00c3e7f7b478552a,kw_f3ca2f3f81523fc1,Undirected,0.30341,4,2.295871,citerne,Costa Rica
+kw_aaa40dfbea690ad3,kw_b6d7513536982f72,Undirected,0.303403,3,2.295942,Monde romain,relation colon/indigène
+kw_2a81f0f41e81f1e9,kw_dd721187f4fb69eb,Undirected,0.303242,1,2.297695,civilisation,système bancaire
+kw_4998c320f7bd2547,kw_c6cc681bb9ce24c0,Undirected,0.30307,3,2.29957,système économique et social,vie sociale
+kw_a80a4c7c578deeb4,kw_fd9a6c741d0cab6d,Undirected,0.303056,3,2.299718,régime politique,Dominicains
+kw_0abf56e189843851,kw_b3bbe4bda4b799f4,Undirected,0.302721,3,2.30337,discours politique,changement social
+kw_397501bd28e8cf8a,kw_a80a4c7c578deeb4,Undirected,0.302348,3,2.307446,relation dominant/dominé,régime politique
+kw_5b07eba5096fb951,kw_b145036838126f9e,Undirected,0.302206,1,2.309006,dictature,Patagonie
+kw_4e555de4c09b0de5,kw_5b07eba5096fb951,Undirected,0.301365,1,2.318236,espace public,dictature
+kw_ac10f32bca9ae3dc,kw_d9524f6f80a11276,Undirected,0.300569,3,2.327021,histoire sociale,conflit social
+kw_665f9ca105871343,kw_e25d1af9f183d329,Undirected,0.300478,1,2.328034,langue,village
+kw_82ed2a73285f138d,kw_c66069144aa1583a,Undirected,0.300206,0,2.33105,législation,division sexuelle
+kw_111c06addb3652be,kw_75157538e39fae50,Undirected,0.300133,1,2.331851,colonialisme,protection de l'environnement
+kw_4a124ef8613fd342,kw_96e1eeaaf65c058c,Undirected,0.299931,7,2.334102,Pérou,Brésil
+kw_31f5a54ff8634aa9,kw_d405bd4c3d0f874b,Undirected,0.299921,1,2.334209,changement,familles
+kw_284db5caee9754f9,kw_e512b675bec38c00,Undirected,0.299143,1,2.342887,peuples,territoire
+kw_f35ca839b22ce88b,kw_fd9a6c741d0cab6d,Undirected,0.298921,3,2.345369,quartier industriel,Dominicains
+kw_15d524fc54973a2b,kw_5708bd80946f4973,Undirected,0.298821,1,2.346484,république,économie
+kw_bda5b26eb7fcc979,kw_c0d07c2860b423d7,Undirected,0.298731,1,2.347495,médecine,syndicat
+kw_a13b84b4ec15fa38,kw_ab1c228ddee38d0a,Undirected,0.298606,1,2.348892,Argentine,travail
+kw_b50c76913eb6c0a3,kw_eb209753bfe62fbf,Undirected,0.298081,7,2.354797,mondialisation,démocratie
+kw_397501bd28e8cf8a,kw_f35ca839b22ce88b,Undirected,0.29786,3,2.35728,relation dominant/dominé,quartier industriel
+kw_096ed507b594388f,kw_665f9ca105871343,Undirected,0.297661,1,2.359524,Espagnols,langue
+kw_154a134b838a419d,kw_594f6efe5d127650,Undirected,0.297576,1,2.360489,Amérique centrale,mode de vie
+kw_6f4218a3aa2b9c7b,kw_711d28bb2071de80,Undirected,0.29706,1,2.366327,masque,constitution
+kw_665f9ca105871343,kw_bda5b26eb7fcc979,Undirected,0.296882,1,2.36834,langue,médecine
+kw_5547a8a3e17aad64,kw_cfb3ce3057cb3668,Undirected,0.29677,1,2.369618,monarchie,migration
+kw_2a81f0f41e81f1e9,kw_665f9ca105871343,Undirected,0.296716,1,2.370228,civilisation,langue
+kw_5708bd80946f4973,kw_a328c4d2a8fb8444,Undirected,0.296584,1,2.371727,économie,Jésuites
+kw_80c0f8a42c06b491,kw_e25d1af9f183d329,Undirected,0.29658,1,2.371767,District fédéral,village
+kw_711d28bb2071de80,kw_c1f0805c71440026,Undirected,0.296347,1,2.374426,constitution,autochtonie
+kw_49774932d3358391,kw_f332c389df795f24,Undirected,0.296301,3,2.374945,palafitte,événements historiques
+kw_4a124ef8613fd342,kw_eb209753bfe62fbf,Undirected,0.295898,7,2.37954,Pérou,démocratie
+kw_15d524fc54973a2b,kw_65c3f38e77007218,Undirected,0.295889,1,2.379648,république,colonisation
+kw_49774932d3358391,kw_f35ca839b22ce88b,Undirected,0.2955,3,2.38409,palafitte,quartier industriel
+kw_c07fc5699ff31ddf,kw_eff4914bdf25c98c,Undirected,0.295412,3,2.385105,lutte politique,inégalité sociale
+kw_2837dfa044701da5,kw_ac10f32bca9ae3dc,Undirected,0.294727,3,2.39297,organisation sociale,histoire sociale
+kw_c900db857e33c565,kw_f1333a770ca3aff3,Undirected,0.292937,7,2.413704,carnet de terrain,danse
+kw_65c3f38e77007218,kw_cfb3ce3057cb3668,Undirected,0.292915,1,2.413964,colonisation,migration
+kw_b6793d495eaeb2c8,kw_fa9d9a75559ac6ec,Undirected,0.292831,4,2.414934,Venezuela,Chili
+kw_4a124ef8613fd342,kw_b50c76913eb6c0a3,Undirected,0.292814,7,2.415135,Pérou,mondialisation
+kw_2ef428bddbe27a54,kw_3f2fba584436a06b,Undirected,0.292648,1,2.417079,vie politique,politique économique
+kw_22f373cd1bff9253,kw_b0353fdbd4c3e130,Undirected,0.292403,4,2.419935,Vals,Guyane
+kw_284db5caee9754f9,kw_345eab6d09efb3b5,Undirected,0.292069,1,2.423846,peuples,révolution
+kw_62a5d9a4c125ebfb,kw_a2b492eac6c2f6c8,Undirected,0.291968,2,2.425036,développement durable,évangélisation
+kw_2837dfa044701da5,kw_d9524f6f80a11276,Undirected,0.291671,3,2.428522,organisation sociale,conflit social
+kw_5708bd80946f4973,kw_665f9ca105871343,Undirected,0.291579,1,2.4296,économie,langue
+kw_52fce292cfee40e9,kw_b0353fdbd4c3e130,Undirected,0.291262,4,2.433332,cinéma,Guyane
+kw_345eab6d09efb3b5,kw_a13b84b4ec15fa38,Undirected,0.291171,1,2.434411,révolution,Argentine
+kw_096ed507b594388f,kw_5708bd80946f4973,Undirected,0.291116,1,2.435056,Espagnols,économie
+kw_79d491e2a3e774a6,kw_e512b675bec38c00,Undirected,0.290882,1,2.437824,Amérique,territoire
+kw_560324f774f0e818,kw_90306ad60eacd181,Undirected,0.290706,4,2.439905,chanson,développement urbain
+kw_00aa8afc6249b4ed,kw_0bc321df90ea4b85,Undirected,0.290568,6,2.441538,société,culture
+kw_2063884d09f82703,kw_bf97871dea81b6b8,Undirected,0.290384,4,2.443717,empire,Mexique
+kw_4b8881416cc0420f,kw_ee705ed1dd02bef7,Undirected,0.290366,2,2.443926,enseignement,recensement
+kw_10f6a7141fa4d0a4,kw_68a736d4cf1d0a9b,Undirected,0.290211,1,2.445764,Amérique latine,population
+kw_2fca167527738647,kw_b0353fdbd4c3e130,Undirected,0.289534,4,2.453822,femme,Guyane
+kw_4884944b03752cce,kw_d5223b2f60c6193a,Undirected,0.2892,0,2.457811,Bolivie,gouvernement
+kw_0f1c0b60d8efe91c,kw_b9fddd985588b2d7,Undirected,0.288968,2,2.460592,charité,prostitution
+kw_0167dce5727d53f0,kw_2063884d09f82703,Undirected,0.287863,4,2.473872,réforme,empire
+kw_86df3a8267867ed1,kw_b9fddd985588b2d7,Undirected,0.287329,2,2.480326,chamanisme,prostitution
+kw_1060c9142f91393c,kw_15a19d8829884b23,Undirected,0.28686,3,2.486018,milieu urbain,élection
+kw_1abc9c312e4d0d36,kw_4998c320f7bd2547,Undirected,0.286479,3,2.490654,forêt amazonienne,système économique et social
+kw_391c580f5a0a55a3,kw_cfb3ce3057cb3668,Undirected,0.285939,1,2.497249,musique,migration
+kw_55b5f0cfcf89c1d3,kw_adc7171b757c753e,Undirected,0.285825,1,2.498645,lutte,immigration
+kw_00e71198c8c49d67,kw_18bd753f9877a526,Undirected,0.285791,3,2.499064,Amérique du Sud,histoire culturelle
+kw_111c06addb3652be,kw_9aaf36755dba33a7,Undirected,0.285292,1,2.505186,colonialisme,socialisme
+kw_76b61f7e37c6e278,kw_b3bbe4bda4b799f4,Undirected,0.285086,3,2.507709,classe sociale,changement social
+kw_87ec58749c2101d7,kw_f1333a770ca3aff3,Undirected,0.28497,7,2.50914,racisme,danse
+kw_3f2fba584436a06b,kw_f6a086d902ddae6a,Undirected,0.284571,1,2.514066,politique économique,rapports sociaux
+kw_111c06addb3652be,kw_904218ad0c4f9a75,Undirected,0.284363,1,2.516633,colonialisme,communication
+kw_68a736d4cf1d0a9b,kw_a13b84b4ec15fa38,Undirected,0.284172,1,2.518994,population,Argentine
+kw_1809c9dab66844f7,kw_ee705ed1dd02bef7,Undirected,0.283954,2,2.521692,quartier,recensement
+kw_00c3e7f7b478552a,kw_5bc8a657e077b126,Undirected,0.28354,4,2.526844,citerne,crédit
+kw_80c0f8a42c06b491,kw_939ed8d4e320ab2e,Undirected,0.283391,1,2.528694,District fédéral,vie intellectuelle
+kw_a13b84b4ec15fa38,kw_a66b88725add8641,Undirected,0.283342,1,2.5293,Argentine,communauté
+kw_1abc9c312e4d0d36,kw_bff85e2089216fdc,Undirected,0.283332,3,2.529426,forêt amazonienne,indigène
+kw_096ed507b594388f,kw_65c3f38e77007218,Undirected,0.283309,1,2.529713,Espagnols,colonisation
+kw_00e71198c8c49d67,kw_eff4914bdf25c98c,Undirected,0.282874,3,2.535141,Amérique du Sud,inégalité sociale
+kw_7599ba1140423af8,kw_b50c76913eb6c0a3,Undirected,0.281207,7,2.556104,littérature,mondialisation
+kw_1abc9c312e4d0d36,kw_76b61f7e37c6e278,Undirected,0.28115,3,2.556818,forêt amazonienne,classe sociale
+kw_28dbc6352f16cea8,kw_92ce727fedbffb77,Undirected,0.281042,3,2.558183,approvisionnement en eau,gestion des ressources en eau
+kw_091246f469381788,kw_a328c4d2a8fb8444,Undirected,0.280736,1,2.562061,religion,Jésuites
+kw_3d3277b3b3f52ab7,kw_939ed8d4e320ab2e,Undirected,0.280604,1,2.56374,relations économiques,vie intellectuelle
+kw_3d3277b3b3f52ab7,kw_cfb3ce3057cb3668,Undirected,0.280545,1,2.564487,relations économiques,migration
+kw_28dbc6352f16cea8,kw_827cf9768b743c3c,Undirected,0.278053,3,2.596433,approvisionnement en eau,Atlantique Nord
+kw_2ef428bddbe27a54,kw_3d3277b3b3f52ab7,Undirected,0.278022,1,2.596843,vie politique,relations économiques
+kw_2063884d09f82703,kw_f3ca2f3f81523fc1,Undirected,0.278017,4,2.596901,empire,Costa Rica
+kw_68a736d4cf1d0a9b,kw_79d491e2a3e774a6,Undirected,0.277596,1,2.602358,population,Amérique
+kw_3f2fba584436a06b,kw_711d28bb2071de80,Undirected,0.277563,1,2.602787,politique économique,constitution
+kw_3d3277b3b3f52ab7,kw_9665ade2042efcfe,Undirected,0.277088,1,2.608957,relations économiques,Révolution française
+kw_f1333a770ca3aff3,kw_f36c7daec66a0af4,Undirected,0.276745,7,2.61344,danse,couvent
+kw_a5890b49ab5129bf,kw_f9c87f4b0a6508f4,Undirected,0.276508,7,2.616537,cloître,citoyenneté
+kw_8b5a026f707918b2,kw_c4c808b6cb4d166c,Undirected,0.27648,7,2.616896,rhétorique,cartographie
+kw_79d491e2a3e774a6,kw_a66b88725add8641,Undirected,0.276335,1,2.618791,Amérique,communauté
+kw_5708bd80946f4973,kw_9eaaf3b4f22f750b,Undirected,0.276204,1,2.620508,économie,Cochabamba
+kw_9b1659b7919fa15b,kw_f9c87f4b0a6508f4,Undirected,0.27603,7,2.622799,Bourgogne,citoyenneté
+kw_5b07eba5096fb951,kw_ab1c228ddee38d0a,Undirected,0.275743,1,2.62657,dictature,travail
+kw_96e1eeaaf65c058c,kw_eb209753bfe62fbf,Undirected,0.275697,7,2.62717,Brésil,démocratie
+kw_5b07eba5096fb951,kw_a66b88725add8641,Undirected,0.275638,1,2.627941,dictature,communauté
+kw_82ed2a73285f138d,kw_d6b9c6050ea5e21f,Undirected,0.275503,0,2.629727,législation,concile
+kw_091246f469381788,kw_665f9ca105871343,Undirected,0.275409,1,2.630967,religion,langue
+kw_096ed507b594388f,kw_bd579ab7cb1cde0c,Undirected,0.2752,1,2.633726,Espagnols,Créoles
+kw_7916436678355f75,kw_e8856473c0f3b7f2,Undirected,0.275005,3,2.636299,organisation du travail,richesse
+kw_19016c240138ce37,kw_55b5f0cfcf89c1d3,Undirected,0.274287,1,2.645817,sciences humaines et sociales,lutte
+kw_345eab6d09efb3b5,kw_65c3f38e77007218,Undirected,0.273745,1,2.65303,révolution,colonisation
+kw_284db5caee9754f9,kw_bd579ab7cb1cde0c,Undirected,0.273688,1,2.653796,peuples,Créoles
+kw_5b07eba5096fb951,kw_5f4206551e9a2705,Undirected,0.273502,1,2.656284,dictature,Chiapas
+kw_ac10f32bca9ae3dc,kw_c07fc5699ff31ddf,Undirected,0.273304,3,2.658934,histoire sociale,lutte politique
+kw_4e555de4c09b0de5,kw_5f4206551e9a2705,Undirected,0.273294,1,2.659067,espace public,Chiapas
+kw_4b8881416cc0420f,kw_64509efb83bbaa28,Undirected,0.273209,2,2.660204,enseignement,sécheresse
+kw_1809c9dab66844f7,kw_f474b4b1b3da1709,Undirected,0.272693,2,2.667132,quartier,Franciscains
+kw_00c3e7f7b478552a,kw_c44e85a53829c556,Undirected,0.272483,4,2.669959,citerne,France
+kw_345eab6d09efb3b5,kw_79d491e2a3e774a6,Undirected,0.272409,1,2.670946,révolution,Amérique
+kw_2a81f0f41e81f1e9,kw_591ed23b5122b32b,Undirected,0.272406,1,2.670986,civilisation,Pauvres
+kw_b6793d495eaeb2c8,kw_f3ca2f3f81523fc1,Undirected,0.27208,4,2.675389,Venezuela,Costa Rica
+kw_2837dfa044701da5,kw_2edca4fa0303e56b,Undirected,0.271991,3,2.676588,organisation sociale,groupe social
+kw_091246f469381788,kw_15d524fc54973a2b,Undirected,0.27176,1,2.679715,religion,république
+kw_3f2fba584436a06b,kw_6edf04b2e87b57d7,Undirected,0.271495,1,2.683312,politique économique,droits de l'Homme
+kw_33c76404ff57b3a0,kw_391c580f5a0a55a3,Undirected,0.271456,1,2.68384,San Pedro,musique
+kw_7ef4f3922fdc0eae,kw_bda5b26eb7fcc979,Undirected,0.271405,1,2.684532,guerre civile,médecine
+kw_68a736d4cf1d0a9b,kw_ab1c228ddee38d0a,Undirected,0.271195,1,2.687383,population,travail
+kw_00e71198c8c49d67,kw_c07fc5699ff31ddf,Undirected,0.271158,3,2.687887,Amérique du Sud,lutte politique
+kw_5fdf44e1c12b26ab,kw_9f7451ac5b14ba8b,Undirected,0.270544,3,2.69625,cultures américaines,transport
+kw_091246f469381788,kw_9eaaf3b4f22f750b,Undirected,0.270264,1,2.700082,religion,Cochabamba
+kw_4884944b03752cce,kw_c4de013afc7518c9,Undirected,0.269546,0,2.709943,Bolivie,São Paulo
+kw_92ce727fedbffb77,kw_eff4914bdf25c98c,Undirected,0.269135,3,2.715614,gestion des ressources en eau,inégalité sociale
+kw_2a81f0f41e81f1e9,kw_adc7171b757c753e,Undirected,0.268956,1,2.718077,civilisation,immigration
+kw_d51a2ae240f1dba6,kw_f1333a770ca3aff3,Undirected,0.268682,7,2.721867,catholiques,danse
+kw_4884944b03752cce,kw_cbe54787ae132a0d,Undirected,0.268378,0,2.726089,Bolivie,violence
+kw_bd579ab7cb1cde0c,kw_e512b675bec38c00,Undirected,0.267807,1,2.734036,Créoles,territoire
+kw_00e71198c8c49d67,kw_483c2eea1c225892,Undirected,0.267257,3,2.741716,Amérique du Sud,identité culturelle
+kw_89ac27ffccb2ffa6,kw_96e1eeaaf65c058c,Undirected,0.267105,7,2.743849,La Ville,Brésil
+kw_22f373cd1bff9253,kw_52fce292cfee40e9,Undirected,0.266145,4,2.75735,Vals,cinéma
+kw_e8856473c0f3b7f2,kw_f7de37e2ac5389aa,Undirected,0.266124,3,2.757645,richesse,soldat
+kw_22f373cd1bff9253,kw_2fca167527738647,Undirected,0.266063,4,2.758503,Vals,femme
+kw_53ef90995fa69f5b,kw_96e1eeaaf65c058c,Undirected,0.266059,7,2.75857,géographie,Brésil
+kw_247eb2bafb522630,kw_4a124ef8613fd342,Undirected,0.265803,7,2.762188,Nordeste,Pérou
+kw_19016c240138ce37,kw_2a81f0f41e81f1e9,Undirected,0.265252,1,2.769997,sciences humaines et sociales,civilisation
+kw_2837dfa044701da5,kw_b3bbe4bda4b799f4,Undirected,0.265187,3,2.770928,organisation sociale,changement social
+kw_19065cc23c51f657,kw_5fdf44e1c12b26ab,Undirected,0.265133,3,2.771694,droit coutumier,cultures américaines
+kw_a66b88725add8641,kw_e512b675bec38c00,Undirected,0.264674,1,2.778234,communauté,territoire
+kw_2063884d09f82703,kw_fa9d9a75559ac6ec,Undirected,0.264071,4,2.786864,empire,Chili
+kw_b9fddd985588b2d7,kw_f474b4b1b3da1709,Undirected,0.26399,2,2.788016,prostitution,Franciscains
+kw_40d34c7f7483c2c4,kw_6c3279d522556ec2,Undirected,0.263653,1,2.792861,peuples amérindiens,christianisme
+kw_002ca138260c787d,kw_2a81f0f41e81f1e9,Undirected,0.263487,1,2.795251,Zapotèques,civilisation
+kw_519f65329381232c,kw_734cd8fa04248281,Undirected,0.263297,4,2.797994,Colombie,mobilité sociale
+kw_49774932d3358391,kw_515da3b580203420,Undirected,0.263202,3,2.799369,palafitte,adolescent
+kw_345eab6d09efb3b5,kw_ab1c228ddee38d0a,Undirected,0.26312,1,2.800544,révolution,travail
+kw_4998c320f7bd2547,kw_b3bbe4bda4b799f4,Undirected,0.262835,3,2.804666,système économique et social,changement social
+kw_53ef90995fa69f5b,kw_b50c76913eb6c0a3,Undirected,0.262762,7,2.805725,géographie,mondialisation
+kw_886bca93c350b755,kw_bd579ab7cb1cde0c,Undirected,0.262289,1,2.812583,pouvoir,Créoles
+kw_64509efb83bbaa28,kw_fc897c9a3b56185d,Undirected,0.261982,2,2.817051,sécheresse,artisanat
+kw_1060c9142f91393c,kw_eff4914bdf25c98c,Undirected,0.261663,3,2.821704,milieu urbain,inégalité sociale
+kw_a775ace8a3ae26bc,kw_bd579ab7cb1cde0c,Undirected,0.261648,1,2.821928,guerre,Créoles
+kw_3c19047638940b55,kw_eb209753bfe62fbf,Undirected,0.261315,7,2.826805,Europe,démocratie
+kw_e78ea9f287e62526,kw_f7de37e2ac5389aa,Undirected,0.261236,3,2.827951,littérature populaire,soldat
+kw_1060c9142f91393c,kw_4998c320f7bd2547,Undirected,0.260349,3,2.840997,milieu urbain,système économique et social
+kw_22977740dad9bd08,kw_b6793d495eaeb2c8,Undirected,0.260333,4,2.841227,Français,Venezuela
+kw_5bc8a657e077b126,kw_f3ca2f3f81523fc1,Undirected,0.259585,4,2.852303,crédit,Costa Rica
+kw_4e555de4c09b0de5,kw_79d491e2a3e774a6,Undirected,0.258945,1,2.86183,espace public,Amérique
+kw_244a8b1bbaf6f7a3,kw_40d34c7f7483c2c4,Undirected,0.258561,1,2.867563,décolonisation,peuples amérindiens
+kw_62a5d9a4c125ebfb,kw_893cfee0b9540597,Undirected,0.25827,2,2.87191,développement durable,crise économique
+kw_2fca167527738647,kw_43be4cd3ec525453,Undirected,0.257942,4,2.876835,femme,Panama
+kw_bda5b26eb7fcc979,kw_e25d1af9f183d329,Undirected,0.257759,1,2.879586,médecine,village
+kw_f3ca2f3f81523fc1,kw_fa9d9a75559ac6ec,Undirected,0.257553,4,2.882689,Costa Rica,Chili
+kw_43be4cd3ec525453,kw_b0353fdbd4c3e130,Undirected,0.257408,4,2.884884,Panama,Guyane
+kw_43be4cd3ec525453,kw_52fce292cfee40e9,Undirected,0.256932,4,2.892082,Panama,cinéma
+kw_3c19047638940b55,kw_587d4e631b60ea8b,Undirected,0.256799,7,2.894089,Europe,parenté
+kw_2063884d09f82703,kw_519f65329381232c,Undirected,0.256654,4,2.896297,empire,Colombie
+kw_38eb6517e3a4f6ef,kw_f7de37e2ac5389aa,Undirected,0.255841,3,2.908671,Allemagne de l'Ouest,soldat
+kw_53ef90995fa69f5b,kw_569391b90e0a2bca,Undirected,0.255647,7,2.911651,géographie,Pueblos
+kw_1809c9dab66844f7,kw_fc897c9a3b56185d,Undirected,0.255466,2,2.914417,quartier,artisanat
+kw_8128f19ef152b0e0,kw_f474b4b1b3da1709,Undirected,0.255347,2,2.916241,drainage,Franciscains
+kw_bff85e2089216fdc,kw_c6cc681bb9ce24c0,Undirected,0.255179,3,2.918823,indigène,vie sociale
+kw_6ee5756d358c2d02,kw_f1333a770ca3aff3,Undirected,0.255114,7,2.91982,Rio de Janeiro,danse
+kw_9e514f2f87257f42,kw_ad8a8725d7f378fc,Undirected,0.255046,0,2.920857,mobilité,tradition
+kw_1060c9142f91393c,kw_1abc9c312e4d0d36,Undirected,0.255029,3,2.921126,milieu urbain,forêt amazonienne
+kw_345eab6d09efb3b5,kw_d405bd4c3d0f874b,Undirected,0.254817,1,2.92439,révolution,familles
+kw_71f39ca8d527f49b,kw_b370dd6178a9cb32,Undirected,0.254722,1,2.925853,catholicisme,rituel
+kw_515da3b580203420,kw_a80a4c7c578deeb4,Undirected,0.254538,3,2.928683,adolescent,régime politique
+kw_40d34c7f7483c2c4,kw_75157538e39fae50,Undirected,0.254448,1,2.930083,peuples amérindiens,protection de l'environnement
+kw_111c06addb3652be,kw_6f4218a3aa2b9c7b,Undirected,0.254219,1,2.933619,colonialisme,masque
+kw_827cf9768b743c3c,kw_b75cdd4ddb184048,Undirected,0.253685,3,2.941893,Atlantique Nord,Mexico (ville)
+kw_22f373cd1bff9253,kw_429c74ae84107be9,Undirected,0.253554,4,2.943939,Vals,corps
+kw_313f36343c9ef451,kw_64509efb83bbaa28,Undirected,0.25301,2,2.95242,genre,sécheresse
+kw_53ef90995fa69f5b,kw_c4c808b6cb4d166c,Undirected,0.252902,7,2.954106,géographie,cartographie
+kw_1809c9dab66844f7,kw_313f36343c9ef451,Undirected,0.252742,2,2.956609,quartier,genre
+kw_bf97871dea81b6b8,kw_f3ca2f3f81523fc1,Undirected,0.252683,4,2.957524,Mexique,Costa Rica
+kw_2063884d09f82703,kw_22977740dad9bd08,Undirected,0.252546,4,2.959675,empire,Français
+kw_65ecc22f86ffa5b9,kw_bff85e2089216fdc,Undirected,0.252496,3,2.960462,acteur,indigène
+kw_65ecc22f86ffa5b9,kw_b3bbe4bda4b799f4,Undirected,0.252321,3,2.963208,acteur,changement social
+kw_0abf56e189843851,kw_eff4914bdf25c98c,Undirected,0.252272,3,2.963979,discours politique,inégalité sociale
+kw_3f2fba584436a06b,kw_e25d1af9f183d329,Undirected,0.252194,1,2.965201,politique économique,village
+kw_00e71198c8c49d67,kw_827cf9768b743c3c,Undirected,0.251961,3,2.968864,Amérique du Sud,Atlantique Nord
+kw_40d34c7f7483c2c4,kw_9eaaf3b4f22f750b,Undirected,0.251959,1,2.968906,peuples amérindiens,Cochabamba
+kw_560324f774f0e818,kw_b0353fdbd4c3e130,Undirected,0.25188,4,2.970144,chanson,Guyane
+kw_a328c4d2a8fb8444,kw_e512b675bec38c00,Undirected,0.251792,1,2.971538,Jésuites,territoire
+kw_65c3f38e77007218,kw_9eaaf3b4f22f750b,Undirected,0.25175,1,2.972196,colonisation,Cochabamba
+kw_3c19047638940b55,kw_6195b23654d4c9b0,Undirected,0.251583,7,2.974837,Europe,Huastèques
+kw_6195b23654d4c9b0,kw_b50c76913eb6c0a3,Undirected,0.251482,7,2.976425,Huastèques,mondialisation
+kw_c380791eebc71c4a,kw_e58d5d9e550c884f,Undirected,0.251407,0,2.977611,jeunesse,musée
+kw_40d34c7f7483c2c4,kw_9aaf36755dba33a7,Undirected,0.251367,1,2.978249,peuples amérindiens,socialisme
+kw_9f7451ac5b14ba8b,kw_a7e80a7be356ff1a,Undirected,0.251219,3,2.980588,transport,pouvoir politique
+kw_64509efb83bbaa28,kw_ee705ed1dd02bef7,Undirected,0.25096,2,2.984696,sécheresse,recensement
+kw_00c3e7f7b478552a,kw_519f65329381232c,Undirected,0.250948,4,2.984895,citerne,Colombie
+kw_7a5efa60c5709a57,kw_b072c0569f5a275f,Undirected,0.250427,7,2.993185,mise en scène,zone semi-aride
+kw_c2dfefc6d4c797ea,kw_e58d5d9e550c884f,Undirected,0.250422,0,2.993267,forum,musée
+kw_4e555de4c09b0de5,kw_a66b88725add8641,Undirected,0.250304,1,2.995148,espace public,communauté
+kw_87bc01362fbc0f45,kw_89ac27ffccb2ffa6,Undirected,0.250121,7,2.998073,mouvement,La Ville
+kw_33c76404ff57b3a0,kw_765a0fa72916f1cc,Undirected,0.249976,1,3.000383,San Pedro,Paraguay
+kw_c7f27bd2896fabb7,kw_f7de37e2ac5389aa,Undirected,0.249969,3,3.000497,condition sociale,soldat
+kw_858128ab31195676,kw_e58d5d9e550c884f,Undirected,0.249917,0,3.001327,port,musée
+kw_00c3e7f7b478552a,kw_22977740dad9bd08,Undirected,0.249876,4,3.001992,citerne,Français
+kw_89ac27ffccb2ffa6,kw_a74e115633529e07,Undirected,0.249683,7,3.00508,La Ville,États-Unis
+kw_5bc8a657e077b126,kw_c44e85a53829c556,Undirected,0.249128,4,3.013999,crédit,France
+kw_15a19d8829884b23,kw_eff4914bdf25c98c,Undirected,0.249051,3,3.015238,élection,inégalité sociale
+kw_10f6a7141fa4d0a4,kw_a13b84b4ec15fa38,Undirected,0.248765,1,3.019853,Amérique latine,Argentine
+kw_19065cc23c51f657,kw_a7e80a7be356ff1a,Undirected,0.248693,3,3.021016,droit coutumier,pouvoir politique
+kw_515da3b580203420,kw_b7f86c18fa3ff0ba,Undirected,0.248527,3,3.023703,adolescent,cordillère des Andes
+kw_2a81f0f41e81f1e9,kw_55b5f0cfcf89c1d3,Undirected,0.248339,1,3.02675,civilisation,lutte
+kw_22977740dad9bd08,kw_519f65329381232c,Undirected,0.247854,4,3.034637,Français,Colombie
+kw_65ecc22f86ffa5b9,kw_e8856473c0f3b7f2,Undirected,0.247708,3,3.037017,acteur,richesse
+kw_22f373cd1bff9253,kw_560324f774f0e818,Undirected,0.24725,4,3.044483,Vals,chanson
+kw_827cf9768b743c3c,kw_eff4914bdf25c98c,Undirected,0.246387,3,3.058657,Atlantique Nord,inégalité sociale
+kw_515da3b580203420,kw_7f7c15a8bfa70642,Undirected,0.245825,3,3.067933,adolescent,droit international
+kw_4499df5fd0335403,kw_f3ca2f3f81523fc1,Undirected,0.245527,4,3.072867,Bogota,Costa Rica
+kw_1060c9142f91393c,kw_4d08c711aa645323,Undirected,0.245417,3,3.074696,milieu urbain,période historique
+kw_154a134b838a419d,kw_fe93229942cb1ac7,Undirected,0.245035,1,3.081056,Amérique centrale,développement économique
+kw_5f4206551e9a2705,kw_79d491e2a3e774a6,Undirected,0.244913,1,3.083078,Chiapas,Amérique
+kw_5fdf44e1c12b26ab,kw_86116898285bebf7,Undirected,0.244861,3,3.083951,cultures américaines,mythe
+kw_0167dce5727d53f0,kw_519f65329381232c,Undirected,0.244477,4,3.090366,réforme,Colombie
+kw_00aa8afc6249b4ed,kw_9faba41748422c60,Undirected,0.244164,6,3.0956,société,histoire
+kw_82ed2a73285f138d,kw_858128ab31195676,Undirected,0.243797,0,3.101773,législation,port
+kw_65c3f38e77007218,kw_6c3279d522556ec2,Undirected,0.243488,1,3.106981,colonisation,christianisme
+kw_d6b9c6050ea5e21f,kw_e58d5d9e550c884f,Undirected,0.243191,0,3.112001,concile,musée
+kw_313f36343c9ef451,kw_86df3a8267867ed1,Undirected,0.242587,2,3.12223,genre,chamanisme
+kw_397501bd28e8cf8a,kw_7f7c15a8bfa70642,Undirected,0.241593,3,3.139198,relation dominant/dominé,droit international
+kw_22977740dad9bd08,kw_4499df5fd0335403,Undirected,0.241573,4,3.139542,Français,Bogota
+kw_7f7c15a8bfa70642,kw_fd9a6c741d0cab6d,Undirected,0.240833,3,3.152262,droit international,Dominicains
+kw_4499df5fd0335403,kw_df140972a447d6cc,Undirected,0.240768,4,3.153371,Bogota,Berlin
+kw_b9fddd985588b2d7,kw_ee705ed1dd02bef7,Undirected,0.24057,2,3.156799,prostitution,recensement
+kw_0167dce5727d53f0,kw_999e89d62b1a1a90,Undirected,0.240395,4,3.159819,réforme,crise politique
+kw_ad8a8725d7f378fc,kw_c66069144aa1583a,Undirected,0.239953,0,3.167483,tradition,division sexuelle
+kw_091246f469381788,kw_6c3279d522556ec2,Undirected,0.239884,1,3.168682,religion,christianisme
+kw_b3bbe4bda4b799f4,kw_bff85e2089216fdc,Undirected,0.239296,3,3.178917,changement social,indigène
+kw_ad8a8725d7f378fc,kw_d6b9c6050ea5e21f,Undirected,0.239181,0,3.180942,tradition,concile
+kw_49774932d3358391,kw_d1210d7b76dc461c,Undirected,0.239098,3,3.182379,palafitte,Uruguay
+kw_7e12b01fae843c30,kw_a2b492eac6c2f6c8,Undirected,0.239009,2,3.183937,tourisme,évangélisation
+kw_87bc01362fbc0f45,kw_a0115ec7aa6861f7,Undirected,0.238338,7,3.195719,mouvement,structure sociale
+kw_7ef4f3922fdc0eae,kw_e25d1af9f183d329,Undirected,0.238179,1,3.19852,guerre civile,village
+kw_6195b23654d4c9b0,kw_c4c808b6cb4d166c,Undirected,0.237655,7,3.207775,Huastèques,cartographie
+kw_0abf56e189843851,kw_65ecc22f86ffa5b9,Undirected,0.2376,3,3.208759,discours politique,acteur
+kw_1809c9dab66844f7,kw_799c124e0203f17d,Undirected,0.237582,2,3.209071,quartier,eau
+kw_c66069144aa1583a,kw_e58d5d9e550c884f,Undirected,0.23719,0,3.216029,division sexuelle,musée
+kw_28dbc6352f16cea8,kw_eff4914bdf25c98c,Undirected,0.237151,3,3.216723,approvisionnement en eau,inégalité sociale
+kw_86116898285bebf7,kw_a7e80a7be356ff1a,Undirected,0.237037,3,3.218754,mythe,pouvoir politique
+kw_19065cc23c51f657,kw_7c7548847f3b9434,Undirected,0.236899,3,3.221216,droit coutumier,culte à mystères
+kw_7c7548847f3b9434,kw_9f7451ac5b14ba8b,Undirected,0.236649,3,3.225663,culte à mystères,transport
+kw_9eaaf3b4f22f750b,kw_e368520cfcf93386,Undirected,0.235991,1,3.237458,Cochabamba,vote
+kw_ee705ed1dd02bef7,kw_fc897c9a3b56185d,Undirected,0.235887,2,3.239311,recensement,artisanat
+kw_0f1c0b60d8efe91c,kw_313f36343c9ef451,Undirected,0.235236,2,3.251049,charité,genre
+kw_7f7c15a8bfa70642,kw_d1210d7b76dc461c,Undirected,0.235227,3,3.251209,droit international,Uruguay
+kw_858128ab31195676,kw_ad8a8725d7f378fc,Undirected,0.234829,0,3.258412,port,tradition
+kw_7c7548847f3b9434,kw_86116898285bebf7,Undirected,0.234464,3,3.265047,culte à mystères,mythe
+kw_5708bd80946f4973,kw_6c3279d522556ec2,Undirected,0.234321,1,3.267659,économie,christianisme
+kw_00e71198c8c49d67,kw_92ce727fedbffb77,Undirected,0.233842,3,3.276387,Amérique du Sud,gestion des ressources en eau
+kw_b4edd0b5af48b889,kw_c380791eebc71c4a,Undirected,0.233626,0,3.280351,art,jeunesse
+kw_858128ab31195676,kw_b4edd0b5af48b889,Undirected,0.23361,0,3.280636,port,art
+kw_82ed2a73285f138d,kw_c380791eebc71c4a,Undirected,0.233442,0,3.283725,législation,jeunesse
+kw_d1210d7b76dc461c,kw_f7de37e2ac5389aa,Undirected,0.232895,3,3.293773,Uruguay,soldat
+kw_26400ecc9cbe7ae9,kw_7d0823161afc3c3d,Undirected,0.232882,0,3.294024,construction,littoral
+kw_10f6a7141fa4d0a4,kw_79d491e2a3e774a6,Undirected,0.232751,1,3.296428,Amérique latine,Amérique
+kw_ad8a8725d7f378fc,kw_c380791eebc71c4a,Undirected,0.232243,0,3.305833,tradition,jeunesse
+kw_df140972a447d6cc,kw_f3ca2f3f81523fc1,Undirected,0.232068,4,3.309079,Berlin,Costa Rica
+kw_c4c808b6cb4d166c,kw_eb209753bfe62fbf,Undirected,0.23152,7,3.319277,cartographie,démocratie
+kw_7f7c15a8bfa70642,kw_b7f86c18fa3ff0ba,Undirected,0.231467,3,3.320274,droit international,cordillère des Andes
+kw_587d4e631b60ea8b,kw_f1333a770ca3aff3,Undirected,0.231305,7,3.323301,parenté,danse
+kw_b4edd0b5af48b889,kw_d6b9c6050ea5e21f,Undirected,0.231049,0,3.328085,art,concile
+kw_799c124e0203f17d,kw_ee705ed1dd02bef7,Undirected,0.231023,2,3.32858,eau,recensement
+kw_18bd753f9877a526,kw_bff85e2089216fdc,Undirected,0.228909,3,3.368558,histoire culturelle,indigène
+kw_22977740dad9bd08,kw_5bc8a657e077b126,Undirected,0.228788,4,3.370865,Français,crédit
+kw_429c74ae84107be9,kw_43be4cd3ec525453,Undirected,0.228753,4,3.371522,corps,Panama
+kw_b4edd0b5af48b889,kw_c2dfefc6d4c797ea,Undirected,0.228402,0,3.378246,art,forum
+kw_00c3e7f7b478552a,kw_df140972a447d6cc,Undirected,0.228382,4,3.378625,citerne,Berlin
+kw_594f6efe5d127650,kw_a2fdc1b0319e3c3d,Undirected,0.228271,1,3.380764,mode de vie,bourgeoisie
+kw_26400ecc9cbe7ae9,kw_82ed2a73285f138d,Undirected,0.228054,0,3.384925,construction,législation
+kw_7d0823161afc3c3d,kw_c380791eebc71c4a,Undirected,0.228017,0,3.385636,littoral,jeunesse
+kw_1809c9dab66844f7,kw_8128f19ef152b0e0,Undirected,0.227734,2,3.391092,quartier,drainage
+kw_7d0823161afc3c3d,kw_858128ab31195676,Undirected,0.227102,0,3.403302,littoral,port
+kw_c4de013afc7518c9,kw_ee1e409d8bc6fd8f,Undirected,0.226961,0,3.406037,São Paulo,crise sociale
+kw_7e12b01fae843c30,kw_893cfee0b9540597,Undirected,0.226773,2,3.409702,tourisme,crise économique
+kw_8128f19ef152b0e0,kw_ee705ed1dd02bef7,Undirected,0.226768,2,3.409795,drainage,recensement
+kw_7d0823161afc3c3d,kw_c2dfefc6d4c797ea,Undirected,0.226643,0,3.412221,littoral,forum
+kw_92ce727fedbffb77,kw_b75cdd4ddb184048,Undirected,0.226155,3,3.42175,gestion des ressources en eau,Mexico (ville)
+kw_799c124e0203f17d,kw_fc897c9a3b56185d,Undirected,0.225955,2,3.425662,eau,artisanat
+kw_799c124e0203f17d,kw_f474b4b1b3da1709,Undirected,0.225485,2,3.434889,eau,Franciscains
+kw_0abf56e189843851,kw_1060c9142f91393c,Undirected,0.225403,3,3.436491,discours politique,milieu urbain
+kw_22977740dad9bd08,kw_90306ad60eacd181,Undirected,0.225127,4,3.441931,Français,développement urbain
+kw_4499df5fd0335403,kw_5bc8a657e077b126,Undirected,0.224697,4,3.450436,Bogota,crédit
+kw_4e555de4c09b0de5,kw_594f6efe5d127650,Undirected,0.224581,1,3.452738,espace public,mode de vie
+kw_87bc01362fbc0f45,kw_96e1eeaaf65c058c,Undirected,0.224175,7,3.460802,mouvement,Brésil
+kw_22977740dad9bd08,kw_560324f774f0e818,Undirected,0.223838,4,3.467519,Français,chanson
+kw_429c74ae84107be9,kw_560324f774f0e818,Undirected,0.223594,4,3.472397,corps,chanson
+kw_26400ecc9cbe7ae9,kw_5f15a15f9c0fd839,Undirected,0.223577,0,3.472735,construction,Le Mas
+kw_6195b23654d4c9b0,kw_7599ba1140423af8,Undirected,0.223571,7,3.472861,Huastèques,littérature
+kw_0abf56e189843851,kw_bff85e2089216fdc,Undirected,0.223185,3,3.480583,discours politique,indigène
+kw_247eb2bafb522630,kw_53ef90995fa69f5b,Undirected,0.223046,7,3.483379,Nordeste,géographie
+kw_87bc01362fbc0f45,kw_eb209753bfe62fbf,Undirected,0.222224,7,3.499957,mouvement,démocratie
+kw_10f6a7141fa4d0a4,kw_a66b88725add8641,Undirected,0.221573,1,3.513191,Amérique latine,communauté
+kw_6195b23654d4c9b0,kw_f9c87f4b0a6508f4,Undirected,0.221275,7,3.519261,Huastèques,citoyenneté
+kw_4b8881416cc0420f,kw_fc897c9a3b56185d,Undirected,0.221072,2,3.523421,enseignement,artisanat
+kw_1809c9dab66844f7,kw_64509efb83bbaa28,Undirected,0.221001,2,3.524858,quartier,sécheresse
+kw_4499df5fd0335403,kw_c44e85a53829c556,Undirected,0.220785,4,3.529286,Bogota,France
+kw_28dbc6352f16cea8,kw_97e13f8cb41386e4,Undirected,0.220619,3,3.532697,approvisionnement en eau,répression politique
+kw_587d4e631b60ea8b,kw_6195b23654d4c9b0,Undirected,0.220156,7,3.542224,parenté,Huastèques
+kw_26400ecc9cbe7ae9,kw_9e09034d65d5aced,Undirected,0.219246,0,3.561084,construction,clientèle
+kw_2063884d09f82703,kw_734cd8fa04248281,Undirected,0.219207,4,3.561891,empire,mobilité sociale
+kw_a66b88725add8641,kw_d405bd4c3d0f874b,Undirected,0.21883,1,3.569755,communauté,familles
+kw_89ac27ffccb2ffa6,kw_a0115ec7aa6861f7,Undirected,0.21875,7,3.571425,La Ville,structure sociale
+kw_18d50c30ef806e2c,kw_c66069144aa1583a,Undirected,0.218564,0,3.575328,manuscrit,division sexuelle
+kw_0167dce5727d53f0,kw_f3ca2f3f81523fc1,Undirected,0.218363,4,3.579538,réforme,Costa Rica
+kw_0f1c0b60d8efe91c,kw_8128f19ef152b0e0,Undirected,0.218199,2,3.582973,charité,drainage
+kw_18d50c30ef806e2c,kw_d6b9c6050ea5e21f,Undirected,0.21814,0,3.584207,manuscrit,concile
+kw_18d50c30ef806e2c,kw_f286084a0d3f311b,Undirected,0.217869,0,3.589919,manuscrit,Belize
+kw_92ce727fedbffb77,kw_ed78eaeb65b0d0c1,Undirected,0.217787,3,3.591634,gestion des ressources en eau,art contemporain
+kw_31f5a54ff8634aa9,kw_a66b88725add8641,Undirected,0.216469,1,3.619597,changement,communauté
+kw_594f6efe5d127650,kw_5b07eba5096fb951,Undirected,0.21624,1,3.62449,mode de vie,dictature
+kw_c6cc681bb9ce24c0,kw_d1210d7b76dc461c,Undirected,0.215573,3,3.638807,vie sociale,Uruguay
+kw_247eb2bafb522630,kw_7a5efa60c5709a57,Undirected,0.215225,7,3.646301,Nordeste,mise en scène
+kw_18d50c30ef806e2c,kw_858128ab31195676,Undirected,0.215128,0,3.648401,manuscrit,port
+kw_519f65329381232c,kw_df140972a447d6cc,Undirected,0.214844,4,3.654536,Colombie,Berlin
+kw_10f6a7141fa4d0a4,kw_5b07eba5096fb951,Undirected,0.213927,1,3.674484,Amérique latine,dictature
+kw_2ef428bddbe27a54,kw_594f6efe5d127650,Undirected,0.21364,1,3.680781,vie politique,mode de vie
+kw_c4de013afc7518c9,kw_e58d5d9e550c884f,Undirected,0.213442,0,3.685122,São Paulo,musée
+kw_4884944b03752cce,kw_ee1e409d8bc6fd8f,Undirected,0.21332,0,3.6878,Bolivie,crise sociale
+kw_0bc321df90ea4b85,kw_9faba41748422c60,Undirected,0.213308,6,3.688049,culture,histoire
+kw_18d50c30ef806e2c,kw_c380791eebc71c4a,Undirected,0.213265,0,3.68901,manuscrit,jeunesse
+kw_858128ab31195676,kw_a4e244f1c239a225,Undirected,0.212454,0,3.706911,port,société civile
+kw_858128ab31195676,kw_e71620464261e517,Undirected,0.21245,0,3.706984,port,fleuve
+kw_a4e244f1c239a225,kw_c380791eebc71c4a,Undirected,0.212423,0,3.707585,société civile,jeunesse
+kw_c380791eebc71c4a,kw_e71620464261e517,Undirected,0.212071,0,3.7154,jeunesse,fleuve
+kw_5f4206551e9a2705,kw_b145036838126f9e,Undirected,0.211785,1,3.721766,Chiapas,Patagonie
+kw_b072c0569f5a275f,kw_c900db857e33c565,Undirected,0.21165,7,3.724791,zone semi-aride,carnet de terrain
+kw_d6b9c6050ea5e21f,kw_e71620464261e517,Undirected,0.211563,0,3.726713,concile,fleuve
+kw_4b8881416cc0420f,kw_799c124e0203f17d,Undirected,0.211261,2,3.73348,enseignement,eau
+kw_a4e244f1c239a225,kw_d6b9c6050ea5e21f,Undirected,0.210678,0,3.746591,société civile,concile
+kw_87ec58749c2101d7,kw_b072c0569f5a275f,Undirected,0.210237,7,3.756527,racisme,zone semi-aride
+kw_247eb2bafb522630,kw_96e1eeaaf65c058c,Undirected,0.210223,7,3.756861,Nordeste,Brésil
+kw_a0115ec7aa6861f7,kw_a74e115633529e07,Undirected,0.209885,7,3.764504,structure sociale,États-Unis
+kw_6e170d8c27115fd1,kw_d405bd4c3d0f874b,Undirected,0.209882,1,3.764572,souveraineté,familles
+kw_587d4e631b60ea8b,kw_b50c76913eb6c0a3,Undirected,0.20893,7,3.786299,parenté,mondialisation
+kw_247eb2bafb522630,kw_3c19047638940b55,Undirected,0.208643,7,3.792867,Nordeste,Europe
+kw_b072c0569f5a275f,kw_f36c7daec66a0af4,Undirected,0.208463,7,3.797016,zone semi-aride,couvent
+kw_d1210d7b76dc461c,kw_fd9a6c741d0cab6d,Undirected,0.207812,3,3.812034,Uruguay,Dominicains
+kw_858128ab31195676,kw_ee1e409d8bc6fd8f,Undirected,0.207577,0,3.817496,port,crise sociale
+kw_15a19d8829884b23,kw_c07fc5699ff31ddf,Undirected,0.207556,3,3.817986,élection,lutte politique
+kw_31f5a54ff8634aa9,kw_345eab6d09efb3b5,Undirected,0.206921,1,3.832774,changement,révolution
+kw_313f36343c9ef451,kw_4b8881416cc0420f,Undirected,0.206917,2,3.832866,genre,enseignement
+kw_091246f469381788,kw_e368520cfcf93386,Undirected,0.206742,1,3.836943,religion,vote
+kw_b072c0569f5a275f,kw_d51a2ae240f1dba6,Undirected,0.206436,7,3.844115,zone semi-aride,catholiques
+kw_ed78eaeb65b0d0c1,kw_eff4914bdf25c98c,Undirected,0.205853,3,3.857846,art contemporain,inégalité sociale
+kw_587d4e631b60ea8b,kw_8b5a026f707918b2,Undirected,0.205786,7,3.859425,parenté,rhétorique
+kw_0abf56e189843851,kw_ed78eaeb65b0d0c1,Undirected,0.205748,3,3.860318,discours politique,art contemporain
+kw_5708bd80946f4973,kw_a775ace8a3ae26bc,Undirected,0.205623,1,3.863263,économie,guerre
+kw_15a19d8829884b23,kw_1abc9c312e4d0d36,Undirected,0.205549,3,3.86503,élection,forêt amazonienne
+kw_4e555de4c09b0de5,kw_a2fdc1b0319e3c3d,Undirected,0.20515,1,3.87448,espace public,bourgeoisie
+kw_c4de013afc7518c9,kw_f286084a0d3f311b,Undirected,0.204862,0,3.881324,São Paulo,Belize
+kw_5f4206551e9a2705,kw_f6eb01dc8faa434f,Undirected,0.20481,1,3.882572,Chiapas,Chaco
+kw_6c3279d522556ec2,kw_e368520cfcf93386,Undirected,0.20477,1,3.883516,christianisme,vote
+kw_89ac27ffccb2ffa6,kw_eb209753bfe62fbf,Undirected,0.20456,7,3.888537,La Ville,démocratie
+kw_0abf56e189843851,kw_15a19d8829884b23,Undirected,0.204344,3,3.893714,discours politique,élection
+kw_d5223b2f60c6193a,kw_ee1e409d8bc6fd8f,Undirected,0.204118,0,3.899128,gouvernement,crise sociale
+kw_d6b9c6050ea5e21f,kw_f286084a0d3f311b,Undirected,0.203305,0,3.918722,concile,Belize
+kw_5708bd80946f4973,kw_e368520cfcf93386,Undirected,0.20328,1,3.919312,économie,vote
+kw_a2fdc1b0319e3c3d,kw_fe93229942cb1ac7,Undirected,0.203037,1,3.925219,bourgeoisie,développement économique
+kw_c66069144aa1583a,kw_f286084a0d3f311b,Undirected,0.202702,0,3.933348,division sexuelle,Belize
+kw_827cf9768b743c3c,kw_ed78eaeb65b0d0c1,Undirected,0.202124,3,3.947451,Atlantique Nord,art contemporain
+kw_154a134b838a419d,kw_4e555de4c09b0de5,Undirected,0.202113,1,3.947726,Amérique centrale,espace public
+kw_ab1c228ddee38d0a,kw_d405bd4c3d0f874b,Undirected,0.20185,1,3.95417,travail,familles
+kw_82f9806d5ec99f5f,kw_b072c0569f5a275f,Undirected,0.201808,7,3.955202,organisations,zone semi-aride
+kw_26400ecc9cbe7ae9,kw_c66069144aa1583a,Undirected,0.20087,0,3.978337,construction,division sexuelle
+kw_28dbc6352f16cea8,kw_b75cdd4ddb184048,Undirected,0.200668,3,3.983347,approvisionnement en eau,Mexico (ville)
+kw_d5223b2f60c6193a,kw_e71620464261e517,Undirected,0.200563,0,3.985958,gouvernement,fleuve
+kw_89ac27ffccb2ffa6,kw_f3c24fd69100a91d,Undirected,0.200168,7,3.995798,La Ville,pauvreté
+kw_091246f469381788,kw_a775ace8a3ae26bc,Undirected,0.19998,1,4.000491,religion,guerre
+kw_519f65329381232c,kw_999e89d62b1a1a90,Undirected,0.199863,4,4.003427,Colombie,crise politique
+kw_8b82141cb6eb69dd,kw_a328c4d2a8fb8444,Undirected,0.199683,1,4.007933,Indiens,Jésuites
+kw_eb209753bfe62fbf,kw_f3c24fd69100a91d,Undirected,0.198556,7,4.036359,démocratie,pauvreté
+kw_90306ad60eacd181,kw_f3ca2f3f81523fc1,Undirected,0.19855,4,4.036525,développement urbain,Costa Rica
+kw_519f65329381232c,kw_90306ad60eacd181,Undirected,0.198397,4,4.040402,Colombie,développement urbain
+kw_c4de013afc7518c9,kw_d5223b2f60c6193a,Undirected,0.198357,0,4.041411,São Paulo,gouvernement
+kw_6edf04b2e87b57d7,kw_765a0fa72916f1cc,Undirected,0.198128,1,4.047234,droits de l'Homme,Paraguay
+kw_96e1eeaaf65c058c,kw_f3c24fd69100a91d,Undirected,0.19788,7,4.053577,Brésil,pauvreté
+kw_90306ad60eacd181,kw_df140972a447d6cc,Undirected,0.197845,4,4.054471,développement urbain,Berlin
+kw_5f4206551e9a2705,kw_a2fdc1b0319e3c3d,Undirected,0.197688,1,4.058468,Chiapas,bourgeoisie
+kw_734cd8fa04248281,kw_b6793d495eaeb2c8,Undirected,0.197505,4,4.063156,mobilité sociale,Venezuela
+kw_a4e244f1c239a225,kw_d5223b2f60c6193a,Undirected,0.197231,0,4.070192,société civile,gouvernement
+kw_7a5efa60c5709a57,kw_82f9806d5ec99f5f,Undirected,0.197112,7,4.073268,mise en scène,organisations
+kw_d405bd4c3d0f874b,kw_ea9e736277840d93,Undirected,0.196754,1,4.082491,familles,multiculturalisme
+kw_8b82141cb6eb69dd,kw_a775ace8a3ae26bc,Undirected,0.196601,1,4.086454,Indiens,guerre
+kw_01a8a5f904d5fa38,kw_195a03e0ebb3bc43,Undirected,0.196183,5,4.097272,Limas,Londres
+kw_82f9806d5ec99f5f,kw_f1333a770ca3aff3,Undirected,0.195741,7,4.108803,organisations,danse
+kw_799c124e0203f17d,kw_a2b492eac6c2f6c8,Undirected,0.195494,2,4.11524,eau,évangélisation
+kw_3c19047638940b55,kw_7a5efa60c5709a57,Undirected,0.19457,7,4.139538,Europe,mise en scène
+kw_71eb6379e53efcec,kw_765a0fa72916f1cc,Undirected,0.194562,1,4.139753,corruption,Paraguay
+kw_31f5a54ff8634aa9,kw_4e555de4c09b0de5,Undirected,0.193891,1,4.157541,changement,espace public
+kw_765a0fa72916f1cc,kw_79d491e2a3e774a6,Undirected,0.193755,1,4.161151,Paraguay,Amérique
+kw_1809c9dab66844f7,kw_62a5d9a4c125ebfb,Undirected,0.193102,2,4.178609,quartier,développement durable
+kw_4884944b03752cce,kw_e71620464261e517,Undirected,0.192682,0,4.18991,Bolivie,fleuve
+kw_96e1eeaaf65c058c,kw_a74e115633529e07,Undirected,0.192161,7,4.203956,Brésil,États-Unis
+kw_3b2e8be446d416c0,kw_765a0fa72916f1cc,Undirected,0.191696,1,4.216582,Cuba,Paraguay
+kw_8128f19ef152b0e0,kw_a2b492eac6c2f6c8,Undirected,0.191598,2,4.219255,drainage,évangélisation
+kw_587d4e631b60ea8b,kw_7a5efa60c5709a57,Undirected,0.191387,7,4.225014,parenté,mise en scène
+kw_594f6efe5d127650,kw_fe93229942cb1ac7,Undirected,0.190386,1,4.252497,mode de vie,développement économique
+kw_a74e115633529e07,kw_f3c24fd69100a91d,Undirected,0.190004,7,4.263037,États-Unis,pauvreté
+kw_cbe54787ae132a0d,kw_d5223b2f60c6193a,Undirected,0.189887,0,4.266279,violence,gouvernement
+kw_00e71198c8c49d67,kw_b75cdd4ddb184048,Undirected,0.189654,3,4.272758,Amérique du Sud,Mexico (ville)
+kw_87bc01362fbc0f45,kw_f3c24fd69100a91d,Undirected,0.189549,7,4.275671,mouvement,pauvreté
+kw_a775ace8a3ae26bc,kw_b370dd6178a9cb32,Undirected,0.188846,1,4.29532,guerre,rituel
+kw_28dbc6352f16cea8,kw_ed78eaeb65b0d0c1,Undirected,0.188766,3,4.297563,approvisionnement en eau,art contemporain
+kw_a328c4d2a8fb8444,kw_e368520cfcf93386,Undirected,0.188198,1,4.313554,Jésuites,vote
+kw_195a03e0ebb3bc43,kw_2a7c366dc0dfe589,Undirected,0.186836,5,4.352274,Londres,Pâris
+kw_8b82141cb6eb69dd,kw_bd579ab7cb1cde0c,Undirected,0.186717,1,4.35569,Indiens,Créoles
+kw_cbe54787ae132a0d,kw_ee1e409d8bc6fd8f,Undirected,0.185761,0,4.383272,violence,crise sociale
+kw_87bc01362fbc0f45,kw_a74e115633529e07,Undirected,0.185532,7,4.389911,mouvement,États-Unis
+kw_31f5a54ff8634aa9,kw_ea9e736277840d93,Undirected,0.185519,1,4.39029,changement,multiculturalisme
+kw_cbe54787ae132a0d,kw_f286084a0d3f311b,Undirected,0.185435,0,4.392719,violence,Belize
+kw_04a44dfc82482e29,kw_8b82141cb6eb69dd,Undirected,0.185036,1,4.404362,nationalisme,Indiens
+kw_4e555de4c09b0de5,kw_fe93229942cb1ac7,Undirected,0.1848,1,4.411242,espace public,développement économique
+kw_4b8881416cc0420f,kw_893cfee0b9540597,Undirected,0.184623,2,4.416435,enseignement,crise économique
+kw_2063884d09f82703,kw_999e89d62b1a1a90,Undirected,0.183413,4,4.452162,empire,crise politique
+kw_4e555de4c09b0de5,kw_6e170d8c27115fd1,Undirected,0.183194,1,4.458703,espace public,souveraineté
+kw_247eb2bafb522630,kw_569391b90e0a2bca,Undirected,0.181866,7,4.498541,Nordeste,Pueblos
+kw_6570b197906c0ca5,kw_f3c24fd69100a91d,Undirected,0.181564,7,4.507696,frontière,pauvreté
+kw_62a5d9a4c125ebfb,kw_fc897c9a3b56185d,Undirected,0.180883,2,4.528447,développement durable,artisanat
+kw_154a134b838a419d,kw_5f4206551e9a2705,Undirected,0.180299,1,4.546339,Amérique centrale,Chiapas
+kw_8b82141cb6eb69dd,kw_a66b88725add8641,Undirected,0.18,1,4.555554,Indiens,communauté
+kw_a328c4d2a8fb8444,kw_b370dd6178a9cb32,Undirected,0.179546,1,4.569611,Jésuites,rituel
+kw_a0115ec7aa6861f7,kw_f3c24fd69100a91d,Undirected,0.178038,7,4.616792,structure sociale,pauvreté
+kw_893cfee0b9540597,kw_ee705ed1dd02bef7,Undirected,0.176997,2,4.649806,crise économique,recensement
+kw_345eab6d09efb3b5,kw_ea9e736277840d93,Undirected,0.176914,1,4.652476,révolution,multiculturalisme
+kw_6e170d8c27115fd1,kw_a2fdc1b0319e3c3d,Undirected,0.176778,1,4.656825,souveraineté,bourgeoisie
+kw_569391b90e0a2bca,kw_96e1eeaaf65c058c,Undirected,0.176719,7,4.658689,Pueblos,Brésil
+kw_778f8034336c46c3,kw_a2b492eac6c2f6c8,Undirected,0.176618,2,4.661943,opinion publique,évangélisation
+kw_04a44dfc82482e29,kw_bd579ab7cb1cde0c,Undirected,0.17631,1,4.671813,nationalisme,Créoles
+kw_a66b88725add8641,kw_ea9e736277840d93,Undirected,0.176091,1,4.678895,communauté,multiculturalisme
+kw_778f8034336c46c3,kw_893cfee0b9540597,Undirected,0.176043,2,4.68042,opinion publique,crise économique
+kw_b75cdd4ddb184048,kw_eff4914bdf25c98c,Undirected,0.17489,3,4.717872,Mexico (ville),inégalité sociale
+kw_bd579ab7cb1cde0c,kw_ea9e736277840d93,Undirected,0.173653,1,4.758598,Créoles,multiculturalisme
+kw_1809c9dab66844f7,kw_7e12b01fae843c30,Undirected,0.173578,2,4.761114,quartier,tourisme
+kw_5f15a15f9c0fd839,kw_9e514f2f87257f42,Undirected,0.173478,0,4.764421,Le Mas,mobilité
+kw_04a44dfc82482e29,kw_a775ace8a3ae26bc,Undirected,0.173279,1,4.771038,nationalisme,guerre
+kw_4a124ef8613fd342,kw_569391b90e0a2bca,Undirected,0.172561,7,4.795062,Pérou,Pueblos
+kw_154a134b838a419d,kw_6e170d8c27115fd1,Undirected,0.171875,1,4.818175,Amérique centrale,souveraineté
+kw_247eb2bafb522630,kw_82f9806d5ec99f5f,Undirected,0.171867,7,4.818466,Nordeste,organisations
+kw_00aa8afc6249b4ed,kw_4c65b8954410d792,Undirected,0.1717,6,4.824119,société,politique
+kw_999e89d62b1a1a90,kw_b6793d495eaeb2c8,Undirected,0.171197,4,4.841213,crise politique,Venezuela
+kw_96e1eeaaf65c058c,kw_a0115ec7aa6861f7,Undirected,0.17053,7,4.864069,Brésil,structure sociale
+kw_6e170d8c27115fd1,kw_fe93229942cb1ac7,Undirected,0.168972,1,4.918132,souveraineté,développement économique
+kw_9e514f2f87257f42,kw_c66069144aa1583a,Undirected,0.168463,0,4.936021,mobilité,division sexuelle
+kw_4c65b8954410d792,kw_9faba41748422c60,Undirected,0.168416,6,4.937683,politique,histoire
+kw_18d50c30ef806e2c,kw_9e514f2f87257f42,Undirected,0.168362,0,4.939586,manuscrit,mobilité
+kw_9e09034d65d5aced,kw_9e514f2f87257f42,Undirected,0.167918,0,4.955276,clientèle,mobilité
+kw_4b8881416cc0420f,kw_7e12b01fae843c30,Undirected,0.165681,2,5.035704,enseignement,tourisme
+kw_569391b90e0a2bca,kw_b50c76913eb6c0a3,Undirected,0.164976,7,5.061489,Pueblos,mondialisation
+kw_8b82141cb6eb69dd,kw_b370dd6178a9cb32,Undirected,0.164896,1,5.064414,Indiens,rituel
+kw_01a8a5f904d5fa38,kw_2a7c366dc0dfe589,Undirected,0.160718,5,5.222076,Limas,Pâris
+kw_990f341a8c66f91b,kw_fa9d9a75559ac6ec,Undirected,0.158644,4,5.303416,clientélisme,Chili
+kw_990f341a8c66f91b,kw_f3ca2f3f81523fc1,Undirected,0.158517,4,5.308458,clientélisme,Costa Rica
+kw_990f341a8c66f91b,kw_c44e85a53829c556,Undirected,0.158334,4,5.315751,clientélisme,France
+kw_0bc321df90ea4b85,kw_4c65b8954410d792,Undirected,0.158166,6,5.322457,culture,politique
+kw_04a44dfc82482e29,kw_a328c4d2a8fb8444,Undirected,0.156053,1,5.408062,nationalisme,Jésuites
+kw_587d4e631b60ea8b,kw_82f9806d5ec99f5f,Undirected,0.15505,7,5.449536,parenté,organisations
+kw_990f341a8c66f91b,kw_bf97871dea81b6b8,Undirected,0.154797,4,5.460079,clientélisme,Mexique
+kw_990f341a8c66f91b,kw_b6793d495eaeb2c8,Undirected,0.153714,4,5.50559,clientélisme,Venezuela
+kw_091246f469381788,kw_b370dd6178a9cb32,Undirected,0.153199,1,5.527468,religion,rituel
+kw_077a510bb9e0c138,kw_4c65b8954410d792,Undirected,0.152718,6,5.548013,patrimoine,politique
+kw_04a44dfc82482e29,kw_ea9e736277840d93,Undirected,0.152563,1,5.554649,nationalisme,multiculturalisme
+kw_4a124ef8613fd342,kw_6570b197906c0ca5,Undirected,0.152391,7,5.562083,Pérou,frontière
+kw_53ef90995fa69f5b,kw_6570b197906c0ca5,Undirected,0.149732,7,5.67858,géographie,frontière
+kw_6570b197906c0ca5,kw_b50c76913eb6c0a3,Undirected,0.149673,7,5.681238,frontière,mondialisation
+kw_077a510bb9e0c138,kw_0bc321df90ea4b85,Undirected,0.149564,6,5.686118,patrimoine,culture
+kw_3c19047638940b55,kw_6570b197906c0ca5,Undirected,0.149341,7,5.696066,Europe,frontière
+kw_71f39ca8d527f49b,kw_a775ace8a3ae26bc,Undirected,0.148968,1,5.712836,catholicisme,guerre
+kw_62a5d9a4c125ebfb,kw_778f8034336c46c3,Undirected,0.143902,2,5.949157,développement durable,opinion publique
+kw_71f39ca8d527f49b,kw_8b82141cb6eb69dd,Undirected,0.141623,1,6.061009,catholicisme,Indiens
+kw_077a510bb9e0c138,kw_9faba41748422c60,Undirected,0.141209,6,6.081686,patrimoine,histoire
+kw_71f39ca8d527f49b,kw_a328c4d2a8fb8444,Undirected,0.13573,1,6.367567,catholicisme,Jésuites
+kw_778f8034336c46c3,kw_8128f19ef152b0e0,Undirected,0.135193,2,6.396852,opinion publique,drainage
+kw_778f8034336c46c3,kw_ee705ed1dd02bef7,Undirected,0.134421,2,6.439314,opinion publique,recensement
+kw_00aa8afc6249b4ed,kw_077a510bb9e0c138,Undirected,0.130017,6,6.691321,société,patrimoine
+kw_04a44dfc82482e29,kw_71f39ca8d527f49b,Undirected,0.123165,1,7.119199,nationalisme,catholicisme
+kw_19eb5b4ee1eac901,kw_ba14880aaee660c9,Undirected,0.109589,1,8.125028,État,philosophie
+kw_af068eac3ff9e101,kw_ba14880aaee660c9,Undirected,0.109588,1,8.125087,Philippines,philosophie
+kw_0b7b878628277a54,kw_ba14880aaee660c9,Undirected,0.109588,1,8.125095,amnistie,philosophie
+kw_ba14880aaee660c9,kw_dd8d07869b9f2f66,Undirected,0.109587,1,8.125158,philosophie,honneur
+kw_267d5e95c2372dc3,kw_5d135c641696c828,Undirected,0.109511,1,8.131481,altérité,sociologie
+kw_5d135c641696c828,kw_f877f8bf8af21ce2,Undirected,0.109226,1,8.155321,sociologie,tabac
+kw_5d135c641696c828,kw_ebc0fb05aeb23819,Undirected,0.109226,1,8.155353,sociologie,Patrimonio
+kw_5d135c641696c828,kw_f9ae19d2f5b2bb3d,Undirected,0.109225,1,8.155439,sociologie,balance
+kw_c07fc5699ff31ddf,kw_d062abb646cbb601,Undirected,0.090937,3,9.996664,lutte politique,parti politique
+kw_d062abb646cbb601,kw_eff4914bdf25c98c,Undirected,0.090848,3,10.007388,parti politique,inégalité sociale
+kw_2837dfa044701da5,kw_d062abb646cbb601,Undirected,0.089741,3,10.143204,organisation sociale,parti politique
+kw_76b61f7e37c6e278,kw_d062abb646cbb601,Undirected,0.089398,3,10.185875,classe sociale,parti politique
+kw_66c0b4da9acfbb38,kw_9f7451ac5b14ba8b,Undirected,0.089232,3,10.206734,vie quotidienne,transport
+kw_19065cc23c51f657,kw_66c0b4da9acfbb38,Undirected,0.089167,3,10.214884,droit coutumier,vie quotidienne
+kw_66c0b4da9acfbb38,kw_86116898285bebf7,Undirected,0.088793,3,10.262117,vie quotidienne,mythe
+kw_0abf56e189843851,kw_d062abb646cbb601,Undirected,0.088643,3,10.281207,discours politique,parti politique
+kw_66c0b4da9acfbb38,kw_b3bbe4bda4b799f4,Undirected,0.086664,3,10.538848,vie quotidienne,changement social
+kw_5fdf44e1c12b26ab,kw_66c0b4da9acfbb38,Undirected,0.084042,3,10.898848,cultures américaines,vie quotidienne
+kw_99dcff79f019191a,kw_e368520cfcf93386,Undirected,0.079792,1,11.53251,Michoacan,vote
+kw_99dcff79f019191a,kw_9eaaf3b4f22f750b,Undirected,0.076102,1,12.140251,Michoacan,Cochabamba
+kw_091246f469381788,kw_99dcff79f019191a,Undirected,0.07485,1,12.360131,religion,Michoacan
+kw_5708bd80946f4973,kw_99dcff79f019191a,Undirected,0.074836,1,12.362588,économie,Michoacan
+kw_6c3279d522556ec2,kw_99dcff79f019191a,Undirected,0.074496,1,12.423617,christianisme,Michoacan

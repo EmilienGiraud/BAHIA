@@ -1,9 +1,10 @@
 from __future__ import annotations
 
+import json
 from textwrap import dedent
 
 
-PROMPT_VERSION = "documentary_keywords_v6_general_specialized_explained"
+PROMPT_VERSION = "documentary_keywords_v7_general_specialized"
 
 
 def truncate_text(text: str, *, max_chars: int) -> str:
@@ -20,10 +21,26 @@ def build_keyword_prompt(
     input_text: str,
     top_n: int,
     max_input_chars: int,
+    allowed_keywords: list[str] | None = None,
 ) -> str:
     excerpt = truncate_text(input_text, max_chars=max_input_chars)
     keyword_count = max(1, top_n)
     total_keyword_count = keyword_count * 2
+    controlled_vocabulary_block = ""
+    if allowed_keywords:
+        controlled_vocabulary_block = dedent(
+            f"""
+
+            THESAURUS PACTOLS AUTORISE POUR LE CHOIX DES MOTS-CLES:
+            {json.dumps(allowed_keywords, ensure_ascii=False)}
+
+            CONTRAINTE ABSOLUE SUR LE THESAURUS:
+            - tu dois choisir les mots-cles uniquement dans le thesaurus PACTOLS ci-dessus
+            - chaque mot-cle doit etre copie exactement depuis la liste PACTOLS autorisee
+            - ne produire aucun terme absent de ce thesaurus
+            - si la liste ne permet pas de remplir une categorie, produire moins de mots-cles plutot que d'inventer
+            """
+        ).rstrip()
 
     return dedent(
         f"""
@@ -33,23 +50,14 @@ def build_keyword_prompt(
         Retourne uniquement ce JSON, sans phrase avant ou apres:
         {{
           "general_keywords": ["mot-cle general 1", "mot-cle general 2", "mot-cle general 3", "mot-cle general 4", "mot-cle general 5"],
-          "specialized_keywords": ["mot-cle specialise 1", "mot-cle specialise 2", "mot-cle specialise 3", "mot-cle specialise 4", "mot-cle specialise 5"],
-          "selection_explanation": {{
-            "general_keywords": "Explique en une phrase pourquoi ces categories generales indexent l'article.",
-            "specialized_keywords": "Explique en une phrase pourquoi ces termes specialises sont centraux dans l'article.",
-            "selection_method": "Explique en une phrase comment les mots-cles ont ete choisis."
-          }}
+          "specialized_keywords": ["mot-cle specialise 1", "mot-cle specialise 2", "mot-cle specialise 3", "mot-cle specialise 4", "mot-cle specialise 5"]
         }}
 
         CONTRAINTES:
         - exactement {keyword_count} mots-cles dans "general_keywords"
         - exactement {keyword_count} mots-cles dans "specialized_keywords"
         - exactement {total_keyword_count} mots-cles au total
-        - inclure le bloc "selection_explanation"
-        - dans "selection_explanation", expliquer les choix sans resumer l'article
-        - dans "selection_explanation.general_keywords", justifier les categories larges choisies
-        - dans "selection_explanation.specialized_keywords", justifier les objets, lieux, groupes, pratiques, periodes ou notions precises choisies
-        - dans "selection_explanation.selection_method", indiquer les criteres utilises: centralite dans l'article, presence dans les zones importantes, utilite documentaire, distinction general/specialise
+        - ne pas inclure d'explication, justification, methode de selection ou commentaire
         - mots-cles courts, documentaires, nominaux, sans phrase complete
         - pas de resume
         - pas d'explication hors du JSON
@@ -67,6 +75,7 @@ def build_keyword_prompt(
         - dans "specialized_keywords", garder les termes precis seulement s'ils sont centraux pour comprendre l'article
         - produire des mots-cles qui pourraient figurer dans une base documentaire
         - langue des mots-cles: {language or "langue dominante du texte"}
+        {controlled_vocabulary_block}
 
         TITRE: {title or ""}
         SOUS-TITRE: {subtitle or ""}

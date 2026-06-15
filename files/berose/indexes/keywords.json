@@ -1,0 +1,1285 @@
+{
+  "schema": "berose_keywords_v1",
+  "meta": {
+    "source": "Bérose",
+    "site_url": "https://www.berose.fr/",
+    "sitemap_url": "https://www.berose.fr/sitemap.xml",
+    "generated_at": "2026-05-29T13:41:45.159585+00:00",
+    "article_urls_in_sitemap": 2000,
+    "articles_crawled": 20,
+    "articles_with_keywords": 11,
+    "keyword_count": 54,
+    "note": "Standalone Bérose export. It does not read or write files/terrain.",
+    "error_count": 0
+  },
+  "keywords": [
+    {
+      "id": "berose_kw_1749188e0286",
+      "label": "Alfred Haddon",
+      "normalized_label": "alfred haddon",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4305,
+        4308
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4305.html",
+        "https://www.berose.fr/article4308.html"
+      ],
+      "label_variants": [
+        "Alfred Haddon"
+      ]
+    },
+    {
+      "id": "berose_kw_c455b2914a72",
+      "label": "Alfred Kroeber",
+      "normalized_label": "alfred kroeber",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Alfred Kroeber"
+      ]
+    },
+    {
+      "id": "berose_kw_d551062d2020",
+      "label": "Alfred Métraux",
+      "normalized_label": "alfred metraux",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Alfred Métraux"
+      ]
+    },
+    {
+      "id": "berose_kw_c0e0f1677c07",
+      "label": "Amefricanité",
+      "normalized_label": "amefricanite",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4302,
+        4310,
+        4313
+      ],
+      "article_count": 3,
+      "article_urls": [
+        "https://www.berose.fr/article4302.html",
+        "https://www.berose.fr/article4310.html",
+        "https://www.berose.fr/article4313.html"
+      ],
+      "label_variants": [
+        "Amefricanité"
+      ]
+    },
+    {
+      "id": "berose_kw_eaa059476897",
+      "label": "Art contemporain",
+      "normalized_label": "art contemporain",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Art contemporain"
+      ]
+    },
+    {
+      "id": "berose_kw_582544ffc06f",
+      "label": "Bruce, John S. (1848–1928)",
+      "normalized_label": "bruce john s 1848 1928",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4305,
+        4308
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4305.html",
+        "https://www.berose.fr/article4308.html"
+      ],
+      "label_variants": [
+        "Bruce, John S. (1848–1928)"
+      ]
+    },
+    {
+      "id": "berose_kw_aad7ae786c26",
+      "label": "Classification raciale",
+      "normalized_label": "classification raciale",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html"
+      ],
+      "label_variants": [
+        "Classification raciale"
+      ]
+    },
+    {
+      "id": "berose_kw_6ae15c5b560c",
+      "label": "Claude Lévi-Strauss",
+      "normalized_label": "claude levi strauss",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Claude Lévi-Strauss"
+      ]
+    },
+    {
+      "id": "berose_kw_d5de597fc461",
+      "label": "Columbia University",
+      "normalized_label": "columbia university",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Columbia University"
+      ]
+    },
+    {
+      "id": "berose_kw_efb04f17ddbf",
+      "label": "Concepts",
+      "normalized_label": "concepts",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297,
+        4300
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html",
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Concepts"
+      ]
+    },
+    {
+      "id": "berose_kw_e21ec21ef70d",
+      "label": "Culture matérielle",
+      "normalized_label": "culture materielle",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Culture matérielle"
+      ]
+    },
+    {
+      "id": "berose_kw_e64b94501108",
+      "label": "Culture populaire",
+      "normalized_label": "culture populaire",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html"
+      ],
+      "label_variants": [
+        "Culture populaire"
+      ]
+    },
+    {
+      "id": "berose_kw_9d47d5efe95f",
+      "label": "Deborah Lifchitz",
+      "normalized_label": "deborah lifchitz",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Deborah Lifchitz"
+      ]
+    },
+    {
+      "id": "berose_kw_2cdd7e9f7fc6",
+      "label": "Denise Paulme",
+      "normalized_label": "denise paulme",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Denise Paulme"
+      ]
+    },
+    {
+      "id": "berose_kw_6ba3885c722c",
+      "label": "Diffusion culturelle",
+      "normalized_label": "diffusion culturelle",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html"
+      ],
+      "label_variants": [
+        "Diffusion culturelle"
+      ]
+    },
+    {
+      "id": "berose_kw_0aefff45d1fb",
+      "label": "Dina Dreyfus",
+      "normalized_label": "dina dreyfus",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Dina Dreyfus"
+      ]
+    },
+    {
+      "id": "berose_kw_05273a428066",
+      "label": "Ethnographes et anthropologues",
+      "normalized_label": "ethnographes et anthropologues",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296,
+        4299,
+        4302,
+        4305,
+        4308,
+        4310,
+        4313,
+        4314
+      ],
+      "article_count": 8,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html",
+        "https://www.berose.fr/article4299.html",
+        "https://www.berose.fr/article4302.html",
+        "https://www.berose.fr/article4305.html",
+        "https://www.berose.fr/article4308.html",
+        "https://www.berose.fr/article4310.html",
+        "https://www.berose.fr/article4313.html",
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Ethnographes et anthropologues"
+      ]
+    },
+    {
+      "id": "berose_kw_f0e87e1274b7",
+      "label": "Ethnological Society of London",
+      "normalized_label": "ethnological society of london",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html"
+      ],
+      "label_variants": [
+        "Ethnological Society of London"
+      ]
+    },
+    {
+      "id": "berose_kw_534e992dd7be",
+      "label": "Europe",
+      "normalized_label": "europe",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html"
+      ],
+      "label_variants": [
+        "Europe"
+      ]
+    },
+    {
+      "id": "berose_kw_7388fc029b40",
+      "label": "Expédition anthropologique de Cambridge au détroit de Torres",
+      "normalized_label": "expedition anthropologique de cambridge au detroit de torres",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4305,
+        4308
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4305.html",
+        "https://www.berose.fr/article4308.html"
+      ],
+      "label_variants": [
+        "Expédition anthropologique de Cambridge au détroit de Torres"
+      ]
+    },
+    {
+      "id": "berose_kw_9c95b929d518",
+      "label": "Femme anthropologue",
+      "normalized_label": "femme anthropologue",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Femme anthropologue"
+      ]
+    },
+    {
+      "id": "berose_kw_b99911a418e7",
+      "label": "Folklore européen",
+      "normalized_label": "folklore europeen",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html"
+      ],
+      "label_variants": [
+        "Folklore européen"
+      ]
+    },
+    {
+      "id": "berose_kw_196f53492f0e",
+      "label": "Gananath Obeyesekere",
+      "normalized_label": "gananath obeyesekere",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Gananath Obeyesekere"
+      ]
+    },
+    {
+      "id": "berose_kw_19a5c065230f",
+      "label": "Genre",
+      "normalized_label": "genre",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314,
+        4317
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html",
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Genre"
+      ]
+    },
+    {
+      "id": "berose_kw_d11ea238718f",
+      "label": "Georgette Soustelle",
+      "normalized_label": "georgette soustelle",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Georgette Soustelle"
+      ]
+    },
+    {
+      "id": "berose_kw_84f5f099949e",
+      "label": "Germaine Tillion",
+      "normalized_label": "germaine tillion",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Germaine Tillion"
+      ]
+    },
+    {
+      "id": "berose_kw_0ec88726da5b",
+      "label": "Gonzalez, Lélia (1935-1994)",
+      "normalized_label": "gonzalez lelia 1935 1994",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4302,
+        4310,
+        4313
+      ],
+      "article_count": 3,
+      "article_urls": [
+        "https://www.berose.fr/article4302.html",
+        "https://www.berose.fr/article4310.html",
+        "https://www.berose.fr/article4313.html"
+      ],
+      "label_variants": [
+        "Gonzalez, Lélia (1935-1994)"
+      ]
+    },
+    {
+      "id": "berose_kw_64c059b5ac3b",
+      "label": "Histoire de l'ethnographie et du folklore de l'Europe 16e‑19e siècles",
+      "normalized_label": "histoire de l ethnographie et du folklore de l europe 16e 19e siecles",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html"
+      ],
+      "label_variants": [
+        "Histoire de l'ethnographie et du folklore de l'Europe 16e‑19e siècles"
+      ]
+    },
+    {
+      "id": "berose_kw_2859e2b6c373",
+      "label": "Institutions et revues anthropologiques",
+      "normalized_label": "institutions et revues anthropologiques",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Institutions et revues anthropologiques"
+      ]
+    },
+    {
+      "id": "berose_kw_d3cdd2a5010d",
+      "label": "James Cowles Prichard",
+      "normalized_label": "james cowles prichard",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html"
+      ],
+      "label_variants": [
+        "James Cowles Prichard"
+      ]
+    },
+    {
+      "id": "berose_kw_f4c11ccbb78e",
+      "label": "John S. Bruce",
+      "normalized_label": "john s bruce",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4305,
+        4308
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4305.html",
+        "https://www.berose.fr/article4308.html"
+      ],
+      "label_variants": [
+        "John S. Bruce"
+      ]
+    },
+    {
+      "id": "berose_kw_03251019e904",
+      "label": "Le Guin",
+      "normalized_label": "le guin",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Le Guin"
+      ]
+    },
+    {
+      "id": "berose_kw_5d7bf40acd44",
+      "label": "Lélia Gonzalez",
+      "normalized_label": "lelia gonzalez",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4302,
+        4310,
+        4313
+      ],
+      "article_count": 3,
+      "article_urls": [
+        "https://www.berose.fr/article4302.html",
+        "https://www.berose.fr/article4310.html",
+        "https://www.berose.fr/article4313.html"
+      ],
+      "label_variants": [
+        "Lélia Gonzalez"
+      ]
+    },
+    {
+      "id": "berose_kw_2b3c727067cb",
+      "label": "Marshall Sahlins",
+      "normalized_label": "marshall sahlins",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Marshall Sahlins"
+      ]
+    },
+    {
+      "id": "berose_kw_a6b5731cfb5b",
+      "label": "Museu Nacional (Rio de Janeiro)",
+      "normalized_label": "museu nacional rio de janeiro",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Museu Nacional (Rio de Janeiro)"
+      ]
+    },
+    {
+      "id": "berose_kw_37366bfb6f4f",
+      "label": "Musée",
+      "normalized_label": "musee",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Musée"
+      ]
+    },
+    {
+      "id": "berose_kw_a49d925d45e9",
+      "label": "Musée d'ethnographie du Trocadéro",
+      "normalized_label": "musee d ethnographie du trocadero",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Musée d'ethnographie du Trocadéro"
+      ]
+    },
+    {
+      "id": "berose_kw_34fda6e2fa80",
+      "label": "Musée de l'Homme",
+      "normalized_label": "musee de l homme",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Musée de l'Homme"
+      ]
+    },
+    {
+      "id": "berose_kw_8ae4b0d3519a",
+      "label": "Musée de l’Homme (1938- )",
+      "normalized_label": "musee de l homme 1938",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Musée de l’Homme (1938- )"
+      ]
+    },
+    {
+      "id": "berose_kw_4c1a654718a7",
+      "label": "objets et traditions anthropologiques",
+      "normalized_label": "objets et traditions anthropologiques",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297,
+        4300
+      ],
+      "article_count": 2,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html",
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "objets et traditions anthropologiques"
+      ]
+    },
+    {
+      "id": "berose_kw_74d8f88996a5",
+      "label": "Patrimoine",
+      "normalized_label": "patrimoine",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Patrimoine"
+      ]
+    },
+    {
+      "id": "berose_kw_136fe05a7050",
+      "label": "Paul Rivet",
+      "normalized_label": "paul rivet",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Paul Rivet"
+      ]
+    },
+    {
+      "id": "berose_kw_da279d964588",
+      "label": "Peuples autochtones",
+      "normalized_label": "peuples autochtones",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Peuples autochtones"
+      ]
+    },
+    {
+      "id": "berose_kw_1fb96fe54c63",
+      "label": "Prichard, James Cowles (1786–1848)",
+      "normalized_label": "prichard james cowles 1786 1848",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4296
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4296.html"
+      ],
+      "label_variants": [
+        "Prichard, James Cowles (1786–1848)"
+      ]
+    },
+    {
+      "id": "berose_kw_08652ecc4dfc",
+      "label": "Restitution",
+      "normalized_label": "restitution",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Restitution"
+      ]
+    },
+    {
+      "id": "berose_kw_389582e5d8c6",
+      "label": "Restitution & Anthropologie",
+      "normalized_label": "restitution anthropologie",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4300
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4300.html"
+      ],
+      "label_variants": [
+        "Restitution & Anthropologie"
+      ]
+    },
+    {
+      "id": "berose_kw_d8d4b851dd99",
+      "label": "Sahlins, Marshall (1930-2021)",
+      "normalized_label": "sahlins marshall 1930 2021",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Sahlins, Marshall (1930-2021)"
+      ]
+    },
+    {
+      "id": "berose_kw_08fdcb1c9796",
+      "label": "Savoirs populaires",
+      "normalized_label": "savoirs populaires",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4297
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4297.html"
+      ],
+      "label_variants": [
+        "Savoirs populaires"
+      ]
+    },
+    {
+      "id": "berose_kw_2d309ce90c54",
+      "label": "Structure",
+      "normalized_label": "structure",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "Structure"
+      ]
+    },
+    {
+      "id": "berose_kw_6b247fcca04a",
+      "label": "Thérèse Rivière",
+      "normalized_label": "therese riviere",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4317
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4317.html"
+      ],
+      "label_variants": [
+        "Thérèse Rivière"
+      ]
+    },
+    {
+      "id": "berose_kw_4c786dac2c7a",
+      "label": "University of Chicago",
+      "normalized_label": "university of chicago",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4299
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4299.html"
+      ],
+      "label_variants": [
+        "University of Chicago"
+      ]
+    },
+    {
+      "id": "berose_kw_a610dacf6797",
+      "label": "Ursula K. (1929-2018)",
+      "normalized_label": "ursula k 1929 2018",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Ursula K. (1929-2018)"
+      ]
+    },
+    {
+      "id": "berose_kw_96a3b77436be",
+      "label": "Ursula K. Le Guin",
+      "normalized_label": "ursula k le guin",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Ursula K. Le Guin"
+      ]
+    },
+    {
+      "id": "berose_kw_16e45a897eb6",
+      "label": "Écriture ethnographique",
+      "normalized_label": "ecriture ethnographique",
+      "kind": "berose_keyword",
+      "article_ids": [
+        4314
+      ],
+      "article_count": 1,
+      "article_urls": [
+        "https://www.berose.fr/article4314.html"
+      ],
+      "label_variants": [
+        "Écriture ethnographique"
+      ]
+    }
+  ],
+  "articles": [
+    {
+      "id": 4295,
+      "url": "https://www.berose.fr/article4295.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4296,
+      "url": "https://www.berose.fr/article4296.html",
+      "title": "Seaborne Ethnography, Voyage Art, and the Racial Cartography of Oceania : James Cowles Prichard's “Ethnographical Map of Polynesia” and The Natural History of Man",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Bronwen Douglas",
+        "Douglas, Bronwen"
+      ],
+      "doi": "10.70601/4f7uy3w",
+      "keywords": [
+        "Ethnological Society of London",
+        "James Cowles Prichard",
+        "Classification raciale",
+        "Diffusion culturelle",
+        "Ethnographes et anthropologues",
+        "Prichard, James Cowles (1786–1848)"
+      ],
+      "raw_subjects": [
+        "Ethnological Society of London, James Cowles Prichard, Classification raciale, Diffusion culturelle - Ethnographes et anthropologues - Prichard, James Cowles (1786–1848)"
+      ]
+    },
+    {
+      "id": 4297,
+      "url": "https://www.berose.fr/article4297.html",
+      "title": "De l’occultation à la redécouverte des cultures orales européennes : penser à contre-courant avec la collection “D’autre part”",
+      "year": "2026",
+      "language": "fr",
+      "authors": [
+        "Anton Serdeczny",
+        "Serdeczny, Anton"
+      ],
+      "doi": "10.70601/23qvwf3",
+      "keywords": [
+        "Folklore européen",
+        "Savoirs populaires",
+        "Culture populaire",
+        "Concepts",
+        "objets et traditions anthropologiques",
+        "Europe",
+        "Histoire de l'ethnographie et du folklore de l'Europe 16e‑19e siècles"
+      ],
+      "raw_subjects": [
+        "Folklore européen, Savoirs populaires, Culture populaire - Concepts, objets et traditions anthropologiques - Europe - Histoire de l'ethnographie et du folklore de l'Europe 16e‑19e siècles"
+      ]
+    },
+    {
+      "id": 4298,
+      "url": "https://www.berose.fr/article4298.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4299,
+      "url": "https://www.berose.fr/article4299.html",
+      "title": "Marshall Sahlins : A Life of Transformations",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Alex Golub",
+        "Golub, Alex"
+      ],
+      "doi": "10.70601/67641d2",
+      "keywords": [
+        "Marshall Sahlins",
+        "University of Chicago",
+        "Columbia University",
+        "Claude Lévi-Strauss",
+        "Gananath Obeyesekere",
+        "Structure",
+        "Ethnographes et anthropologues",
+        "Sahlins, Marshall (1930-2021)"
+      ],
+      "raw_subjects": [
+        "Marshall Sahlins, University of Chicago, Columbia University, Claude Lévi-Strauss, Gananath Obeyesekere, Structure - Ethnographes et anthropologues - Sahlins, Marshall (1930-2021)"
+      ]
+    },
+    {
+      "id": 4300,
+      "url": "https://www.berose.fr/article4300.html",
+      "title": "Trazendo de volta os mantos de penas : dos gabinetes de curiosidade à recuperação patrimonial entre os Tupinambá da Serra do Padeiro, Brasil",
+      "year": "2026",
+      "language": "pt_br",
+      "authors": [
+        "Daniela Fernandes Alarcon",
+        "Glicéria Tupinambá",
+        "Alarcon, Daniela Fernandes",
+        "Tupinambá, Glicéria"
+      ],
+      "doi": "10.70601/qscrg39",
+      "keywords": [
+        "Museu Nacional (Rio de Janeiro)",
+        "Alfred Métraux",
+        "Musée",
+        "Peuples autochtones",
+        "Art contemporain",
+        "Culture matérielle",
+        "Patrimoine",
+        "Restitution",
+        "Concepts",
+        "objets et traditions anthropologiques",
+        "Restitution & Anthropologie"
+      ],
+      "raw_subjects": [
+        "Museu Nacional (Rio de Janeiro), Alfred Métraux, Musée, Peuples autochtones, Art contemporain, Culture matérielle, Patrimoine, Restitution - Concepts, objets et traditions anthropologiques - Restitution & Anthropologie"
+      ]
+    },
+    {
+      "id": 4301,
+      "url": "https://www.berose.fr/article4301.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4302,
+      "url": "https://www.berose.fr/article4302.html",
+      "title": "Lélia Gonzalez’s Contribution to Decolonizing Anthropological Thought in Brazil and Beyond",
+      "year": "2026",
+      "language": "fr",
+      "authors": [
+        "Valeria Ribeiro Corossacz",
+        "Ribeiro Corossacz, Valeria"
+      ],
+      "doi": "10.70601/5mtifi8",
+      "keywords": [
+        "Lélia Gonzalez",
+        "Amefricanité",
+        "Ethnographes et anthropologues",
+        "Gonzalez, Lélia (1935-1994)"
+      ],
+      "raw_subjects": [
+        "Lélia Gonzalez , Amefricanité - Ethnographes et anthropologues - Gonzalez, Lélia (1935-1994)"
+      ]
+    },
+    {
+      "id": 4305,
+      "url": "https://www.berose.fr/article4305.html",
+      "title": "Collaborative Ethnography in the Cambridge Anthropological Expedition to the Torres Strait (1898‑99) : Alfred C. Haddon and John S. Bruce",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Arturo Álvarez Roldán",
+        "Álvarez Roldán, Arturo"
+      ],
+      "doi": "10.70601/2oa8swr",
+      "keywords": [
+        "Alfred Haddon",
+        "John S. Bruce",
+        "Expédition anthropologique de Cambridge au détroit de Torres",
+        "Ethnographes et anthropologues",
+        "Bruce, John S. (1848–1928)"
+      ],
+      "raw_subjects": [
+        "Alfred Haddon, John S. Bruce, Expédition anthropologique de Cambridge au détroit de Torres - Ethnographes et anthropologues - Bruce, John S. (1848–1928)"
+      ]
+    },
+    {
+      "id": 4306,
+      "url": "https://www.berose.fr/article4306.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4307,
+      "url": "https://www.berose.fr/article4307.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4308,
+      "url": "https://www.berose.fr/article4308.html",
+      "title": "Collaborative Ethnography in the Cambridge Anthropological Expedition to the Torres Strait (1898‑99) : Alfred C. Haddon and John S. Bruce",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Arturo Álvarez Roldán",
+        "Álvarez Roldán, Arturo"
+      ],
+      "doi": "10.70601/2oa8swr",
+      "keywords": [
+        "Alfred Haddon",
+        "John S. Bruce",
+        "Expédition anthropologique de Cambridge au détroit de Torres",
+        "Ethnographes et anthropologues",
+        "Bruce, John S. (1848–1928)"
+      ],
+      "raw_subjects": [
+        "Alfred Haddon, John S. Bruce, Expédition anthropologique de Cambridge au détroit de Torres - Ethnographes et anthropologues - Bruce, John S. (1848–1928)"
+      ]
+    },
+    {
+      "id": 4309,
+      "url": "https://www.berose.fr/article4309.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4310,
+      "url": "https://www.berose.fr/article4310.html",
+      "title": "Lélia Gonzalez’s Contribution to Decolonizing Anthropological Thought in Brazil and Beyond",
+      "year": "2026",
+      "language": "fr",
+      "authors": [
+        "Valeria Ribeiro Corossacz",
+        "Ribeiro Corossacz, Valeria"
+      ],
+      "doi": "10.70601/5mtifi8",
+      "keywords": [
+        "Lélia Gonzalez",
+        "Amefricanité",
+        "Ethnographes et anthropologues",
+        "Gonzalez, Lélia (1935-1994)"
+      ],
+      "raw_subjects": [
+        "Lélia Gonzalez , Amefricanité - Ethnographes et anthropologues - Gonzalez, Lélia (1935-1994)"
+      ]
+    },
+    {
+      "id": 4311,
+      "url": "https://www.berose.fr/article4311.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4313,
+      "url": "https://www.berose.fr/article4313.html",
+      "title": "A contribuição de Lélia Gonzalez para a decolonização do pensamento antropológico no Brasil e em outros países",
+      "year": "2026",
+      "language": "pt_br",
+      "authors": [
+        "Valeria Ribeiro Corossacz",
+        "Ribeiro Corossacz, Valeria"
+      ],
+      "doi": "10.70601/649lffl",
+      "keywords": [
+        "Lélia Gonzalez",
+        "Amefricanité",
+        "Ethnographes et anthropologues",
+        "Gonzalez, Lélia (1935-1994)"
+      ],
+      "raw_subjects": [
+        "Lélia Gonzalez , Amefricanité - Ethnographes et anthropologues - Gonzalez, Lélia (1935-1994)"
+      ]
+    },
+    {
+      "id": 4314,
+      "url": "https://www.berose.fr/article4314.html",
+      "title": "‘The Daughter of the Great Kroeber’ : Ursula Le Guin and the Literary Usefulness of Anthropology",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Thomas Grillot",
+        "Grillot, Thomas"
+      ],
+      "doi": "10.70601/4s21l3u",
+      "keywords": [
+        "Alfred Kroeber",
+        "Ursula K. Le Guin",
+        "Genre",
+        "Écriture ethnographique",
+        "Ethnographes et anthropologues",
+        "Le Guin",
+        "Ursula K. (1929-2018)"
+      ],
+      "raw_subjects": [
+        "Alfred Kroeber, Ursula K. Le Guin, Genre, Écriture ethnographique - Ethnographes et anthropologues - Le Guin, Ursula K. (1929-2018)"
+      ]
+    },
+    {
+      "id": 4315,
+      "url": "https://www.berose.fr/article4315.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4316,
+      "url": "https://www.berose.fr/article4316.html",
+      "title": "",
+      "year": "",
+      "language": "",
+      "authors": [],
+      "doi": "",
+      "keywords": [],
+      "raw_subjects": []
+    },
+    {
+      "id": 4317,
+      "url": "https://www.berose.fr/article4317.html",
+      "title": "French Women Abroad : Fieldwork Impediments for Women of the Musée d'Ethnographie du Trocadéro and the Musée de l'Homme (1928–1945)",
+      "year": "2026",
+      "language": "en",
+      "authors": [
+        "Sylvie Brassard",
+        "Brassard, Sylvie"
+      ],
+      "doi": "10.70601/2if0446",
+      "keywords": [
+        "Musée de l'Homme",
+        "Paul Rivet",
+        "Musée d'ethnographie du Trocadéro",
+        "Denise Paulme",
+        "Deborah Lifchitz",
+        "Germaine Tillion",
+        "Dina Dreyfus",
+        "Georgette Soustelle",
+        "Thérèse Rivière",
+        "Genre",
+        "Femme anthropologue",
+        "Institutions et revues anthropologiques",
+        "Musée de l’Homme (1938- )"
+      ],
+      "raw_subjects": [
+        "Musée de l'Homme, Paul Rivet, Musée d'ethnographie du Trocadéro, Denise Paulme, Deborah Lifchitz, Germaine Tillion, Dina Dreyfus, Georgette Soustelle, Thérèse Rivière, Genre, Femme anthropologue - Institutions et revues anthropologiques - Musée de l’Homme (1938- )"
+      ]
+    }
+  ]
+}

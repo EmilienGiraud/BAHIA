@@ -1,0 +1,334 @@
+article_count,degree,keyword,keyword_types,normalized_keyword,row_count,source_categories,visualized,weighted_degree
+70,247,politique,extractif; theorique,politique,70,general,True,572
+54,201,société,extractif; theorique,societe,54,general,True,441
+19,98,population,extractif; reformulatif,population,19,general,True,154
+19,90,culture,extractif,culture,19,general,True,153
+17,86,territoire,extractif,territoire,17,general,True,145
+17,93,Amérique latine,a_verifier; extractif; reformulatif; theorique,amerique latine,17,general; specialized,True,142
+15,77,Indiens,extractif; strategique,indien,15,specialized,True,125
+15,70,mouvement,a_verifier; extractif; reformulatif,mouvement,15,general; specialized,True,121
+14,75,histoire,extractif; theorique,histoire,14,general,True,114
+12,72,Brésil,extractif; reformulatif,bresil,12,general; specialized,True,104
+12,71,Mexique,a_verifier; extractif,mexique,12,general; specialized,True,101
+12,74,Chili,extractif; reformulatif,chili,12,general; specialized,True,100
+12,68,communauté,extractif; strategique,communaute,12,general; specialized,True,94
+11,62,démocratie,extractif,democratie,11,general; specialized,True,94
+11,68,Argentine,a_verifier; extractif,argentine,11,specialized,True,94
+11,72,pouvoir,extractif,pouvoir,11,general; specialized,False,93
+10,63,travail,extractif,travail,10,general; specialized,False,84
+9,57,gouvernement,extractif,gouvernement,9,general,False,77
+8,48,Pérou,extractif,perou,8,specialized,False,68
+8,53,colonisation,extractif,colonisation,8,general; specialized,False,68
+8,45,Bolivie,extractif,bolivie,8,specialized,True,67
+7,47,Venezuela,extractif; reformulatif,venezuela,7,specialized,False,61
+7,47,peuples,extractif,peuple,7,general,False,59
+7,47,histoire sociale,a_verifier,histoire sociale,7,general,False,58
+7,36,tourisme,extractif,tourisme,7,general; specialized,False,56
+7,40,pauvreté,extractif; reformulatif,pauvrete,7,general; specialized,False,56
+7,43,Amérique,a_verifier; extractif,amerique,7,general,False,56
+6,38,parti politique,a_verifier; extractif; reformulatif,parti politique,6,specialized,False,50
+6,36,dictature,a_verifier; extractif,dictature,6,specialized,False,50
+6,39,clientélisme,extractif,clientelisme,6,specialized,False,50
+6,35,révolution,extractif,revolution,6,general; specialized,False,49
+6,39,changement,a_verifier; extractif,changement,6,general,False,49
+6,37,commerce,extractif,commerce,6,general; specialized,False,47
+6,40,organisation sociale,a_verifier; extractif; reformulatif,organisation sociale,6,general; specialized,False,46
+5,32,Espagnols,extractif,espagnol,5,specialized,False,44
+5,32,patrimoine,extractif,patrimoine,5,general; specialized,False,43
+5,35,religion,extractif,religion,5,general,False,42
+5,33,mondialisation,extractif,mondialisation,5,general; specialized,False,42
+5,35,La Ville,extractif; strategique,ville,5,general,False,41
+5,32,Jésuites,extractif,jesuite,5,specialized,False,41
+5,37,Créoles,extractif,creole,5,specialized,False,41
+5,33,économie,extractif,economie,5,general,False,40
+5,31,république,extractif,republique,5,general; specialized,False,38
+4,28,développement économique,a_verifier; extractif; reformulatif,developpement economique,4,general; specialized,False,36
+4,28,frontière,extractif,frontiere,4,general; specialized,False,35
+4,29,lutte politique,a_verifier; reformulatif,lutte politique,4,general; specialized,False,34
+4,24,Nordeste,extractif,nordeste,4,specialized,False,33
+4,27,classe sociale,a_verifier; strategique,classe sociale,4,general; specialized,False,33
+4,26,géographie,extractif,geographie,4,general,False,32
+4,25,groupe social,a_verifier,groupe social,4,general; specialized,False,32
+4,26,élection,a_verifier; extractif,election,4,specialized,False,31
+4,24,France,extractif,france,4,general; specialized,False,31
+4,19,développement durable,extractif,developpement durable,4,general; specialized,False,28
+3,24,mode de vie,extractif; reformulatif,mode vie,3,general; specialized,False,27
+3,22,indigène,extractif; reformulatif,indigene,3,specialized,False,27
+3,22,familles,extractif,famille,3,specialized,False,27
+3,25,colonie,extractif,colonie,3,general; specialized,False,27
+3,22,changement social,a_verifier; extractif,changement social,3,general,False,27
+3,21,évangélisation,a_verifier; extractif,evangelisation,3,specialized,False,26
+3,23,violence,extractif,violence,3,general; specialized,False,26
+3,20,souveraineté,a_verifier; extractif,souverainete,3,general; specialized,False,26
+3,23,multiculturalisme,extractif,multiculturalisme,3,general; specialized,False,26
+3,23,inégalité sociale,a_verifier; theorique,inegalite sociale,3,general; specialized,False,26
+3,24,empire,extractif; reformulatif,empire,3,general,False,26
+3,21,Costa Rica,extractif,costa rica,3,specialized,False,26
+3,20,conflit social,a_verifier,conflit social,3,general; specialized,False,26
+3,24,États-Unis,extractif; reformulatif,etats-unis,3,specialized,False,25
+3,24,monarchie,extractif,monarchie,3,general; specialized,False,25
+3,24,migration,extractif,migration,3,general,False,25
+3,20,guerre,extractif,guerre,3,general; specialized,False,25
+3,18,Chiapas,extractif; reformulatif,chiapa,3,specialized,False,25
+3,20,vie sociale,a_verifier; reformulatif,vie sociale,3,general,False,24
+3,20,tradition,extractif,tradition,3,general; specialized,False,24
+3,20,structure sociale,extractif; reformulatif,structure sociale,3,general,False,24
+3,20,forêt amazonienne,a_verifier; extractif,foret amazonienne,3,specialized,False,24
+3,17,espace public,a_verifier; extractif,espace public,3,general; specialized,False,24
+3,20,discours politique,a_verifier; extractif; reformulatif,discour politique,3,specialized,False,24
+3,19,Cochabamba,extractif,cochabamba,3,specialized,False,24
+3,21,rituel,extractif,rituel,3,specialized,False,23
+3,18,Europe,extractif,europe,3,general,False,23
+3,21,christianisme,extractif,christianisme,3,general; specialized,False,23
+3,20,Patagonie,extractif,patagonie,3,specialized,False,22
+2,18,vie quotidienne,extractif; theorique,vie quotidienne,2,general,False,18
+2,16,vie politique,extractif,vie politique,2,general,False,18
+2,17,système économique et social,a_verifier; reformulatif,systeme economique social,2,general; specialized,False,18
+2,17,sociologie,extractif,sociologie,2,general,False,18
+2,16,rapports sociaux,extractif,rapport social,2,general,False,18
+2,16,quartier,extractif,quartier,2,specialized,False,18
+2,18,Pueblos,extractif,pueblo,2,specialized,False,18
+2,18,mobilité sociale,a_verifier; extractif,mobilite sociale,2,general,False,18
+2,17,Michoacan,extractif,michoacan,2,specialized,False,18
+2,18,identité culturelle,a_verifier,identite culturelle,2,specialized,False,18
+2,17,histoire culturelle,a_verifier; reformulatif,histoire culturelle,2,general,False,18
+2,16,crise économique,extractif; strategique,crise economique,2,general,False,18
+2,16,crise politique,reformulatif,crise politique,2,general; specialized,False,18
+2,18,condition sociale,a_verifier; reformulatif,condition sociale,2,general,False,18
+2,18,civilisation,extractif,civilisation,2,general,False,18
+2,17,cartographie,extractif,cartographie,2,specialized,False,18
+2,17,Amérique centrale,a_verifier; extractif,amerique centrale,2,specialized,False,18
+2,14,vote,extractif,vote,2,specialized,False,17
+2,16,période historique,a_verifier,periode historique,2,general,False,17
+2,16,médecine,extractif,medecine,2,general; specialized,False,17
+2,17,Français,extractif,francais,2,specialized,False,17
+2,16,différenciation sociale,a_verifier,differenciation sociale,2,general; specialized,False,17
+2,15,citoyenneté,extractif,citoyennete,2,specialized,False,17
+2,14,capitalisme,a_verifier,capitalisme,2,specialized,False,17
+2,15,bourgeoisie,a_verifier; extractif,bourgeoisie,2,specialized,False,17
+2,15,altérité,extractif,alterite,2,specialized,False,17
+2,15,São Paulo,extractif,sao paulo,2,specialized,False,16
+2,15,syndicat,extractif,syndicat,2,specialized,False,16
+2,14,société civile,extractif,societe civile,2,specialized,False,16
+2,15,réforme,a_verifier; extractif,reforme,2,specialized,False,16
+2,15,Paraguay,extractif,paraguay,2,specialized,False,16
+2,15,musique,extractif,musique,2,general; specialized,False,16
+2,16,milieu urbain,a_verifier; extractif,milieu urbain,2,general; specialized,False,16
+2,15,littérature,extractif,litterature,2,general,False,16
+2,15,Guyane,extractif,guyane,2,specialized,False,16
+2,16,fleuve,extractif,fleuve,2,specialized,False,16
+2,14,Colombie,extractif; reformulatif,colombie,2,specialized,False,16
+2,16,catholicisme,extractif,catholicisme,2,specialized,False,16
+2,16,Amérique du Sud,a_verifier; reformulatif,amerique sud,2,general; specialized,False,16
+2,15,acteur,extractif; reformulatif,acteur,2,specialized,False,16
+2,14,nationalisme,extractif,nationalisme,2,general; specialized,False,15
+2,14,mobilité,extractif,mobilite,2,general; specialized,False,15
+2,13,crise sociale,extractif,crise sociale,2,general; specialized,False,14
+2,12,langue,extractif,langue,2,general,False,12
+1,9,élite,a_verifier,elite,1,specialized,False,9
+1,9,zone semi-aride,extractif,zone semi-aride,1,specialized,False,9
+1,9,Zapotèques,extractif,zapoteque,1,specialized,False,9
+1,9,XIXe siècle,a_verifier,19 siecle,1,specialized,False,9
+1,9,vie intellectuelle,extractif,vie intellectuelle,1,specialized,False,9
+1,9,Vals,extractif,val,1,specialized,False,9
+1,9,Uruguay,reformulatif,uruguay,1,specialized,False,9
+1,9,tuberculose,extractif,tuberculose,1,specialized,False,9
+1,9,transport,reformulatif,transport,1,specialized,False,9
+1,9,transfert de population,reformulatif,transfert population,1,specialized,False,9
+1,9,tradition orale,extractif,tradition orale,1,specialized,False,9
+1,9,sécheresse,extractif,secheresse,1,specialized,False,9
+1,9,système bancaire,extractif,systeme bancaire,1,specialized,False,9
+1,9,syncrétisme,a_verifier,syncretisme,1,specialized,False,9
+1,9,statut du travailleur,a_verifier,statut travailleur,1,specialized,False,9
+1,9,socialisme,extractif,socialisme,1,specialized,False,9
+1,9,Révolution française,extractif,revolution francaise,1,specialized,False,9
+1,9,Républiques d'Asie centrale,a_verifier,republique d'asie centrale,1,specialized,False,9
+1,9,Régions autonomes,a_verifier,region autonome,1,specialized,False,9
+1,9,régime politique,a_verifier,regime politique,1,general,False,9
+1,9,Rio Grande do Norte,a_verifier,rio grande do norte,1,specialized,False,9
+1,9,rhétorique,extractif,rhetorique,1,specialized,False,9
+1,9,religion ibérique,a_verifier,religion iberique,1,specialized,False,9
+1,9,relations économiques,extractif,relation economique,1,general,False,9
+1,9,relation dominant/dominé,reformulatif,relation dominant domine,1,general,False,9
+1,9,relation colon/indigène,reformulatif,relation colon indigene,1,specialized,False,9
+1,9,recensement,extractif,recensement,1,specialized,False,9
+1,9,race,extractif,race,1,specialized,False,9
+1,9,quartier industriel,a_verifier,quartier industriel,1,specialized,False,9
+1,9,Pâris,extractif,paris,1,specialized,False,9
+1,9,protection de l'environnement,extractif,protection l'environnement,1,general,False,9
+1,9,pouvoir politique,a_verifier,pouvoir politique,1,general,False,9
+1,9,politique économique,extractif,politique economique,1,general,False,9
+1,9,plan,extractif,plan,1,specialized,False,9
+1,9,philosophie,extractif,philosophie,1,general,False,9
+1,9,Philippines,extractif,philippine,1,specialized,False,9
+1,9,peuples amérindiens,extractif,peuple amerindien,1,specialized,False,9
+1,9,organisations,extractif,organisation,1,specialized,False,9
+1,9,oligarchie,extractif,oligarchie,1,specialized,False,9
+1,9,métropole,extractif,metropole,1,specialized,False,9
+1,9,mouvement de population,a_verifier,mouvement population,1,specialized,False,9
+1,9,Monde romain,a_verifier,monde romain,1,general,False,9
+1,9,Monde phénicien,a_verifier,monde phenicien,1,general,False,9
+1,9,monde médiéval,a_verifier,monde medieval,1,general,False,9
+1,9,monde antique,a_verifier,monde antique,1,general,False,9
+1,9,mise en scène,extractif,mise en scene,1,specialized,False,9
+1,9,Minas Gerais,a_verifier,mina gerais,1,specialized,False,9
+1,9,Mexico (ville),reformulatif,mexico ville,1,specialized,False,9
+1,9,masque,extractif,masque,1,specialized,False,9
+1,9,marché du travail,extractif,marche travail,1,specialized,False,9
+1,9,marché,extractif,marche,1,specialized,False,9
+1,9,lutte,extractif,lutte,1,specialized,False,9
+1,9,Limas,reformulatif,lima,1,specialized,False,9
+1,9,journal personnel,extractif,journal personnel,1,specialized,False,9
+1,9,jeunesse,extractif,jeunesse,1,specialized,False,9
+1,9,interactions dynamiques,a_verifier,interaction dynamique,1,specialized,False,9
+1,9,immigration,extractif,immigration,1,general,False,9
+1,9,Huastèques,extractif,huasteque,1,specialized,False,9
+1,9,honneur,extractif,honneur,1,specialized,False,9
+1,9,groupe social minoritaire,a_verifier,groupe social minoritaire,1,specialized,False,9
+1,9,gestion des ressources en eau,a_verifier,gestion ressource en eau,1,specialized,False,9
+1,9,Garcia,extractif,garcia,1,specialized,False,9
+1,9,fonctionnaire,a_verifier,fonctionnaire,1,specialized,False,9
+1,9,dépendance socio-économique,a_verifier,dependance socio-economique,1,specialized,False,9
+1,9,déforestation,a_verifier,deforestation,1,specialized,False,9
+1,9,décolonisation,extractif,decolonisation,1,specialized,False,9
+1,9,droit international,reformulatif,droit international,1,specialized,False,9
+1,9,droit coutumier,reformulatif,droit coutumier,1,specialized,False,9
+1,9,District fédéral,extractif,district federal,1,specialized,False,9
+1,9,discours,extractif,discour,1,specialized,False,9
+1,9,culture amérindienne,reformulatif,culture amerindienne,1,specialized,False,9
+1,9,cuivre,extractif,cuivre,1,specialized,False,9
+1,9,courtier,extractif,courtier,1,specialized,False,9
+1,9,corruption,extractif,corruption,1,specialized,False,9
+1,9,cordillère des Andes,a_verifier,cordillere ande,1,specialized,False,9
+1,9,constitution,extractif,constitution,1,specialized,False,9
+1,9,condition de travail,reformulatif,condition travail,1,specialized,False,9
+1,9,concurrence,extractif,concurrence,1,specialized,False,9
+1,9,colonialisme,extractif,colonialisme,1,general,False,9
+1,9,clientèle,extractif,clientele,1,general,False,9
+1,9,chanson,extractif,chanson,1,specialized,False,9
+1,9,chamanisme,extractif,chamanisme,1,specialized,False,9
+1,9,Chaco,extractif,chaco,1,specialized,False,9
+1,9,Belize,extractif,belize,1,specialized,False,9
+1,9,balance,extractif,balance,1,specialized,False,9
+1,9,autochtonie,extractif,autochtonie,1,specialized,False,9
+1,9,Atlantique Nord,a_verifier,atlantique nord,1,specialized,False,9
+1,9,artisanat,extractif,artisanat,1,specialized,False,9
+1,9,approvisionnement en eau,a_verifier,approvisionnement en eau,1,specialized,False,9
+1,9,Andres,extractif,andre,1,specialized,False,9
+1,9,Amazonas,a_verifier,amazona,1,specialized,False,9
+1,9,adolescent,reformulatif,adolescent,1,specialized,False,9
+1,9,administration provinciale,a_verifier,administration provinciale,1,specialized,False,9
+1,9,accroissement démographique,a_verifier,accroissement demographique,1,specialized,False,9
+1,9,abolition de l'esclavage,a_verifier,abolition l'esclavage,1,specialized,False,9
+1,8,État,extractif,etat,1,general,False,8
+1,8,XXIe siècle,a_verifier,21 siecle,1,specialized,False,8
+1,8,viticulture,extractif,viticulture,1,specialized,False,8
+1,8,village,extractif,village,1,specialized,False,8
+1,8,travailleur,a_verifier,travailleur,1,specialized,False,8
+1,8,Séville,a_verifier,seville,1,specialized,False,8
+1,8,Suriname,extractif,suriname,1,specialized,False,8
+1,8,soldat,reformulatif,soldat,1,specialized,False,8
+1,8,sciences humaines et sociales,extractif,science humaine sociale,1,general,False,8
+1,8,résistance,extractif,resistance,1,specialized,False,8
+1,8,répression politique,a_verifier,repression politique,1,general,False,8
+1,8,Rio de Janeiro,extractif,rio janeiro,1,specialized,False,8
+1,8,reconstruction,reformulatif,reconstruction,1,specialized,False,8
+1,8,racisme,extractif,racisme,1,specialized,False,8
+1,8,périphérie urbaine,a_verifier,peripherie urbaine,1,specialized,False,8
+1,8,province,a_verifier,province,1,specialized,False,8
+1,8,protestantisme,extractif,protestantisme,1,specialized,False,8
+1,8,production,extractif,production,1,general,False,8
+1,8,plaidoyer,extractif,plaidoyer,1,specialized,False,8
+1,8,Pauvres,extractif,pauvre,1,specialized,False,8
+1,8,palafitte,reformulatif,palafitte,1,specialized,False,8
+1,8,Méditerranée occidentale,a_verifier,mediterranee occidentale,1,specialized,False,8
+1,8,musée,extractif,musee,1,specialized,False,8
+1,8,marais,extractif,marais,1,specialized,False,8
+1,8,magistrat,extractif,magistrat,1,specialized,False,8
+1,8,législation,extractif,legislation,1,specialized,False,8
+1,8,Louisiane,extractif,louisiane,1,specialized,False,8
+1,8,littoral,extractif,littoral,1,general,False,8
+1,8,Le Mas,extractif,mas,1,specialized,False,8
+1,8,intellectuel,extractif,intellectuel,1,specialized,False,8
+1,8,inondation,a_verifier,inondation,1,specialized,False,8
+1,8,Haïti,a_verifier,haiti,1,specialized,False,8
+1,8,guerre civile,extractif,guerre civile,1,general,False,8
+1,8,grève,extractif,greve,1,specialized,False,8
+1,8,fiscalité,a_verifier,fiscalite,1,specialized,False,8
+1,8,esclavage,extractif,esclavage,1,specialized,False,8
+1,8,développement urbain,extractif,developpement urbain,1,general,False,8
+1,8,droits de l'Homme,extractif,droit l'homme,1,general,False,8
+1,8,drainage,extractif,drainage,1,specialized,False,8
+1,8,distribution,extractif,distribution,1,specialized,False,8
+1,8,dialogue,extractif,dialogue,1,general,False,8
+1,8,cultures américaines,a_verifier,culture americaine,1,general,False,8
+1,8,culte à mystères,a_verifier,culte a mystere,1,specialized,False,8
+1,8,crédit,extractif,credit,1,specialized,False,8
+1,8,construction,extractif,construction,1,general,False,8
+1,8,comportement social,a_verifier,comportement social,1,general,False,8
+1,8,communication,extractif,communication,1,general,False,8
+1,8,chômage,extractif,chomage,1,specialized,False,8
+1,8,charité,extractif,charite,1,specialized,False,8
+1,8,catholiques,extractif,catholique,1,specialized,False,8
+1,8,carnaval,extractif,carnaval,1,specialized,False,8
+1,8,canne à sucre,extractif,canne a sucre,1,specialized,False,8
+1,8,Cadix,a_verifier,cadix,1,specialized,False,8
+1,8,Bourgogne,extractif,bourgogne,1,specialized,False,8
+1,8,Bourbons,extractif,bourbon,1,specialized,False,8
+1,8,Bordeaux,extractif,bordeal,1,specialized,False,8
+1,8,bidonville,a_verifier,bidonville,1,specialized,False,8
+1,8,Bayonne,extractif,bayonne,1,specialized,False,8
+1,8,assassinat,extractif,assassinat,1,specialized,False,8
+1,8,art contemporain,reformulatif,art contemporain,1,specialized,False,8
+1,8,art,extractif,art,1,general,False,8
+1,8,anthropologie sociale,a_verifier,anthropologie sociale,1,general,False,8
+1,8,amnistie,extractif,amnistie,1,specialized,False,8
+1,8,Allemagne de l'Ouest,a_verifier,allemagne l'ouest,1,specialized,False,8
+1,7,événements historiques,a_verifier,evenement historique,1,general,False,7
+1,7,Trujillo,extractif,trujillo,1,specialized,False,7
+1,7,tabac,extractif,tabac,1,specialized,False,7
+1,7,San Pedro,extractif,san pedro,1,specialized,False,7
+1,7,salaire,extractif,salaire,1,specialized,False,7
+1,7,réalisme,extractif,realisme,1,specialized,False,7
+1,7,prostitution,extractif,prostitution,1,specialized,False,7
+1,7,propagande,extractif,propagande,1,specialized,False,7
+1,7,port,extractif,port,1,specialized,False,7
+1,7,personnage,extractif,personnage,1,general,False,7
+1,7,parenté,extractif,parente,1,general,False,7
+1,7,organisation du travail,reformulatif,organisation travail,1,specialized,False,7
+1,7,oralité/écriture,a_verifier,oralite ecriture,1,specialized,False,7
+1,7,opinion publique,reformulatif,opinion publique,1,specialized,False,7
+1,7,mythe,reformulatif,mythe,1,specialized,False,7
+1,7,Marquise,extractif,marquise,1,specialized,False,7
+1,7,Londres,reformulatif,londre,1,specialized,False,7
+1,7,littérature populaire,a_verifier,litterature populaire,1,specialized,False,7
+1,7,homme,extractif,homme,1,general,False,7
+1,7,genre,extractif,genre,1,general,False,7
+1,7,Franciscains,extractif,franciscain,1,specialized,False,7
+1,7,forum,extractif,forum,1,specialized,False,7
+1,7,femme,extractif,femme,1,general,False,7
+1,7,eau,extractif,eau,1,specialized,False,7
+1,7,Dominicains,reformulatif,dominicain,1,specialized,False,7
+1,7,division sexuelle,extractif,division sexuelle,1,specialized,False,7
+1,7,danse,extractif,danse,1,specialized,False,7
+1,7,Cuba,extractif,cuba,1,specialized,False,7
+1,7,couvent,extractif,couvent,1,specialized,False,7
+1,7,corps,extractif,corp,1,specialized,False,7
+1,7,Congo,extractif,congo,1,specialized,False,7
+1,7,concile,extractif,concile,1,specialized,False,7
+1,7,Coca,extractif,coca,1,specialized,False,7
+1,7,cloître,extractif,cloitre,1,specialized,False,7
+1,7,citerne,extractif,citerne,1,specialized,False,7
+1,7,cinéma,extractif,cinema,1,general,False,7
+1,7,carnet de terrain,extractif,carnet terrain,1,specialized,False,7
+1,7,Bible,extractif,bible,1,specialized,False,7
+1,6,richesse,reformulatif,richesse,1,general,False,6
+1,6,Patrimonio,extractif,patrimonio,1,specialized,False,6
+1,6,Panama,extractif,panama,1,specialized,False,6
+1,6,mine d'or,extractif,mine d'or,1,specialized,False,6
+1,6,Bogota,extractif,bogota,1,specialized,False,6
+1,6,anthropologie historique,a_verifier,anthropologie historique,1,general,False,6
+1,5,manuscrit,extractif,manuscrit,1,general,False,5
+1,5,iconographie,extractif,iconographie,1,general,False,5
+1,5,enseignement,extractif,enseignement,1,general,False,5
+1,5,Berlin,extractif,berlin,1,specialized,False,5

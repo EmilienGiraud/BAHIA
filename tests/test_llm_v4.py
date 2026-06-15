@@ -1,6 +1,9 @@
 from __future__ import annotations
 
+import json
+import tempfile
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 from openedition_scraper.llm.pipeline import extract_keywords_from_response, process_articles
@@ -55,7 +58,7 @@ class ControlledVocabularyTests(unittest.TestCase):
 
 
 class LlmPipelineV4Tests(unittest.TestCase):
-    def test_prompt_requests_selection_explanation_block(self):
+    def test_prompt_requests_only_keyword_lists(self):
         prompt = build_keyword_prompt(
             title="Recomposer l'espace domestique",
             subtitle="",
@@ -65,10 +68,26 @@ class LlmPipelineV4Tests(unittest.TestCase):
             max_input_chars=1000,
         )
 
-        self.assertEqual(PROMPT_VERSION, "documentary_keywords_v6_general_specialized_explained")
-        self.assertIn('"selection_explanation"', prompt)
-        self.assertIn('"selection_method"', prompt)
+        self.assertEqual(PROMPT_VERSION, "documentary_keywords_v7_general_specialized")
+        self.assertNotIn('"selection_explanation"', prompt)
+        self.assertNotIn('"selection_method"', prompt)
         self.assertIn("pas d'explication hors du JSON", prompt)
+
+    def test_prompt_can_restrict_keywords_to_an_allowed_list(self):
+        prompt = build_keyword_prompt(
+            title="Recomposer l'espace domestique",
+            subtitle="",
+            language="fr",
+            input_text="Le texte traite de la famille et du logement.",
+            top_n=5,
+            max_input_chars=1000,
+            allowed_keywords=["famille", "habitat"],
+        )
+
+        self.assertIn("THESAURUS PACTOLS AUTORISE POUR LE CHOIX DES MOTS-CLES", prompt)
+        self.assertIn('"famille"', prompt)
+        self.assertIn("tu dois choisir les mots-cles uniquement dans le thesaurus PACTOLS", prompt)
+        self.assertIn("ne produire aucun terme absent de ce thesaurus", prompt)
 
     def test_extract_keywords_from_response_keeps_raw_and_cleaned(self):
         raw, cleaned = extract_keywords_from_response(
@@ -200,6 +219,67 @@ class LlmPipelineV4Tests(unittest.TestCase):
         self.assertTrue(payload["meta"]["rerank_with_tfidf"])
         self.assertEqual(payload["meta"]["tfidf_candidate_count"], 4)
         self.assertEqual(len(payload["results"][0]["tfidf_candidates"]), 4)
+
+    @patch("openedition_scraper.llm.pipeline.OllamaClient.generate")
+    def test_strict_external_vocabulary_discards_non_controlled_keywords(self, mock_generate):
+        articles = [
+            {
+                "review_slug": "cal",
+                "article_id": 1,
+                "lang": "fr",
+                "title": "Famille et habitat",
+                "subtitle": "",
+                "abstract": "Le texte traite de la famille et de l'habitat.",
+                "fulltext": "La famille habite un espace domestique.",
+                "source_keywords": ["famille"],
+            }
+        ]
+        vocabulary_payload = {
+            "meta": {"source": "pactols", "language": "fr"},
+            "concepts": [
+                {
+                    "source": "pactols",
+                    "thesaurus_id": "TH_1",
+                    "thesaurus_name": "Pactols_Sujets",
+                    "concept_id": "1",
+                    "pref_label": "famille",
+                    "ark_id": "26678/example",
+                },
+                {
+                    "source": "pactols",
+                    "thesaurus_id": "TH_1",
+                    "thesaurus_name": "Pactols_Sujets",
+                    "concept_id": "2",
+                    "pref_label": "habitat",
+                    "ark_id": "26678/example2",
+                },
+            ],
+        }
+        mock_generate.return_value = json.dumps(
+            {
+                "general_keywords": ["famille", "mot inventé"],
+                "specialized_keywords": ["habitat"],
+            },
+            ensure_ascii=False,
+        )
+
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            vocabulary_path = Path(tmp_dir) / "pactols.json"
+            vocabulary_path.write_text(json.dumps(vocabulary_payload), encoding="utf-8")
+            payload = process_articles(
+                articles,
+                top_n=2,
+                controlled_vocabulary_path=vocabulary_path,
+                strict_controlled_vocabulary=True,
+                controlled_vocabulary_candidate_count=10,
+                compact=False,
+            )
+
+        result = payload["results"][0]
+        self.assertEqual(result["llm_response"]["general_keywords"], ["famille"])
+        self.assertEqual(result["llm_response"]["specialized_keywords"], ["habitat"])
+        self.assertEqual(set(result["final_keywords"]), {"famille", "habitat"})
+        self.assertTrue(all(item["source"] == "pactols" for item in result["controlled_concepts"]))
 
 
 if __name__ == "__main__":

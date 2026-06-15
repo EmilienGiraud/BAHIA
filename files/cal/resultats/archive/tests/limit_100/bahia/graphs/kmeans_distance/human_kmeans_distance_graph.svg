@@ -1,0 +1,613 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="940" viewBox="0 0 1420 940" role="img">
+<style>
+.title{font:700 28px sans-serif;fill:#1f2937}.subtitle{font:15px sans-serif;fill:#4b5563}
+.edge{stroke:#6b7280;stroke-linecap:round}.node{stroke:#fff;stroke-width:1.6}.label{font:12px sans-serif;fill:#111827;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.small{font:12px sans-serif;fill:#6b7280}
+</style>
+<rect width="1420" height="940" fill="#fbfbf8"/>
+<text x="48" y="50" class="title">Human keywords KMeans-Distance Graph</text>
+<text x="48" y="76" class="subtitle">Edges link nearest keywords inside the same KMeans cluster. Shorter KMeans distance = stronger edge.</text>
+<line class="edge" x1="255.7" y1="400.7" x2="636.7" y2="420.4" stroke-width="1.29" opacity="0.22"><title>livre - Mapuches: distance 4.662455</title></line>
+<line class="edge" x1="473.0" y1="752.4" x2="341.3" y2="559.1" stroke-width="1.30" opacity="0.22"><title>patrimoine - sciences: distance 4.621789</title></line>
+<line class="edge" x1="360.3" y1="346.6" x2="323.6" y2="219.5" stroke-width="1.30" opacity="0.22"><title>mobilité - guerre: distance 4.577543</title></line>
+<line class="edge" x1="793.4" y1="352.9" x2="1028.3" y2="404.0" stroke-width="1.31" opacity="0.22"><title>urbain - communauté: distance 4.534432</title></line>
+<line class="edge" x1="251.2" y1="292.2" x2="526.0" y2="495.0" stroke-width="1.31" opacity="0.22"><title>afro-descendants - Uitoto: distance 4.499343</title></line>
+<line class="edge" x1="360.3" y1="346.6" x2="226.1" y2="331.9" stroke-width="1.31" opacity="0.22"><title>mobilité - quartier: distance 4.496641</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="793.2" y2="338.2" stroke-width="1.32" opacity="0.22"><title>genre - évangélisation: distance 4.486968</title></line>
+<line class="edge" x1="275.3" y1="407.4" x2="636.7" y2="420.4" stroke-width="1.32" opacity="0.22"><title>politique - Mapuches: distance 4.483613</title></line>
+<line class="edge" x1="697.6" y1="385.5" x2="582.5" y2="361.0" stroke-width="1.32" opacity="0.22"><title>partis politiques - développement durable: distance 4.470538</title></line>
+<line class="edge" x1="251.2" y1="292.2" x2="528.2" y2="402.0" stroke-width="1.32" opacity="0.22"><title>afro-descendants - discrimination: distance 4.457807</title></line>
+<line class="edge" x1="473.0" y1="752.4" x2="255.8" y2="850.0" stroke-width="1.32" opacity="0.22"><title>patrimoine - mémoire: distance 4.430993</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="973.7" y2="390.0" stroke-width="1.33" opacity="0.22"><title>revenus - dépense publique: distance 4.422173</title></line>
+<line class="edge" x1="496.3" y1="452.9" x2="655.2" y2="517.3" stroke-width="1.33" opacity="0.22"><title>politisation - Nahuas: distance 4.38518</title></line>
+<line class="edge" x1="661.7" y1="389.2" x2="697.6" y2="385.5" stroke-width="1.33" opacity="0.22"><title>tourisme - partis politiques: distance 4.379272</title></line>
+<line class="edge" x1="496.3" y1="452.9" x2="271.0" y2="451.2" stroke-width="1.33" opacity="0.22"><title>politisation - maloca: distance 4.369932</title></line>
+<line class="edge" x1="177.0" y1="180.0" x2="275.3" y2="407.4" stroke-width="1.34" opacity="0.22"><title>classes sociales - politique: distance 4.346625</title></line>
+<line class="edge" x1="90.0" y1="369.8" x2="275.3" y2="407.4" stroke-width="1.34" opacity="0.22"><title>prostitution - politique: distance 4.31573</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="1161.7" y2="358.8" stroke-width="1.35" opacity="0.22"><title>genre - philosophie de la libération: distance 4.304589</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="950.6" y2="369.0" stroke-width="1.35" opacity="0.22"><title>revenus - vulnérabilité: distance 4.256503</title></line>
+<line class="edge" x1="360.3" y1="346.6" x2="223.9" y2="177.2" stroke-width="1.36" opacity="0.23"><title>mobilité - Parti des travailleurs: distance 4.237619</title></line>
+<line class="edge" x1="749.2" y1="323.5" x2="793.4" y2="352.9" stroke-width="1.36" opacity="0.23"><title>catholicisme - urbain: distance 4.222616</title></line>
+<line class="edge" x1="720.0" y1="393.7" x2="973.7" y2="390.0" stroke-width="1.36" opacity="0.23"><title>emplois verts - dépense publique: distance 4.216837</title></line>
+<line class="edge" x1="973.7" y1="390.0" x2="726.4" y2="399.6" stroke-width="1.36" opacity="0.23"><title>dépense publique - modernité: distance 4.19235</title></line>
+<line class="edge" x1="496.3" y1="452.9" x2="620.0" y2="485.3" stroke-width="1.37" opacity="0.23"><title>politisation - enseignement: distance 4.174022</title></line>
+<line class="edge" x1="496.3" y1="452.9" x2="619.6" y2="484.9" stroke-width="1.37" opacity="0.23"><title>politisation - privatisation: distance 4.172423</title></line>
+<line class="edge" x1="950.6" y1="369.0" x2="720.0" y2="393.7" stroke-width="1.37" opacity="0.23"><title>vulnérabilité - emplois verts: distance 4.158172</title></line>
+<line class="edge" x1="950.6" y1="369.0" x2="726.4" y2="399.6" stroke-width="1.37" opacity="0.23"><title>vulnérabilité - modernité: distance 4.156729</title></line>
+<line class="edge" x1="673.3" y1="332.0" x2="630.8" y2="269.5" stroke-width="1.37" opacity="0.23"><title>mouvements sociaux - échanges scientifiques: distance 4.148778</title></line>
+<line class="edge" x1="385.9" y1="545.3" x2="436.1" y2="457.3" stroke-width="1.37" opacity="0.23"><title>rural - développement rural: distance 4.147794</title></line>
+<line class="edge" x1="961.5" y1="374.4" x2="831.0" y2="406.8" stroke-width="1.37" opacity="0.23"><title>aménagement du territoire - éducation: distance 4.141012</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="793.4" y2="352.9" stroke-width="1.38" opacity="0.23"><title>genre - urbain: distance 4.11353</title></line>
+<line class="edge" x1="793.4" y1="352.9" x2="992.4" y2="411.8" stroke-width="1.39" opacity="0.23"><title>urbain - peuples indigènes: distance 4.048585</title></line>
+<line class="edge" x1="360.3" y1="346.6" x2="259.8" y2="209.7" stroke-width="1.40" opacity="0.23"><title>mobilité - conseils communaux: distance 4.018913</title></line>
+<line class="edge" x1="673.3" y1="332.0" x2="617.0" y2="443.0" stroke-width="1.40" opacity="0.23"><title>mouvements sociaux - clientélisme: distance 3.991715</title></line>
+<line class="edge" x1="565.9" y1="290.5" x2="759.2" y2="409.5" stroke-width="1.40" opacity="0.23"><title>territoire - économie: distance 3.979749</title></line>
+<line class="edge" x1="990.0" y1="352.2" x2="784.2" y2="364.3" stroke-width="1.41" opacity="0.23"><title>transculturalité - décentralisation: distance 3.972172</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="512.5" y2="337.0" stroke-width="1.41" opacity="0.23"><title>catéchisme - rituels: distance 3.962353</title></line>
+<line class="edge" x1="1013.3" y1="373.3" x2="831.0" y2="406.8" stroke-width="1.41" opacity="0.23"><title>patrimoine immatériel - éducation: distance 3.948954</title></line>
+<line class="edge" x1="840.4" y1="415.3" x2="1024.5" y2="383.4" stroke-width="1.41" opacity="0.23"><title>démocratie - OIT: distance 3.948714</title></line>
+<line class="edge" x1="843.0" y1="231.3" x2="630.8" y2="269.5" stroke-width="1.41" opacity="0.23"><title>opinion publique - échanges scientifiques: distance 3.936273</title></line>
+<line class="edge" x1="530.6" y1="370.8" x2="293.2" y2="333.9" stroke-width="1.41" opacity="0.23"><title>chamanisme - desastre: distance 3.931512</title></line>
+<line class="edge" x1="793.2" y1="338.2" x2="992.4" y2="411.8" stroke-width="1.42" opacity="0.23"><title>évangélisation - peuples indigènes: distance 3.887986</title></line>
+<line class="edge" x1="1028.3" y1="404.0" x2="1161.7" y2="358.8" stroke-width="1.43" opacity="0.23"><title>communauté - philosophie de la libération: distance 3.847465</title></line>
+<line class="edge" x1="275.3" y1="407.4" x2="530.6" y2="370.8" stroke-width="1.43" opacity="0.23"><title>politique - chamanisme: distance 3.825533</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="631.4" y2="253.5" stroke-width="1.44" opacity="0.24"><title>assainissement - nation: distance 3.791623</title></line>
+<line class="edge" x1="415.5" y1="451.1" x2="436.1" y2="457.3" stroke-width="1.45" opacity="0.24"><title>frontière - développement rural: distance 3.768323</title></line>
+<line class="edge" x1="290.2" y1="189.2" x2="576.1" y2="117.2" stroke-width="1.45" opacity="0.24"><title>subordination - autonomisation: distance 3.744863</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="1133.4" y2="359.4" stroke-width="1.45" opacity="0.24"><title>genre - risques naturels: distance 3.739532</title></line>
+<line class="edge" x1="612.5" y1="323.9" x2="582.5" y2="361.0" stroke-width="1.46" opacity="0.24"><title>développement régional - développement durable: distance 3.708818</title></line>
+<line class="edge" x1="411.9" y1="447.8" x2="436.1" y2="457.3" stroke-width="1.46" opacity="0.24"><title>créole - développement rural: distance 3.706429</title></line>
+<line class="edge" x1="251.2" y1="292.2" x2="389.8" y2="468.9" stroke-width="1.46" opacity="0.24"><title>afro-descendants - nationalisme: distance 3.697952</title></line>
+<line class="edge" x1="181.2" y1="389.3" x2="302.5" y2="202.5" stroke-width="1.46" opacity="0.24"><title>Tapeba - inégalités: distance 3.692892</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="275.3" y2="407.4" stroke-width="1.46" opacity="0.24"><title>catéchisme - politique: distance 3.688417</title></line>
+<line class="edge" x1="1049.7" y1="283.4" x2="1028.3" y2="404.0" stroke-width="1.48" opacity="0.24"><title>analyse des cadres - communauté: distance 3.618356</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="631.4" y2="253.5" stroke-width="1.49" opacity="0.24"><title>décentralisation - nation: distance 3.583512</title></line>
+<line class="edge" x1="565.9" y1="290.5" x2="630.8" y2="269.5" stroke-width="1.49" opacity="0.24"><title>territoire - échanges scientifiques: distance 3.575284</title></line>
+<line class="edge" x1="673.3" y1="332.0" x2="605.4" y2="432.6" stroke-width="1.49" opacity="0.24"><title>mouvements sociaux - politiques publiques: distance 3.566136</title></line>
+<line class="edge" x1="697.6" y1="385.5" x2="605.4" y2="432.6" stroke-width="1.49" opacity="0.24"><title>partis politiques - politiques publiques: distance 3.562647</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="302.5" y2="202.5" stroke-width="1.50" opacity="0.24"><title>charité - inégalités: distance 3.538555</title></line>
+<line class="edge" x1="749.2" y1="323.5" x2="793.2" y2="338.2" stroke-width="1.50" opacity="0.24"><title>catholicisme - évangélisation: distance 3.523785</title></line>
+<line class="edge" x1="1133.4" y1="359.4" x2="992.4" y2="411.8" stroke-width="1.51" opacity="0.24"><title>risques naturels - peuples indigènes: distance 3.511783</title></line>
+<line class="edge" x1="661.7" y1="389.2" x2="733.0" y2="433.4" stroke-width="1.51" opacity="0.24"><title>tourisme - revues: distance 3.478143</title></line>
+<line class="edge" x1="1028.3" y1="404.0" x2="992.4" y2="411.8" stroke-width="1.51" opacity="0.24"><title>communauté - peuples indigènes: distance 3.472744</title></line>
+<line class="edge" x1="302.5" y1="202.5" x2="147.4" y2="220.1" stroke-width="1.52" opacity="0.24"><title>inégalités - Nouvelle-Espagne: distance 3.464457</title></line>
+<line class="edge" x1="271.0" y1="451.2" x2="251.2" y2="292.2" stroke-width="1.53" opacity="0.24"><title>maloca - afro-descendants: distance 3.424682</title></line>
+<line class="edge" x1="605.4" y1="432.6" x2="582.5" y2="361.0" stroke-width="1.54" opacity="0.25"><title>politiques publiques - développement durable: distance 3.384019</title></line>
+<line class="edge" x1="1161.7" y1="358.8" x2="992.4" y2="411.8" stroke-width="1.54" opacity="0.25"><title>philosophie de la libération - peuples indigènes: distance 3.383411</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="440.0" y2="357.8" stroke-width="1.54" opacity="0.25"><title>tradition - coopérative de crédit: distance 3.371983</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="582.5" y2="361.0" stroke-width="1.54" opacity="0.25"><title>clientélisme - développement durable: distance 3.353706</title></line>
+<line class="edge" x1="322.0" y1="107.2" x2="576.1" y2="117.2" stroke-width="1.55" opacity="0.25"><title>usines récupérées - autonomisation: distance 3.332424</title></line>
+<line class="edge" x1="793.4" y1="352.9" x2="793.2" y2="338.2" stroke-width="1.55" opacity="0.25"><title>urbain - évangélisation: distance 3.325735</title></line>
+<line class="edge" x1="496.3" y1="452.9" x2="512.2" y2="483.2" stroke-width="1.56" opacity="0.25"><title>politisation - exploitation sexuelle: distance 3.313285</title></line>
+<line class="edge" x1="440.0" y1="357.8" x2="571.7" y2="432.3" stroke-width="1.56" opacity="0.25"><title>coopérative de crédit - paternalisme: distance 3.2982</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="271.0" y2="451.2" stroke-width="1.56" opacity="0.25"><title>exploitation sexuelle - maloca: distance 3.288041</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="255.7" y2="400.7" stroke-width="1.56" opacity="0.25"><title>jésuites - livre: distance 3.284739</title></line>
+<line class="edge" x1="636.7" y1="420.4" x2="512.5" y2="337.0" stroke-width="1.57" opacity="0.25"><title>Mapuches - rituels: distance 3.270692</title></line>
+<line class="edge" x1="605.4" y1="432.6" x2="641.4" y2="369.3" stroke-width="1.57" opacity="0.25"><title>politiques publiques - relations internationales: distance 3.258893</title></line>
+<line class="edge" x1="177.0" y1="180.0" x2="302.5" y2="202.5" stroke-width="1.58" opacity="0.25"><title>classes sociales - inégalités: distance 3.230395</title></line>
+<line class="edge" x1="530.6" y1="370.8" x2="255.7" y2="400.7" stroke-width="1.58" opacity="0.25"><title>chamanisme - livre: distance 3.228793</title></line>
+<line class="edge" x1="278.0" y1="320.1" x2="512.5" y2="337.0" stroke-width="1.58" opacity="0.25"><title>encomenderos - rituels: distance 3.219382</title></line>
+<line class="edge" x1="271.0" y1="451.2" x2="389.8" y2="468.9" stroke-width="1.59" opacity="0.25"><title>maloca - nationalisme: distance 3.180927</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="177.0" y2="180.0" stroke-width="1.60" opacity="0.25"><title>catéchisme - classes sociales: distance 3.168788</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="576.1" y2="117.2" stroke-width="1.60" opacity="0.25"><title>Tukano - autonomisation: distance 3.161041</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="1028.3" y2="404.0" stroke-width="1.60" opacity="0.25"><title>genre - communauté: distance 3.152889</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="440.0" y2="357.8" stroke-width="1.60" opacity="0.25"><title>tradition civiliste - coopérative de crédit: distance 3.148746</title></line>
+<line class="edge" x1="440.0" y1="357.8" x2="549.7" y2="412.3" stroke-width="1.60" opacity="0.25"><title>coopérative de crédit - études d’impact: distance 3.134942</title></line>
+<line class="edge" x1="661.7" y1="389.2" x2="605.4" y2="432.6" stroke-width="1.62" opacity="0.25"><title>tourisme - politiques publiques: distance 3.091974</title></line>
+<line class="edge" x1="539.1" y1="402.7" x2="440.0" y2="357.8" stroke-width="1.62" opacity="0.25"><title>artisanat - coopérative de crédit: distance 3.090035</title></line>
+<line class="edge" x1="293.2" y1="333.9" x2="512.5" y2="337.0" stroke-width="1.62" opacity="0.26"><title>desastre - rituels: distance 3.085158</title></line>
+<line class="edge" x1="271.0" y1="451.2" x2="474.9" y2="546.1" stroke-width="1.62" opacity="0.26"><title>maloca - sécheresse: distance 3.070533</title></line>
+<line class="edge" x1="528.2" y1="402.0" x2="389.8" y2="468.9" stroke-width="1.63" opacity="0.26"><title>discrimination - nationalisme: distance 3.063842</title></line>
+<line class="edge" x1="843.0" y1="231.3" x2="1024.5" y2="383.4" stroke-width="1.64" opacity="0.26"><title>opinion publique - OIT: distance 3.013082</title></line>
+<line class="edge" x1="447.7" y1="173.8" x2="576.1" y2="117.2" stroke-width="1.64" opacity="0.26"><title>drainage - autonomisation: distance 3.005977</title></line>
+<line class="edge" x1="251.2" y1="292.2" x2="410.9" y2="384.3" stroke-width="1.65" opacity="0.26"><title>afro-descendants - recensement: distance 2.986151</title></line>
+<line class="edge" x1="647.1" y1="451.8" x2="759.2" y2="409.5" stroke-width="1.65" opacity="0.26"><title>ouvriers - économie: distance 2.973642</title></line>
+<line class="edge" x1="474.9" y1="546.1" x2="658.5" y2="520.3" stroke-width="1.66" opacity="0.26"><title>sécheresse - Teenek: distance 2.948601</title></line>
+<line class="edge" x1="271.0" y1="451.2" x2="410.9" y2="384.3" stroke-width="1.66" opacity="0.26"><title>maloca - recensement: distance 2.94486</title></line>
+<line class="edge" x1="474.9" y1="546.1" x2="655.2" y2="517.3" stroke-width="1.66" opacity="0.26"><title>sécheresse - Nahuas: distance 2.943807</title></line>
+<line class="edge" x1="843.0" y1="231.3" x2="961.5" y2="374.4" stroke-width="1.66" opacity="0.26"><title>opinion publique - aménagement du territoire: distance 2.940682</title></line>
+<line class="edge" x1="341.1" y1="504.6" x2="436.1" y2="457.3" stroke-width="1.67" opacity="0.26"><title>militaire - développement rural: distance 2.921975</title></line>
+<line class="edge" x1="293.2" y1="333.9" x2="255.7" y2="400.7" stroke-width="1.68" opacity="0.26"><title>desastre - livre: distance 2.898552</title></line>
+<line class="edge" x1="223.9" y1="177.2" x2="447.7" y2="173.8" stroke-width="1.68" opacity="0.26"><title>Parti des travailleurs - drainage: distance 2.880401</title></line>
+<line class="edge" x1="278.0" y1="320.1" x2="255.7" y2="400.7" stroke-width="1.69" opacity="0.26"><title>encomenderos - livre: distance 2.876777</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="474.9" y2="546.1" stroke-width="1.69" opacity="0.26"><title>exploitation sexuelle - sécheresse: distance 2.870544</title></line>
+<line class="edge" x1="697.6" y1="385.5" x2="641.4" y2="369.3" stroke-width="1.69" opacity="0.26"><title>partis politiques - relations internationales: distance 2.864696</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="436.1" y2="457.3" stroke-width="1.69" opacity="0.26"><title>ségrégation - développement rural: distance 2.859366</title></line>
+<line class="edge" x1="843.0" y1="231.3" x2="1013.3" y2="373.3" stroke-width="1.70" opacity="0.26"><title>opinion publique - patrimoine immatériel: distance 2.833226</title></line>
+<line class="edge" x1="385.9" y1="545.3" x2="411.9" y2="447.8" stroke-width="1.71" opacity="0.27"><title>rural - créole: distance 2.799936</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="438.5" y2="471.9" stroke-width="1.72" opacity="0.27"><title>ségrégation - Valadés: distance 2.788006</title></line>
+<line class="edge" x1="528.2" y1="402.0" x2="410.9" y2="384.3" stroke-width="1.72" opacity="0.27"><title>discrimination - recensement: distance 2.785235</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="661.7" y2="389.2" stroke-width="1.72" opacity="0.27"><title>clientélisme - tourisme: distance 2.779253</title></line>
+<line class="edge" x1="177.0" y1="180.0" x2="97.1" y2="295.6" stroke-width="1.73" opacity="0.27"><title>classes sociales - Vierge du Carmen: distance 2.762677</title></line>
+<line class="edge" x1="259.8" y1="209.7" x2="447.7" y2="173.8" stroke-width="1.73" opacity="0.27"><title>conseils communaux - drainage: distance 2.736072</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="630.8" y2="269.5" stroke-width="1.73" opacity="0.27"><title>assainissement - échanges scientifiques: distance 2.735986</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="740.5" y2="440.2" stroke-width="1.74" opacity="0.27"><title>clientélisme - ville: distance 2.73088</title></line>
+<line class="edge" x1="389.8" y1="468.9" x2="410.9" y2="384.3" stroke-width="1.74" opacity="0.27"><title>nationalisme - recensement: distance 2.725754</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="410.9" y2="384.3" stroke-width="1.74" opacity="0.27"><title>enseignement - recensement: distance 2.717567</title></line>
+<line class="edge" x1="619.6" y1="484.9" x2="410.9" y2="384.3" stroke-width="1.74" opacity="0.27"><title>privatisation - recensement: distance 2.713766</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="759.2" y2="409.5" stroke-width="1.75" opacity="0.27"><title>clientélisme - économie: distance 2.707397</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="617.0" y2="443.0" stroke-width="1.75" opacity="0.27"><title>femmes - clientélisme: distance 2.702025</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="733.0" y2="433.4" stroke-width="1.75" opacity="0.27"><title>clientélisme - revues: distance 2.697436</title></line>
+<line class="edge" x1="385.9" y1="545.3" x2="415.5" y2="451.1" stroke-width="1.75" opacity="0.27"><title>rural - frontière: distance 2.69091</title></line>
+<line class="edge" x1="518.5" y1="164.4" x2="290.2" y2="189.2" stroke-width="1.75" opacity="0.27"><title>arts plastiques - subordination: distance 2.689095</title></line>
+<line class="edge" x1="673.3" y1="332.0" x2="582.5" y2="361.0" stroke-width="1.76" opacity="0.27"><title>mouvements sociaux - développement durable: distance 2.678254</title></line>
+<line class="edge" x1="259.8" y1="209.7" x2="322.0" y2="107.2" stroke-width="1.76" opacity="0.27"><title>conseils communaux - usines récupérées: distance 2.661772</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="389.8" y2="468.9" stroke-width="1.76" opacity="0.27"><title>exploitation sexuelle - nationalisme: distance 2.660351</title></line>
+<line class="edge" x1="530.6" y1="370.8" x2="512.5" y2="337.0" stroke-width="1.77" opacity="0.27"><title>chamanisme - rituels: distance 2.651999</title></line>
+<line class="edge" x1="438.5" y1="471.9" x2="341.1" y2="504.6" stroke-width="1.77" opacity="0.27"><title>Valadés - militaire: distance 2.651908</title></line>
+<line class="edge" x1="518.5" y1="164.4" x2="323.6" y2="219.5" stroke-width="1.78" opacity="0.27"><title>arts plastiques - guerre: distance 2.622176</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1049.7" y2="283.4" stroke-width="1.78" opacity="0.27"><title>gouvernance - analyse des cadres: distance 2.614916</title></line>
+<line class="edge" x1="612.5" y1="323.9" x2="740.5" y2="440.2" stroke-width="1.79" opacity="0.27"><title>développement régional - ville: distance 2.587804</title></line>
+<line class="edge" x1="177.0" y1="180.0" x2="147.4" y2="220.1" stroke-width="1.80" opacity="0.27"><title>classes sociales - Nouvelle-Espagne: distance 2.564488</title></line>
+<line class="edge" x1="1049.7" y1="283.4" x2="1223.8" y2="302.6" stroke-width="1.80" opacity="0.27"><title>analyse des cadres - racialisation: distance 2.562335</title></line>
+<line class="edge" x1="181.2" y1="389.3" x2="97.1" y2="295.6" stroke-width="1.81" opacity="0.28"><title>Tapeba - Vierge du Carmen: distance 2.548697</title></line>
+<line class="edge" x1="720.0" y1="393.7" x2="620.5" y2="303.4" stroke-width="1.81" opacity="0.28"><title>emplois verts - multiculturalisme: distance 2.545516</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="177.0" y2="180.0" stroke-width="1.81" opacity="0.28"><title>franciscains - classes sociales: distance 2.533663</title></line>
+<line class="edge" x1="275.3" y1="407.4" x2="255.7" y2="400.7" stroke-width="1.82" opacity="0.28"><title>politique - livre: distance 2.521708</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="290.2" y2="189.2" stroke-width="1.82" opacity="0.28"><title>Tukano - subordination: distance 2.516967</title></line>
+<line class="edge" x1="323.6" y1="219.5" x2="322.0" y2="107.2" stroke-width="1.82" opacity="0.28"><title>guerre - usines récupérées: distance 2.511944</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="293.2" y2="333.9" stroke-width="1.82" opacity="0.28"><title>franciscains - desastre: distance 2.506321</title></line>
+<line class="edge" x1="843.0" y1="231.3" x2="990.0" y2="352.2" stroke-width="1.84" opacity="0.28"><title>opinion publique - transculturalité: distance 2.480365</title></line>
+<line class="edge" x1="565.9" y1="290.5" x2="631.4" y2="253.5" stroke-width="1.84" opacity="0.28"><title>territoire - nation: distance 2.470779</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="322.0" y2="107.2" stroke-width="1.84" opacity="0.28"><title>Tukano - usines récupérées: distance 2.468596</title></line>
+<line class="edge" x1="631.4" y1="253.5" x2="630.8" y2="269.5" stroke-width="1.84" opacity="0.28"><title>nation - échanges scientifiques: distance 2.46671</title></line>
+<line class="edge" x1="907.8" y1="427.2" x2="992.4" y2="411.8" stroke-width="1.84" opacity="0.28"><title>genre - peuples indigènes: distance 2.463315</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="612.5" y2="323.9" stroke-width="1.84" opacity="0.28"><title>femmes - développement régional: distance 2.459523</title></line>
+<line class="edge" x1="740.5" y1="440.2" x2="647.1" y2="451.8" stroke-width="1.85" opacity="0.28"><title>ville - ouvriers: distance 2.452318</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="181.2" y2="389.3" stroke-width="1.85" opacity="0.28"><title>catéchisme - Tapeba: distance 2.450958</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="647.1" y2="451.8" stroke-width="1.85" opacity="0.28"><title>femmes - ouvriers: distance 2.445118</title></line>
+<line class="edge" x1="733.0" y1="433.4" x2="647.1" y2="451.8" stroke-width="1.85" opacity="0.28"><title>revues - ouvriers: distance 2.444533</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="410.9" y2="384.3" stroke-width="1.85" opacity="0.28"><title>exploitation sexuelle - recensement: distance 2.442416</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="630.8" y2="269.5" stroke-width="1.85" opacity="0.28"><title>décentralisation - échanges scientifiques: distance 2.44039</title></line>
+<line class="edge" x1="293.2" y1="333.9" x2="147.4" y2="220.1" stroke-width="1.85" opacity="0.28"><title>desastre - Nouvelle-Espagne: distance 2.439295</title></line>
+<line class="edge" x1="733.0" y1="433.4" x2="612.5" y2="323.9" stroke-width="1.85" opacity="0.28"><title>revues - développement régional: distance 2.436374</title></line>
+<line class="edge" x1="528.2" y1="402.0" x2="526.0" y2="495.0" stroke-width="1.86" opacity="0.28"><title>discrimination - Uitoto: distance 2.430494</title></line>
+<line class="edge" x1="1049.7" y1="283.4" x2="1211.8" y2="295.4" stroke-width="1.87" opacity="0.28"><title>analyse des cadres - migration: distance 2.407317</title></line>
+<line class="edge" x1="673.3" y1="332.0" x2="661.7" y2="389.2" stroke-width="1.88" opacity="0.28"><title>mouvements sociaux - tourisme: distance 2.371944</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="385.9" y2="545.3" stroke-width="1.89" opacity="0.28"><title>ségrégation - rural: distance 2.36714</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="278.0" y2="320.1" stroke-width="1.89" opacity="0.28"><title>franciscains - encomenderos: distance 2.355983</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="293.2" y2="333.9" stroke-width="1.90" opacity="0.29"><title>jésuites - desastre: distance 2.340104</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="278.0" y2="320.1" stroke-width="1.90" opacity="0.29"><title>jésuites - encomenderos: distance 2.334208</title></line>
+<line class="edge" x1="223.9" y1="177.2" x2="322.0" y2="107.2" stroke-width="1.90" opacity="0.29"><title>Parti des travailleurs - usines récupérées: distance 2.332297</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="740.5" y2="440.2" stroke-width="1.91" opacity="0.29"><title>famille - ville: distance 2.308584</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="733.0" y2="433.4" stroke-width="1.91" opacity="0.29"><title>famille - revues: distance 2.308363</title></line>
+<line class="edge" x1="733.0" y1="433.4" x2="840.4" y2="415.3" stroke-width="1.91" opacity="0.29"><title>revues - démocratie: distance 2.307861</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="836.3" y2="411.6" stroke-width="1.91" opacity="0.29"><title>femmes - église: distance 2.307795</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="841.3" y2="416.1" stroke-width="1.91" opacity="0.29"><title>femmes - famille: distance 2.307753</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="840.4" y2="415.3" stroke-width="1.91" opacity="0.29"><title>femmes - démocratie: distance 2.307436</title></line>
+<line class="edge" x1="733.0" y1="433.4" x2="836.3" y2="411.6" stroke-width="1.91" opacity="0.29"><title>revues - église: distance 2.307399</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="740.5" y2="440.2" stroke-width="1.91" opacity="0.29"><title>religion - ville: distance 2.307345</title></line>
+<line class="edge" x1="740.5" y1="440.2" x2="845.0" y2="419.6" stroke-width="1.91" opacity="0.29"><title>ville - aires protégées: distance 2.307231</title></line>
+<line class="edge" x1="290.2" y1="189.2" x2="447.7" y2="173.8" stroke-width="1.91" opacity="0.29"><title>subordination - drainage: distance 2.305363</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="323.6" y2="219.5" stroke-width="1.91" opacity="0.29"><title>Tukano - guerre: distance 2.304652</title></line>
+<line class="edge" x1="1133.4" y1="359.4" x2="1275.5" y2="333.5" stroke-width="1.92" opacity="0.29"><title>risques naturels - autogestion: distance 2.297082</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1133.4" y2="359.4" stroke-width="1.92" opacity="0.29"><title>intermédiation - risques naturels: distance 2.29348</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1133.4" y2="359.4" stroke-width="1.93" opacity="0.29"><title>désertification - risques naturels: distance 2.279816</title></line>
+<line class="edge" x1="323.6" y1="219.5" x2="447.7" y2="173.8" stroke-width="1.93" opacity="0.29"><title>guerre - drainage: distance 2.278202</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1125.0" y2="243.6" stroke-width="1.93" opacity="0.29"><title>gouvernance - indépendance: distance 2.26441</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="518.5" y2="164.4" stroke-width="1.94" opacity="0.29"><title>Tukano - arts plastiques: distance 2.250602</title></line>
+<line class="edge" x1="1133.4" y1="359.4" x2="1161.7" y2="358.8" stroke-width="1.95" opacity="0.29"><title>risques naturels - philosophie de la libération: distance 2.237284</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="415.5" y2="451.1" stroke-width="1.95" opacity="0.29"><title>ségrégation - frontière: distance 2.235506</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="138.0" y2="332.7" stroke-width="1.96" opacity="0.29"><title>franciscains - jésuites: distance 2.217378</title></line>
+<line class="edge" x1="518.5" y1="164.4" x2="447.7" y2="173.8" stroke-width="1.97" opacity="0.29"><title>arts plastiques - drainage: distance 2.201768</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="528.2" y2="402.0" stroke-width="1.97" opacity="0.29"><title>enseignement - discrimination: distance 2.192202</title></line>
+<line class="edge" x1="438.5" y1="471.9" x2="385.9" y2="545.3" stroke-width="1.97" opacity="0.29"><title>Valadés - rural: distance 2.191645</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="199.6" y2="267.6" stroke-width="1.97" opacity="0.29"><title>catéchisme - charité: distance 2.188623</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="411.9" y2="447.8" stroke-width="1.97" opacity="0.29"><title>ségrégation - créole: distance 2.187068</title></line>
+<line class="edge" x1="278.0" y1="320.1" x2="147.4" y2="220.1" stroke-width="1.97" opacity="0.29"><title>encomenderos - Nouvelle-Espagne: distance 2.185009</title></line>
+<line class="edge" x1="528.2" y1="402.0" x2="619.6" y2="484.9" stroke-width="1.98" opacity="0.29"><title>discrimination - privatisation: distance 2.181942</title></line>
+<line class="edge" x1="1125.0" y1="243.6" x2="1223.8" y2="302.6" stroke-width="1.98" opacity="0.29"><title>indépendance - racialisation: distance 2.180424</title></line>
+<line class="edge" x1="341.1" y1="504.6" x2="415.5" y2="451.1" stroke-width="1.98" opacity="0.29"><title>militaire - frontière: distance 2.176258</title></line>
+<line class="edge" x1="341.1" y1="504.6" x2="385.9" y2="545.3" stroke-width="1.99" opacity="0.30"><title>militaire - rural: distance 2.149656</title></line>
+<line class="edge" x1="341.1" y1="504.6" x2="411.9" y2="447.8" stroke-width="2.00" opacity="0.30"><title>militaire - créole: distance 2.143958</title></line>
+<line class="edge" x1="410.9" y1="384.3" x2="526.0" y2="495.0" stroke-width="2.00" opacity="0.30"><title>recensement - Uitoto: distance 2.138292</title></line>
+<line class="edge" x1="612.5" y1="323.9" x2="630.8" y2="269.5" stroke-width="2.01" opacity="0.30"><title>développement régional - échanges scientifiques: distance 2.117792</title></line>
+<line class="edge" x1="1125.0" y1="243.6" x2="1049.7" y2="283.4" stroke-width="2.02" opacity="0.30"><title>indépendance - analyse des cadres: distance 2.106081</title></line>
+<line class="edge" x1="389.8" y1="468.9" x2="526.0" y2="495.0" stroke-width="2.03" opacity="0.30"><title>nationalisme - Uitoto: distance 2.084508</title></line>
+<line class="edge" x1="1133.4" y1="359.4" x2="1028.3" y2="404.0" stroke-width="2.03" opacity="0.30"><title>risques naturels - communauté: distance 2.084419</title></line>
+<line class="edge" x1="667.4" y1="528.4" x2="526.0" y2="495.0" stroke-width="2.03" opacity="0.30"><title>presse - Uitoto: distance 2.082887</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="147.4" y2="220.1" stroke-width="2.03" opacity="0.30"><title>jésuites - Nouvelle-Espagne: distance 2.079536</title></line>
+<line class="edge" x1="530.6" y1="370.8" x2="636.7" y2="420.4" stroke-width="2.04" opacity="0.30"><title>chamanisme - Mapuches: distance 2.071558</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="528.2" y2="402.0" stroke-width="2.04" opacity="0.30"><title>exploitation sexuelle - discrimination: distance 2.066105</title></line>
+<line class="edge" x1="474.9" y1="546.1" x2="526.0" y2="495.0" stroke-width="2.04" opacity="0.30"><title>sécheresse - Uitoto: distance 2.063292</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="302.5" y2="202.5" stroke-width="2.04" opacity="0.30"><title>franciscains - inégalités: distance 2.058115</title></line>
+<line class="edge" x1="950.6" y1="369.0" x2="940.9" y2="414.9" stroke-width="2.05" opacity="0.30"><title>vulnérabilité - identité: distance 2.05071</title></line>
+<line class="edge" x1="646.4" y1="326.9" x2="726.4" y2="399.6" stroke-width="2.05" opacity="0.30"><title>pauvreté - modernité: distance 2.048383</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="97.1" y2="295.6" stroke-width="2.05" opacity="0.30"><title>franciscains - Vierge du Carmen: distance 2.044509</title></line>
+<line class="edge" x1="1165.5" y1="267.8" x2="1049.7" y2="283.4" stroke-width="2.05" opacity="0.30"><title>néocolonialisme - analyse des cadres: distance 2.039203</title></line>
+<line class="edge" x1="290.2" y1="189.2" x2="322.0" y2="107.2" stroke-width="2.06" opacity="0.30"><title>subordination - usines récupérées: distance 2.03515</title></line>
+<line class="edge" x1="474.9" y1="546.1" x2="389.8" y2="468.9" stroke-width="2.06" opacity="0.30"><title>sécheresse - nationalisme: distance 2.031463</title></line>
+<line class="edge" x1="973.7" y1="390.0" x2="940.9" y2="414.9" stroke-width="2.06" opacity="0.30"><title>dépense publique - identité: distance 2.024609</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="658.5" y2="520.3" stroke-width="2.07" opacity="0.30"><title>exploitation sexuelle - Teenek: distance 2.01307</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="655.2" y2="517.3" stroke-width="2.10" opacity="0.31"><title>exploitation sexuelle - Nahuas: distance 1.954328</title></line>
+<line class="edge" x1="658.5" y1="520.3" x2="526.0" y2="495.0" stroke-width="2.11" opacity="0.31"><title>Teenek - Uitoto: distance 1.943148</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="97.1" y2="295.6" stroke-width="2.11" opacity="0.31"><title>catéchisme - Vierge du Carmen: distance 1.942517</title></line>
+<line class="edge" x1="223.9" y1="177.2" x2="323.6" y2="219.5" stroke-width="2.13" opacity="0.31"><title>Parti des travailleurs - guerre: distance 1.917011</title></line>
+<line class="edge" x1="1125.0" y1="243.6" x2="1211.8" y2="295.4" stroke-width="2.13" opacity="0.31"><title>indépendance - migration: distance 1.913927</title></line>
+<line class="edge" x1="655.2" y1="517.3" x2="526.0" y2="495.0" stroke-width="2.14" opacity="0.31"><title>Nahuas - Uitoto: distance 1.895044</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="107.0" y2="385.2" stroke-width="2.14" opacity="0.31"><title>catéchisme - ancrage: distance 1.894154</title></line>
+<line class="edge" x1="181.2" y1="389.3" x2="138.0" y2="332.7" stroke-width="2.14" opacity="0.31"><title>Tapeba - jésuites: distance 1.889544</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="90.0" y2="369.8" stroke-width="2.15" opacity="0.31"><title>catéchisme - prostitution: distance 1.885574</title></line>
+<line class="edge" x1="720.0" y1="393.7" x2="646.4" y2="326.9" stroke-width="2.15" opacity="0.31"><title>emplois verts - pauvreté: distance 1.884708</title></line>
+<line class="edge" x1="836.3" y1="411.6" x2="759.2" y2="409.5" stroke-width="2.15" opacity="0.31"><title>église - économie: distance 1.884334</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1161.7" y2="358.8" stroke-width="2.15" opacity="0.31"><title>démographie - philosophie de la libération: distance 1.873813</title></line>
+<line class="edge" x1="1290.9" y1="342.6" x2="1161.7" y2="358.8" stroke-width="2.17" opacity="0.31"><title>guérisseurs - philosophie de la libération: distance 1.854824</title></line>
+<line class="edge" x1="831.2" y1="406.9" x2="759.2" y2="409.5" stroke-width="2.17" opacity="0.31"><title>réseaux sociaux - économie: distance 1.847014</title></line>
+<line class="edge" x1="831.0" y1="406.8" x2="759.2" y2="409.5" stroke-width="2.17" opacity="0.31"><title>éducation - économie: distance 1.84605</title></line>
+<line class="edge" x1="322.0" y1="107.2" x2="447.7" y2="173.8" stroke-width="2.18" opacity="0.31"><title>usines récupérées - drainage: distance 1.835072</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1161.7" y2="358.8" stroke-width="2.19" opacity="0.32"><title>désertification - philosophie de la libération: distance 1.820093</title></line>
+<line class="edge" x1="1279.0" y1="335.5" x2="1161.7" y2="358.8" stroke-width="2.19" opacity="0.32"><title>médicine - philosophie de la libération: distance 1.816626</title></line>
+<line class="edge" x1="1161.7" y1="358.8" x2="1275.5" y2="333.5" stroke-width="2.20" opacity="0.32"><title>philosophie de la libération - autogestion: distance 1.812578</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="97.1" y2="295.6" stroke-width="2.20" opacity="0.32"><title>charité - Vierge du Carmen: distance 1.81026</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="293.2" y2="333.9" stroke-width="2.20" opacity="0.32"><title>charité - desastre: distance 1.802525</title></line>
+<line class="edge" x1="617.0" y1="443.0" x2="647.1" y2="451.8" stroke-width="2.20" opacity="0.32"><title>clientélisme - ouvriers: distance 1.801107</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="278.0" y2="320.1" stroke-width="2.22" opacity="0.32"><title>charité - encomenderos: distance 1.780291</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="759.2" y2="409.5" stroke-width="2.22" opacity="0.32"><title>décentralisation - économie: distance 1.772661</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="620.5" y2="303.4" stroke-width="2.24" opacity="0.32"><title>revenus - multiculturalisme: distance 1.746683</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="726.4" y2="399.6" stroke-width="2.26" opacity="0.32"><title>paysans - modernité: distance 1.719811</title></line>
+<line class="edge" x1="97.1" y1="295.6" x2="107.0" y2="385.2" stroke-width="2.27" opacity="0.32"><title>Vierge du Carmen - ancrage: distance 1.706627</title></line>
+<line class="edge" x1="90.0" y1="369.8" x2="181.2" y2="389.3" stroke-width="2.29" opacity="0.33"><title>prostitution - Tapeba: distance 1.67696</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="836.3" y2="411.6" stroke-width="2.33" opacity="0.33"><title>assainissement - église: distance 1.629031</title></line>
+<line class="edge" x1="683.3" y1="360.4" x2="620.5" y2="303.4" stroke-width="2.35" opacity="0.33"><title>financiarisation - multiculturalisme: distance 1.604994</title></line>
+<line class="edge" x1="223.9" y1="177.2" x2="290.2" y2="189.2" stroke-width="2.35" opacity="0.33"><title>Parti des travailleurs - subordination: distance 1.599482</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="199.6" y2="267.6" stroke-width="2.36" opacity="0.33"><title>franciscains - charité: distance 1.595169</title></line>
+<line class="edge" x1="195.5" y1="320.6" x2="138.0" y2="332.7" stroke-width="2.36" opacity="0.33"><title>catéchisme - jésuites: distance 1.586718</title></line>
+<line class="edge" x1="259.8" y1="209.7" x2="323.6" y2="219.5" stroke-width="2.37" opacity="0.33"><title>conseils communaux - guerre: distance 1.585325</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="831.2" y2="406.9" stroke-width="2.38" opacity="0.34"><title>assainissement - réseaux sociaux: distance 1.563509</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="831.0" y2="406.8" stroke-width="2.38" opacity="0.34"><title>assainissement - éducation: distance 1.561748</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="720.0" y2="393.7" stroke-width="2.39" opacity="0.34"><title>paysans - emplois verts: distance 1.556136</title></line>
+<line class="edge" x1="97.1" y1="295.6" x2="147.4" y2="220.1" stroke-width="2.40" opacity="0.34"><title>Vierge du Carmen - Nouvelle-Espagne: distance 1.547213</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="526.0" y2="495.0" stroke-width="2.40" opacity="0.34"><title>enseignement - Uitoto: distance 1.546312</title></line>
+<line class="edge" x1="619.6" y1="484.9" x2="526.0" y2="495.0" stroke-width="2.40" opacity="0.34"><title>privatisation - Uitoto: distance 1.544394</title></line>
+<line class="edge" x1="259.8" y1="209.7" x2="290.2" y2="189.2" stroke-width="2.40" opacity="0.34"><title>conseils communaux - subordination: distance 1.53803</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="138.0" y2="332.7" stroke-width="2.43" opacity="0.34"><title>charité - jésuites: distance 1.505333</title></line>
+<line class="edge" x1="223.1" y1="225.5" x2="147.4" y2="220.1" stroke-width="2.46" opacity="0.34"><title>franciscains - Nouvelle-Espagne: distance 1.48007</title></line>
+<line class="edge" x1="181.2" y1="389.3" x2="107.0" y2="385.2" stroke-width="2.47" opacity="0.34"><title>Tapeba - ancrage: distance 1.46635</title></line>
+<line class="edge" x1="1165.5" y1="267.8" x2="1231.5" y2="307.2" stroke-width="2.48" opacity="0.34"><title>néocolonialisme - néolibéralisme: distance 1.456846</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="620.0" y2="485.3" stroke-width="2.48" opacity="0.35"><title>exploitation sexuelle - enseignement: distance 1.449856</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="619.6" y2="484.9" stroke-width="2.49" opacity="0.35"><title>exploitation sexuelle - privatisation: distance 1.445627</title></line>
+<line class="edge" x1="661.7" y1="389.2" x2="582.5" y2="361.0" stroke-width="2.50" opacity="0.35"><title>tourisme - développement durable: distance 1.43714</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1165.5" y2="267.8" stroke-width="2.56" opacity="0.35"><title>gouvernance - néocolonialisme: distance 1.371244</title></line>
+<line class="edge" x1="199.6" y1="267.6" x2="147.4" y2="220.1" stroke-width="2.56" opacity="0.35"><title>charité - Nouvelle-Espagne: distance 1.371039</title></line>
+<line class="edge" x1="90.0" y1="369.8" x2="97.1" y2="295.6" stroke-width="2.56" opacity="0.35"><title>prostitution - Vierge du Carmen: distance 1.370875</title></line>
+<line class="edge" x1="512.2" y1="483.2" x2="526.0" y2="495.0" stroke-width="2.58" opacity="0.35"><title>exploitation sexuelle - Uitoto: distance 1.354444</title></line>
+<line class="edge" x1="961.5" y1="374.4" x2="1024.5" y2="383.4" stroke-width="2.64" opacity="0.36"><title>aménagement du territoire - OIT: distance 1.295514</title></line>
+<line class="edge" x1="1165.5" y1="267.8" x2="1223.8" y2="302.6" stroke-width="2.64" opacity="0.36"><title>néocolonialisme - racialisation: distance 1.287257</title></line>
+<line class="edge" x1="438.5" y1="471.9" x2="411.9" y2="447.8" stroke-width="2.66" opacity="0.36"><title>Valadés - créole: distance 1.272853</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="759.2" y2="409.5" stroke-width="2.67" opacity="0.36"><title>assainissement - économie: distance 1.267268</title></line>
+<line class="edge" x1="518.5" y1="164.4" x2="576.1" y2="117.2" stroke-width="2.68" opacity="0.36"><title>arts plastiques - autonomisation: distance 1.251899</title></line>
+<line class="edge" x1="990.0" y1="352.2" x2="961.5" y2="374.4" stroke-width="2.69" opacity="0.37"><title>transculturalité - aménagement du territoire: distance 1.250464</title></line>
+<line class="edge" x1="784.3" y1="384.1" x2="784.2" y2="364.3" stroke-width="2.70" opacity="0.37"><title>assainissement - décentralisation: distance 1.240283</title></line>
+<line class="edge" x1="1013.3" y1="373.3" x2="961.5" y2="374.4" stroke-width="2.70" opacity="0.37"><title>patrimoine immatériel - aménagement du territoire: distance 1.239158</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="784.2" y2="364.3" stroke-width="2.80" opacity="0.38"><title>famille - décentralisation: distance 1.153564</title></line>
+<line class="edge" x1="667.4" y1="528.4" x2="619.6" y2="484.9" stroke-width="2.81" opacity="0.38"><title>presse - privatisation: distance 1.14227</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="840.4" y2="415.3" stroke-width="2.82" opacity="0.38"><title>décentralisation - démocratie: distance 1.135238</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="667.4" y2="528.4" stroke-width="2.82" opacity="0.38"><title>enseignement - presse: distance 1.13201</title></line>
+<line class="edge" x1="683.3" y1="360.4" x2="726.4" y2="399.6" stroke-width="2.86" opacity="0.38"><title>financiarisation - modernité: distance 1.104197</title></line>
+<line class="edge" x1="438.5" y1="471.9" x2="415.5" y2="451.1" stroke-width="2.86" opacity="0.38"><title>Valadés - frontière: distance 1.101155</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="646.4" y2="326.9" stroke-width="2.88" opacity="0.38"><title>revenus - pauvreté: distance 1.085875</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="97.1" y2="295.6" stroke-width="2.90" opacity="0.39"><title>jésuites - Vierge du Carmen: distance 1.072769</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="836.3" y2="411.6" stroke-width="2.93" opacity="0.39"><title>décentralisation - église: distance 1.053254</title></line>
+<line class="edge" x1="138.0" y1="332.7" x2="107.0" y2="385.2" stroke-width="2.93" opacity="0.39"><title>jésuites - ancrage: distance 1.048943</title></line>
+<line class="edge" x1="539.1" y1="402.7" x2="579.8" y2="439.6" stroke-width="2.94" opacity="0.39"><title>artisanat - microfinance: distance 1.041903</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="539.1" y2="402.7" stroke-width="2.97" opacity="0.39"><title>tradition - artisanat: distance 1.022359</title></line>
+<line class="edge" x1="1165.5" y1="267.8" x2="1211.8" y2="295.4" stroke-width="2.97" opacity="0.39"><title>néocolonialisme - migration: distance 1.020761</title></line>
+<line class="edge" x1="90.0" y1="369.8" x2="138.0" y2="332.7" stroke-width="2.99" opacity="0.39"><title>prostitution - jésuites: distance 1.012047</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="620.5" y2="303.4" stroke-width="3.02" opacity="0.40"><title>paysans - multiculturalisme: distance 0.98938</title></line>
+<line class="edge" x1="587.3" y1="446.5" x2="549.7" y2="412.3" stroke-width="3.06" opacity="0.40"><title>nahuatl - études d’impact: distance 0.963729</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="726.4" y2="399.6" stroke-width="3.06" opacity="0.40"><title>revenus - modernité: distance 0.962508</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="831.2" y2="406.9" stroke-width="3.08" opacity="0.40"><title>décentralisation - réseaux sociaux: distance 0.949086</title></line>
+<line class="edge" x1="784.2" y1="364.3" x2="831.0" y2="406.8" stroke-width="3.08" opacity="0.40"><title>décentralisation - éducation: distance 0.946193</title></line>
+<line class="edge" x1="683.3" y1="360.4" x2="646.4" y2="326.9" stroke-width="3.09" opacity="0.40"><title>financiarisation - pauvreté: distance 0.944186</title></line>
+<line class="edge" x1="683.3" y1="360.4" x2="720.0" y2="393.7" stroke-width="3.09" opacity="0.40"><title>financiarisation - emplois verts: distance 0.940522</title></line>
+<line class="edge" x1="619.6" y1="484.9" x2="658.5" y2="520.3" stroke-width="3.11" opacity="0.41"><title>privatisation - Teenek: distance 0.929092</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="658.5" y2="520.3" stroke-width="3.12" opacity="0.41"><title>enseignement - Teenek: distance 0.918832</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="587.3" y2="446.5" stroke-width="3.15" opacity="0.41"><title>tradition civiliste - nahuatl: distance 0.900214</title></line>
+<line class="edge" x1="1125.0" y1="243.6" x2="1165.5" y2="267.8" stroke-width="3.17" opacity="0.41"><title>indépendance - néocolonialisme: distance 0.893166</title></line>
+<line class="edge" x1="619.6" y1="484.9" x2="655.2" y2="517.3" stroke-width="3.24" opacity="0.42"><title>privatisation - Nahuas: distance 0.850433</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="655.2" y2="517.3" stroke-width="3.25" opacity="0.42"><title>enseignement - Nahuas: distance 0.840173</title></line>
+<line class="edge" x1="539.1" y1="402.7" x2="571.7" y2="432.3" stroke-width="3.27" opacity="0.42"><title>artisanat - paternalisme: distance 0.834255</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="720.0" y2="393.7" stroke-width="3.33" opacity="0.43"><title>revenus - emplois verts: distance 0.798833</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1330.0" y2="366.0" stroke-width="3.36" opacity="0.43"><title>démographie - ONU: distance 0.781722</title></line>
+<line class="edge" x1="549.7" y1="412.3" x2="579.8" y2="439.6" stroke-width="3.38" opacity="0.43"><title>études d’impact - microfinance: distance 0.770739</title></line>
+<line class="edge" x1="1330.0" y1="366.0" x2="1295.6" y2="345.4" stroke-width="3.40" opacity="0.43"><title>ONU - prophétisme: distance 0.75911</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="688.8" y2="365.4" stroke-width="3.41" opacity="0.43"><title>paysans - revenus: distance 0.757303</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="549.7" y2="412.3" stroke-width="3.42" opacity="0.43"><title>tradition - études d’impact: distance 0.751196</title></line>
+<line class="edge" x1="1330.0" y1="366.0" x2="1296.3" y2="345.9" stroke-width="3.43" opacity="0.44"><title>ONU - pluriethnicité: distance 0.742959</title></line>
+<line class="edge" x1="259.8" y1="209.7" x2="223.9" y2="177.2" stroke-width="3.48" opacity="0.44"><title>conseils communaux - Parti des travailleurs: distance 0.720409</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="579.8" y2="439.6" stroke-width="3.50" opacity="0.44"><title>tradition civiliste - microfinance: distance 0.707224</title></line>
+<line class="edge" x1="1243.5" y1="314.4" x2="1211.8" y2="295.4" stroke-width="3.52" opacity="0.44"><title>régionalisation - migration: distance 0.700966</title></line>
+<line class="edge" x1="990.0" y1="352.2" x2="1024.5" y2="383.4" stroke-width="3.53" opacity="0.45"><title>transculturalité - OIT: distance 0.695418</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="579.0" y2="438.9" stroke-width="3.55" opacity="0.45"><title>tradition civiliste - tradition: distance 0.68768</title></line>
+<line class="edge" x1="290.2" y1="189.2" x2="323.6" y2="219.5" stroke-width="3.58" opacity="0.45"><title>subordination - guerre: distance 0.672445</title></line>
+<line class="edge" x1="481.0" y1="204.0" x2="447.7" y2="173.8" stroke-width="3.59" opacity="0.45"><title>Tukano - drainage: distance 0.668608</title></line>
+<line class="edge" x1="620.5" y1="303.4" x2="646.4" y2="326.9" stroke-width="3.60" opacity="0.45"><title>multiculturalisme - pauvreté: distance 0.660808</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1322.9" y2="361.7" stroke-width="3.68" opacity="0.46"><title>démographie - État: distance 0.625055</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="683.3" y2="360.4" stroke-width="3.70" opacity="0.46"><title>paysans - financiarisation: distance 0.615614</title></line>
+<line class="edge" x1="1322.9" y1="361.7" x2="1295.6" y2="345.4" stroke-width="3.73" opacity="0.46"><title>État - prophétisme: distance 0.602443</title></line>
+<line class="edge" x1="950.6" y1="369.0" x2="973.7" y2="390.0" stroke-width="3.76" opacity="0.47"><title>vulnérabilité - dépense publique: distance 0.592407</title></line>
+<line class="edge" x1="1322.9" y1="361.7" x2="1296.3" y2="345.9" stroke-width="3.77" opacity="0.47"><title>État - pluriethnicité: distance 0.586292</title></line>
+<line class="edge" x1="868.8" y1="441.1" x2="840.4" y2="415.3" stroke-width="3.80" opacity="0.47"><title>droits - démocratie: distance 0.574853</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1290.9" y2="342.6" stroke-width="3.80" opacity="0.47"><title>désertification - guérisseurs: distance 0.573371</title></line>
+<line class="edge" x1="571.7" y1="432.3" x2="549.7" y2="412.3" stroke-width="3.83" opacity="0.47"><title>paternalisme - études d’impact: distance 0.563092</title></line>
+<line class="edge" x1="868.8" y1="441.1" x2="841.3" y2="416.1" stroke-width="3.85" opacity="0.47"><title>droits - famille: distance 0.556527</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1318.7" y2="359.2" stroke-width="3.91" opacity="0.48"><title>démographie - militantisme: distance 0.531377</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1227.6" y2="304.9" stroke-width="3.95" opacity="0.48"><title>intermédiation - gouvernance: distance 0.515226</title></line>
+<line class="edge" x1="1318.7" y1="359.2" x2="1295.6" y2="345.4" stroke-width="3.97" opacity="0.49"><title>militantisme - prophétisme: distance 0.508765</title></line>
+<line class="edge" x1="868.8" y1="441.1" x2="844.0" y2="418.6" stroke-width="3.99" opacity="0.49"><title>droits - religion: distance 0.500585</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="571.7" y2="432.3" stroke-width="3.99" opacity="0.49"><title>tradition civiliste - paternalisme: distance 0.499576</title></line>
+<line class="edge" x1="1318.7" y1="359.2" x2="1296.3" y2="345.9" stroke-width="4.01" opacity="0.49"><title>militantisme - pluriethnicité: distance 0.492614</title></line>
+<line class="edge" x1="868.8" y1="441.1" x2="845.0" y2="419.6" stroke-width="4.05" opacity="0.49"><title>droits - aires protégées: distance 0.48033</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1243.5" y2="314.4" stroke-width="4.07" opacity="0.49"><title>désertification - régionalisation: distance 0.471618</title></line>
+<line class="edge" x1="990.0" y1="352.2" x2="1013.3" y2="373.3" stroke-width="4.07" opacity="0.50"><title>transculturalité - patrimoine immatériel: distance 0.470685</title></line>
+<line class="edge" x1="1211.8" y1="295.4" x2="1233.1" y2="308.1" stroke-width="4.08" opacity="0.50"><title>migration - adolescence: distance 0.470002</title></line>
+<line class="edge" x1="1296.3" y1="345.9" x2="1275.5" y2="333.5" stroke-width="4.11" opacity="0.50"><title>pluriethnicité - autogestion: distance 0.458697</title></line>
+<line class="edge" x1="90.0" y1="369.8" x2="107.0" y2="385.2" stroke-width="4.14" opacity="0.50"><title>prostitution - ancrage: distance 0.446152</title></line>
+<line class="edge" x1="1295.6" y1="345.4" x2="1275.5" y2="333.5" stroke-width="4.16" opacity="0.50"><title>prophétisme - autogestion: distance 0.442545</title></line>
+<line class="edge" x1="1211.8" y1="295.4" x2="1231.5" y2="307.2" stroke-width="4.17" opacity="0.50"><title>migration - néolibéralisme: distance 0.436085</title></line>
+<line class="edge" x1="1243.5" y1="314.4" x2="1223.8" y2="302.6" stroke-width="4.18" opacity="0.50"><title>régionalisation - racialisation: distance 0.43447</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1231.5" y2="307.2" stroke-width="4.19" opacity="0.51"><title>intermédiation - néolibéralisme: distance 0.429624</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1275.5" y2="333.5" stroke-width="4.22" opacity="0.51"><title>démographie - autogestion: distance 0.419933</title></line>
+<line class="edge" x1="860.3" y1="433.4" x2="840.4" y2="415.3" stroke-width="4.28" opacity="0.51"><title>étudiants - démocratie: distance 0.403169</title></line>
+<line class="edge" x1="571.7" y1="432.3" x2="587.3" y2="446.5" stroke-width="4.28" opacity="0.51"><title>paternalisme - nahuatl: distance 0.400638</title></line>
+<line class="edge" x1="278.0" y1="320.1" x2="293.2" y2="333.9" stroke-width="4.29" opacity="0.51"><title>encomenderos - desastre: distance 0.399782</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1233.1" y2="308.1" stroke-width="4.30" opacity="0.52"><title>intermédiation - adolescence: distance 0.395706</title></line>
+<line class="edge" x1="860.3" y1="433.4" x2="841.3" y2="416.1" stroke-width="4.33" opacity="0.52"><title>étudiants - famille: distance 0.384843</title></line>
+<line class="edge" x1="1279.0" y1="335.5" x2="1296.3" y2="345.9" stroke-width="4.34" opacity="0.52"><title>médicine - pluriethnicité: distance 0.382785</title></line>
+<line class="edge" x1="1279.0" y1="335.5" x2="1295.6" y2="345.4" stroke-width="4.39" opacity="0.52"><title>médicine - prophétisme: distance 0.366634</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1243.5" y2="314.4" stroke-width="4.45" opacity="0.53"><title>gouvernance - régionalisation: distance 0.350483</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1211.8" y2="295.4" stroke-width="4.45" opacity="0.53"><title>gouvernance - migration: distance 0.350483</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1279.0" y2="335.5" stroke-width="4.47" opacity="0.53"><title>démographie - médicine: distance 0.344022</title></line>
+<line class="edge" x1="1290.9" y1="342.6" x2="1275.5" y2="333.5" stroke-width="4.49" opacity="0.53"><title>guérisseurs - autogestion: distance 0.339177</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="539.1" y2="402.7" stroke-width="4.50" opacity="0.53"><title>tradition civiliste - artisanat: distance 0.334679</title></line>
+<line class="edge" x1="860.3" y1="433.4" x2="844.0" y2="418.6" stroke-width="4.52" opacity="0.54"><title>étudiants - religion: distance 0.328901</title></line>
+<line class="edge" x1="659.2" y1="338.5" x2="646.4" y2="326.9" stroke-width="4.52" opacity="0.54"><title>paysans - pauvreté: distance 0.328572</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1279.0" y2="335.5" stroke-width="4.59" opacity="0.54"><title>désertification - médicine: distance 0.310105</title></line>
+<line class="edge" x1="860.3" y1="433.4" x2="845.0" y2="419.6" stroke-width="4.60" opacity="0.54"><title>étudiants - aires protégées: distance 0.308646</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1264.9" y2="327.1" stroke-width="4.60" opacity="0.54"><title>intermédiation - désertification: distance 0.306874</title></line>
+<line class="edge" x1="667.4" y1="528.4" x2="655.2" y2="517.3" stroke-width="4.66" opacity="0.55"><title>presse - Nahuas: distance 0.291838</title></line>
+<line class="edge" x1="831.2" y1="406.9" x2="845.0" y2="419.6" stroke-width="4.70" opacity="0.55"><title>réseaux sociaux - aires protégées: distance 0.280675</title></line>
+<line class="edge" x1="539.1" y1="402.7" x2="549.7" y2="412.3" stroke-width="4.74" opacity="0.55"><title>artisanat - études d’impact: distance 0.271163</title></line>
+<line class="edge" x1="1211.8" y1="295.4" x2="1223.8" y2="302.6" stroke-width="4.76" opacity="0.56"><title>migration - racialisation: distance 0.266496</title></line>
+<line class="edge" x1="1243.5" y1="314.4" x2="1231.5" y2="307.2" stroke-width="4.76" opacity="0.56"><title>régionalisation - néolibéralisme: distance 0.264881</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="831.0" y2="406.8" stroke-width="4.77" opacity="0.56"><title>religion - éducation: distance 0.263314</title></line>
+<line class="edge" x1="1290.9" y1="342.6" x2="1279.0" y2="335.5" stroke-width="4.77" opacity="0.56"><title>guérisseurs - médicine: distance 0.263266</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="831.2" y2="406.9" stroke-width="4.78" opacity="0.56"><title>religion - réseaux sociaux: distance 0.26042</title></line>
+<line class="edge" x1="1318.7" y1="359.2" x2="1330.0" y2="366.0" stroke-width="4.82" opacity="0.56"><title>militantisme - ONU: distance 0.250345</title></line>
+<line class="edge" x1="1264.9" y1="327.1" x2="1275.5" y2="333.5" stroke-width="4.89" opacity="0.57"><title>désertification - autogestion: distance 0.234194</title></line>
+<line class="edge" x1="1243.5" y1="314.4" x2="1233.1" y2="308.1" stroke-width="4.90" opacity="0.57"><title>régionalisation - adolescence: distance 0.230963</title></line>
+<line class="edge" x1="1013.3" y1="373.3" x2="1024.5" y2="383.4" stroke-width="4.93" opacity="0.57"><title>patrimoine immatériel - OIT: distance 0.224733</title></line>
+<line class="edge" x1="336.6" y1="500.5" x2="341.1" y2="504.6" stroke-width="4.96" opacity="0.57"><title>ségrégation - militaire: distance 0.217484</title></line>
+<line class="edge" x1="667.4" y1="528.4" x2="658.5" y2="520.3" stroke-width="4.98" opacity="0.57"><title>presse - Teenek: distance 0.213178</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="587.3" y2="446.5" stroke-width="4.98" opacity="0.57"><title>tradition - nahuatl: distance 0.212533</title></line>
+<line class="edge" x1="571.7" y1="432.3" x2="579.8" y2="439.6" stroke-width="5.00" opacity="0.58"><title>paternalisme - microfinance: distance 0.207648</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="831.0" y2="406.8" stroke-width="5.00" opacity="0.58"><title>famille - éducation: distance 0.207372</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="831.2" y2="406.9" stroke-width="5.01" opacity="0.58"><title>famille - réseaux sociaux: distance 0.204478</title></line>
+<line class="edge" x1="1233.1" y1="308.1" x2="1223.8" y2="302.6" stroke-width="5.02" opacity="0.58"><title>adolescence - racialisation: distance 0.203506</title></line>
+<line class="edge" x1="587.3" y1="446.5" x2="579.8" y2="439.6" stroke-width="5.07" opacity="0.58"><title>nahuatl - microfinance: distance 0.19299</title></line>
+<line class="edge" x1="831.0" y1="406.8" x2="840.4" y2="415.3" stroke-width="5.08" opacity="0.58"><title>éducation - démocratie: distance 0.189046</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="571.7" y2="432.3" stroke-width="5.09" opacity="0.58"><title>tradition - paternalisme: distance 0.188104</title></line>
+<line class="edge" x1="840.4" y1="415.3" x2="831.2" y2="406.9" stroke-width="5.10" opacity="0.59"><title>démocratie - réseaux sociaux: distance 0.186152</title></line>
+<line class="edge" x1="836.3" y1="411.6" x2="845.0" y2="419.6" stroke-width="5.14" opacity="0.59"><title>église - aires protégées: distance 0.176507</title></line>
+<line class="edge" x1="411.9" y1="447.8" x2="415.5" y2="451.1" stroke-width="5.16" opacity="0.59"><title>créole - frontière: distance 0.171698</title></line>
+<line class="edge" x1="860.3" y1="433.4" x2="868.8" y2="441.1" stroke-width="5.16" opacity="0.59"><title>étudiants - droits: distance 0.171684</title></line>
+<line class="edge" x1="1231.5" y1="307.2" x2="1223.8" y2="302.6" stroke-width="5.17" opacity="0.59"><title>néolibéralisme - racialisation: distance 0.169588</title></line>
+<line class="edge" x1="1251.0" y1="318.8" x2="1243.5" y2="314.4" stroke-width="5.20" opacity="0.59"><title>intermédiation - régionalisation: distance 0.164743</title></line>
+<line class="edge" x1="720.0" y1="393.7" x2="726.4" y2="399.6" stroke-width="5.20" opacity="0.59"><title>emplois verts - modernité: distance 0.163675</title></line>
+<line class="edge" x1="1322.9" y1="361.7" x2="1330.0" y2="366.0" stroke-width="5.23" opacity="0.60"><title>État - ONU: distance 0.156667</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="836.3" y2="411.6" stroke-width="5.24" opacity="0.60"><title>religion - église: distance 0.156252</title></line>
+<line class="edge" x1="733.0" y1="433.4" x2="740.5" y2="440.2" stroke-width="5.26" opacity="0.60"><title>revues - ville: distance 0.151429</title></line>
+<line class="edge" x1="688.8" y1="365.4" x2="683.3" y2="360.4" stroke-width="5.31" opacity="0.60"><title>revenus - financiarisation: distance 0.141689</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="740.5" y2="440.2" stroke-width="5.37" opacity="0.61"><title>femmes - ville: distance 0.128281</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1233.1" y2="308.1" stroke-width="5.42" opacity="0.61"><title>gouvernance - adolescence: distance 0.11952</title></line>
+<line class="edge" x1="1290.9" y1="342.6" x2="1296.3" y2="345.9" stroke-width="5.42" opacity="0.61"><title>guérisseurs - pluriethnicité: distance 0.11952</title></line>
+<line class="edge" x1="831.0" y1="406.8" x2="836.3" y2="411.6" stroke-width="5.48" opacity="0.62"><title>éducation - église: distance 0.107062</title></line>
+<line class="edge" x1="836.3" y1="411.6" x2="831.2" y2="406.9" stroke-width="5.50" opacity="0.62"><title>église - réseaux sociaux: distance 0.104168</title></line>
+<line class="edge" x1="1290.9" y1="342.6" x2="1295.6" y2="345.4" stroke-width="5.50" opacity="0.62"><title>guérisseurs - prophétisme: distance 0.103368</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="836.3" y2="411.6" stroke-width="5.52" opacity="0.62"><title>famille - église: distance 0.10031</title></line>
+<line class="edge" x1="840.4" y1="415.3" x2="845.0" y2="419.6" stroke-width="5.55" opacity="0.62"><title>démocratie - aires protégées: distance 0.094523</title></line>
+<line class="edge" x1="1322.9" y1="361.7" x2="1318.7" y2="359.2" stroke-width="5.56" opacity="0.62"><title>État - militantisme: distance 0.093677</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1231.5" y2="307.2" stroke-width="5.60" opacity="0.63"><title>gouvernance - néolibéralisme: distance 0.085602</title></line>
+<line class="edge" x1="1227.6" y1="304.9" x2="1223.8" y2="302.6" stroke-width="5.61" opacity="0.63"><title>gouvernance - racialisation: distance 0.083987</title></line>
+<line class="edge" x1="840.4" y1="415.3" x2="836.3" y2="411.6" stroke-width="5.62" opacity="0.63"><title>démocratie - église: distance 0.081984</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1290.9" y2="342.6" stroke-width="5.63" opacity="0.63"><title>démographie - guérisseurs: distance 0.080756</title></line>
+<line class="edge" x1="655.2" y1="517.3" x2="658.5" y2="520.3" stroke-width="5.64" opacity="0.63"><title>Nahuas - Teenek: distance 0.078659</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="845.0" y2="419.6" stroke-width="5.65" opacity="0.63"><title>famille - aires protégées: distance 0.076197</title></line>
+<line class="edge" x1="1279.0" y1="335.5" x2="1275.5" y2="333.5" stroke-width="5.66" opacity="0.63"><title>médicine - autogestion: distance 0.075911</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="840.4" y2="415.3" stroke-width="5.66" opacity="0.63"><title>religion - démocratie: distance 0.074268</title></line>
+<line class="edge" x1="552.2" y1="414.5" x2="549.7" y2="412.3" stroke-width="5.73" opacity="0.64"><title>tradition civiliste - études d’impact: distance 0.063516</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="844.0" y2="418.6" stroke-width="5.77" opacity="0.64"><title>famille - religion: distance 0.055942</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1296.3" y2="345.9" stroke-width="5.87" opacity="0.65"><title>démographie - pluriethnicité: distance 0.038763</title></line>
+<line class="edge" x1="1231.5" y1="307.2" x2="1233.1" y2="308.1" stroke-width="5.90" opacity="0.65"><title>néolibéralisme - adolescence: distance 0.033918</title></line>
+<line class="edge" x1="734.2" y1="434.4" x2="733.0" y2="433.4" stroke-width="5.97" opacity="0.66"><title>femmes - revues: distance 0.023148</title></line>
+<line class="edge" x1="1294.6" y1="344.8" x2="1295.6" y2="345.4" stroke-width="5.97" opacity="0.66"><title>démographie - prophétisme: distance 0.022612</title></line>
+<line class="edge" x1="844.0" y1="418.6" x2="845.0" y2="419.6" stroke-width="5.99" opacity="0.66"><title>religion - aires protégées: distance 0.020255</title></line>
+<line class="edge" x1="579.0" y1="438.9" x2="579.8" y2="439.6" stroke-width="5.99" opacity="0.66"><title>tradition - microfinance: distance 0.019543</title></line>
+<line class="edge" x1="841.3" y1="416.1" x2="840.4" y2="415.3" stroke-width="6.00" opacity="0.66"><title>famille - démocratie: distance 0.018326</title></line>
+<line class="edge" x1="1296.3" y1="345.9" x2="1295.6" y2="345.4" stroke-width="6.01" opacity="0.66"><title>pluriethnicité - prophétisme: distance 0.016151</title></line>
+<line class="edge" x1="620.0" y1="485.3" x2="619.6" y2="484.9" stroke-width="6.05" opacity="0.67"><title>enseignement - privatisation: distance 0.01026</title></line>
+<line class="edge" x1="831.0" y1="406.8" x2="831.2" y2="406.9" stroke-width="6.10" opacity="0.67"><title>éducation - réseaux sociaux: distance 0.002894</title></line>
+<circle class="node" cx="688.8" cy="365.4" r="10.8" fill="#2f5d8c" opacity="0.88"><title>revenus | cluster 0 | centroid distance 1.2514</title></circle>
+<circle class="node" cx="683.3" cy="360.4" r="10.8" fill="#2f5d8c" opacity="0.88"><title>financiarisation | cluster 0 | centroid distance 1.2607</title></circle>
+<circle class="node" cx="720.0" cy="393.7" r="10.8" fill="#2f5d8c" opacity="0.88"><title>emplois verts | cluster 0 | centroid distance 1.3466</title></circle>
+<circle class="node" cx="659.2" cy="338.5" r="10.8" fill="#2f5d8c" opacity="0.88"><title>paysans | cluster 0 | centroid distance 1.3879</title></circle>
+<circle class="node" cx="726.4" cy="399.6" r="10.8" fill="#2f5d8c" opacity="0.88"><title>modernité | cluster 0 | centroid distance 1.3941</title></circle>
+<circle class="node" cx="646.4" cy="326.9" r="10.8" fill="#2f5d8c" opacity="0.88"><title>pauvreté | cluster 0 | centroid distance 1.5042</title></circle>
+<circle class="node" cx="549.7" cy="412.3" r="10.8" fill="#2f5d8c" opacity="0.88"><title>études d’impact | cluster 0 | centroid distance 1.6239</title></circle>
+<circle class="node" cx="539.1" cy="402.7" r="10.8" fill="#2f5d8c" opacity="0.88"><title>artisanat | cluster 0 | centroid distance 1.6253</title></circle>
+<circle class="node" cx="552.2" cy="414.5" r="10.8" fill="#2f5d8c" opacity="0.88"><title>tradition civiliste | cluster 0 | centroid distance 1.6269</title></circle>
+<circle class="node" cx="571.7" cy="432.3" r="10.8" fill="#2f5d8c" opacity="0.88"><title>paternalisme | cluster 0 | centroid distance 1.6925</title></circle>
+<circle class="node" cx="579.0" cy="438.9" r="10.8" fill="#2f5d8c" opacity="0.88"><title>tradition | cluster 0 | centroid distance 1.7355</title></circle>
+<circle class="node" cx="579.8" cy="439.6" r="10.8" fill="#2f5d8c" opacity="0.88"><title>microfinance | cluster 0 | centroid distance 1.7404</title></circle>
+<circle class="node" cx="587.3" cy="446.5" r="10.8" fill="#2f5d8c" opacity="0.88"><title>nahuatl | cluster 0 | centroid distance 1.7948</title></circle>
+<circle class="node" cx="620.5" cy="303.4" r="10.8" fill="#2f5d8c" opacity="0.88"><title>multiculturalisme | cluster 0 | centroid distance 1.8081</title></circle>
+<circle class="node" cx="440.0" cy="357.8" r="10.8" fill="#2f5d8c" opacity="0.88"><title>coopérative de crédit | cluster 0 | centroid distance 1.9647</title></circle>
+<circle class="node" cx="950.6" cy="369.0" r="10.8" fill="#2f5d8c" opacity="0.88"><title>vulnérabilité | cluster 0 | centroid distance 2.1219</title></circle>
+<circle class="node" cx="973.7" cy="390.0" r="10.8" fill="#2f5d8c" opacity="0.88"><title>dépense publique | cluster 0 | centroid distance 2.2744</title></circle>
+<circle class="node" cx="784.2" cy="364.3" r="10.8" fill="#d66a2c" opacity="0.88"><title>décentralisation | cluster 1 | centroid distance 1.077</title></circle>
+<circle class="node" cx="831.0" cy="406.8" r="10.8" fill="#d66a2c" opacity="0.88"><title>éducation | cluster 1 | centroid distance 1.1302</title></circle>
+<circle class="node" cx="831.2" cy="406.9" r="10.8" fill="#d66a2c" opacity="0.88"><title>réseaux sociaux | cluster 1 | centroid distance 1.1313</title></circle>
+<circle class="node" cx="836.3" cy="411.6" r="10.8" fill="#d66a2c" opacity="0.88"><title>église | cluster 1 | centroid distance 1.1756</title></circle>
+<circle class="node" cx="840.4" cy="415.3" r="10.8" fill="#d66a2c" opacity="0.88"><title>démocratie | cluster 1 | centroid distance 1.2143</title></circle>
+<circle class="node" cx="841.3" cy="416.1" r="10.8" fill="#d66a2c" opacity="0.88"><title>famille | cluster 1 | centroid distance 1.2234</title></circle>
+<circle class="node" cx="844.0" cy="418.6" r="10.8" fill="#d66a2c" opacity="0.88"><title>religion | cluster 1 | centroid distance 1.2521</title></circle>
+<circle class="node" cx="845.0" cy="419.6" r="10.8" fill="#d66a2c" opacity="0.88"><title>aires protégées | cluster 1 | centroid distance 1.2629</title></circle>
+<circle class="node" cx="860.3" cy="433.4" r="10.8" fill="#d66a2c" opacity="0.88"><title>étudiants | cluster 1 | centroid distance 1.4451</title></circle>
+<circle class="node" cx="868.8" cy="441.1" r="10.8" fill="#d66a2c" opacity="0.88"><title>droits | cluster 1 | centroid distance 1.5587</title></circle>
+<circle class="node" cx="733.0" cy="433.4" r="10.8" fill="#d66a2c" opacity="0.88"><title>revues | cluster 1 | centroid distance 1.5605</title></circle>
+<circle class="node" cx="734.2" cy="434.4" r="10.8" fill="#d66a2c" opacity="0.88"><title>femmes | cluster 1 | centroid distance 1.5688</title></circle>
+<circle class="node" cx="990.0" cy="352.2" r="10.8" fill="#d66a2c" opacity="0.88"><title>transculturalité | cluster 1 | centroid distance 1.6062</title></circle>
+<circle class="node" cx="740.5" cy="440.2" r="10.8" fill="#d66a2c" opacity="0.88"><title>ville | cluster 1 | centroid distance 1.6191</title></circle>
+<circle class="node" cx="961.5" cy="374.4" r="10.8" fill="#d66a2c" opacity="0.88"><title>aménagement du territoire | cluster 1 | centroid distance 1.6421</title></circle>
+<circle class="node" cx="1013.3" cy="373.3" r="10.8" fill="#d66a2c" opacity="0.88"><title>patrimoine immatériel | cluster 1 | centroid distance 1.669</title></circle>
+<circle class="node" cx="1024.5" cy="383.4" r="10.8" fill="#d66a2c" opacity="0.88"><title>OIT | cluster 1 | centroid distance 1.7351</title></circle>
+<circle class="node" cx="647.1" cy="451.8" r="10.8" fill="#d66a2c" opacity="0.88"><title>ouvriers | cluster 1 | centroid distance 1.9002</title></circle>
+<circle class="node" cx="631.4" cy="253.5" r="10.8" fill="#d66a2c" opacity="0.88"><title>nation | cluster 1 | centroid distance 1.9875</title></circle>
+<circle class="node" cx="630.8" cy="269.5" r="10.8" fill="#d66a2c" opacity="0.88"><title>échanges scientifiques | cluster 1 | centroid distance 2.0167</title></circle>
+<circle class="node" cx="612.5" cy="323.9" r="10.8" fill="#d66a2c" opacity="0.88"><title>développement régional | cluster 1 | centroid distance 2.1305</title></circle>
+<circle class="node" cx="565.9" cy="290.5" r="10.8" fill="#d66a2c" opacity="0.88"><title>territoire | cluster 1 | centroid distance 2.1687</title></circle>
+<circle class="node" cx="843.0" cy="231.3" r="10.8" fill="#d66a2c" opacity="0.88"><title>opinion publique | cluster 1 | centroid distance 2.2672</title></circle>
+<circle class="node" cx="336.6" cy="500.5" r="10.8" fill="#2a9d8f" opacity="0.88"><title>ségrégation | cluster 2 | centroid distance 1.4677</title></circle>
+<circle class="node" cx="341.1" cy="504.6" r="10.8" fill="#2a9d8f" opacity="0.88"><title>militaire | cluster 2 | centroid distance 1.4697</title></circle>
+<circle class="node" cx="385.9" cy="545.3" r="10.8" fill="#2a9d8f" opacity="0.88"><title>rural | cluster 2 | centroid distance 1.7176</title></circle>
+<circle class="node" cx="436.1" cy="457.3" r="10.8" fill="#2a9d8f" opacity="0.88"><title>développement rural | cluster 2 | centroid distance 1.8037</title></circle>
+<circle class="node" cx="411.9" cy="447.8" r="10.8" fill="#2a9d8f" opacity="0.88"><title>créole | cluster 2 | centroid distance 1.8263</title></circle>
+<circle class="node" cx="415.5" cy="451.1" r="10.8" fill="#2a9d8f" opacity="0.88"><title>frontière | cluster 2 | centroid distance 1.8345</title></circle>
+<circle class="node" cx="438.5" cy="471.9" r="10.8" fill="#2a9d8f" opacity="0.88"><title>Valadés | cluster 2 | centroid distance 1.9391</title></circle>
+<circle class="node" cx="1264.9" cy="327.1" r="10.8" fill="#8f5fbf" opacity="0.88"><title>désertification | cluster 3 | centroid distance 0.7032</title></circle>
+<text class="label" x="1250.1" y="331.1" text-anchor="end">désertification</text>
+<circle class="node" cx="1275.5" cy="333.5" r="10.8" fill="#8f5fbf" opacity="0.88"><title>autogestion | cluster 3 | centroid distance 0.7162</title></circle>
+<text class="label" x="1260.8" y="337.5" text-anchor="end">autogestion</text>
+<circle class="node" cx="1251.0" cy="318.8" r="10.8" fill="#8f5fbf" opacity="0.88"><title>intermédiation | cluster 3 | centroid distance 0.7243</title></circle>
+<text class="label" x="1236.2" y="322.8" text-anchor="end">intermédiation</text>
+<circle class="node" cx="1279.0" cy="335.5" r="10.8" fill="#8f5fbf" opacity="0.88"><title>médicine | cluster 3 | centroid distance 0.7256</title></circle>
+<text class="label" x="1264.2" y="339.5" text-anchor="end">médicine</text>
+<circle class="node" cx="1243.5" cy="314.4" r="10.8" fill="#8f5fbf" opacity="0.88"><title>régionalisation | cluster 3 | centroid distance 0.7523</title></circle>
+<text class="label" x="1228.8" y="318.4" text-anchor="end">régionalisation</text>
+<circle class="node" cx="1290.9" cy="342.6" r="10.8" fill="#8f5fbf" opacity="0.88"><title>guérisseurs | cluster 3 | centroid distance 0.7764</title></circle>
+<text class="label" x="1276.1" y="346.6" text-anchor="end">guérisseurs</text>
+<circle class="node" cx="1294.6" cy="344.8" r="10.8" fill="#8f5fbf" opacity="0.88"><title>démographie | cluster 3 | centroid distance 0.797</title></circle>
+<text class="label" x="1279.8" y="348.8" text-anchor="end">démographie</text>
+<circle class="node" cx="1295.6" cy="345.4" r="10.8" fill="#8f5fbf" opacity="0.88"><title>prophétisme | cluster 3 | centroid distance 0.8032</title></circle>
+<text class="label" x="1280.8" y="349.4" text-anchor="end">prophétisme</text>
+<circle class="node" cx="1296.3" cy="345.9" r="10.8" fill="#8f5fbf" opacity="0.88"><title>pluriethnicité | cluster 3 | centroid distance 0.8077</title></circle>
+<text class="label" x="1281.5" y="349.9" text-anchor="end">pluriethnicité</text>
+<circle class="node" cx="1233.1" cy="308.1" r="10.8" fill="#8f5fbf" opacity="0.88"><title>adolescence | cluster 3 | centroid distance 0.8086</title></circle>
+<text class="label" x="1218.3" y="312.1" text-anchor="end">adolescence</text>
+<circle class="node" cx="1231.5" cy="307.2" r="10.8" fill="#8f5fbf" opacity="0.88"><title>néolibéralisme | cluster 3 | centroid distance 0.8183</title></circle>
+<text class="label" x="1216.7" y="311.2" text-anchor="end">néolibéralisme</text>
+<circle class="node" cx="1227.6" cy="304.9" r="10.8" fill="#8f5fbf" opacity="0.88"><title>gouvernance | cluster 3 | centroid distance 0.8444</title></circle>
+<circle class="node" cx="1223.8" cy="302.6" r="10.8" fill="#8f5fbf" opacity="0.88"><title>racialisation | cluster 3 | centroid distance 0.8718</title></circle>
+<circle class="node" cx="1211.8" cy="295.4" r="10.8" fill="#8f5fbf" opacity="0.88"><title>migration | cluster 3 | centroid distance 0.9695</title></circle>
+<circle class="node" cx="1318.7" cy="359.2" r="10.8" fill="#8f5fbf" opacity="0.88"><title>militantisme | cluster 3 | centroid distance 0.9771</title></circle>
+<circle class="node" cx="1322.9" cy="361.7" r="10.8" fill="#8f5fbf" opacity="0.88"><title>État | cluster 3 | centroid distance 1.0149</title></circle>
+<circle class="node" cx="1330.0" cy="366.0" r="10.8" fill="#8f5fbf" opacity="0.88"><title>ONU | cluster 3 | centroid distance 1.0812</title></circle>
+<circle class="node" cx="1161.7" cy="358.8" r="10.8" fill="#8f5fbf" opacity="0.88"><title>philosophie de la libération | cluster 3 | centroid distance 1.1546</title></circle>
+<circle class="node" cx="1133.4" cy="359.4" r="10.8" fill="#8f5fbf" opacity="0.88"><title>risques naturels | cluster 3 | centroid distance 1.2078</title></circle>
+<circle class="node" cx="1165.5" cy="267.8" r="10.8" fill="#8f5fbf" opacity="0.88"><title>néocolonialisme | cluster 3 | centroid distance 1.4342</title></circle>
+<circle class="node" cx="992.1" cy="391.8" r="10.8" fill="#8f5fbf" opacity="0.88"><title>période coloniale | cluster 3 | centroid distance 1.749</title></circle>
+<circle class="node" cx="1049.7" cy="283.4" r="10.8" fill="#8f5fbf" opacity="0.88"><title>analyse des cadres | cluster 3 | centroid distance 1.7916</title></circle>
+<circle class="node" cx="1125.0" cy="243.6" r="10.8" fill="#8f5fbf" opacity="0.88"><title>indépendance | cluster 3 | centroid distance 1.8949</title></circle>
+<circle class="node" cx="290.2" cy="189.2" r="10.8" fill="#b33f62" opacity="0.88"><title>subordination | cluster 4 | centroid distance 1.2534</title></circle>
+<circle class="node" cx="322.0" cy="107.2" r="10.8" fill="#b33f62" opacity="0.88"><title>usines récupérées | cluster 4 | centroid distance 1.3801</title></circle>
+<circle class="node" cx="323.6" cy="219.5" r="10.8" fill="#b33f62" opacity="0.88"><title>guerre | cluster 4 | centroid distance 1.4378</title></circle>
+<circle class="node" cx="259.8" cy="209.7" r="10.8" fill="#b33f62" opacity="0.88"><title>conseils communaux | cluster 4 | centroid distance 1.4487</title></circle>
+<circle class="node" cx="223.9" cy="177.2" r="10.8" fill="#b33f62" opacity="0.88"><title>Parti des travailleurs | cluster 4 | centroid distance 1.4564</title></circle>
+<circle class="node" cx="447.7" cy="173.8" r="10.8" fill="#b33f62" opacity="0.88"><title>drainage | cluster 4 | centroid distance 1.4871</title></circle>
+<circle class="node" cx="518.5" cy="164.4" r="10.8" fill="#b33f62" opacity="0.88"><title>arts plastiques | cluster 4 | centroid distance 1.7074</title></circle>
+<circle class="node" cx="481.0" cy="204.0" r="10.8" fill="#b33f62" opacity="0.88"><title>Tukano | cluster 4 | centroid distance 1.781</title></circle>
+<circle class="node" cx="576.1" cy="117.2" r="10.8" fill="#b33f62" opacity="0.88"><title>autonomisation | cluster 4 | centroid distance 2.4527</title></circle>
+<circle class="node" cx="633.8" cy="90.0" r="10.8" fill="#b33f62" opacity="0.88"><title>Alliance Populaire Révolutionnaire Américaine (APRA) | cluster 4 | centroid distance 3.201</title></circle>
+<circle class="node" cx="341.3" cy="559.1" r="10.8" fill="#5f8f3f" opacity="0.88"><title>sciences | cluster 5 | centroid distance 2.2727</title></circle>
+<circle class="node" cx="255.8" cy="850.0" r="10.8" fill="#5f8f3f" opacity="0.88"><title>mémoire | cluster 5 | centroid distance 2.5087</title></circle>
+<circle class="node" cx="138.0" cy="332.7" r="10.8" fill="#c49102" opacity="0.88"><title>jésuites | cluster 6 | centroid distance 1.0393</title></circle>
+<circle class="node" cx="97.1" cy="295.6" r="10.8" fill="#c49102" opacity="0.88"><title>Vierge du Carmen | cluster 6 | centroid distance 1.0479</title></circle>
+<circle class="node" cx="195.5" cy="320.6" r="10.8" fill="#c49102" opacity="0.88"><title>catéchisme | cluster 6 | centroid distance 1.2776</title></circle>
+<circle class="node" cx="223.1" cy="225.5" r="10.8" fill="#c49102" opacity="0.88"><title>franciscains | cluster 6 | centroid distance 1.3545</title></circle>
+<circle class="node" cx="199.6" cy="267.6" r="10.8" fill="#c49102" opacity="0.88"><title>charité | cluster 6 | centroid distance 1.3562</title></circle>
+<circle class="node" cx="147.4" cy="220.1" r="10.8" fill="#c49102" opacity="0.88"><title>Nouvelle-Espagne | cluster 6 | centroid distance 1.4642</title></circle>
+<circle class="node" cx="278.0" cy="320.1" r="10.8" fill="#c49102" opacity="0.88"><title>encomenderos | cluster 6 | centroid distance 1.5567</title></circle>
+<circle class="node" cx="293.2" cy="333.9" r="10.8" fill="#c49102" opacity="0.88"><title>desastre | cluster 6 | centroid distance 1.6234</title></circle>
+<circle class="node" cx="90.0" cy="369.8" r="10.8" fill="#c49102" opacity="0.88"><title>prostitution | cluster 6 | centroid distance 1.8667</title></circle>
+<circle class="node" cx="177.0" cy="180.0" r="10.8" fill="#c49102" opacity="0.88"><title>classes sociales | cluster 6 | centroid distance 1.8779</title></circle>
+<circle class="node" cx="107.0" cy="385.2" r="10.8" fill="#c49102" opacity="0.88"><title>ancrage | cluster 6 | centroid distance 1.9347</title></circle>
+<circle class="node" cx="181.2" cy="389.3" r="10.8" fill="#c49102" opacity="0.88"><title>Tapeba | cluster 6 | centroid distance 2.0774</title></circle>
+<circle class="node" cx="302.5" cy="202.5" r="10.8" fill="#c49102" opacity="0.88"><title>inégalités | cluster 6 | centroid distance 2.2119</title></circle>
+<circle class="node" cx="512.5" cy="337.0" r="10.8" fill="#c49102" opacity="0.88"><title>rituels | cluster 6 | centroid distance 2.3004</title></circle>
+<circle class="node" cx="512.2" cy="483.2" r="10.8" fill="#3f7cac" opacity="0.88"><title>exploitation sexuelle | cluster 7 | centroid distance 0.6806</title></circle>
+<text class="label" x="527.0" y="487.2" text-anchor="start">exploitation sexuelle</text>
+<circle class="node" cx="526.0" cy="495.0" r="10.8" fill="#3f7cac" opacity="0.88"><title>Uitoto | cluster 7 | centroid distance 0.7159</title></circle>
+<text class="label" x="540.7" y="499.0" text-anchor="start">Uitoto</text>
+<circle class="node" cx="619.6" cy="484.9" r="10.8" fill="#3f7cac" opacity="0.88"><title>privatisation | cluster 7 | centroid distance 1.0657</title></circle>
+<circle class="node" cx="620.0" cy="485.3" r="10.8" fill="#3f7cac" opacity="0.88"><title>enseignement | cluster 7 | centroid distance 1.0675</title></circle>
+<circle class="node" cx="655.2" cy="517.3" r="10.8" fill="#3f7cac" opacity="0.88"><title>Nahuas | cluster 7 | centroid distance 1.3701</title></circle>
+<circle class="node" cx="410.9" cy="384.3" r="10.8" fill="#3f7cac" opacity="0.88"><title>recensement | cluster 7 | centroid distance 1.4098</title></circle>
+<circle class="node" cx="658.5" cy="520.3" r="10.8" fill="#3f7cac" opacity="0.88"><title>Teenek | cluster 7 | centroid distance 1.41</title></circle>
+<circle class="node" cx="667.4" cy="528.4" r="10.8" fill="#3f7cac" opacity="0.88"><title>presse | cluster 7 | centroid distance 1.5247</title></circle>
+<circle class="node" cx="389.8" cy="468.9" r="10.8" fill="#3f7cac" opacity="0.88"><title>nationalisme | cluster 7 | centroid distance 1.676</title></circle>
+<circle class="node" cx="474.9" cy="546.1" r="10.8" fill="#3f7cac" opacity="0.88"><title>sécheresse | cluster 7 | centroid distance 1.6911</title></circle>
+<circle class="node" cx="528.2" cy="402.0" r="10.8" fill="#3f7cac" opacity="0.88"><title>discrimination | cluster 7 | centroid distance 1.7513</title></circle>
+<circle class="node" cx="636.7" cy="354.1" r="10.8" fill="#3f7cac" opacity="0.88"><title>crise économique | cluster 7 | centroid distance 2.0943</title></circle>
+<circle class="node" cx="271.0" cy="451.2" r="10.8" fill="#3f7cac" opacity="0.88"><title>maloca | cluster 7 | centroid distance 2.1832</title></circle>
+<circle class="node" cx="496.3" cy="452.9" r="10.8" fill="#3f7cac" opacity="0.88"><title>politisation | cluster 7 | centroid distance 2.5959</title></circle>
+<circle class="node" cx="251.2" cy="292.2" r="10.8" fill="#3f7cac" opacity="0.88"><title>afro-descendants | cluster 7 | centroid distance 2.665</title></circle>
+<circle class="node" cx="940.9" cy="414.9" r="13.2" fill="#2f5d8c" opacity="0.88"><title>identité | cluster 0 | centroid distance 2.2044</title></circle>
+<text class="label" x="958.0" y="418.9" text-anchor="start">identité</text>
+<circle class="node" cx="759.2" cy="409.5" r="13.2" fill="#d66a2c" opacity="0.88"><title>économie | cluster 1 | centroid distance 0.6216</title></circle>
+<text class="label" x="776.3" y="413.5" text-anchor="start">économie</text>
+<circle class="node" cx="784.3" cy="384.1" r="13.2" fill="#d66a2c" opacity="0.88"><title>assainissement | cluster 1 | centroid distance 0.6836</title></circle>
+<text class="label" x="801.4" y="388.1" text-anchor="start">assainissement</text>
+<circle class="node" cx="617.0" cy="443.0" r="13.2" fill="#d66a2c" opacity="0.88"><title>clientélisme | cluster 1 | centroid distance 1.4468</title></circle>
+<text class="label" x="634.2" y="447.0" text-anchor="start">clientélisme</text>
+<circle class="node" cx="1028.3" cy="404.0" r="13.2" fill="#8f5fbf" opacity="0.88"><title>communauté | cluster 3 | centroid distance 1.9432</title></circle>
+<text class="label" x="1011.2" y="408.0" text-anchor="end">communauté</text>
+<circle class="node" cx="907.8" cy="427.2" r="13.2" fill="#8f5fbf" opacity="0.88"><title>genre | cluster 3 | centroid distance 2.3175</title></circle>
+<text class="label" x="925.0" y="431.2" text-anchor="start">genre</text>
+<circle class="node" cx="749.2" cy="323.5" r="13.2" fill="#8f5fbf" opacity="0.88"><title>catholicisme | cluster 3 | centroid distance 2.946</title></circle>
+<text class="label" x="766.3" y="327.5" text-anchor="start">catholicisme</text>
+<circle class="node" cx="360.3" cy="346.6" r="13.2" fill="#b33f62" opacity="0.88"><title>mobilité | cluster 4 | centroid distance 2.2608</title></circle>
+<text class="label" x="377.4" y="350.6" text-anchor="start">mobilité</text>
+<circle class="node" cx="226.1" cy="331.9" r="13.2" fill="#b33f62" opacity="0.88"><title>quartier | cluster 4 | centroid distance 2.4058</title></circle>
+<text class="label" x="243.2" y="335.9" text-anchor="start">quartier</text>
+<circle class="node" cx="255.7" cy="400.7" r="13.2" fill="#c49102" opacity="0.88"><title>livre | cluster 6 | centroid distance 1.2748</title></circle>
+<text class="label" x="272.8" y="404.7" text-anchor="start">livre</text>
+<circle class="node" cx="530.6" cy="370.8" r="13.2" fill="#c49102" opacity="0.88"><title>chamanisme | cluster 6 | centroid distance 2.427</title></circle>
+<text class="label" x="547.7" y="374.8" text-anchor="start">chamanisme</text>
+<circle class="node" cx="275.3" cy="407.4" r="13.2" fill="#c49102" opacity="0.88"><title>politique | cluster 6 | centroid distance 2.5176</title></circle>
+<text class="label" x="292.4" y="411.4" text-anchor="start">politique</text>
+<circle class="node" cx="636.7" cy="420.4" r="13.2" fill="#c49102" opacity="0.88"><title>Mapuches | cluster 6 | centroid distance 3.1141</title></circle>
+<text class="label" x="653.9" y="424.4" text-anchor="start">Mapuches</text>
+<circle class="node" cx="335.2" cy="439.3" r="15.0" fill="#2f5d8c" opacity="0.88"><title>participation | cluster 0 | centroid distance 2.813</title></circle>
+<text class="label" x="354.2" y="443.3" text-anchor="start">participation</text>
+<circle class="node" cx="661.7" cy="389.2" r="15.0" fill="#d66a2c" opacity="0.88"><title>tourisme | cluster 1 | centroid distance 1.388</title></circle>
+<text class="label" x="680.7" y="393.2" text-anchor="start">tourisme</text>
+<circle class="node" cx="641.4" cy="369.3" r="15.0" fill="#d66a2c" opacity="0.88"><title>relations internationales | cluster 1 | centroid distance 1.587</title></circle>
+<text class="label" x="660.4" y="373.3" text-anchor="start">relations internationales</text>
+<circle class="node" cx="697.6" cy="385.5" r="15.0" fill="#d66a2c" opacity="0.88"><title>partis politiques | cluster 1 | centroid distance 1.7061</title></circle>
+<text class="label" x="716.6" y="389.5" text-anchor="start">partis politiques</text>
+<circle class="node" cx="582.5" cy="361.0" r="15.0" fill="#d66a2c" opacity="0.88"><title>développement durable | cluster 1 | centroid distance 2.0687</title></circle>
+<text class="label" x="601.5" y="365.0" text-anchor="start">développement durable</text>
+<circle class="node" cx="793.4" cy="352.9" r="15.0" fill="#8f5fbf" opacity="0.88"><title>urbain | cluster 3 | centroid distance 2.9388</title></circle>
+<text class="label" x="812.4" y="356.9" text-anchor="start">urbain</text>
+<circle class="node" cx="793.2" cy="338.2" r="15.0" fill="#8f5fbf" opacity="0.88"><title>évangélisation | cluster 3 | centroid distance 2.9819</title></circle>
+<text class="label" x="812.2" y="342.2" text-anchor="start">évangélisation</text>
+<circle class="node" cx="473.0" cy="752.4" r="15.0" fill="#5f8f3f" opacity="0.88"><title>patrimoine | cluster 5 | centroid distance 0.735</title></circle>
+<text class="label" x="492.0" y="756.4" text-anchor="start">patrimoine</text>
+<circle class="node" cx="677.7" cy="429.8" r="15.0" fill="#3f7cac" opacity="0.88"><title>eau | cluster 7 | centroid distance 2.4411</title></circle>
+<text class="label" x="696.7" y="433.8" text-anchor="start">eau</text>
+<circle class="node" cx="673.3" cy="332.0" r="16.5" fill="#d66a2c" opacity="0.88"><title>mouvements sociaux | cluster 1 | centroid distance 1.8496</title></circle>
+<text class="label" x="693.8" y="336.0" text-anchor="start">mouvements sociaux</text>
+<circle class="node" cx="992.4" cy="411.8" r="16.5" fill="#8f5fbf" opacity="0.88"><title>peuples indigènes | cluster 3 | centroid distance 1.9596</title></circle>
+<text class="label" x="1012.9" y="415.8" text-anchor="start">peuples indigènes</text>
+<circle class="node" cx="591.4" cy="315.1" r="17.9" fill="#2f5d8c" opacity="0.88"><title>patrimonialisation | cluster 0 | centroid distance 2.7366</title></circle>
+<text class="label" x="613.3" y="319.1" text-anchor="start">patrimonialisation</text>
+<circle class="node" cx="817.4" cy="416.2" r="17.9" fill="#2a9d8f" opacity="0.88"><title>action collective | cluster 2 | centroid distance 2.9574</title></circle>
+<text class="label" x="839.3" y="420.2" text-anchor="start">action collective</text>
+<circle class="node" cx="605.4" cy="432.6" r="19.1" fill="#d66a2c" opacity="0.88"><title>politiques publiques | cluster 1 | centroid distance 2.0345</title></circle>
+<text class="label" x="628.5" y="436.6" text-anchor="start">politiques publiques</text>
+<circle class="node" cx="389.0" cy="477.0" r="19.1" fill="#2a9d8f" opacity="0.88"><title>développement | cluster 2 | centroid distance 1.4469</title></circle>
+<text class="label" x="412.1" y="481.0" text-anchor="start">développement</text>
+<circle class="node" cx="775.1" cy="499.6" r="25.0" fill="#8f5fbf" opacity="0.88"><title>indiens | cluster 3 | centroid distance 4.0131</title></circle>
+<text class="label" x="804.1" y="503.6" text-anchor="start">indiens</text>
+<text x="48" y="906" class="small">Node position = mean PCA coordinates from the clustering output. Color = KMeans cluster.</text>
+</svg>

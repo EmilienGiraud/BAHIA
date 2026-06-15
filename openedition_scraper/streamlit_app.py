@@ -12,7 +12,7 @@ import streamlit.components.v1 as components
 from openedition_scraper.db.mongo import MongoBackend
 
 
-APP_TITLE = "Explorateur de mots-clés OpenEdition"
+APP_TITLE = "OpenEdition Keyword Explorer"
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 V5_GENERAL_SPECIALIZED_RESULT_PATH = (
     "files/terrain/resultats/selected/llm/terrain_gemma4_v5_general_specialized_8p20k_full_dataset.json"
@@ -106,113 +106,128 @@ METHOD_RESULT_RUNS = [
     {
         "step": 1,
         "method": "Simple",
-        "input": "titre + sous-titre + résumé",
+        "input": "title + subtitle + abstract",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/nlp/simple/terrain_simple_tsa_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 2,
         "method": "TF-IDF",
-        "input": "titre + sous-titre + résumé",
+        "input": "title + subtitle + abstract",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/nlp/tfidf/terrain_tfidf_tsa_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 3,
         "method": "TF-IDF V2",
-        "input": "titre + sous-titre + résumé + 8 paragraphes",
+        "input": "title + subtitle + abstract + 8 paragraphs",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/nlp/tfidf/terrain_tfidf_tsa_fulltext_8p_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 4,
         "method": "KeyBERT",
-        "input": "titre + sous-titre + résumé",
+        "input": "title + subtitle + abstract",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/nlp/keybert/terrain_keybert_tsa_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 5,
         "method": "KeyBERT fulltext",
-        "input": "texte intégral seul",
+        "input": "full text only",
         "scope": "full dataset",
         "path": "files/terrain/resultats/archive/nlp/keybert/terrain_keybert_fulltext_all_legacy.json",
-        "status": "historique",
+        "status": "legacy",
     },
     {
         "step": 6,
-        "method": "Gemma 4 sans vocabulaire",
-        "input": "contexte large 60k",
+        "method": "Gemma 4 without vocabulary",
+        "input": "wide 60k context",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_full_database_60k_no_vocab_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 7,
-        "method": "Gemma 4 V4 vocabulaire",
-        "input": "contexte large 60k + vocabulaire contrôlé",
+        "method": "Gemma 4 V4 vocabulary",
+        "input": "wide 60k context + controlled vocabulary",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_v4_vocab_60k_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 8,
         "method": "Gemma 4 8p/20k",
-        "input": "8 paragraphes + 20k caractères",
+        "input": "8 paragraphs + 20k characters",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json",
-        "status": "relancé",
+        "status": "rerun",
     },
     {
         "step": 9,
-        "method": "Gemma 4 titre + résumé",
-        "input": "titre + résumé seulement",
+        "method": "Gemma 4 title + abstract",
+        "input": "title + abstract only",
         "scope": "full dataset",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_title_abstract_full_dataset.json",
-        "status": "test comparatif",
+        "status": "comparison test",
     },
     {
         "step": 10,
-        "method": "Gemma 4 V5 général/spécialisé",
-        "input": "8 paragraphes + 20k, 5 généraux + 5 spécialisés",
+        "method": "Gemma 4 V5 general/specialized",
+        "input": "8 paragraphs + 20k, 5 general + 5 specialized",
         "scope": "full dataset",
         "path": V5_GENERAL_SPECIALIZED_RESULT_PATH,
-        "status": "nouveau test",
+        "status": "new test",
     },
 ]
 
 CONTEXT_COMPARISON_RUNS = [
     {
-        "label": "Titre + résumé (full dataset)",
+        "label": "Title + abstract (full dataset)",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_title_abstract_full_dataset.json",
     },
     {
-        "label": "8 paragraphes + 20k (full dataset)",
+        "label": "8 paragraphs + 20k (full dataset)",
         "path": "files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json",
     },
     {
-        "label": "5 généraux + 5 spécialisés (full dataset)",
+        "label": "5 general + 5 specialized (full dataset)",
         "path": V5_GENERAL_SPECIALIZED_RESULT_PATH,
     },
     {
-        "label": "Titre + résumé",
+        "label": "Title + abstract",
         "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_title_abstract_100.json",
     },
     {
-        "label": "Titre + sous-titre + résumé",
+        "label": "Title + subtitle + abstract",
         "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_tsa_100.json",
     },
     {
-        "label": "8 paragraphes + 20k",
+        "label": "8 paragraphs + 20k",
         "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_8p20k_100.json",
     },
     {
-        "label": "Texte intégral seul",
+        "label": "Full text only",
         "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_fulltext_100.json",
+    },
+]
+
+PACTOLS_CANDIDATE_TEST_RUNS = [
+    {
+        "label": "PACTOLS strict - 30 candidates",
+        "candidate_count": 30,
+        "path": "files/terrain/resultats/archive/tests/pactols_candidates_100/llm/"
+        "terrain_gemma4_pactols_strict_candidates30_8p20k_100_full_output.json",
+    },
+    {
+        "label": "PACTOLS strict - 60 candidates",
+        "candidate_count": 60,
+        "path": "files/terrain/resultats/archive/tests/pactols_candidates_100/llm/"
+        "terrain_gemma4_pactols_strict_candidates60_8p20k_100_full_output.json",
     },
 ]
 
@@ -333,16 +348,16 @@ def load_method_result_rows():
         if payload is None:
             rows.append(
                 {
-                    "ordre": item["step"],
-                    "méthode": item["method"],
-                    "entrée": item["input"],
-                    "périmètre": item["scope"],
-                    "statut": "manquant",
+                    "order": item["step"],
+                    "method": item["method"],
+                    "input": item["input"],
+                    "scope": item["scope"],
+                    "status": "missing",
                     "articles": None,
-                    "articles avec match": None,
-                    "mots-clés retrouvés": None,
+                    "articles with matches": None,
+                    "matched keywords": None,
                     "F1 strict": None,
-                    "F1 relâché": None,
+                    "F1 relaxed": None,
                 }
             )
             continue
@@ -350,16 +365,16 @@ def load_method_result_rows():
         result = extract_result_summary(payload)
         rows.append(
             {
-                "ordre": item["step"],
-                "méthode": item["method"],
-                "entrée": item["input"],
-                "périmètre": item["scope"],
-                "statut": item["status"],
+                "order": item["step"],
+                "method": item["method"],
+                "input": item["input"],
+                "scope": item["scope"],
+                "status": item["status"],
                 "articles": result["articles"],
-                "articles avec match": result["articles_with_matches"],
-                "mots-clés retrouvés": result["total_matched_keywords"],
+                "articles with matches": result["articles_with_matches"],
+                "matched keywords": result["total_matched_keywords"],
                 "F1 strict": result["mean_f1"],
-                "F1 relâché": result["relaxed_mean_f1"],
+                "F1 relaxed": result["relaxed_mean_f1"],
             }
         )
     return pd.DataFrame(rows)
@@ -377,13 +392,63 @@ def load_context_comparison_rows():
             {
                 "configuration": item["label"],
                 "articles": result["articles"],
-                "articles avec match": result["articles_with_matches"],
-                "mots-clés retrouvés": result["total_matched_keywords"],
+                "articles with matches": result["articles_with_matches"],
+                "matched keywords": result["total_matched_keywords"],
                 "F1 strict": result["mean_f1"],
-                "F1 relâché": result["relaxed_mean_f1"],
+                "F1 relaxed": result["relaxed_mean_f1"],
             }
         )
     return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_pactols_candidate_test_rows():
+    rows = []
+    for item in PACTOLS_CANDIDATE_TEST_RUNS:
+        payload = load_result_payload(item["path"])
+        if payload is None:
+            continue
+        summary = payload.get("summary", {})
+        strict = summary.get("strict") or {}
+        relaxed = summary.get("relaxed") or {}
+        pipeline = summary.get("pipeline") or {}
+        rows.append(
+            {
+                "configuration": item["label"],
+                "candidate count": item["candidate_count"],
+                "articles": strict.get("article_count"),
+                "articles with references": strict.get("articles_with_reference_keywords"),
+                "strict articles with matches": strict.get("articles_with_matches"),
+                "relaxed articles with matches": relaxed.get("articles_with_matches"),
+                "predicted keywords": strict.get("total_predicted_keywords"),
+                "strict matched keywords": strict.get("total_matched_keywords"),
+                "relaxed matched keywords": relaxed.get("total_matched_keywords"),
+                "strict precision": strict.get("mean_precision"),
+                "strict recall": strict.get("mean_recall"),
+                "strict F1": strict.get("mean_f1"),
+                "relaxed F1": relaxed.get("mean_f1"),
+                "raw alignment rate": pipeline.get("controlled_alignment_rate"),
+                "final PACTOLS share": pipeline.get("final_aligned_share"),
+                "noise reduction": pipeline.get("noise_reduction_rate"),
+                "raw keywords": pipeline.get("raw_keyword_total"),
+                "file": item["path"],
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_pactols_candidate_test_payload(relative_path: str):
+    return load_result_payload(relative_path) or {}
+
+
+def build_pactols_candidate_article_options(payload: dict) -> list[tuple[str, int]]:
+    options = []
+    for index, result in enumerate(payload.get("results", [])):
+        article_id = result.get("article_id") or ""
+        title = result.get("title") or "Untitled article"
+        options.append((f"{article_id} - {title}", index))
+    return options
 
 
 @st.cache_data(show_spinner=False)
@@ -405,18 +470,18 @@ def load_v5_general_specialized_rows():
         rows.append(
             {
                 "article_id": result.get("article_id"),
-                "revue": result.get("review_slug"),
-                "langue": result.get("lang"),
-                "titre": result.get("title"),
-                "mots-clés généraux": ", ".join(general_keywords),
-                "mots-clés spécialisés": ", ".join(specialized_keywords),
-                "mots-clés retenus": ", ".join(final_keywords),
-                "explication des choix": selection_explanation,
-                "mots-clés de référence": ", ".join(reference_keywords),
-                "matchs": ", ".join(matched_keywords),
-                "nombre de matchs": len(matched_keywords),
-                "nombre général": len(general_keywords),
-                "nombre spécialisé": len(specialized_keywords),
+                "review": result.get("review_slug"),
+                "language": result.get("lang"),
+                "title": result.get("title"),
+                "general keywords": ", ".join(general_keywords),
+                "specialized keywords": ", ".join(specialized_keywords),
+                "selected keywords": ", ".join(final_keywords),
+                "selection explanation": selection_explanation,
+                "reference keywords": ", ".join(reference_keywords),
+                "matches": ", ".join(matched_keywords),
+                "match count": len(matched_keywords),
+                "general count": len(general_keywords),
+                "specialized count": len(specialized_keywords),
             }
         )
 
@@ -432,9 +497,9 @@ def format_selection_explanation(llm_response: dict) -> str:
 
     parts = []
     labels = {
-        "general_keywords": "Généraux",
-        "specialized_keywords": "Spécialisés",
-        "selection_method": "Méthode",
+        "general_keywords": "General",
+        "specialized_keywords": "Specialized",
+        "selection_method": "Method",
     }
     for key, label in labels.items():
         value = explanation.get(key)
@@ -463,16 +528,16 @@ def load_v5_general_specialized_top_keywords():
                 specialized_counts[keyword] = specialized_counts.get(keyword, 0) + 1
 
     general_frame = pd.DataFrame(
-        [{"mot-clé général": keyword, "articles": count} for keyword, count in general_counts.items()]
+        [{"general keyword": keyword, "articles": count} for keyword, count in general_counts.items()]
     )
     specialized_frame = pd.DataFrame(
-        [{"mot-clé spécialisé": keyword, "articles": count} for keyword, count in specialized_counts.items()]
+        [{"specialized keyword": keyword, "articles": count} for keyword, count in specialized_counts.items()]
     )
 
     if not general_frame.empty:
-        general_frame = general_frame.sort_values(["articles", "mot-clé général"], ascending=[False, True])
+        general_frame = general_frame.sort_values(["articles", "general keyword"], ascending=[False, True])
     if not specialized_frame.empty:
-        specialized_frame = specialized_frame.sort_values(["articles", "mot-clé spécialisé"], ascending=[False, True])
+        specialized_frame = specialized_frame.sort_values(["articles", "specialized keyword"], ascending=[False, True])
 
     return general_frame.reset_index(drop=True), specialized_frame.reset_index(drop=True)
 
@@ -1296,50 +1361,50 @@ def render_metrics(review_slugs: tuple[str, ...], year_range: tuple[int, int] | 
 
     cols = st.columns(4)
     cols[0].metric("Articles", f"{metrics['article_count']:,}".replace(",", " "))
-    cols[1].metric("Articles avec mot-clé", f"{metrics['articles_with_keywords']:,}".replace(",", " "))
-    cols[2].metric("Occurrences de mots-clés", f"{metrics['keyword_occurrences']:,}".replace(",", " "))
-    cols[3].metric("Couverture mots-clés", f"{keyword_coverage:.1f}%")
+    cols[1].metric("Articles with keywords", f"{metrics['articles_with_keywords']:,}".replace(",", " "))
+    cols[2].metric("Keyword occurrences", f"{metrics['keyword_occurrences']:,}".replace(",", " "))
+    cols[3].metric("Keyword coverage", f"{keyword_coverage:.1f}%")
 
-    st.caption(f"Mots-clés distincts: {metrics['distinct_keywords']:,}".replace(",", " "))
+    st.caption(f"Distinct keywords: {metrics['distinct_keywords']:,}".replace(",", " "))
 
 
 def render_keyword_search(review_slugs: tuple[str, ...], year_range: tuple[int, int] | None):
-    st.subheader("Recherche d'un mot-clé")
+    st.subheader("Keyword Search")
     keyword_query = st.text_input(
-        "Tape un mot-clé ou une partie de mot-clé",
-        placeholder="ex. rituel, mémoire, Mexique...",
+        "Type a keyword or part of a keyword",
+        placeholder="e.g. ritual, memory, Mexico...",
     )
 
     matches = search_keywords(review_slugs, year_range, keyword_query, limit=100)
     if matches.empty:
-        st.info("Aucun mot-clé ne correspond au filtre courant.")
+        st.info("No keyword matches the current filter.")
         return
 
     if keyword_query.strip():
-        st.markdown("**Vue agrégée sur la saisie**")
+        st.markdown("**Aggregate View For The Query**")
         query_details = load_query_details(review_slugs, year_range, keyword_query)
         if query_details is not None:
-            st.metric("Articles associés à la saisie", f"{query_details['total_articles']:,}".replace(",", " "))
+            st.metric("Articles linked to the query", f"{query_details['total_articles']:,}".replace(",", " "))
 
             col_left, col_right = st.columns([1, 1])
             with col_left:
-                st.markdown("**Répartition par revue**")
+                st.markdown("**Breakdown By Review**")
                 if query_details["review_breakdown"].empty:
-                    st.info("Aucune répartition disponible.")
+                    st.info("No breakdown is available.")
                 else:
                     st.bar_chart(query_details["review_breakdown"].set_index("review_name"))
                     st.dataframe(query_details["review_breakdown"], width="stretch", hide_index=True)
 
             with col_right:
-                st.markdown("**Variantes de mots-clés trouvées**")
+                st.markdown("**Matched Keyword Variants**")
                 st.dataframe(query_details["matched_keywords"], width="stretch", hide_index=True)
 
-            st.markdown("**Articles associés à la saisie**")
+            st.markdown("**Articles Linked To The Query**")
             st.dataframe(query_details["articles"], width="stretch", hide_index=True)
 
-    st.markdown("**Choix d'un mot-clé exact**")
+    st.markdown("**Exact Keyword Selection**")
     st.dataframe(matches, width="stretch", hide_index=True)
-    selected_keyword = st.selectbox("Choisir un mot-clé exact", matches["keyword"].tolist())
+    selected_keyword = st.selectbox("Choose an exact keyword", matches["keyword"].tolist())
     if not selected_keyword:
         return
 
@@ -1347,41 +1412,41 @@ def render_keyword_search(review_slugs: tuple[str, ...], year_range: tuple[int, 
     if details is None:
         return
 
-    st.metric("Nombre d'articles associes", f"{details['total_articles']:,}".replace(",", " "))
+    st.metric("Linked articles", f"{details['total_articles']:,}".replace(",", " "))
 
     col_left, col_right = st.columns([1, 1])
     with col_left:
-        st.markdown("**Repartition par revue**")
+        st.markdown("**Breakdown By Review**")
         if details["review_breakdown"].empty:
-            st.info("Aucune repartition disponible.")
+            st.info("No breakdown is available.")
         else:
             st.bar_chart(details["review_breakdown"].set_index("review_name"))
             st.dataframe(details["review_breakdown"], width="stretch", hide_index=True)
 
     with col_right:
-        st.markdown("**Evolution annuelle**")
+        st.markdown("**Yearly Trend**")
         if details["yearly"].empty:
-            st.info("Aucune serie annuelle disponible.")
+            st.info("No yearly series is available.")
         else:
             yearly_chart = details["yearly"].set_index("year")
             st.line_chart(yearly_chart)
             st.dataframe(details["yearly"], width="stretch", hide_index=True)
 
-    st.markdown("**Articles associes**")
+    st.markdown("**Linked Articles**")
     articles = details["articles"]
     if articles.empty:
-        st.info("Aucun article correspondant.")
+        st.info("No matching article.")
     else:
         st.dataframe(articles, width="stretch", hide_index=True)
 
 
 def render_top_keywords(review_slugs: tuple[str, ...], year_range: tuple[int, int] | None):
-    st.subheader("Mots-clés les plus utilises")
-    limit = st.slider("Nombre de mots-clés a afficher", min_value=10, max_value=100, value=25, step=5)
+    st.subheader("Most Used Keywords")
+    limit = st.slider("Number of keywords to display", min_value=10, max_value=100, value=25, step=5)
     top_keywords = load_top_keywords(review_slugs, year_range, limit)
 
     if top_keywords.empty:
-        st.info("Aucun mot-clé disponible pour les filtres courants.")
+        st.info("No keyword is available for the current filters.")
         return
 
     st.bar_chart(top_keywords.set_index("keyword"))
@@ -1389,77 +1454,77 @@ def render_top_keywords(review_slugs: tuple[str, ...], year_range: tuple[int, in
 
 
 def render_review_focus(review_slugs: tuple[str, ...], year_range: tuple[int, int] | None):
-    st.subheader("Top mots-clés par revue")
-    limit = st.slider("Top par revue", min_value=5, max_value=25, value=10, step=5)
+    st.subheader("Top Keywords By Review")
+    limit = st.slider("Top per review", min_value=5, max_value=25, value=10, step=5)
     frame = load_top_keywords_by_review(review_slugs, year_range, limit)
     if frame.empty:
-        st.info("Aucune donnee disponible pour les filtres courants.")
+        st.info("No data is available for the current filters.")
         return
 
     st.dataframe(frame, width="stretch", hide_index=True)
     pivot = frame.pivot(index="keyword", columns="review_name", values="article_count").fillna(0).astype(int)
-    st.markdown("**Matrice mot-clé / revue**")
+    st.markdown("**Keyword / Review Matrix**")
     st.dataframe(pivot, width="stretch")
 
 
 def render_v5_general_specialized_results():
     rows = load_v5_general_specialized_rows()
     if rows.empty:
-        st.info("Le fichier de résultats Gemma 4 V5 général/spécialisé n'est pas disponible.")
+        st.info("The Gemma 4 V5 general/specialized result file is not available.")
         return
 
-    st.markdown("**Mots-clés Gemma 4 V5: généraux et spécialisés**")
+    st.markdown("**Gemma 4 V5 Keywords: General And Specialized**")
     st.write(
-        "Ce run est le meilleur pour la couverture: il retrouve le plus de mots-clés et touche le plus grand nombre "
-        "d'articles. Le tableau ci-dessous montre les deux listes demandées à Gemma 4 pour vérifier la qualité "
-        "documentaire article par article."
+        "This run is the strongest one for coverage: it retrieves the largest number of keywords and reaches the "
+        "largest number of articles. The table below shows the two lists requested from Gemma 4 so that documentary "
+        "quality can be checked article by article."
     )
 
     cols = st.columns(4)
     cols[0].metric("Articles", format_int(len(rows)))
-    cols[1].metric("Articles avec match", format_int((rows["nombre de matchs"] > 0).sum()))
-    cols[2].metric("Moyenne mots-clés généraux", f"{rows['nombre général'].mean():.1f}")
-    cols[3].metric("Moyenne mots-clés spécialisés", f"{rows['nombre spécialisé'].mean():.1f}")
+    cols[1].metric("Articles with matches", format_int((rows["match count"] > 0).sum()))
+    cols[2].metric("Mean general keywords", f"{rows['general count'].mean():.1f}")
+    cols[3].metric("Mean specialized keywords", f"{rows['specialized count'].mean():.1f}")
 
     general_top, specialized_top = load_v5_general_specialized_top_keywords()
-    top_limit = st.slider("Top mots-clés V5 à afficher", min_value=10, max_value=50, value=20, step=5)
+    top_limit = st.slider("Top V5 keywords to display", min_value=10, max_value=50, value=20, step=5)
 
     col_general, col_specialized = st.columns([1, 1])
     with col_general:
-        st.markdown("**Top mots-clés généraux**")
+        st.markdown("**Top General Keywords**")
         if general_top.empty:
-            st.info("Aucun mot-clé général disponible.")
+            st.info("No general keyword is available.")
         else:
-            st.bar_chart(general_top.head(top_limit).set_index("mot-clé général"))
+            st.bar_chart(general_top.head(top_limit).set_index("general keyword"))
             st.dataframe(general_top.head(top_limit), width="stretch", hide_index=True)
 
     with col_specialized:
-        st.markdown("**Top mots-clés spécialisés**")
+        st.markdown("**Top Specialized Keywords**")
         if specialized_top.empty:
-            st.info("Aucun mot-clé spécialisé disponible.")
+            st.info("No specialized keyword is available.")
         else:
-            st.bar_chart(specialized_top.head(top_limit).set_index("mot-clé spécialisé"))
+            st.bar_chart(specialized_top.head(top_limit).set_index("specialized keyword"))
             st.dataframe(specialized_top.head(top_limit), width="stretch", hide_index=True)
 
-    st.markdown("**Détail par article**")
+    st.markdown("**Article Details**")
     query = st.text_input(
-        "Filtrer les articles ou les mots-clés V5",
-        placeholder="ex. patrimoine, migration, Éditorial...",
+        "Filter articles or V5 keywords",
+        placeholder="e.g. heritage, migration, editorial...",
     )
-    only_matches = st.checkbox("Afficher seulement les articles avec au moins un match", value=False)
-    row_limit = st.slider("Nombre d'articles à afficher", min_value=25, max_value=300, value=100, step=25)
+    only_matches = st.checkbox("Show only articles with at least one match", value=False)
+    row_limit = st.slider("Number of articles to display", min_value=25, max_value=300, value=100, step=25)
 
     display_rows = rows.copy()
     if query.strip():
         lowered_query = query.strip().lower()
         searchable_columns = [
-            "titre",
-            "mots-clés généraux",
-            "mots-clés spécialisés",
-            "mots-clés retenus",
-            "explication des choix",
-            "mots-clés de référence",
-            "matchs",
+            "title",
+            "general keywords",
+            "specialized keywords",
+            "selected keywords",
+            "selection explanation",
+            "reference keywords",
+            "matches",
         ]
         mask = pd.Series(False, index=display_rows.index)
         for column in searchable_columns:
@@ -1467,22 +1532,189 @@ def render_v5_general_specialized_results():
         display_rows = display_rows[mask]
 
     if only_matches:
-        display_rows = display_rows[display_rows["nombre de matchs"] > 0]
+        display_rows = display_rows[display_rows["match count"] > 0]
 
     columns = [
         "article_id",
-        "revue",
-        "langue",
-        "titre",
-        "mots-clés généraux",
-        "mots-clés spécialisés",
-        "mots-clés retenus",
-        "explication des choix",
-        "mots-clés de référence",
-        "matchs",
-        "nombre de matchs",
+        "review",
+        "language",
+        "title",
+        "general keywords",
+        "specialized keywords",
+        "selected keywords",
+        "selection explanation",
+        "reference keywords",
+        "matches",
+        "match count",
     ]
     st.dataframe(display_rows[columns].head(row_limit), width="stretch", hide_index=True)
+
+
+def render_pactols_candidate_test_results():
+    rows = load_pactols_candidate_test_rows()
+    if rows.empty:
+        st.info("No PACTOLS candidate ablation result is available yet.")
+        return
+
+    st.markdown("**PACTOLS Candidate Ablation: 30 Versus 60**")
+    st.caption(
+        "These runs use the same 100 Terrain articles, the same Gemma 4 model, the same 8-paragraph/20k context, "
+        "and strict PACTOLS filtering. Only the number of candidate terms sent to Gemma changes."
+    )
+
+    numeric_columns = [
+        "candidate count",
+        "articles",
+        "articles with references",
+        "strict articles with matches",
+        "relaxed articles with matches",
+        "predicted keywords",
+        "strict matched keywords",
+        "relaxed matched keywords",
+        "strict precision",
+        "strict recall",
+        "strict F1",
+        "relaxed F1",
+        "raw alignment rate",
+        "final PACTOLS share",
+        "noise reduction",
+        "raw keywords",
+    ]
+    for column in numeric_columns:
+        if column in rows:
+            rows[column] = pd.to_numeric(rows[column], errors="coerce")
+
+    best = rows.sort_values("strict F1", ascending=False).iloc[0]
+    weakest = rows.sort_values("strict F1", ascending=True).iloc[0]
+    f1_delta = best["strict F1"] - weakest["strict F1"]
+    match_delta = best["strict matched keywords"] - weakest["strict matched keywords"]
+    article_delta = best["strict articles with matches"] - weakest["strict articles with matches"]
+
+    cols = st.columns(4)
+    cols[0].metric("Best strict F1", format_score(best["strict F1"]), best["configuration"])
+    cols[1].metric("Strict matched keywords", format_int(best["strict matched keywords"]), f"+{format_int(match_delta)}")
+    cols[2].metric("Matched articles", format_int(best["strict articles with matches"]), f"+{format_int(article_delta)}")
+    cols[3].metric("Final PACTOLS share", format_score(best["final PACTOLS share"]))
+
+    display = rows.copy()
+    for column in [
+        "articles",
+        "articles with references",
+        "strict articles with matches",
+        "relaxed articles with matches",
+        "predicted keywords",
+        "strict matched keywords",
+        "relaxed matched keywords",
+        "raw keywords",
+    ]:
+        display[column] = display[column].map(format_int)
+    for column in [
+        "strict precision",
+        "strict recall",
+        "strict F1",
+        "relaxed F1",
+        "raw alignment rate",
+        "final PACTOLS share",
+        "noise reduction",
+    ]:
+        display[column] = display[column].map(format_score)
+
+    st.dataframe(display, width="stretch", hide_index=True)
+
+    st.markdown("**Interpretation**")
+    st.write(
+        f"The `{best['configuration']}` run is the strongest in this ablation. It improves strict F1 by "
+        f"`{f1_delta:.4f}`, retrieves `{format_int(match_delta)}` more human keywords, and reaches "
+        f"`{format_int(article_delta)}` more matched articles than `{weakest['configuration']}`. "
+        "This means that 30 candidates is too restrictive on Terrain: Gemma needs a wider PACTOLS candidate list "
+        "to recover more documentary vocabulary."
+    )
+    st.write(
+        "Both runs keep a final PACTOLS share of `1.0000`, so the strict thesaurus constraint works. "
+        "The raw alignment rate is slightly lower with more candidates because Gemma has more possible terms to choose from, "
+        "but the final filtered output remains fully controlled. The important point is that 60 candidates gives better recall "
+        "without increasing the number of final keywords."
+    )
+    st.write(
+        "For the next test, 60 should be treated as the current practical baseline. A larger value such as 120 or 200 can still "
+        "be tested, but the question becomes whether extra candidates add useful recall or mostly documentary noise."
+    )
+
+    st.markdown("**Result Files**")
+    for _, row in rows.sort_values("candidate count").iterrows():
+        relative_path = row["file"]
+        absolute_path = PROJECT_ROOT / relative_path
+        col_path, col_download = st.columns([4, 1])
+        with col_path:
+            st.code(str(relative_path), language="text")
+        with col_download:
+            if absolute_path.exists():
+                st.download_button(
+                    "Download JSON",
+                    data=absolute_path.read_bytes(),
+                    file_name=absolute_path.name,
+                    mime="application/json",
+                    key=f"download-{absolute_path.name}",
+                )
+
+    st.markdown("**Inspect One AI Response**")
+    selected_file_label = st.selectbox(
+        "Result file",
+        options=rows["configuration"].tolist(),
+        key="pactols-candidate-result-file",
+    )
+    selected_row = rows[rows["configuration"] == selected_file_label].iloc[0]
+    payload = load_pactols_candidate_test_payload(selected_row["file"])
+    article_options = build_pactols_candidate_article_options(payload)
+    if not article_options:
+        st.info("No article details are available in the selected result file.")
+        return
+
+    article_label = st.selectbox(
+        "Article",
+        options=[label for label, _ in article_options],
+        key="pactols-candidate-article",
+    )
+    article_index = dict(article_options)[article_label]
+    result = payload.get("results", [])[article_index]
+    llm_response = result.get("llm_response") or {}
+
+    detail_cols = st.columns(3)
+    detail_cols[0].metric("Reference keywords", format_int(len(result.get("reference_keywords") or [])))
+    detail_cols[1].metric("Final keywords", format_int(len(result.get("final_keywords") or [])))
+    detail_cols[2].metric("Candidate list", format_int(len(result.get("controlled_vocabulary_candidates") or [])))
+
+    st.markdown("**Article And Keywords**")
+    st.write(result.get("title") or "")
+    st.dataframe(
+        pd.DataFrame(
+            [
+                {"field": "reference keywords", "value": ", ".join(result.get("reference_keywords") or [])},
+                {"field": "general keywords", "value": ", ".join(llm_response.get("general_keywords") or [])},
+                {"field": "specialized keywords", "value": ", ".join(llm_response.get("specialized_keywords") or [])},
+                {"field": "final keywords", "value": ", ".join(result.get("final_keywords") or [])},
+                {"field": "strict matches", "value": ", ".join((result.get("comparison_strict") or {}).get("matched") or [])},
+                {"field": "relaxed matches", "value": ", ".join((result.get("comparison_relaxed") or {}).get("matched") or [])},
+            ]
+        ),
+        width="stretch",
+        hide_index=True,
+    )
+
+    concepts = result.get("controlled_concepts") or []
+    if concepts:
+        st.markdown("**Controlled Concepts Kept In The Final Output**")
+        st.dataframe(pd.DataFrame(concepts), width="stretch", hide_index=True)
+
+    with st.expander("PACTOLS candidates sent to Gemma"):
+        candidates = result.get("controlled_vocabulary_candidates") or []
+        st.dataframe(pd.DataFrame({"candidate": candidates}), width="stretch", hide_index=True)
+
+    with st.expander("Raw AI response"):
+        st.code(result.get("raw_llm_response") or "", language="json")
+
+    with st.expander("Prompt sent to Gemma"):
+        st.code(result.get("prompt") or "", language="text")
 
 
 def render_bahia_diagnostic_page():
@@ -1779,13 +2011,13 @@ def load_mongodb_filters() -> tuple[tuple[str, ...], tuple[int, int] | None] | N
         reviews = load_reviews()
     except Exception as exc:
         st.warning(
-            "MongoDB n'est pas joignable. Les pages de résultats restent disponibles dans la navigation."
+            "MongoDB is not reachable. Result pages remain available in the navigation."
         )
         st.caption(str(exc))
         return None
 
     if not reviews:
-        st.warning("Aucune revue n'est disponible en base. Importe d'abord les donnees Mongo.")
+        st.warning("No review is available in the database. Import Mongo data first.")
         return None
 
     review_options = {item["name"]: item["slug"] for item in reviews}
@@ -1793,28 +2025,28 @@ def load_mongodb_filters() -> tuple[tuple[str, ...], tuple[int, int] | None] | N
     year_bounds = load_year_bounds()
 
     with st.sidebar:
-        st.header("Filtres")
-        selected_review_names = st.multiselect("Revues", options=review_names, default=review_names)
+        st.header("Filters")
+        selected_review_names = st.multiselect("Reviews", options=review_names, default=review_names)
         selected_review_slugs = tuple(review_options[name] for name in selected_review_names)
 
         year_range = None
         if year_bounds is not None:
-            year_range = st.slider("Periode", min_value=year_bounds[0], max_value=year_bounds[1], value=year_bounds)
+            year_range = st.slider("Period", min_value=year_bounds[0], max_value=year_bounds[1], value=year_bounds)
 
     if not selected_review_slugs:
-        st.info("Choisis au moins une revue dans la barre laterale.")
+        st.info("Choose at least one review in the sidebar.")
         return None
 
     return selected_review_slugs, year_range
 
 
 def render_results_page():
-    render_page_intro("Page de comparaison des méthodes NLP et LLM sur les fichiers de résultats.")
+    render_page_intro("Comparison page for NLP and LLM methods based on result files.")
     render_method_results()
 
 
 def render_mongodb_overview_page():
-    render_page_intro("Page de synthèse des articles et mots-clés importés dans MongoDB.")
+    render_page_intro("Summary page for articles and keywords imported into MongoDB.")
     filters = load_mongodb_filters()
     if filters is None:
         return
@@ -1823,7 +2055,7 @@ def render_mongodb_overview_page():
 
 
 def render_keyword_search_page():
-    render_page_intro("Page de recherche et d'analyse d'un mot-clé dans la base MongoDB.")
+    render_page_intro("Keyword search and analysis page for the MongoDB database.")
     filters = load_mongodb_filters()
     if filters is None:
         return
@@ -1833,7 +2065,7 @@ def render_keyword_search_page():
 
 
 def render_top_keywords_page():
-    render_page_intro("Page des mots-clés les plus fréquents dans la base MongoDB.")
+    render_page_intro("Most frequent keywords in the MongoDB database.")
     filters = load_mongodb_filters()
     if filters is None:
         return
@@ -1843,7 +2075,7 @@ def render_top_keywords_page():
 
 
 def render_review_comparison_page():
-    render_page_intro("Page de comparaison des mots-clés dominants par revue.")
+    render_page_intro("Comparison page for dominant keywords by review.")
     filters = load_mongodb_filters()
     if filters is None:
         return
@@ -1853,90 +2085,90 @@ def render_review_comparison_page():
 
 
 def render_method_results():
-    st.subheader("Évolution des méthodes d'extraction")
+    st.subheader("Extraction Method Evolution")
     st.caption(
-        "Comparaison des résultats obtenus sur `terrain` pour suivre le passage des méthodes NLP classiques vers Gemma 4."
+        "Comparison of results on `terrain`, from classical NLP methods to Gemma 4."
     )
 
     frame = load_method_result_rows()
     completed = frame.dropna(subset=["F1 strict"]).copy()
     if completed.empty:
-        st.info("Aucun fichier de résultat n'est disponible.")
+        st.info("No result file is available.")
         return
 
-    numeric_columns = ["articles", "articles avec match", "mots-clés retrouvés", "F1 strict", "F1 relâché"]
+    numeric_columns = ["articles", "articles with matches", "matched keywords", "F1 strict", "F1 relaxed"]
     for column in numeric_columns:
         completed[column] = pd.to_numeric(completed[column], errors="coerce")
 
     best_f1 = completed.loc[completed["F1 strict"].idxmax()]
-    best_matches = completed.loc[completed["articles avec match"].idxmax()]
-    best_keywords = completed.loc[completed["mots-clés retrouvés"].idxmax()]
+    best_matches = completed.loc[completed["articles with matches"].idxmax()]
+    best_keywords = completed.loc[completed["matched keywords"].idxmax()]
 
     cols = st.columns(3)
-    cols[0].metric("Meilleur F1 strict", format_score(best_f1["F1 strict"]), best_f1["méthode"])
-    cols[1].metric("Meilleure couverture", format_int(best_matches["articles avec match"]), best_matches["méthode"])
-    cols[2].metric("Mots-clés retrouvés", format_int(best_keywords["mots-clés retrouvés"]), best_keywords["méthode"])
+    cols[0].metric("Best strict F1", format_score(best_f1["F1 strict"]), best_f1["method"])
+    cols[1].metric("Best coverage", format_int(best_matches["articles with matches"]), best_matches["method"])
+    cols[2].metric("Matched keywords", format_int(best_keywords["matched keywords"]), best_keywords["method"])
 
     display_frame = frame.copy()
     display_frame["articles"] = display_frame["articles"].map(format_int)
-    display_frame["articles avec match"] = display_frame["articles avec match"].map(format_int)
-    display_frame["mots-clés retrouvés"] = display_frame["mots-clés retrouvés"].map(format_int)
+    display_frame["articles with matches"] = display_frame["articles with matches"].map(format_int)
+    display_frame["matched keywords"] = display_frame["matched keywords"].map(format_int)
     display_frame["F1 strict"] = display_frame["F1 strict"].map(format_score)
-    display_frame["F1 relâché"] = display_frame["F1 relâché"].map(format_score)
+    display_frame["F1 relaxed"] = display_frame["F1 relaxed"].map(format_score)
 
-    st.markdown("**Tableau comparatif**")
+    st.markdown("**Comparison Table**")
     st.dataframe(
-        display_frame.sort_values("ordre").drop(columns=["ordre"]),
+        display_frame.sort_values("order").drop(columns=["order"]),
         width="stretch",
         hide_index=True,
     )
 
-    chart_frame = completed.sort_values("ordre").set_index("méthode")
+    chart_frame = completed.sort_values("order").set_index("method")
     col_left, col_right = st.columns([1, 1])
     with col_left:
-        st.markdown("**F1 par méthode**")
-        st.bar_chart(chart_frame[["F1 strict", "F1 relâché"]])
+        st.markdown("**F1 By Method**")
+        st.bar_chart(chart_frame[["F1 strict", "F1 relaxed"]])
     with col_right:
-        st.markdown("**Couverture des matchs**")
-        st.bar_chart(chart_frame[["articles avec match", "mots-clés retrouvés"]])
+        st.markdown("**Match Coverage**")
+        st.bar_chart(chart_frame[["articles with matches", "matched keywords"]])
 
-    st.markdown("**Lecture des résultats**")
+    st.markdown("**Reading The Results**")
     st.write(
-        "Les méthodes classiques donnent une base de comparaison utile, mais elles restent nettement derrière "
-        "Gemma 4. Le TF-IDF progresse avec un peu de texte intégral, tandis que KeyBERT reste faible sur ce corpus. "
-        "Les meilleurs résultats full dataset viennent des variantes Gemma 4 avec vocabulaire contrôlé ou contexte "
-        "resserré. Le prompt V5 général/spécialisé retrouve plus de mots-clés et couvre plus d'articles, mais son F1 "
-        "baisse parce qu'il prédit presque deux fois plus de mots-clés."
+        "Classical methods provide a useful baseline, but they remain clearly behind Gemma 4. TF-IDF improves with "
+        "some full-text context, while KeyBERT remains weak on this corpus. The best full-dataset results come from "
+        "Gemma 4 variants using controlled vocabulary or a tighter context. The V5 general/specialized prompt "
+        "retrieves more keywords and covers more articles, but its F1 decreases because it predicts almost twice as "
+        "many keywords."
     )
 
     st.info(
-        "Le rerun KeyBERT fulltext complet et le run Gemma 3 local sur 891 articles ont été arrêtés car ils étaient "
-        "trop longs pour une reproduction pratique. Le tableau conserve le KeyBERT fulltext historique, qui montre "
-        "déjà le coût et la faiblesse de cette configuration."
+        "The complete KeyBERT full-text rerun and the local Gemma 3 run on 891 articles were stopped because they were "
+        "too long for practical reproduction. The table keeps the historical KeyBERT full-text result, which already "
+        "shows the cost and weakness of that configuration."
     )
 
     context_frame = load_context_comparison_rows()
     if context_frame.empty:
         return
 
-    st.markdown("**Titre et résumé contre texte intégral**")
+    st.markdown("**Title And Abstract Versus Full Text**")
     context_display = context_frame.copy()
     context_display["articles"] = context_display["articles"].map(format_int)
-    context_display["articles avec match"] = context_display["articles avec match"].map(format_int)
-    context_display["mots-clés retrouvés"] = context_display["mots-clés retrouvés"].map(format_int)
+    context_display["articles with matches"] = context_display["articles with matches"].map(format_int)
+    context_display["matched keywords"] = context_display["matched keywords"].map(format_int)
     context_display["F1 strict"] = context_display["F1 strict"].map(format_score)
-    context_display["F1 relâché"] = context_display["F1 relâché"].map(format_score)
+    context_display["F1 relaxed"] = context_display["F1 relaxed"].map(format_score)
     st.dataframe(context_display, width="stretch", hide_index=True)
 
     context_chart = context_frame.set_index("configuration")
-    st.bar_chart(context_chart[["F1 strict", "F1 relâché"]])
+    st.bar_chart(context_chart[["F1 strict", "F1 relaxed"]])
     st.write(
-        "Sur tout le dataset, `titre + résumé` reste proche du meilleur contexte 8 paragraphes + 20k, mais légèrement "
-        "en dessous. Le texte intégral apporte parfois des mots-clés supplémentaires, mais il ajoute aussi du bruit "
-        "documentaire. Le prompt V5 confirme cette tension: il augmente fortement le rappel et le nombre de matchs, "
-        "au prix d'une précision plus faible."
+        "Across the full dataset, `title + abstract` remains close to the best 8-paragraph + 20k context, but slightly "
+        "below it. Full text sometimes adds useful keywords, but it also adds documentary noise. The V5 prompt confirms "
+        "this tension: it strongly increases recall and match count, at the cost of lower precision."
     )
 
+    render_pactols_candidate_test_results()
     render_v5_general_specialized_results()
 
 
@@ -1944,16 +2176,16 @@ def render_app():
     st.set_page_config(page_title=APP_TITLE, layout="wide")
     page = st.navigation(
         {
-            "Résultats": [
-                st.Page(render_results_page, title="Résultats méthodes", url_path="resultats", default=True),
+            "Results": [
+                st.Page(render_results_page, title="Method Results", url_path="results", default=True),
                 st.Page(render_bahia_diagnostic_page, title="BAHIA Metrics", url_path="diagnostic-bahia"),
                 st.Page(render_bahia_clustering_page, title="BAHIA Clustering", url_path="bahia-clustering"),
             ],
             "MongoDB": [
-                st.Page(render_mongodb_overview_page, title="Vue d'ensemble", url_path="mongodb"),
-                st.Page(render_keyword_search_page, title="Recherche mot-clé", url_path="recherche-mot-cle"),
-                st.Page(render_top_keywords_page, title="Top mots-clés", url_path="top-mots-cles"),
-                st.Page(render_review_comparison_page, title="Comparaison par revue", url_path="comparaison-revue"),
+                st.Page(render_mongodb_overview_page, title="Overview", url_path="mongodb"),
+                st.Page(render_keyword_search_page, title="Keyword Search", url_path="keyword-search"),
+                st.Page(render_top_keywords_page, title="Top Keywords", url_path="top-keywords"),
+                st.Page(render_review_comparison_page, title="Review Comparison", url_path="review-comparison"),
             ],
         },
         position="sidebar",

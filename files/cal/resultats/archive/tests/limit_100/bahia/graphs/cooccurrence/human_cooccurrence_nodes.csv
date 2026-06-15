@@ -1,0 +1,144 @@
+article_count,degree,keyword,keyword_types,normalized_keyword,row_count,source_categories,visualized,weighted_degree
+12,44,indiens,extractif; strategique,indien,12,human,True,55
+6,23,développement,extractif,developpement,6,human,True,27
+6,21,politiques publiques,extractif,politique publique,6,human,True,26
+5,17,patrimonialisation,a_verifier; extractif,patrimonialisation,5,human,True,24
+4,17,peuples indigènes,a_verifier; extractif,peuple indigene,4,human,True,22
+3,17,urbain,a_verifier; extractif,urbain,3,human,True,18
+3,14,développement durable,extractif,developpement durable,3,human,True,17
+5,15,action collective,a_verifier; extractif,action collective,5,human,True,15
+3,13,patrimoine,extractif,patrimoine,3,human,True,15
+3,12,eau,extractif,eau,3,human,True,14
+4,11,mouvements sociaux,a_verifier; extractif,mouvement social,4,human,True,12
+3,9,tourisme,extractif,tourisme,3,human,True,12
+3,10,participation,extractif,participation,3,human,True,11
+2,11,identité,a_verifier; extractif,identite,2,human,True,11
+2,11,catholicisme,a_verifier; extractif,catholicisme,2,human,True,11
+3,9,partis politiques,extractif; reformulatif,partis politique,3,human,True,10
+2,9,communauté,a_verifier; extractif,communaute,2,human,True,10
+2,9,assainissement,extractif,assainissement,2,human,True,10
+3,9,évangélisation,a_verifier; extractif,evangelisation,3,human,False,9
+2,7,Mapuches,extractif,mapuche,2,human,True,8
+2,8,livre,extractif,livre,2,human,False,8
+2,8,genre,a_verifier; extractif,genre,2,human,False,8
+1,8,ville,extractif,ville,1,human,False,8
+1,8,Teenek,extractif,teenek,1,human,False,8
+1,8,rituels,extractif,rituel,1,human,False,8
+1,8,philosophie de la libération,a_verifier,philosophie liberation,1,human,False,8
+1,8,Nahuas,extractif,nahua,1,human,False,8
+1,8,droits,extractif,droit,1,human,False,8
+1,8,drainage,extractif,drainage,1,human,False,8
+1,8,aménagement du territoire,a_verifier,amenagement territoire,1,human,False,8
+2,7,économie,extractif,economie,2,human,False,7
+2,6,quartier,extractif,quartier,2,human,True,7
+2,7,politique,extractif,politique,2,human,False,7
+1,7,Uitoto,extractif,uitoto,1,human,False,7
+1,7,migration,a_verifier,migration,1,human,False,7
+1,7,maloca,extractif,maloca,1,human,False,7
+1,7,guérisseurs,a_verifier,guerisseur,1,human,False,7
+2,6,mobilité,extractif,mobilite,2,human,False,6
+1,6,éducation,extractif,education,1,human,False,6
+1,6,Tukano,extractif,tukano,1,human,False,6
+1,6,patrimoine immatériel,a_verifier,patrimoine immateriel,1,human,False,6
+3,5,relations internationales,extractif; reformulatif,relation internationale,3,human,False,5
+2,5,clientélisme,extractif,clientelisme,2,human,False,5
+1,5,étudiants,extractif,etudiant,1,human,False,5
+1,5,études d’impact,extractif,etude d'impact,1,human,False,5
+1,5,transculturalité,a_verifier,transculturalite,1,human,False,5
+1,5,Tapeba,extractif,tapeba,1,human,False,5
+1,5,métissage,extractif,metissage,1,human,False,5
+1,5,mémoire,extractif,memoire,1,human,False,5
+1,5,environnement,extractif,environnement,1,human,False,5
+1,5,aires protégées,extractif,aire protegee,1,human,False,5
+2,4,chamanisme,extractif,chamanisme,2,human,False,4
+1,4,État,a_verifier,etat,1,human,False,4
+1,4,échanges scientifiques,extractif,echange scientifique,1,human,False,4
+1,4,tradition,extractif,tradition,1,human,False,4
+1,4,sciences,extractif,science,1,human,False,4
+1,4,réseaux sociaux,extractif,reseal social,1,human,False,4
+1,4,régionalisation,a_verifier,regionalisation,1,human,False,4
+1,4,rural,extractif,rural,1,human,False,4
+1,4,revues,extractif,revue,1,human,False,4
+1,4,recensement,extractif,recensement,1,human,False,4
+1,4,racialisation,a_verifier,racialisation,1,human,False,4
+1,4,période coloniale,a_verifier,periode coloniale,1,human,False,4
+1,4,prostitution,extractif,prostitution,1,human,False,4
+1,4,politisation,extractif,politisation,1,human,False,4
+1,4,néolibéralisme,a_verifier,neoliberalisme,1,human,False,4
+1,4,néocolonialisme,a_verifier,neocolonialisme,1,human,False,4
+1,4,nationalisme,extractif,nationalisme,1,human,False,4
+1,4,nation,extractif,nation,1,human,False,4
+1,4,médicine,a_verifier,medicine,1,human,False,4
+1,4,multiculturalisme,extractif,multiculturalisme,1,human,False,4
+1,4,microfinance,extractif,microfinance,1,human,False,4
+1,4,famille,extractif,famille,1,human,False,4
+1,4,exploitation sexuelle,extractif,exploitation sexuelle,1,human,False,4
+1,4,encomenderos,extractif,encomendero,1,human,False,4
+1,4,emplois verts,extractif,emplois vert,1,human,False,4
+1,4,développement rural,extractif,developpement rural,1,human,False,4
+1,4,désertification,a_verifier,desertification,1,human,False,4
+1,4,démographie,a_verifier,demographie,1,human,False,4
+1,4,démocratie,extractif,democratie,1,human,False,4
+1,4,coopérative de crédit,extractif,cooperative credit,1,human,False,4
+1,4,charité,extractif,charite,1,human,False,4
+1,4,artisanat,extractif,artisanat,1,human,False,4
+1,4,ancrage,extractif,ancrage,1,human,False,4
+1,4,Alliance Populaire Révolutionnaire Américaine (APRA),reformulatif,alliance populaire revolutionnaire americaine apra,1,human,False,4
+1,4,adolescence,a_verifier,adolescence,1,human,False,4
+1,3,église,extractif,eglise,1,human,False,3
+1,3,Vierge du Carmen,extractif,vierge carmen,1,human,False,3
+1,3,Valadés,extractif,valade,1,human,False,3
+1,3,usines récupérées,extractif,usine recuperee,1,human,False,3
+1,3,territoire,extractif,territoire,1,human,False,3
+1,3,ségrégation,extractif,segregation,1,human,False,3
+1,3,sécheresse,extractif,secheresse,1,human,False,3
+1,3,religion,extractif,religion,1,human,False,3
+1,3,presse,extractif,presse,1,human,False,3
+1,3,paysans,extractif,paysan,1,human,False,3
+1,3,paternalisme,extractif,paternalisme,1,human,False,3
+1,3,ouvriers,extractif,ouvrier,1,human,False,3
+1,3,opinion publique,reformulatif,opinion publique,1,human,False,3
+1,3,ONU,a_verifier,onu,1,human,False,3
+1,3,OIT,a_verifier,oit,1,human,False,3
+1,3,Nouvelle-Espagne,extractif,nouvelle-espagne,1,human,False,3
+1,3,nahuatl,extractif,nahuatl,1,human,False,3
+1,3,modernité,extractif,modernite,1,human,False,3
+1,3,militantisme,a_verifier,militantisme,1,human,False,3
+1,3,militaire,extractif,militaire,1,human,False,3
+1,3,intermédiation,a_verifier,intermediation,1,human,False,3
+1,3,indépendance,a_verifier,independance,1,human,False,3
+1,3,gouvernance,a_verifier,gouvernance,1,human,False,3
+1,3,franciscains,extractif,franciscain,1,human,False,3
+1,3,financiarisation,extractif,financiarisation,1,human,False,3
+1,3,enseignement,extractif,enseignement,1,human,False,3
+1,3,développement régional,extractif,developpement regional,1,human,False,3
+1,3,décentralisation,extractif,decentralisation,1,human,False,3
+1,3,créole,extractif,creole,1,human,False,3
+1,3,crise économique,reformulatif,crise economique,1,human,False,3
+1,3,catéchisme,extractif,catechisme,1,human,False,3
+1,3,autogestion,a_verifier,autogestion,1,human,False,3
+1,2,vulnérabilité,reformulatif,vulnerabilite,1,human,False,2
+1,2,tradition civiliste,extractif,tradition civiliste,1,human,False,2
+1,2,subordination,extractif,subordination,1,human,False,2
+1,2,risques naturels,a_verifier,risque naturel,1,human,False,2
+1,2,revenus,extractif,revenus,1,human,False,2
+1,2,prophétisme,a_verifier,prophetisme,1,human,False,2
+1,2,privatisation,extractif,privatisation,1,human,False,2
+1,2,pluriethnicité,a_verifier,pluriethnicite,1,human,False,2
+1,2,pauvreté,extractif,pauvrete,1,human,False,2
+1,2,Parti des travailleurs,extractif,parti travailleur,1,human,False,2
+1,2,jésuites,extractif,jesuite,1,human,False,2
+1,2,inégalités,extractif,inegalite,1,human,False,2
+1,2,guerre,extractif,guerre,1,human,False,2
+1,2,frontière,extractif,frontiere,1,human,False,2
+1,2,femmes,extractif,femme,1,human,False,2
+1,2,dépense publique,reformulatif,depense publique,1,human,False,2
+1,2,discrimination,extractif,discrimination,1,human,False,2
+1,2,desastre,extractif,desastre,1,human,False,2
+1,2,conseils communaux,extractif,conseil communal,1,human,False,2
+1,2,classes sociales,extractif,classe sociale,1,human,False,2
+1,2,autonomisation,extractif,autonomisation,1,human,False,2
+1,2,analyse des cadres,a_verifier,analyse cadre,1,human,False,2
+1,2,afro-descendants,extractif,afro-descendant,1,human,False,2
+1,1,autonomie,extractif,autonomie,1,human,False,1
+1,1,arts plastiques,extractif,art plastique,1,human,False,1

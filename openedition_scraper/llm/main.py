@@ -49,6 +49,17 @@ def parse_args():
     parser.add_argument("--tfidf-candidate-count", type=int, default=8)
     parser.add_argument("--controlled-vocab-fuzzy-threshold", type=int, default=90)
     parser.add_argument(
+        "--controlled-vocabulary-path",
+        type=Path,
+        help="External controlled vocabulary JSON, for example the French PACTOLS export.",
+    )
+    parser.add_argument(
+        "--strict-controlled-vocabulary",
+        action="store_true",
+        help="Discard every final keyword that cannot be aligned to the controlled vocabulary.",
+    )
+    parser.add_argument("--controlled-vocabulary-candidate-count", type=int, default=120)
+    parser.add_argument(
         "--controlled-vocabulary",
         action=argparse.BooleanOptionalAction,
         default=True,
@@ -117,6 +128,10 @@ def main():
         raise ValueError("--tfidf-candidate-count must be strictly positive.")
     if args.controlled_vocab_fuzzy_threshold <= 0:
         raise ValueError("--controlled-vocab-fuzzy-threshold must be strictly positive.")
+    if args.controlled_vocabulary_candidate_count <= 0:
+        raise ValueError("--controlled-vocabulary-candidate-count must be strictly positive.")
+    if args.controlled_vocabulary_path and not args.controlled_vocabulary_path.exists():
+        raise FileNotFoundError(f"Controlled vocabulary file not found: {args.controlled_vocabulary_path}")
     if args.provider == "litellm" and not args.dry_run and not os.environ.get(args.api_key_env):
         raise ValueError(f"--provider litellm requires the {args.api_key_env} environment variable.")
 
@@ -144,6 +159,9 @@ def main():
         tfidf_candidate_count=args.tfidf_candidate_count,
         controlled_vocabulary=args.controlled_vocabulary,
         controlled_vocab_fuzzy_threshold=args.controlled_vocab_fuzzy_threshold,
+        controlled_vocabulary_path=args.controlled_vocabulary_path,
+        strict_controlled_vocabulary=args.strict_controlled_vocabulary,
+        controlled_vocabulary_candidate_count=args.controlled_vocabulary_candidate_count,
         dry_run=args.dry_run,
         compact=not args.full_output,
     )

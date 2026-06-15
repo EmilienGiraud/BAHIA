@@ -1,0 +1,4 @@
+source_category,lexical_score,structural_score,structural_score_title,structural_score_subtitle,structural_score_abstract,structural_score_introduction,structural_score_conclusion,structural_score_fulltext,tfidf_similarity_score,embedding_similarity_score,text_distance
+general,0.9229,0.607,0.0756,0.0,0.2245,0.1925,0.165,0.3844,0.1405,0.0,0.3927
+human,0.8018,0.6235,0.2267,0.0,0.4304,0.1382,0.1959,0.3167,0.1933,0.0,0.3624
+specialized,0.8903,0.5885,0.1552,0.0049,0.2116,0.1938,0.1422,0.3854,0.1283,0.0,0.4114

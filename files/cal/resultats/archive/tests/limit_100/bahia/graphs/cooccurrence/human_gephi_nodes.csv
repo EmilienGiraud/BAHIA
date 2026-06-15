@@ -1,0 +1,144 @@
+Id,Label,article_count,degree,keyword_types,normalized_keyword,row_count,source_categories,weighted_degree
+kw_cb8877bc9c14d6e0,indiens,12,44,extractif; strategique,indien,12,human,55
+kw_a77d8b7cf5178cd5,développement,6,23,extractif,developpement,6,human,27
+kw_514bd78945c2310f,politiques publiques,6,21,extractif,politique publique,6,human,26
+kw_5096562b0aa83a89,patrimonialisation,5,17,a_verifier; extractif,patrimonialisation,5,human,24
+kw_eeddabd1181fcd8a,peuples indigènes,4,17,a_verifier; extractif,peuple indigene,4,human,22
+kw_27e36a0dd2f1d6c5,urbain,3,17,a_verifier; extractif,urbain,3,human,18
+kw_9d9beca143be8c9c,développement durable,3,14,extractif,developpement durable,3,human,17
+kw_74cdedbea34240b8,action collective,5,15,a_verifier; extractif,action collective,5,human,15
+kw_74d8f88996a5b7f7,patrimoine,3,13,extractif,patrimoine,3,human,15
+kw_849ddd456f560625,eau,3,12,extractif,eau,3,human,14
+kw_23ca4a2abaab476a,mouvements sociaux,4,11,a_verifier; extractif,mouvement social,4,human,12
+kw_6daf4da6a1b8bdbd,tourisme,3,9,extractif,tourisme,3,human,12
+kw_3cccf3ed1eb4b437,participation,3,10,extractif,participation,3,human,11
+kw_fabd906573206acf,identité,2,11,a_verifier; extractif,identite,2,human,11
+kw_6124ae3d7a19e02f,catholicisme,2,11,a_verifier; extractif,catholicisme,2,human,11
+kw_a460f5b43f73ceb1,partis politiques,3,9,extractif; reformulatif,partis politique,3,human,10
+kw_1e10c9b7b598733f,communauté,2,9,a_verifier; extractif,communaute,2,human,10
+kw_fe513518112be284,assainissement,2,9,extractif,assainissement,2,human,10
+kw_690edff8fc956727,évangélisation,3,9,a_verifier; extractif,evangelisation,3,human,9
+kw_16cf7232d3eaab61,Mapuches,2,7,extractif,mapuche,2,human,8
+kw_c9904cff579a83a6,livre,2,8,extractif,livre,2,human,8
+kw_19a5c065230f2001,genre,2,8,a_verifier; extractif,genre,2,human,8
+kw_fc5c457b1c4bf8ff,ville,1,8,extractif,ville,1,human,8
+kw_2f12f3abcee214f2,Teenek,1,8,extractif,teenek,1,human,8
+kw_9d44a4e1f0c9603d,rituels,1,8,extractif,rituel,1,human,8
+kw_d146ee3bf83f5834,philosophie de la libération,1,8,a_verifier,philosophie liberation,1,human,8
+kw_ff24671768f08518,Nahuas,1,8,extractif,nahua,1,human,8
+kw_2d05d18d9a672c9d,droits,1,8,extractif,droit,1,human,8
+kw_104f3c72d9aa542f,drainage,1,8,extractif,drainage,1,human,8
+kw_45ffa6bef93ffdbb,aménagement du territoire,1,8,a_verifier,amenagement territoire,1,human,8
+kw_892c73be2d74aa0c,économie,2,7,extractif,economie,2,human,7
+kw_440b27d61421fe76,quartier,2,6,extractif,quartier,2,human,7
+kw_7f18f8f88e98247a,politique,2,7,extractif,politique,2,human,7
+kw_c4c6f0e53ba79cb2,Uitoto,1,7,extractif,uitoto,1,human,7
+kw_c5590b164e570f69,migration,1,7,a_verifier,migration,1,human,7
+kw_726dff5efaa7cb5a,maloca,1,7,extractif,maloca,1,human,7
+kw_c27faed7d4bd5f76,guérisseurs,1,7,a_verifier,guerisseur,1,human,7
+kw_a744d14324fbbdaa,mobilité,2,6,extractif,mobilite,2,human,6
+kw_24e7451df05ed5cd,éducation,1,6,extractif,education,1,human,6
+kw_1579b5ab19ca2bb2,Tukano,1,6,extractif,tukano,1,human,6
+kw_3b884b50f8d3345d,patrimoine immatériel,1,6,a_verifier,patrimoine immateriel,1,human,6
+kw_44282b5ded25b015,relations internationales,3,5,extractif; reformulatif,relation internationale,3,human,5
+kw_396fb670a6c604d4,clientélisme,2,5,extractif,clientelisme,2,human,5
+kw_0bbf31d9da625147,étudiants,1,5,extractif,etudiant,1,human,5
+kw_583466ca4061265b,études d’impact,1,5,extractif,etude d'impact,1,human,5
+kw_fbc2f6e8ab1c900c,transculturalité,1,5,a_verifier,transculturalite,1,human,5
+kw_1744d680567de917,Tapeba,1,5,extractif,tapeba,1,human,5
+kw_1dca0d85dd54e541,métissage,1,5,extractif,metissage,1,human,5
+kw_c4762a49f726c645,mémoire,1,5,extractif,memoire,1,human,5
+kw_97559609fededff1,environnement,1,5,extractif,environnement,1,human,5
+kw_7d4d60ce02a66fc1,aires protégées,1,5,extractif,aire protegee,1,human,5
+kw_6cce953ef12b9831,chamanisme,2,4,extractif,chamanisme,2,human,4
+kw_84dfd676417c7c76,État,1,4,a_verifier,etat,1,human,4
+kw_72727041d845a30a,échanges scientifiques,1,4,extractif,echange scientifique,1,human,4
+kw_56d99310d2462709,tradition,1,4,extractif,tradition,1,human,4
+kw_b92336a2fb8af631,sciences,1,4,extractif,science,1,human,4
+kw_9057f6f272be7a29,réseaux sociaux,1,4,extractif,reseal social,1,human,4
+kw_1ad3f73bbcc94617,régionalisation,1,4,a_verifier,regionalisation,1,human,4
+kw_9ba97332d196a4d3,rural,1,4,extractif,rural,1,human,4
+kw_e40d3f857ddedb50,revues,1,4,extractif,revue,1,human,4
+kw_dce28dd8378f9436,recensement,1,4,extractif,recensement,1,human,4
+kw_7a3208c956b60f61,racialisation,1,4,a_verifier,racialisation,1,human,4
+kw_b54408ef3f354f9d,période coloniale,1,4,a_verifier,periode coloniale,1,human,4
+kw_4d970724dda5d89a,prostitution,1,4,extractif,prostitution,1,human,4
+kw_e26e9dddb3f0de68,politisation,1,4,extractif,politisation,1,human,4
+kw_4f6326e150ba8418,néolibéralisme,1,4,a_verifier,neoliberalisme,1,human,4
+kw_e121260af3c84e55,néocolonialisme,1,4,a_verifier,neocolonialisme,1,human,4
+kw_a430d5453138933b,nationalisme,1,4,extractif,nationalisme,1,human,4
+kw_f6908a01e19f8e04,nation,1,4,extractif,nation,1,human,4
+kw_ea5eb8e27f6e7dd7,médicine,1,4,a_verifier,medicine,1,human,4
+kw_674280f9956673d7,multiculturalisme,1,4,extractif,multiculturalisme,1,human,4
+kw_c6105ecbf2200a73,microfinance,1,4,extractif,microfinance,1,human,4
+kw_6478d3b7c8791981,famille,1,4,extractif,famille,1,human,4
+kw_a6582d571c912201,exploitation sexuelle,1,4,extractif,exploitation sexuelle,1,human,4
+kw_1e5432ca9c162319,encomenderos,1,4,extractif,encomendero,1,human,4
+kw_be46d82351bfd89b,emplois verts,1,4,extractif,emplois vert,1,human,4
+kw_78d262302a244631,développement rural,1,4,extractif,developpement rural,1,human,4
+kw_ab16912a7aaac71f,désertification,1,4,a_verifier,desertification,1,human,4
+kw_5fcf4b705fe21497,démographie,1,4,a_verifier,demographie,1,human,4
+kw_b87bcab8349472f8,démocratie,1,4,extractif,democratie,1,human,4
+kw_980d5496652e531f,coopérative de crédit,1,4,extractif,cooperative credit,1,human,4
+kw_366decdeff7b0721,charité,1,4,extractif,charite,1,human,4
+kw_9baa8e599f01196d,artisanat,1,4,extractif,artisanat,1,human,4
+kw_4b6ae948a6ddc1c9,ancrage,1,4,extractif,ancrage,1,human,4
+kw_56b9cc976dafd694,Alliance Populaire Révolutionnaire Américaine (APRA),1,4,reformulatif,alliance populaire revolutionnaire americaine apra,1,human,4
+kw_6c7bd5219214e469,adolescence,1,4,a_verifier,adolescence,1,human,4
+kw_9239c1b4083499e9,église,1,3,extractif,eglise,1,human,3
+kw_3e54a1754a844243,Vierge du Carmen,1,3,extractif,vierge carmen,1,human,3
+kw_59fc5117eb6afabe,Valadés,1,3,extractif,valade,1,human,3
+kw_2811925659469607,usines récupérées,1,3,extractif,usine recuperee,1,human,3
+kw_c1d1ef7fc0217f42,territoire,1,3,extractif,territoire,1,human,3
+kw_b4023bbd62ec2f30,ségrégation,1,3,extractif,segregation,1,human,3
+kw_2f7ba0eb515c5dec,sécheresse,1,3,extractif,secheresse,1,human,3
+kw_c2368a3344c2da8a,religion,1,3,extractif,religion,1,human,3
+kw_4ae7668c5ca90028,presse,1,3,extractif,presse,1,human,3
+kw_f86603ed477e9ac6,paysans,1,3,extractif,paysan,1,human,3
+kw_ec57fc142d4f6b9d,paternalisme,1,3,extractif,paternalisme,1,human,3
+kw_6e57b5b64604a5c9,ouvriers,1,3,extractif,ouvrier,1,human,3
+kw_ef5b01bde90a7a1b,opinion publique,1,3,reformulatif,opinion publique,1,human,3
+kw_26bd3c449c468266,ONU,1,3,a_verifier,onu,1,human,3
+kw_f80965ed5fab22a3,OIT,1,3,a_verifier,oit,1,human,3
+kw_9e27ca1747488f5e,Nouvelle-Espagne,1,3,extractif,nouvelle-espagne,1,human,3
+kw_e112bee716ea30af,nahuatl,1,3,extractif,nahuatl,1,human,3
+kw_f0ab1c851a9f5432,modernité,1,3,extractif,modernite,1,human,3
+kw_a0aedc393223bd19,militantisme,1,3,a_verifier,militantisme,1,human,3
+kw_a6c330737a236c4c,militaire,1,3,extractif,militaire,1,human,3
+kw_375452ad8c258ae7,intermédiation,1,3,a_verifier,intermediation,1,human,3
+kw_541f8d89f00a036d,indépendance,1,3,a_verifier,independance,1,human,3
+kw_e91d99b75ba1827b,gouvernance,1,3,a_verifier,gouvernance,1,human,3
+kw_58d295358f07d4de,franciscains,1,3,extractif,franciscain,1,human,3
+kw_53d9580471869223,financiarisation,1,3,extractif,financiarisation,1,human,3
+kw_aaa75293a00e9f59,enseignement,1,3,extractif,enseignement,1,human,3
+kw_63f1d2f2d9efc423,développement régional,1,3,extractif,developpement regional,1,human,3
+kw_47f3b610260e5611,décentralisation,1,3,extractif,decentralisation,1,human,3
+kw_87c7470136798bc1,créole,1,3,extractif,creole,1,human,3
+kw_66efad0a820a0b74,crise économique,1,3,reformulatif,crise economique,1,human,3
+kw_fd1ebf8ff6e41466,catéchisme,1,3,extractif,catechisme,1,human,3
+kw_da8379e14ceda96f,autogestion,1,3,a_verifier,autogestion,1,human,3
+kw_0ad85c19d0bd1be4,vulnérabilité,1,2,reformulatif,vulnerabilite,1,human,2
+kw_7ae9d01c3f771bb2,tradition civiliste,1,2,extractif,tradition civiliste,1,human,2
+kw_b16bd09fecf27e7e,subordination,1,2,extractif,subordination,1,human,2
+kw_879d15fc67b64dba,risques naturels,1,2,a_verifier,risque naturel,1,human,2
+kw_e9a34280c8a16269,revenus,1,2,extractif,revenus,1,human,2
+kw_8dd70aac491dc1b0,prophétisme,1,2,a_verifier,prophetisme,1,human,2
+kw_14d6983a7e6305e0,privatisation,1,2,extractif,privatisation,1,human,2
+kw_231f9cee5ac3c2fb,pluriethnicité,1,2,a_verifier,pluriethnicite,1,human,2
+kw_e60d63276bd468a7,pauvreté,1,2,extractif,pauvrete,1,human,2
+kw_1d468390a95c38d2,Parti des travailleurs,1,2,extractif,parti travailleur,1,human,2
+kw_c6c1f57b41f80f7e,jésuites,1,2,extractif,jesuite,1,human,2
+kw_0e65c66d103aa0e7,inégalités,1,2,extractif,inegalite,1,human,2
+kw_4f78a9dc15af5d9c,guerre,1,2,extractif,guerre,1,human,2
+kw_e7cd09785d25ec00,frontière,1,2,extractif,frontiere,1,human,2
+kw_a0884f17576524d4,femmes,1,2,extractif,femme,1,human,2
+kw_f7c7003a4adf0da7,dépense publique,1,2,reformulatif,depense publique,1,human,2
+kw_8f076d823a1189d6,discrimination,1,2,extractif,discrimination,1,human,2
+kw_080def27a5f1f2aa,desastre,1,2,extractif,desastre,1,human,2
+kw_0b0b7361e4536d17,conseils communaux,1,2,extractif,conseil communal,1,human,2
+kw_42624ae30eb6694a,classes sociales,1,2,extractif,classe sociale,1,human,2
+kw_044692b237057f26,autonomisation,1,2,extractif,autonomisation,1,human,2
+kw_5c203722e5396de8,analyse des cadres,1,2,a_verifier,analyse cadre,1,human,2
+kw_7643aab459c7a72c,afro-descendants,1,2,extractif,afro-descendant,1,human,2
+kw_8d5e6c2528aa99d2,autonomie,1,1,extractif,autonomie,1,human,1
+kw_9b37027930d30f02,arts plastiques,1,1,extractif,art plastique,1,human,1
