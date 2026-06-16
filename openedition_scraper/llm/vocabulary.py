@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import re
+import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -14,8 +16,12 @@ _CANDIDATE_STOPWORDS = {
     "au",
     "aux",
     "autour",
+    "aime",
+    "an",
+    "ans",
     "ce",
     "ces",
+    "carnet",
     "comme",
     "dans",
     "de",
@@ -27,6 +33,8 @@ _CANDIDATE_STOPWORDS = {
     "le",
     "les",
     "lieu",
+    "jour",
+    "mais",
     "par",
     "place",
     "pour",
@@ -36,9 +44,140 @@ _CANDIDATE_STOPWORDS = {
     "region",
     "son",
     "terme",
+    "terre",
+    "titre",
     "un",
     "une",
+    "vie",
+    "y",
 }
+
+_WEAK_OVERLAP_TOKENS = {
+    "a",
+    "aime",
+    "au",
+    "aux",
+    "culture",
+    "contemporain",
+    "contemporaine",
+    "de",
+    "des",
+    "du",
+    "ensemble",
+    "homme",
+    "journal",
+    "jour",
+    "la",
+    "le",
+    "les",
+    "lieu",
+    "mais",
+    "par",
+    "pays",
+    "petit",
+    "revue",
+    "terre",
+    "temp",
+    "temps",
+    "titre",
+    "vivant",
+    "vie",
+}
+
+_WEAK_PLACE_OVERLAP_TOKENS = {
+    "a",
+    "aime",
+    "culture",
+    "de",
+    "des",
+    "du",
+    "homme",
+    "la",
+    "le",
+    "les",
+    "lieu",
+    "par",
+    "pays",
+    "petit",
+    "terre",
+    "territoire",
+}
+
+_AMBIGUOUS_PLACE_SINGLE_TOKENS = {
+    "aime",
+    "an",
+    "ans",
+    "culture",
+    "homme",
+    "y",
+}
+
+_TERRAIN_ONLY_ALLOWED = {
+    "anthropologie terrain",
+    "archeologie terrain",
+    "carnet terrain",
+}
+
+
+def _has_diacritic(value: str) -> bool:
+    return any(unicodedata.combining(char) for char in unicodedata.normalize("NFKD", value))
+
+
+def _literal_phrase_match(text: str, phrase: str) -> bool:
+    if not text or not phrase:
+        return False
+    pattern = r"(?<![\w-])" + re.escape(phrase.casefold()) + r"(?![\w-])"
+    return re.search(pattern, text.casefold()) is not None
+
+
+def _is_place_entry(entry: dict) -> bool:
+    thesaurus_name = str(entry.get("thesaurus_name") or "").lower()
+    thesaurus_id = str(entry.get("thesaurus_id") or "").lower()
+    return "lieux" in thesaurus_name or thesaurus_id == "th17"
+
+
+def _is_noisy_candidate(
+    entry: dict,
+    *,
+    entry_tokens: set[str],
+    overlap_tokens: set[str],
+    phrase_match: bool,
+) -> bool:
+    if not entry_tokens:
+        return True
+
+    if len(entry_tokens) == 1:
+        token = next(iter(entry_tokens))
+        if token in _CANDIDATE_STOPWORDS:
+            return True
+        if _is_place_entry(entry) and token in _AMBIGUOUS_PLACE_SINGLE_TOKENS:
+            return True
+
+    if phrase_match:
+        return False
+
+    if not overlap_tokens:
+        return True
+
+    if _is_place_entry(entry) and len(entry_tokens) > 1 and len(overlap_tokens) < 2:
+        return True
+
+    if overlap_tokens <= _WEAK_OVERLAP_TOKENS:
+        return True
+
+    if _is_place_entry(entry) and overlap_tokens <= _WEAK_PLACE_OVERLAP_TOKENS:
+        return True
+
+    if overlap_tokens == {"terrain"} and (entry.get("aggressive") or "") not in _TERRAIN_ONLY_ALLOWED:
+        return True
+
+    if len(entry_tokens) >= 3 and len(overlap_tokens) == 1:
+        return True
+
+    if len(entry_tokens) >= 4 and len(overlap_tokens) <= 2:
+        return True
+
+    return False
 
 
 def _detect_review_slug(articles: list[dict]) -> str:
@@ -225,17 +364,24 @@ def rank_vocabulary_candidates(
     text_tokens = set(normalize_keyword(text, aggressive=True, language=language).split())
     ranked = []
     for entry in vocabulary.get("entries", []):
+        original = entry.get("original") or ""
         strict = entry.get("strict") or ""
         aggressive = entry.get("aggressive") or ""
         entry_tokens = set(aggressive.split())
         if not entry_tokens:
             continue
-        if len(entry_tokens) == 1 and next(iter(entry_tokens)) in _CANDIDATE_STOPWORDS:
+        if len(entry_tokens) == 1 and _has_diacritic(original) and not _literal_phrase_match(text, original):
             continue
         phrase_match = bool(strict and f" {strict} " in normalized_text)
-        overlap_count = len(entry_tokens & text_tokens)
-        if not phrase_match and overlap_count == 0:
+        overlap_tokens = entry_tokens & text_tokens
+        if _is_noisy_candidate(
+            entry,
+            entry_tokens=entry_tokens,
+            overlap_tokens=overlap_tokens,
+            phrase_match=phrase_match,
+        ):
             continue
+        overlap_count = len(overlap_tokens)
         coverage = overlap_count / len(entry_tokens)
         score = (5.0 if phrase_match else 0.0) + coverage * 3.0 + overlap_count * 0.35
         score += min(len(entry_tokens), 4) * 0.05

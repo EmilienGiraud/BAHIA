@@ -8,7 +8,12 @@ from unittest.mock import patch
 
 from openedition_scraper.llm.pipeline import extract_keywords_from_response, process_articles
 from openedition_scraper.llm.prompts import PROMPT_VERSION, build_keyword_prompt
-from openedition_scraper.llm.vocabulary import align_keyword_to_vocabulary, build_controlled_vocabulary
+from openedition_scraper.llm.vocabulary import (
+    align_keyword_to_vocabulary,
+    build_controlled_vocabulary,
+    build_controlled_vocabulary_from_concepts,
+    rank_vocabulary_candidates,
+)
 
 
 class ControlledVocabularyTests(unittest.TestCase):
@@ -55,6 +60,35 @@ class ControlledVocabularyTests(unittest.TestCase):
             fuzzy_threshold=70,
         )
         self.assertEqual(detail["matched_keyword"], "recomposition familiale")
+
+    def test_external_candidate_ranking_filters_noisy_pactols_terms(self):
+        concepts = [
+            {"pref_label": "patrimoine", "source": "pactols", "thesaurus_id": "TH_1", "thesaurus_name": "Pactols_Sujets"},
+            {"pref_label": "carnet de terrain", "source": "pactols", "thesaurus_id": "TH_1", "thesaurus_name": "Pactols_Sujets"},
+            {"pref_label": "anthropologie de terrain", "source": "pactols", "thesaurus_id": "TH_1", "thesaurus_name": "Pactols_Sujets"},
+            {"pref_label": "maïs", "source": "pactols", "thesaurus_id": "TH_1", "thesaurus_name": "Pactols_Sujets"},
+            {"pref_label": "culture des Terramares", "source": "pactols", "thesaurus_id": "TH_1", "thesaurus_name": "Pactols_Sujets"},
+            {"pref_label": "Cultures", "source": "pactols", "thesaurus_id": "th17", "thesaurus_name": "Pactols_Lieux"},
+            {"pref_label": "Hommes", "source": "pactols", "thesaurus_id": "th17", "thesaurus_name": "Pactols_Lieux"},
+            {"pref_label": "Rome", "source": "pactols", "thesaurus_id": "th17", "thesaurus_name": "Pactols_Lieux"},
+        ]
+        vocabulary = build_controlled_vocabulary_from_concepts(concepts, vocabulary_id="pactols", language="fr")
+        text = (
+            "Mais ce terrain parle du patrimoine ethnologique, des carnets de terrain, "
+            "des hommes de terrain et des cultures du pays. Rome est aussi mentionnée."
+        )
+
+        candidates = rank_vocabulary_candidates(text, vocabulary=vocabulary, language="fr", limit=20)
+        labels = [candidate["original"] for candidate in candidates]
+
+        self.assertIn("patrimoine", labels)
+        self.assertIn("carnet de terrain", labels)
+        self.assertIn("anthropologie de terrain", labels)
+        self.assertIn("Rome", labels)
+        self.assertNotIn("maïs", labels)
+        self.assertNotIn("culture des Terramares", labels)
+        self.assertNotIn("Cultures", labels)
+        self.assertNotIn("Hommes", labels)
 
 
 class LlmPipelineV4Tests(unittest.TestCase):

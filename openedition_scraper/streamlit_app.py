@@ -231,6 +231,66 @@ PACTOLS_CANDIDATE_TEST_RUNS = [
     },
 ]
 
+GEMMA_EXAMPLE_RUNS = [
+    {
+        "label": "Gemma 4 no vocabulary - 60k full text",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_full_database_60k_no_vocab_full_dataset.json",
+    },
+    {
+        "label": "Gemma 4 V4 controlled vocabulary - 60k full text",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_v4_vocab_60k_full_dataset.json",
+    },
+    {
+        "label": "Gemma 4 best context - 8 paragraphs / 20k",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_best_8p20k_full_dataset.json",
+    },
+    {
+        "label": "Gemma 4 title + abstract",
+        "scope": "full dataset",
+        "path": "files/terrain/resultats/selected/llm/terrain_gemma4_title_abstract_full_dataset.json",
+    },
+    {
+        "label": "Gemma 4 V5 general/specialized",
+        "scope": "full dataset",
+        "path": V5_GENERAL_SPECIALIZED_RESULT_PATH,
+    },
+    {
+        "label": "Gemma 4 context test - title + abstract",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_title_abstract_100.json",
+    },
+    {
+        "label": "Gemma 4 context test - title + subtitle + abstract",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_tsa_100.json",
+    },
+    {
+        "label": "Gemma 4 context test - 8 paragraphs / 20k",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_8p20k_100.json",
+    },
+    {
+        "label": "Gemma 4 context test - full text only",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/selected/llm/context_tests/terrain_gemma4_context_fulltext_100.json",
+    },
+    {
+        "label": "Gemma 4 PACTOLS strict - 30 candidates",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/archive/tests/pactols_candidates_100/llm/"
+        "terrain_gemma4_pactols_strict_candidates30_8p20k_100_full_output.json",
+    },
+    {
+        "label": "Gemma 4 PACTOLS strict - 60 candidates",
+        "scope": "100 articles",
+        "path": "files/terrain/resultats/archive/tests/pactols_candidates_100/llm/"
+        "terrain_gemma4_pactols_strict_candidates60_8p20k_100_full_output.json",
+    },
+]
+
 
 def main():
     from streamlit.web.cli import main as streamlit_main
@@ -449,6 +509,135 @@ def build_pactols_candidate_article_options(payload: dict) -> list[tuple[str, in
         title = result.get("title") or "Untitled article"
         options.append((f"{article_id} - {title}", index))
     return options
+
+
+def extract_gemma_keywords(result: dict) -> dict:
+    llm_response = result.get("llm_response") or {}
+    general = llm_response.get("general_keywords") or []
+    specialized = llm_response.get("specialized_keywords") or []
+    final = (
+        result.get("final_keywords")
+        or result.get("predicted_keywords")
+        or llm_response.get("keywords")
+        or general + specialized
+    )
+    return {
+        "general": [str(item) for item in general if item],
+        "specialized": [str(item) for item in specialized if item],
+        "final": [str(item) for item in final if item],
+    }
+
+
+def extract_gemma_matches(result: dict) -> dict:
+    strict = result.get("comparison_strict") or result.get("comparison") or {}
+    relaxed = result.get("comparison_relaxed") or {}
+    strict_matches = strict.get("matched") or []
+    relaxed_matches = relaxed.get("matched") or []
+    return {
+        "strict": [str(item) for item in strict_matches if item],
+        "relaxed": [str(item) for item in relaxed_matches if item],
+        "strict_count": int(strict.get("matched_count") or len(strict_matches)),
+        "relaxed_count": int(relaxed.get("matched_count") or len(relaxed_matches)),
+        "strict_f1": strict.get("f1"),
+        "relaxed_f1": relaxed.get("f1"),
+    }
+
+
+@st.cache_data(show_spinner=False)
+def load_terrain_article_links():
+    path = PROJECT_ROOT / "files/terrain/dataset/articles.json"
+    if not path.exists():
+        return {}
+    with path.open(encoding="utf-8") as handle:
+        articles = json.load(handle)
+    return {
+        str(article.get("article_id") or article.get("id")): article.get("url") or ""
+        for article in articles
+    }
+
+
+@st.cache_data(show_spinner=False)
+def load_gemma_example_summary_rows():
+    rows = []
+    for item in GEMMA_EXAMPLE_RUNS:
+        payload = load_result_payload(item["path"])
+        if payload is None:
+            continue
+        summary = extract_result_summary(payload)
+        meta = payload.get("meta") or {}
+        rows.append(
+            {
+                "run": item["label"],
+                "scope": item["scope"],
+                "articles": summary["articles"],
+                "articles with matches": summary["articles_with_matches"],
+                "matched keywords": summary["total_matched_keywords"],
+                "F1 strict": summary["mean_f1"],
+                "F1 relaxed": summary["relaxed_mean_f1"],
+                "input mode": meta.get("input_mode"),
+                "controlled vocabulary": meta.get("controlled_vocabulary"),
+                "candidate count": meta.get("controlled_vocabulary_candidate_count"),
+                "file": item["path"],
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+@st.cache_data(show_spinner=False)
+def load_gemma_example_rows(relative_path: str):
+    payload = load_result_payload(relative_path)
+    if payload is None:
+        return pd.DataFrame()
+
+    article_links = load_terrain_article_links()
+    rows = []
+    for index, result in enumerate(payload.get("results", [])):
+        reference_keywords = result.get("reference_keywords") or []
+        keywords = extract_gemma_keywords(result)
+        matches = extract_gemma_matches(result)
+        article_id = result.get("article_id")
+        article_link = article_links.get(str(article_id), "")
+        rows.append(
+            {
+                "index": index,
+                "article_id": article_id,
+                "title": result.get("title") or "",
+                "article link": article_link,
+                "reference keywords": ", ".join(reference_keywords),
+                "Gemma final keywords": ", ".join(keywords["final"]),
+                "Gemma general keywords": ", ".join(keywords["general"]),
+                "Gemma specialized keywords": ", ".join(keywords["specialized"]),
+                "strict matches": ", ".join(matches["strict"]),
+                "relaxed matches": ", ".join(matches["relaxed"]),
+                "strict match count": matches["strict_count"],
+                "relaxed match count": matches["relaxed_count"],
+                "strict F1": matches["strict_f1"],
+                "relaxed F1": matches["relaxed_f1"],
+                "reference count": len(reference_keywords),
+                "final keyword count": len(keywords["final"]),
+                "has prompt": bool(result.get("prompt")),
+                "has PACTOLS candidates": bool(result.get("controlled_vocabulary_candidates")),
+            }
+        )
+
+    frame = pd.DataFrame(rows)
+    if not frame.empty:
+        frame = frame.sort_values(
+            ["strict match count", "relaxed match count", "reference count"],
+            ascending=[False, False, False],
+        ).reset_index(drop=True)
+    return frame
+
+
+@st.cache_data(show_spinner=False)
+def load_gemma_result_detail(relative_path: str, result_index: int):
+    payload = load_result_payload(relative_path)
+    if payload is None:
+        return {}
+    results = payload.get("results", [])
+    if result_index < 0 or result_index >= len(results):
+        return {}
+    return results[result_index]
 
 
 @st.cache_data(show_spinner=False)
@@ -1717,9 +1906,141 @@ def render_pactols_candidate_test_results():
         st.code(result.get("prompt") or "", language="text")
 
 
+def render_gemma_examples_page():
+    render_page_intro("Article-level examples for every Gemma run available on the Terrain corpus.")
+
+    summary = load_gemma_example_summary_rows()
+    if summary.empty:
+        st.info("No Gemma result files are available.")
+        return
+
+    st.subheader("Gemma Test Examples")
+    st.caption(
+        "This page focuses on concrete examples. Pick a Gemma run to inspect the articles where the generated keywords "
+        "match the human indexing best, then open one article to see the detailed output."
+    )
+
+    summary_display = summary.copy()
+    for column in ["articles", "articles with matches", "matched keywords", "candidate count"]:
+        if column in summary_display:
+            summary_display[column] = summary_display[column].map(format_int)
+    for column in ["F1 strict", "F1 relaxed"]:
+        if column in summary_display:
+            summary_display[column] = summary_display[column].map(format_score)
+    st.markdown("**Available Gemma Runs**")
+    st.dataframe(
+        summary_display.drop(columns=["file"]),
+        width="stretch",
+        hide_index=True,
+    )
+
+    selected_run = st.selectbox(
+        "Choose a Gemma test",
+        options=summary["run"].tolist(),
+        key="gemma-example-run",
+    )
+    selected = summary[summary["run"] == selected_run].iloc[0]
+    examples = load_gemma_example_rows(selected["file"])
+    if examples.empty:
+        st.info("No article-level examples are available for this run.")
+        return
+
+    cols = st.columns(4)
+    cols[0].metric("Articles", format_int(selected["articles"]))
+    cols[1].metric("Articles with matches", format_int(selected["articles with matches"]))
+    cols[2].metric("Matched keywords", format_int(selected["matched keywords"]))
+    cols[3].metric("Strict F1", format_score(selected["F1 strict"]))
+
+    st.markdown("**Best Matching Articles**")
+    st.caption(
+        "The table is sorted by strict matches first, then relaxed matches. It is meant for qualitative inspection, "
+        "not as a replacement for the aggregate metrics."
+    )
+
+    only_matches = st.checkbox("Show only articles with at least one strict match", value=True)
+    example_limit = st.slider("Examples to display", min_value=5, max_value=50, value=12, step=1)
+    display_examples = examples.copy()
+    if only_matches:
+        display_examples = display_examples[display_examples["strict match count"] > 0]
+
+    display_columns = [
+        "article_id",
+        "title",
+        "article link",
+        "reference keywords",
+        "Gemma final keywords",
+        "strict matches",
+        "relaxed matches",
+        "strict match count",
+    ]
+    st.dataframe(
+        display_examples[display_columns].head(example_limit),
+        width="stretch",
+        hide_index=True,
+        column_config={
+            "article link": st.column_config.LinkColumn("article link"),
+        },
+    )
+
+    st.markdown("**Inspect One Example**")
+    selectable = display_examples if not display_examples.empty else examples
+    article_options = [
+        f"{row.article_id} - {row.title}"
+        for row in selectable.itertuples(index=False)
+    ]
+    article_label = st.selectbox(
+        "Article",
+        options=article_options,
+        key="gemma-example-article",
+    )
+    selected_index = article_options.index(article_label)
+    selected_example = selectable.iloc[selected_index]
+    detail = load_gemma_result_detail(selected["file"], int(selected_example["index"]))
+    keywords = extract_gemma_keywords(detail)
+    matches = extract_gemma_matches(detail)
+
+    st.write(detail.get("title") or "")
+    article_url = selected_example.get("article link")
+    if isinstance(article_url, str) and article_url:
+        st.link_button("Open article", article_url)
+
+    keyword_rows = [
+        {"field": "human keywords", "value": ", ".join(detail.get("reference_keywords") or [])},
+        {"field": "Gemma final keywords", "value": ", ".join(keywords["final"])},
+        {"field": "Gemma general keywords", "value": ", ".join(keywords["general"])},
+        {"field": "Gemma specialized keywords", "value": ", ".join(keywords["specialized"])},
+        {"field": "strict matches", "value": ", ".join(matches["strict"])},
+        {"field": "relaxed matches", "value": ", ".join(matches["relaxed"])},
+    ]
+    st.dataframe(pd.DataFrame(keyword_rows), width="stretch", hide_index=True)
+
+    controlled_concepts = detail.get("controlled_concepts") or []
+    if controlled_concepts:
+        with st.expander("Controlled thesaurus concepts"):
+            st.dataframe(pd.DataFrame(controlled_concepts), width="stretch", hide_index=True)
+
+    candidates = detail.get("controlled_vocabulary_candidates") or []
+    if candidates:
+        with st.expander("PACTOLS candidates sent to Gemma"):
+            st.dataframe(pd.DataFrame({"candidate": candidates}), width="stretch", hide_index=True)
+
+    if detail.get("raw_llm_response"):
+        with st.expander("Raw Gemma response"):
+            st.code(detail.get("raw_llm_response") or "", language="json")
+
+    if detail.get("prompt"):
+        with st.expander("Prompt sent to Gemma"):
+            st.code(detail.get("prompt") or "", language="text")
+
+
 def render_bahia_diagnostic_page():
     render_page_intro("Technical page for diagnosing the indexing quality of the Terrain corpus.")
     render_bahia_diagnostic()
+
+
+def render_pactols_tests_page():
+    render_page_intro("Gemma 4 tests constrained by the PACTOLS thesaurus on the Terrain corpus.")
+    render_pactols_candidate_test_results()
 
 
 def render_bahia_diagnostic():
@@ -2178,6 +2499,8 @@ def render_app():
         {
             "Results": [
                 st.Page(render_results_page, title="Method Results", url_path="results", default=True),
+                st.Page(render_gemma_examples_page, title="Gemma Examples", url_path="gemma-examples"),
+                st.Page(render_pactols_tests_page, title="Gemma PACTOLS Tests", url_path="gemma-pactols-tests"),
                 st.Page(render_bahia_diagnostic_page, title="BAHIA Metrics", url_path="diagnostic-bahia"),
                 st.Page(render_bahia_clustering_page, title="BAHIA Clustering", url_path="bahia-clustering"),
             ],
